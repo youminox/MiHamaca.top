@@ -1,0 +1,209 @@
+{
+  "id": 141,
+  "slug": "amazonas-sumo-rockstone-soporte-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "hamacas-con-soporte",
+  "title": "Amazonas Sumo RockStone: análisis del soporte ajustable",
+  "metaDescription": "Revisamos el soporte metálico extensible Amazonas Sumo RockStone (270–320 cm) con acabado resistente a arañazos para terrazas medias.",
+  "primaryKeyword": "Amazonas Sumo RockStone",
+  "secondaryKeywords": [
+    "Amazonas Sumo RockStone amazon",
+    "Amazonas Sumo RockStone opiniones",
+    "Amazonas Sumo RockStone medidas",
+    "Amazonas Sumo RockStone precio"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en Amazonas Sumo RockStone con modelos reales de Amazon.",
+  "amazonBrandsModels": [
+    "Amazonas Sumo RockStone",
+    "La Siesta Nautico",
+    "Vivere 9SB"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "120 kg",
+    "totalLengthCm": "270–320 cm (ajustable)",
+    "fabricMaterial": "Acero con recubrimiento RockStone texturizado",
+    "mountType": "Soporte autoportante de suelo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-13",
+  "publishedAt": "2027-02-13",
+  "updatedAt": "2027-02-13",
+  "readTime": "7 min de lectura",
+  "wordCount": 1408,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Amazonas Sumo RockStone es un soporte de acero extensible de 270 a 320 cm pensado para hamacas individuales y clásicas de tamaño medio con una carga máxima de 120 kg. Su punto diferencial es el recubrimiento granulado RockStone, mucho más resistente a golpes, roces y corrosión que la pintura lisa convencional, además de un montaje rápido sin herramientas.",
+  "comparisonTable": {
+    "caption": "Comparativa del Amazonas Sumo RockStone frente a sus rivales directos de acero",
+    "headers": [
+      "Modelo",
+      "Longitud ajustable",
+      "Carga máxima",
+      "Peso propio",
+      "Acabado anticorrosión"
+    ],
+    "rows": [
+      [
+        "Amazonas Sumo RockStone",
+        "270–320 cm",
+        "120 kg",
+        "19 kg",
+        "Recubrimiento RockStone texturizado"
+      ],
+      [
+        "La Siesta Nautico",
+        "300–345 cm (fijo con cadenas)",
+        "120–160 kg según talla",
+        "23–25 kg",
+        "Acero galvanizado + polvo"
+      ],
+      [
+        "Vivere 9SB (275 cm)",
+        "275 cm (aprox. 9 pies)",
+        "204 kg",
+        "14,5 kg",
+        "Acero con pintura al polvo lisa"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Amazonas Sumo RockStone",
+      "badge": "Protagonista analizado",
+      "bestFor": "Terrazas medianas que necesitan regular el largo entre 270 y 320 cm con acabado duradero",
+      "capacitySpec": "120 kg",
+      "dimensionsSpec": "270–320 × 105 × 110 cm",
+      "priceRange": "125–155 € / USD",
+      "keySpecs": [
+        "Longitud telescópica regulable entre 270 y 320 cm",
+        "Recubrimiento RockStone resistente a arañazos e intemperie",
+        "Carga máxima certificada de 120 kg",
+        "Montaje rápido mediante pasadores y tornillos de mariposa sin llaves"
+      ],
+      "pros": [
+        "El acabado RockStone disimula roces y resiste mucho mejor la intemperie que el esmalte liso",
+        "Permite adaptar la longitud exacta a distintas hamacas sin añadir cadenas largas",
+        "Ocupa menos espacio en el suelo que los soportes dobles de 360–400 cm"
+      ],
+      "cons": [
+        "Carga máxima limitada a 120 kg: no es apto para uso en pareja",
+        "No admite hamacas kingsize de más de 340 cm sin que toquen el suelo"
+      ],
+      "analysis": "El Amazonas Sumo RockStone ocupa un nicho muy concreto en balcones amplios, porches y jardines urbanos donde un soporte XXL de cuatro metros resulta inviable. A diferencia de los armazones de tubo fino pintado que se desconchan en el primer traslado, su acabado granulado inspirado en el granito soporta rozaduras contra baldosas de gres y humedad ambiental sin oxidarse con facilidad. Su sistema de brazos telescópicos y ganchos en S permite colgar hamacas clásicas sin barra de entre 270 y 320 cm de longitud total manteniendo la comba de 30 grados. Eso sí, sus 120 kg de capacidad dejan claro que está diseñado para una sola persona; si buscas balancearte en pareja, conviene dar el salto a modelos dobles más pesados.",
+      "queryES": "Amazonas Sumo RockStone soporte hamaca",
+      "queryUS": "Amazonas Sumo RockStone hammock stand"
+    },
+    {
+      "name": "La Siesta Nautico",
+      "badge": "Alternativa para hamacas largas",
+      "bestFor": "Quienes tienen una hamaca individual o doble de 300 a 350 cm y buscan máxima estabilidad",
+      "capacitySpec": "120–160 kg",
+      "dimensionsSpec": "320–365 × 115 × 125 cm",
+      "priceRange": "155–195 € / USD",
+      "keySpecs": [
+        "Acero con recubrimiento en polvo de alta resistencia exterior",
+        "Sistema Plug & Tube con tubos encajables y ajuste por cadena",
+        "Disponible en versión Cool (hasta 120 kg) y Kingsize (hasta 160 kg)",
+        "Base ancha con tapones protectores para terraza"
+      ],
+      "pros": [
+        "Mayor altura de los postes, ideal para hamacas profundas con mucha caída",
+        "Admite hamacas más largas que el Sumo sin rozar el suelo",
+        "Muy estable lateralmente gracias a sus patas anchas"
+      ],
+      "cons": [
+        "Más pesado y voluminoso para guardar en invierno",
+        "Precio superior al Amazonas Sumo RockStone"
+      ],
+      "analysis": "Si ya posees una hamaca colombiana o brasileña de 330 a 350 cm de largo total, el Amazonas Sumo RockStone puede quedarse justo en altura aunque lo extiendas a 320 cm. En ese escenario, el La Siesta Nautico ofrece postes más elevados y un margen superior de distancia entre ganchos. Su estructura tubular de acero recubierto al polvo resulta algo más pesada al moverla por el jardín, pero compensa con un aplomo excelente y mayor tolerancia para hamacas anchas de algodón.",
+      "queryES": "La Siesta Nautico soporte hamaca",
+      "queryUS": "La Siesta Nautico hammock stand"
+    },
+    {
+      "name": "Vivere 9SB",
+      "badge": "Mejor capacidad de carga",
+      "bestFor": "Uso en pareja en espacios compactos de menos de 3 metros",
+      "capacitySpec": "204 kg",
+      "dimensionsSpec": "275 × 120 × 110 cm",
+      "priceRange": "110–140 € / USD",
+      "keySpecs": [
+        "Capacidad de carga de hasta 204 kg (450 lb)",
+        "Longitud total compacta de 275 cm (9 pies)",
+        "Montaje en 5 minutos sin herramientas con botones de resorte",
+        "Incluye ganchos multiposición en los extremos"
+      ],
+      "pros": [
+        "Soporta 84 kg más que el Amazonas Sumo en una huella similar",
+        "Incluye bolsa de transporte con cremallera en la mayoría de packs",
+        "Muy rápido de desmontar para llevar de camping en coche"
+      ],
+      "cons": [
+        "La pintura lisa se raya con más facilidad que el acabado RockStone",
+        "Longitud fija de 275 cm: exige recoger bastante las cuerdas en hamacas largas"
+      ],
+      "analysis": "El Vivere 9SB es el rival más directo por precio y tamaño compacto, pero apuesta por un enfoque distinto: sacrifica la extensibilidad del tubo y el acabado texturizado para ofrecer una capacidad de carga de 204 kg apta para dos personas. Sus extremos permiten variar la altura del gancho en varios orificios, aunque al medir solo 275 cm de largo obliga a tensar más las hamacas de más de 310 cm. Si sueles usar la hamaca tú solo en exterior fijo, el acabado RockStone de Amazonas envejece mejor; si prima compartir la hamaca, el Vivere gana por resistencia.",
+      "queryES": "Vivere 9SB soporte hamaca",
+      "queryUS": "Vivere 9SB steel hammock stand"
+    }
+  ],
+  "sections": [
+    {
+      "id": "acabado-rockstone-y-construccion",
+      "heading": "Qué aporta el acabado RockStone frente a la pintura convencional",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los puntos débiles históricos de los soportes metálicos de hamaca es la aparición de óxido en las zonas de apoyo y en las uniones telescópicas tras una sola temporada de lluvia o riego. Cuando mueves el soporte arrastrando las patas sobre piedra o terraza, el esmalte liso salta con facilidad y deja el acero expuesto.",
+        "El revestimiento RockStone de Amazonas aplica una capa mineral texturizada y ligeramente granulada sobre el tubo de acero. En la práctica, esta textura absorbe pequeños impactos de piedras, muebles de jardín o zapatos, reduce los reflejos metálicos y se integra visualmente mejor en terrazas de estilo rústico o moderno sin parecer un tubo industrial."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Aunque el acabado RockStone resiste muy bien la intemperie, aplica un poco de cera o grasa de silicona en los pasadores interiores antes del montaje si el soporte va a pasar todo el año en zona costera con salitre."
+      }
+    },
+    {
+      "id": "compatibilidad-medidas-hamaca",
+      "heading": "Qué hamacas encajan en el rango de 270 a 320 cm",
+      "level": 2,
+      "paragraphs": [
+        "Para saber si tu hamaca actual funcionará en el Amazonas Sumo RockStone, debes medir la longitud total de extremo a extremo incluyendo los lazos de suspensión, no solo la tela útil. La regla práctica de ergonomía indica que la distancia entre los ganchos del soporte debe rondar el 87 % de la longitud total de la hamaca para lograr la caída natural de 30 grados.",
+        "Con el soporte regulado en su posición mínima (270 cm), encajan hamacas compactas de 280 a 305 cm. Al extenderlo hasta los 320 cm, admite hamacas individuales amplias de hasta 340–350 cm siempre que sus cuerdas terminales no sean excesivamente largas. Si tu hamaca supera los 360 cm o tiene barra separadora larga, necesitarás un soporte doble tipo Amazonas Apollo o Madera."
+      ],
+      "bullets": [
+        "Hamaca de 290–310 cm: ajusta el Sumo entre 270 y 285 cm.",
+        "Hamaca de 320–340 cm: extiende el Sumo entre 295 y 320 cm.",
+        "Comprueba que el centro de la tela quede al menos a 45–50 cm del suelo sin peso."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo decidir si el Amazonas Sumo RockStone es para tu terraza",
+    "paragraphs": [
+      "Antes de comprar un soporte extensible, mide el espacio libre real incluyendo un margen de 40 cm a cada lado para que la tela no golpee barandillas o macetas al balancearte. El Amazonas Sumo RockStone necesita una huella mínima de unos 330 × 120 cm en su extensión máxima, por lo que entra sin problemas en terrazas de pisos, porches cubiertos y jardines pequeños donde un soporte de cuatro metros bloquearía el paso.",
+      "El factor decisivo es el peso máximo de 120 kg. Si vas a usar la hamaca de forma individual, para leer, dormir la siesta o trabajar con portátil, su estabilidad y su estética gris piedra lo convierten en una compra muy equilibrada. En cambio, si buscas un soporte para dos adultos o para hamacas familiares brasileñas de gran tamaño, te conviene elegir un chasis reforzado de 160 a 200 kg como el Vivere 9SB o el Amazonas Apollo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve el Amazonas Sumo RockStone para hamacas con barra separadora?",
+      "answer": "Solo para modelos individuales compactos cuya longitud total de argolla a argolla no supere los 310 cm. La mayoría de hamacas con barra de madera miden entre 330 y 400 cm y quedan demasiado bajas en un soporte de 110 cm de altura."
+    },
+    {
+      "question": "¿Se necesitan herramientas para montar y regular la longitud?",
+      "answer": "No. El soporte utiliza tubos encajables con tornillos de cabeza de mariposa y pasadores que se aprietan a mano en unos 10 minutos, lo que permite cambiar la longitud entre 270 y 320 cm sin llaves fijas."
+    },
+    {
+      "question": "¿Puede dejarse en el jardín durante todo el invierno?",
+      "answer": "Su recubrimiento RockStone soporta bien la lluvia moderada y el sol, pero si vives en zonas con heladas frecuentes o alta humedad, es recomendable aflojar los tornillos de ajuste una vez por temporada y guardarlo bajo cubierta para prolongar la vida de los tapones plásticos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-calidad-precio",
+    "mejores-hamacas-con-soporte-jardin-terraza",
+    "mejores-soportes-universales-hamacas",
+    "vivere-uhsdo9-analisis-opiniones"
+  ]
+}

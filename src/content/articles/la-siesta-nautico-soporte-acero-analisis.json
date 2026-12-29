@@ -1,0 +1,261 @@
+{
+  "id": 113,
+  "slug": "la-siesta-nautico-soporte-acero-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "hamacas-con-soporte",
+  "title": "La Siesta Nautico: análisis del soporte de acero PlugTube",
+  "metaDescription": "Análisis técnico del soporte metálico La Siesta Nautico con pintura al polvo anticorrosión: tallas disponibles y compatibilidad con hamacas Kingsize.",
+  "primaryKeyword": "La Siesta Nautico",
+  "secondaryKeywords": [
+    "La Siesta Nautico amazon",
+    "La Siesta Nautico opiniones",
+    "La Siesta Nautico medidas",
+    "La Siesta Nautico precio"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en La Siesta Nautico con modelos reales de Amazon.",
+  "amazonBrandsModels": [
+    "La Siesta Nautico",
+    "Amazonas Sumo RockStone",
+    "Vivere 9SB"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "120 / 160 / 200 kg (según talla)",
+    "totalLengthCm": "315 / 355 / 395 cm",
+    "fabricMaterial": "Acero recubierto al polvo (PlugTube)",
+    "mountType": "Soporte de pie universal sin tornillos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-29",
+  "publishedAt": "2027-01-29",
+  "updatedAt": "2027-01-29",
+  "readTime": "9 min de lectura",
+  "wordCount": 1763,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El soporte de acero La Siesta Nautico destaca por su sistema PlugTube sin tornillos (se ensambla por encaje en cinco minutos) y su disponibilidad en tres tallas reales: Single (315 cm), Double (355 cm) y Kingsize (395 cm, hasta 200 kg). Es la mejor opción metálica si ya tienes una hamaca larga brasileña o colombiana de 340–400 cm que no cabe en soportes compactos de 275 cm como el Vivere.",
+  "comparisonTable": {
+    "caption": "Comparativa de soportes metálicos universales: La Siesta Nautico vs Amazonas Sumo vs Vivere 9SB",
+    "headers": [
+      "Modelo",
+      "Longitud total",
+      "Carga máx.",
+      "Sistema de montaje",
+      "Hamaca compatible"
+    ],
+    "rows": [
+      [
+        "La Siesta Nautico (Double / Kingsize)",
+        "355 cm (Double) / 395 cm (Kingsize)",
+        "160 kg (Double) / 200 kg (Kingsize)",
+        "PlugTube encaje sin herramientas",
+        "Hamacas largas de 340 a 400 cm"
+      ],
+      [
+        "Amazonas Sumo RockStone",
+        "Extensible 270–320 cm",
+        "120 kg",
+        "Encaje + ajuste telescópico",
+        "Hamacas individuales 270–320 cm"
+      ],
+      [
+        "Vivere 9SB (solo soporte acero)",
+        "277 cm (fijo)",
+        "204 kg",
+        "Pasadores rápidos sin llaves",
+        "Hamacas compactas 260–310 cm"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "La Siesta Nautico",
+      "badge": "Mejor para hamacas largas",
+      "bestFor": "Propietarios de hamacas dobles o Kingsize de 340–400 cm que buscan un chasis de acero rápido de montar y resistente",
+      "capacitySpec": "160 kg (Double) / 200 kg (Kingsize)",
+      "dimensionsSpec": "355 cm (Double) / 395 cm (Kingsize) × 115–145 cm ancho",
+      "priceRange": "155–220 € / USD (según talla)",
+      "keySpecs": [
+        "Tubos de acero con recubrimiento en polvo resistente a la intemperie y arañazos",
+        "Sistema PlugTube: los tubos encajan entre sí con pasadores de seguridad sin llaves",
+        "Disponible en 3 tallas calibradas: Single (315 cm), Double (355 cm) y Kingsize (395 cm)",
+        "Ganchos superiores regulables en altura mediante cadena corta o cuerda",
+        "Peso: ~18,5 kg (Double) a ~22,5 kg (Kingsize)"
+      ],
+      "pros": [
+        "Al fin un soporte metálico de casi 4 metros donde caben hamacas familiares sin rozar el suelo",
+        "Montaje y desmontaje limpio en 5 minutos sin tornillería suelta que se pierda",
+        "Pintura al polvo de alta calidad con buena resistencia a la corrosión exterior"
+      ],
+      "cons": [
+        "No incluye la hamaca en el precio base (solo el soporte)",
+        "La talla Kingsize de 395 cm requiere bastante espacio libre en terraza o jardín"
+      ],
+      "analysis": "El mayor quebradero de cabeza al comprar un soporte metálico universal es descubrir tarde que tu hamaca colombiana o brasileña de 350 o 400 cm toca el suelo en un chasis corto de 275 cm. La Siesta Nautico soluciona ese problema ofreciendo tres longitudes exactas calibradas para sus propias hamacas y las de cualquier fabricante europeo. En las tallas Double (355 cm, 160 kg) y Kingsize (395 cm, 200 kg), los brazos se elevan hasta 130–145 cm, permitiendo que una tela generosa cuelgue con su comba natural de 30 grados sin arrastrar. Su sistema PlugTube elimina los tornillos convencionales: encajas los tubos numerados y bloqueas los pasadores a presión, lo que facilita guardarlo bajo techo en invierno. La pintura al polvo mate en tono antracita o topo disimula bien el paso del tiempo, aunque conviene evitar golpes fuertes contra piedras que salten el esmalte.",
+      "queryES": "La Siesta Nautico soporte acero",
+      "queryUS": "La Siesta Nautico steel hammock stand"
+    },
+    {
+      "name": "Amazonas Sumo RockStone",
+      "badge": "Alternativa regulable",
+      "bestFor": "Terrazas medianas con hamacas individuales de 270 a 320 cm donde se valora un acabado texturizado tipo piedra",
+      "capacitySpec": "120 kg",
+      "dimensionsSpec": "270–320 × 105 × 110 cm",
+      "priceRange": "120–150 € / USD",
+      "keySpecs": [
+        "Acero con recubrimiento especial RockStone más resistente a microarañazos",
+        "Longitud telescópica regulable entre 270 y 320 cm",
+        "Carga máxima: 120 kg",
+        "Peso ligero de ~19 kg",
+        "Montaje rápido por encaje y perillas"
+      ],
+      "pros": [
+        "El acabado RockStone granulado disimula mejor los roces que una pintura lisa",
+        "Se adapta a varias longitudes de hamacas individuales sin cambiar de soporte",
+        "Ocupa menos largo en terrazas medianas que el Nautico Kingsize"
+      ],
+      "cons": [
+        "Su límite de carga de 120 kg lo restringe a una sola persona",
+        "No admite hamacas dobles largas de 350–400 cm"
+      ],
+      "analysis": "El Amazonas Sumo RockStone juega en la liga de los soportes compactos ajustables para una persona. Su gran acierto estético y práctico es el recubrimiento granulado RockStone, que resulta más duro frente a golpes de hebillas o cadenas que la pintura lisa convencional. También permite acortar o alargar el chasis entre 270 y 320 cm para encajar hamacas individuales variadas. Sin embargo, frente al La Siesta Nautico queda limitado por dos factores claros: su tope de 120 kg impide usarlo en pareja y su longitud máxima de 320 cm se queda corta para hamacas dobles estándar.",
+      "queryES": "Amazonas Sumo RockStone soporte",
+      "queryUS": "Amazonas Sumo hammock stand"
+    },
+    {
+      "name": "Vivere 9SB",
+      "badge": "Alternativa compacta",
+      "bestFor": "Quienes tienen hamacas cortas (260–310 cm) o poco espacio y priorizan 204 kg de carga a menor precio",
+      "capacitySpec": "204 kg",
+      "dimensionsSpec": "277 × 122 × 110 cm",
+      "priceRange": "95–125 € / USD (solo soporte)",
+      "keySpecs": [
+        "Chasis de acero tubular de 277 cm con recubrimiento en polvo",
+        "Capacidad de carga líder en su tamaño: 204 kg",
+        "Patas anchas con tapones protectores plásticos de suelo",
+        "Montaje en 5 minutos sin herramientas",
+        "Peso aproximado: 14 kg"
+      ],
+      "pros": [
+        "Soporta 204 kg ocupando apenas 277 cm de largo total",
+        "Más ligero (14 kg) y fácil de mover por el jardín que el Nautico",
+        "Precio muy competitivo frente a marcas alemanas"
+      ],
+      "cons": [
+        "Demasiado corto para hamacas brasileñas o colombianas de 350–400 cm",
+        "Los tapones y pasadores plásticos pueden coger algo de holgura con los años"
+      ],
+      "analysis": "El Vivere 9SB (el mismo soporte de acero del famoso combo UHSDO9 vendido por separado) es imbatible en relación resistencia-espacio cuando tu terraza no supera los 3 metros. Aguanta 204 kg en solo 277 cm de largo y pesa 14 kg. Ahora bien, si intentas colgar en él una hamaca doble clásica de 350 cm o una familiar de 400 cm, tendrás que enrollar las cuerdas y la tela quedará hundida casi tocando la barra inferior. Para esas hamacas largas, el La Siesta Nautico Double o Kingsize es imprescindible.",
+      "queryES": "Vivere soporte acero hamaca",
+      "queryUS": "Vivere 9ft steel hammock stand"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-elegir-talla-nautico-segun-hamaca",
+      "heading": "Single, Double o Kingsize: qué talla de La Siesta Nautico necesita tu hamaca",
+      "level": 2,
+      "paragraphs": [
+        "Elegir la talla correcta del La Siesta Nautico es la decisión más importante antes de pulsar comprar, porque este soporte no es telescópico: cada talla tiene una longitud fija entre ganchos. La regla de oro es comparar la longitud total de tu hamaca (de bucle a bucle) con las medidas del soporte. Si tu hamaca mide entre 290 y 315 cm, el Nautico Single (315 cm, 120 kg) encaja a la perfección.",
+        "Para la mayoría de hamacas dobles del mercado (335 a 360 cm totales, como La Siesta Modesta Double, Carolina o Amazonas Barbados), la talla adecuada es el Nautico Double (355 cm, 160 kg). Por último, si posees una hamaca familiar gigante de 380 a 400 cm (como la La Siesta Brisa Kingsize o la Amazonas Gigante) o quieres usarla con dos adultos pesados, ve directamente al Nautico Kingsize de 395 cm y 200 kg."
+      ],
+      "bullets": [
+        "Nautico Single (315 cm / 120 kg): hamacas individuales de 280 a 315 cm.",
+        "Nautico Double (355 cm / 160 kg): hamacas dobles de 330 a 360 cm.",
+        "Nautico Kingsize (395 cm / 200 kg): hamacas familiares o con barra separadora de 370 a 400 cm."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Si tu hamaca mide 330 cm y compras el Nautico Kingsize de 395 cm, podrás colgarla añadiendo cadenas de extensión en ambos lados, pero recuerda que cuanto más larga sea la cadena, más espacio libre pierdes bajo la espalda."
+      }
+    },
+    {
+      "id": "sistema-plugtube-pintura-intemperie",
+      "heading": "Sistema PlugTube y durabilidad de la pintura al polvo en exteriores",
+      "level": 2,
+      "paragraphs": [
+        "El montaje PlugTube sustituye las tuercas y pernos tradicionales por tubos con un extremo estrechado que encajan dentro del siguiente y quedan bloqueados mediante un botón de resorte metálico. En la práctica, una sola persona puede montar el soporte completo en cinco minutos y desmontarlo con la misma rapidez al final del verano para meterlo en el trastero.",
+        "Respecto al acabado exterior, la pintura al polvo termoendurecida protege bien el acero frente a la lluvia ocasional y el rocío matinal. No obstante, como en cualquier estructura de acero hueco al carbono (no inoxidable), si dejas el soporte montado todo el año junto al mar o en zonas de heladas, es recomendable revisar las uniones donde encajan los tubos: ahí es donde suele acumularse humedad por capilaridad. Aplicar un poco de cera protectora o spray anticorrosión en los encajes al montarlo alarga su vida útil varios años."
+      ],
+      "table": {
+        "caption": "Especificaciones técnicas por talla del soporte La Siesta Nautico",
+        "headers": [
+          "Talla Nautico",
+          "Largo × Ancho × Alto",
+          "Carga máx.",
+          "Peso soporte",
+          "Hamacas compatibles"
+        ],
+        "rows": [
+          [
+            "Single (NAS12)",
+            "315 × 115 × 110 cm",
+            "120 kg",
+            "~15,5 kg",
+            "Individuales 280–315 cm"
+          ],
+          [
+            "Double (NAD16)",
+            "355 × 125 × 130 cm",
+            "160 kg",
+            "~18,5 kg",
+            "Dobles 330–360 cm"
+          ],
+          [
+            "Kingsize (NAK20)",
+            "395 × 145 × 145 cm",
+            "200 kg",
+            "~22,5 kg",
+            "Kingsize / familiares 370–400 cm"
+          ],
+          [
+            "Con barra separadora",
+            "Usar talla Double o Kingsize",
+            "160–200 kg",
+            "—",
+            "Verificar largo total < 395 cm"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "estabilidad-sobre-cesped-pavimento",
+      "heading": "Estabilidad lateral sobre césped, grava o baldosa",
+      "level": 2,
+      "paragraphs": [
+        "La base del La Siesta Nautico apoya mediante dos travesaños anchos perpendiculares equipados con protectores de plástico antideslizantes. Sobre terrazo, madera o baldosa nivelada la estabilidad es muy sólida incluso al entrar en diagonal en una hamaca doble. Si vas a instalarlo sobre césped natural o tierra blanda, asegúrate de que el terreno sea plano para que el travesaño no bascule y evita apoyarlo justo sobre aspersores de riego.",
+        "Un detalle práctico muy valorado en patios es que, gracias a su ligereza relativa (18,5 kg en Double), puedes levantar un extremo y arrastrarlo un par de metros para buscar la sombra de la pérgola sin tener que desmontar la hamaca."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre La Siesta Nautico, Amazonas Sumo y Vivere 9SB",
+    "paragraphs": [
+      "La decisión se resume al tamaño de tu hamaca y al espacio disponible en tu terraza. Si ya tienes (o quieres comprar) una hamaca doble de 350 cm o una familiar Kingsize de 400 cm y buscas un soporte metálico que respete su caída natural sin arrastrar, el La Siesta Nautico en talla Double o Kingsize es la elección correcta.",
+      "Elige el Vivere 9SB si tienes una terraza más justa (menos de 3 metros), necesitas 204 kg de carga y usas hamacas compactas de menos de 310 cm. Reserva el Amazonas Sumo RockStone para hamacas individuales de una sola persona (hasta 120 kg) donde quieras ajustar el largo entre 270 y 320 cm."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El soporte La Siesta Nautico incluye la hamaca en el precio?",
+      "answer": "No, las referencias estándar del La Siesta Nautico (NAS12, NAD16, NAK20) incluyen únicamente la estructura metálica de acero con sus ganchos de fijación. La hamaca se compra por separado, aunque algunas tiendas en Amazon ofrecen packs combinados junto con modelos como la La Siesta Brisa o Carolina."
+    },
+    {
+      "question": "¿Sirve el Nautico Kingsize para hamacas con barra separadora de madera?",
+      "answer": "Sí, siempre que la longitud total de la hamaca (de anilla a anilla) no supere los 395 cm. La altura de 145 cm en los postes del modelo Kingsize permite colgar hamacas americanas con barra separadora manteniendo una tensión cómoda sin que la espalda toque la barra inferior."
+    },
+    {
+      "question": "¿Se oxida si lo dejo fuera todo el verano bajo la lluvia?",
+      "answer": "La pintura al polvo protege bien contra la lluvia estival normal. Sin embargo, para maximizar su vida útil, conviene evitar golpes que rayen el esmalte hasta el metal desnudo y desmontarlo o cubrirlo en invierno si vives en zonas con heladas frecuentes o brisa marina salina."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-calidad-precio",
+    "mejores-hamacas-con-soporte-jardin-terraza",
+    "mejores-soportes-universales-hamacas",
+    "vivere-uhsdo9-analisis-opiniones"
+  ]
+}

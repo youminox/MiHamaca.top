@@ -1,0 +1,183 @@
+{
+  "id": 166,
+  "slug": "como-instalar-hamaca-bajo-pergola-aluminio-madera",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "anclajes-correas-accesorios",
+  "title": "Cómo instalar una hamaca bajo una pérgola de madera o aluminio",
+  "metaDescription": "Qué sección de viga exige una pérgola para aguantar 150–200 kg en movimiento y por qué los perfiles finos de aluminio se doblan.",
+  "primaryKeyword": "colgar hamaca en pergola",
+  "secondaryKeywords": [
+    "colgar hamaca en pergola guia",
+    "colgar hamaca en pergola consejos",
+    "colgar hamaca en pergola paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica sobre colgar hamaca en pergola en español.",
+  "amazonBrandsModels": [
+    "LA SIESTA CasaMount",
+    "ENO Atlas Hammock Straps"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "160–200 kg",
+    "totalLengthCm": "Vigas 300–400 cm",
+    "fabricMaterial": "Acero Inox / Poliéster",
+    "mountType": "Correa envolvente o placa viga"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-26",
+  "publishedAt": "2027-02-26",
+  "updatedAt": "2027-02-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1133,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para colgar una hamaca bajo una pérgola con seguridad necesitas vigas de madera maciza o laminada con una sección mínima de 90 × 90 mm (ideal 120 × 120 mm) o pilares anclados al suelo, usando correas envolventes o placas de 4 tornillos. En pérgolas ligeras de aluminio de jardín (1–1,5 mm de pared), colgar una hamaca de sus travesaños dobla los perfiles.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "LA SIESTA CasaMount Kit de Fijación",
+      "badge": "Fijación sin nudos",
+      "bestFor": "Pérgolas de madera maciza donde se quiere un anclaje limpio con ajuste rápido",
+      "capacitySpec": "200 kg",
+      "dimensionsSpec": "Cuerda 300 cm + MultiSpot",
+      "priceRange": "25–35 € / USD",
+      "keySpecs": [
+        "Placa patentada MultiSpot con 4 tornillos tirafondos",
+        "Gancho inteligente SmartHook para regular la altura en segundos",
+        "Cuerda de poliéster resistente a rayos UV de 3 metros",
+        "Carga certificada hasta 200 kg",
+        "Apto para vigas de madera, hormigón y ladrillo macizo"
+      ],
+      "pros": [
+        "Reparte la carga en 4 puntos para no rajar la madera",
+        "Ajuste de tensión inmediato sin hacer nudos complejos",
+        "Permite descolgar la hamaca con un solo gesto"
+      ],
+      "cons": [
+        "Requiere taladrar la viga o pilar de madera",
+        "Los tacos incluidos no sirven para perfiles huecos de aluminio"
+      ],
+      "analysis": "El kit LA SIESTA CasaMount resuelve el principal problema de atornillar en madera exterior: un único cáncamo roscado concentra demasiada tensión en una sola fibra y acaba aflojándose con el balanceo. Al utilizar una placa circular con cuatro tornillos separados, la carga de 150–200 kg se distribuye de forma segura sobre la viga o el poste de la pérgola.",
+      "queryES": "LA SIESTA CasaMount anclaje hamaca",
+      "queryUS": "LA SIESTA CasaMount hanging kit"
+    },
+    {
+      "name": "ENO Atlas Hammock Straps",
+      "badge": "Sin taladros en pilares",
+      "bestFor": "Pérgolas con pilares robustos donde no quieres perforar la madera",
+      "capacitySpec": "181 kg",
+      "dimensionsSpec": "274 × 2,5 cm (par)",
+      "priceRange": "30–38 € / USD",
+      "keySpecs": [
+        "Poliéster Polyfilament sin estiramiento (no cede)",
+        "30 puntos de ajuste combinados en bucles cosidos",
+        "Ancho de 2,5 cm (ampliado a 5 cm en zona de apoyo)",
+        "Peso ligero de 255 gramos el par",
+        "Instalación envolvente sin herramientas ni taladros"
+      ],
+      "pros": [
+        "No perfora ni debilita estructuralmente la pérgola",
+        "Se instala y retira en menos de un minuto",
+        "No cede con el peso como las cuerdas de nailon"
+      ],
+      "cons": [
+        "Deja la cinta visible rodeando el pilar",
+        "Exige que el pilar esté bien anclado al suelo contra tracción lateral"
+      ],
+      "analysis": "Si tu pérgola tiene postes verticales robustos de al menos 10 × 10 cm firmemente atornillados al pavimento, las correas ENO Atlas permiten colgar la hamaca rodeando los pilares sin hacer un solo agujero en la madera tratada. Sus múltiples bucles facilitan ajustar la caída exacta a 30 grados en segundos.",
+      "queryES": "ENO Atlas Hammock Straps correas",
+      "queryUS": "ENO Atlas Hammock Straps"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-traccion-lateral-pergola",
+      "heading": "Por qué una hamaca ejerce fuerza lateral (y no solo vertical)",
+      "level": 2,
+      "paragraphs": [
+        "Muchas personas calculan el peso de la hamaca pensando únicamente en la gravedad vertical: si peso 80 kg, cada extremo soporta 40 kg hacia abajo. En realidad, cuando cuelgas una hamaca con el ángulo ergonómico correcto de 30 grados, cada punto de anclaje recibe una fuerza diagonal igual al peso del usuario, lo que se traduce en una fuerte tracción horizontal hacia el centro.",
+        "Si además la hamaca se instala demasiado tensa (por ejemplo a 15 grados), esa fuerza lateral que tira de los postes hacia dentro se multiplica casi al doble del peso corporal. Sumado al impulso dinámico al sentarse o balancearse, una pérgola diseñada solo para soportar el peso ligero de un toldo de tela puede sufrir deformaciones graves si no tiene la sección adecuada."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Cuelga la hamaca siempre de los pilares verticales cerca de la unión superior o en vigas maestras de carga, nunca en el centro de los listones finos transversales que sujetan el cañizo o el toldo."
+      }
+    },
+    {
+      "id": "madera-vs-aluminio-secciones",
+      "heading": "Secciones mínimas en madera frente al riesgo en pérgolas de aluminio",
+      "level": 2,
+      "paragraphs": [
+        "En pérgolas de madera de pino tratado en autoclave o madera laminada, los postes de 90 × 90 mm o 120 × 120 mm atornillados con pletinas metálicas al suelo de hormigón suelen soportar sin problemas una hamaca de 150–200 kg. Es fundamental que la estructura cuente con escuadras o tornapuntas en las esquinas superiores para absorber la tracción horizontal sin descuadrarse.",
+        "Por el contrario, la mayoría de las pérgolas comerciales de aluminio para terraza tienen perfiles huecos de pared fina (entre 1,0 y 1,5 mm de espesor). El aluminio de ese grosor no está calculado para cargas puntuales dinámicas laterales: al sentarte en la hamaca, el tubo hueco se abolla en el punto de amarre o acaba doblándose hacia el interior. Solo las pérgolas bioclimáticas de aluminio estructural extruido (pared de 3 mm o más y pilares de 120 × 120 mm) admiten fijación con placa pasante."
+      ],
+      "table": {
+        "caption": "Capacidad estructural aproximada de pérgolas según material y sección",
+        "headers": [
+          "Tipo de pérgola",
+          "Sección típica",
+          "Apta para hamaca",
+          "Recomendación de instalación"
+        ],
+        "rows": [
+          [
+            "Aluminio ligero de kit (toldo corredero)",
+            "60 × 60 mm (pared 1,2 mm)",
+            "No",
+            "Usar soporte de pie independiente bajo la pérgola"
+          ],
+          [
+            "Aluminio bioclimático reforzado",
+            "120 × 120 mm (pared ≥ 3 mm)",
+            "Sí (con reserva)",
+            "Consultar fabricante y usar placa pasante en pilar"
+          ],
+          [
+            "Madera de pino / abeto básica",
+            "70 × 70 mm",
+            "Justa (máx. 100 kg)",
+            "Reforzar con escuadras y usar correas envolventes"
+          ],
+          [
+            "Madera maciza o laminada estructural",
+            "90 × 90 mm a 140 × 140 mm",
+            "Sí (150–200 kg)",
+            "Placa MultiSpot de 4 tornillos o correa en pilar"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "metodos-fijacion-seguros",
+      "heading": "Correas envolventes frente a cáncamos y placas pasantes",
+      "level": 2,
+      "paragraphs": [
+        "Si optas por atornillar en madera maciza, descarta los cáncamos simples de ferretería roscados directamente en la cara inferior de la viga: la tracción oblicua los va desenroscando o abre la fibra de la madera. Utiliza una placa metálica con 4 tirafondos largos (mínimo 6 × 70 mm) o un tornillo pasante con arandela ancha y tuerca autoblocante por el lado opuesto.",
+        "Cuando no quieras perforar la madera barnizada o el aluminio estructural, rodea el pilar completo con una correa plana de poliéster de 2,5 a 5 cm de ancho justo por debajo de la viga transversal, evitando que resbale hacia abajo. Si la distancia entre pilares supera los 3,8 metros, puedes añadir alargadores de cuerda estática de poliéster manteniendo el ángulo de 30 grados."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo colgar una hamaca de una pérgola de aluminio de Leroy Merlin o Ikea?",
+      "answer": "No es recomendable colgarla directamente de los perfiles de aluminio de pérgolas de jardín estándar, ya que tienen paredes muy finas diseñadas solo para sostener el toldo textil y el viento. La mejor opción es colocar un soporte metálico independiente justo debajo de la pérgola para disfrutar de la sombra sin riesgo."
+    },
+    {
+      "question": "¿A qué altura de los postes debo fijar la hamaca en una pérgola?",
+      "answer": "Si los pilares están separados entre 3,20 y 3,60 metros, fija los anclajes a una altura de entre 150 y 175 cm del suelo. Así conseguirás la curvatura de 30 grados dejando el punto más bajo de la hamaca a unos 45–50 cm del pavimento cuando te sientes."
+    },
+    {
+      "question": "¿Qué pasa si la pérgola tiene los pilares separados más de 4 metros?",
+      "answer": "No pasa nada: simplemente deberás colocar los puntos de anclaje más altos (entre 190 y 210 cm) y usar cuerdas de extensión de poliéster o cadenas metálicas en cada extremo para compensar la distancia manteniendo el ángulo de 30 grados."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-anclajes-ganchos-techo-pared-hamaca",
+    "mejores-correas-arboles-tree-straps-hamacas",
+    "la-siesta-casamount-anclaje-pared-techo-analisis",
+    "eno-atlas-hammock-straps-analisis"
+  ]
+}

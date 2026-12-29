@@ -1,0 +1,223 @@
+{
+  "id": 116,
+  "slug": "ticket-to-the-moon-kingsize-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "hamacas-camping-mosquitera",
+  "title": "Ticket to the Moon KingSize: análisis 320×230 cm",
+  "metaDescription": "Revisamos la versión gigante de paracaídas Ticket to the Moon KingSize (200 kg, 700 g): espacio real para parejas o campistas altos.",
+  "primaryKeyword": "Ticket to the Moon KingSize",
+  "secondaryKeywords": [
+    "Ticket to the Moon KingSize amazon",
+    "Ticket to the Moon KingSize opiniones",
+    "Ticket to the Moon KingSize medidas",
+    "Ticket to the Moon KingSize precio"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en Ticket to the Moon KingSize con modelos reales de Amazon.",
+  "amazonBrandsModels": [
+    "Ticket to the Moon KingSize",
+    "Ticket to the Moon Original",
+    "Kammok Roo Double"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "200 kg",
+    "totalLengthCm": "320 × 230 cm",
+    "fabricMaterial": "Nailon de paracaídas 68 g/m² OEKO-TEX",
+    "mountType": "2 puntos 30° / Ganchos S o mosquetones"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-30",
+  "publishedAt": "2027-01-30",
+  "updatedAt": "2027-01-30",
+  "readTime": "9 min de lectura",
+  "wordCount": 1700,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Ticket to the Moon KingSize es una hamaca de nailon de paracaídas de 320 × 230 cm y 700 g diseñada para personas de más de 1,85 m o para compartir de forma ocasional sin sensación de encajonamiento. Su tejido transpirable certificado OEKO-TEX Standard 100 soporta hasta 200 kg con costuras triples y ofrece una postura diagonal casi plana muy superior a los modelos estándar de 275 cm.",
+  "comparisonTable": {
+    "caption": "Comparativa de medidas, peso y capacidad entre la KingSize y sus rivales directos",
+    "headers": [
+      "Modelo",
+      "Dimensiones",
+      "Peso",
+      "Carga máx.",
+      "Tejido",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Ticket to the Moon KingSize",
+        "320 × 230 cm",
+        "700 g",
+        "200 kg",
+        "Nailon paracaídas 68 g/m²",
+        "Altos (+1,85 m) y parejas"
+      ],
+      [
+        "Ticket to the Moon Original",
+        "320 × 200 cm",
+        "600 g",
+        "200 kg",
+        "Nailon paracaídas 68 g/m²",
+        "Uso individual versátil"
+      ],
+      [
+        "Kammok Roo Double",
+        "305 × 170 cm",
+        "510 g",
+        "227 kg",
+        "Nailon GravitasX 40D ripstop",
+        "Mochileros y vivac técnico"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ticket to the Moon KingSize",
+      "badge": "Mejor valorada",
+      "bestFor": "Campistas altos (más de 1,85 m), uso en pareja y siestas prolongadas al aire libre",
+      "capacitySpec": "200 kg",
+      "dimensionsSpec": "320 × 230 cm",
+      "priceRange": "55–70 € / USD",
+      "keySpecs": [
+        "Superficie útil de 320 cm de largo por 230 cm de ancho",
+        "Peso total de 700 g con bolsa Express Moon Bag integrada",
+        "Carga máxima probada de 200 kg con costuras triples de nailon",
+        "Tejido hipoalergénico certificado OEKO-TEX Standard 100",
+        "Incluye ganchos de acero inoxidable en S en los extremos"
+      ],
+      "pros": [
+        "Anchura de 230 cm que permite tumbarse en diagonal sin tela sobrante sobre la cara",
+        "Tejido suave, elástico y muy agradable al tacto directo con la piel",
+        "Secado rápido en apenas 15 minutos al sol tras un chaparrón"
+      ],
+      "cons": [
+        "No incluye correas para árboles en el paquete básico (se compran aparte)",
+        "Los ganchos en S de serie son algo más pesados que unos mosquetones de aluminio"
+      ],
+      "analysis": "A diferencia de la mayoría de hamacas dobles de camping que se quedan en 275 o 290 cm de largo, la Ticket to the Moon KingSize mantiene los 320 cm de longitud de extremo a extremo y estira la anchura hasta los 230 cm. En la práctica, esos 30 cm extra frente a la versión Original marcan una diferencia clara: al acostarte en un ángulo diagonal de 20 a 30 grados respecto a la línea central, las rodillas quedan completamente libres de presión lateral y la espalda adopta una curvatura neutra. Su nailon de 68 g/m² cede ligeramente con el peso, amoldándose a los hombros sin el efecto rígido de las telas ripstop ultrafinas. El único detalle a prever antes de salir al monte es que el paquete estándar solo trae ganchos en S de acero; conviene añadir unas Moon Straps o correas de poliéster de 2 cm de ancho para proteger la corteza de los árboles.",
+      "queryES": "Ticket to the Moon KingSize hamaca",
+      "queryUS": "Ticket to the Moon KingSize hammock"
+    },
+    {
+      "name": "Ticket to the Moon Original",
+      "badge": "Mejor calidad-precio",
+      "bestFor": "Uso individual diario, senderismo de fin de semana y viajeros ligeros",
+      "capacitySpec": "200 kg",
+      "dimensionsSpec": "320 × 200 cm",
+      "priceRange": "45–60 € / USD",
+      "keySpecs": [
+        "Misma longitud de 320 cm con anchura de 200 cm",
+        "Peso reducido a 600 g",
+        "Capacidad de 200 kg y costuras reforzadas",
+        "Lavable a máquina a 30 °C"
+      ],
+      "pros": [
+        "100 g más ligera y algo más compacta en la mochila que la KingSize",
+        "Anchura de 200 cm más que suficiente para una persona de hasta 1,85 m",
+        "Excelente equilibrio entre confort y volumen plegado"
+      ],
+      "cons": [
+        "Algo justa si se tumban dos adultos al mismo tiempo en paralelo",
+        "Tampoco incluye correas para árboles de serie"
+      ],
+      "analysis": "La versión Original comparte exactamente el mismo tejido OEKO-TEX, los 320 cm de largo y la resistencia de 200 kg que la KingSize, pero recorta 30 cm de anchura para ahorrar 100 gramos de peso y unos euros en el presupuesto. Si vas a usar la hamaca casi siempre en solitario y mides menos de 1,85 m, la Original envuelve el cuerpo con la cantidad justa de tela sin que los bordes sobrantes caigan sobre los ojos cuando hace brisa. Solo perderás ventaja frente a la KingSize si planeas compartirla con frecuencia o si te gusta dormir de lado con total libertad de movimiento.",
+      "queryES": "Ticket to the Moon Original hamaca",
+      "queryUS": "Ticket to the Moon Original hammock"
+    },
+    {
+      "name": "Kammok Roo Double",
+      "badge": "Alternativa técnica",
+      "bestFor": "Mochileros que buscan menor peso, tejido ripstop y mayor resistencia al desgarro",
+      "capacitySpec": "227 kg",
+      "dimensionsSpec": "305 × 170 cm",
+      "priceRange": "80–100 € / USD",
+      "keySpecs": [
+        "Tejido GravitasX 40D nailon ripstop resistente al agua",
+        "Carga máxima certificada de 227 kg (500 lbs)",
+        "Peso pluma de 510 g con mosquetones Kanga Claw de aluminio",
+        "Ocho bucles laterales para fijar accesorios o underquilt"
+      ],
+      "pros": [
+        "Casi 200 g más ligera que la KingSize e incluye mosquetones de aluminio de serie",
+        "Tejido ripstop con tratamiento repelente al agua DWR",
+        "Mayor capacidad de carga nominal (227 kg)"
+      ],
+      "cons": [
+        "Es 15 cm más corta y 60 cm más estrecha que la KingSize",
+        "Precio notablemente más elevado"
+      ],
+      "analysis": "La Kammok Roo Double compite en un segmento más técnico de trekking ultraligero. Su tejido GravitasX de 40 deniers con trama antidesgarro ripstop y acabado DWR repele la llovizna ligera y baja el peso a 510 g incluyendo dos mosquetones de aluminio aeronáutico. Sin embargo, sus 305 × 170 cm ofrecen una superficie claramente menor que los 320 × 230 cm de la Ticket to the Moon KingSize. Para dormir una noche entera con comodidad diagonal o para descansar en pareja en el jardín, la amplitud de la KingSize resulta superior; la Kammok brilla cuando cada gramo en la mochila cuenta.",
+      "queryES": "Kammok Roo Double hamaca",
+      "queryUS": "Kammok Roo Double hammock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ergonomia-320x230-diagonal",
+      "heading": "Por qué los 320 × 230 cm cambian por completo la postura diagonal",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más frecuentes al comprar una hamaca de camping es fijarse solo en la capacidad de carga e ignorar la longitud total. Una hamaca de 270 cm obliga a personas de 1,80 m a dormir curvadas en forma de plátano, lo que comprime los hombros y fuerza las rodillas. Con sus 320 cm de largo (unos 300 cm útiles de tela entre nudos), la Ticket to the Moon KingSize permite aplicar la regla clásica del ángulo de suspensión a 30 grados.",
+        "Cuando cuelgas la hamaca con una comba adecuada —de modo que la distancia entre árboles sea aproximadamente un 83 % a 87 % de la longitud total, es decir, entre 2,65 y 2,80 metros antes de añadir correas— puedes colocarte en diagonal a unos 25 grados respecto al eje central. Los 230 cm de anchura evitan que los bordes de la tela aprieten tus tobillos o hombros, logrando una superficie casi horizontal para la columna."
+      ],
+      "bullets": [
+        "Mantén los puntos de anclaje a unos 150–170 cm de altura para que la hamaca quede a 45 cm del suelo al sentarte.",
+        "Si vas a usarla con dos personas, evita superponer los hombros: coloca una almohada pequeña bajo cada nuca.",
+        "Añade un ridgeline estructural de 265 cm si buscas repetir exactamente la misma comba cada noche."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Fórmula rápida de instalación: para una hamaca de 320 cm, la distancia horizontal ideal entre troncos con las correas tensadas a 30° es 320 × 0,87 = 278 cm de separación efectiva entre mosquetones."
+      }
+    },
+    {
+      "id": "tejido-paracaidas-oeko-tex",
+      "heading": "Comportamiento del nailon de paracaídas de 68 g/m² en uso real",
+      "level": 2,
+      "paragraphs": [
+        "Ticket to the Moon emplea seda de paracaídas de nailon 100 % con certificación OEKO-TEX Standard 100, lo que garantiza ausencia de sustancias nocivas en contacto prolongado con la piel. A diferencia de los tejidos de poliéster grueso o de nailon ripstop rígido, este material tiene una elasticidad controlada en sentido transversal que reparte la presión de las caderas y evita puntos calientes durante siestas largas.",
+        "Su peso de 700 gramos no la convierte en la opción más ultraligera del mercado (existen modelos de 20D que rondan los 250 g), pero sí en una de las más duraderas frente a roces con cremalleras, botones o calzado descuidado. Además, al carecer de barra separadora, la KingSize no vuelca con facilidad y resiste ráfagas de viento sin golpear al usuario."
+      ]
+    },
+    {
+      "id": "accesorios-necesarios-suspension",
+      "heading": "Qué correas y accesorios necesitas para colgarla con seguridad",
+      "level": 2,
+      "paragraphs": [
+        "De fábrica, la Ticket to the Moon KingSize viene lista con cuerdas náuticas en los extremos y ganchos en S de acero inoxidable, pero sin correas de árbol. Usar cuerdas finas directamente alrededor de un tronco daña el cambium del árbol y puede resbalar sobre cortezas lisas. Lo recomendable es combinarla con correas planas de poliéster de al menos 20 a 25 mm de ancho.",
+        "Si planeas pernoctar en ella fuera del verano, recuerda que el nailon de paracaídas no aísla del viento inferior: por debajo de 18 °C conviene añadir un underquilt suspendido por fuera o una esterilla aislante dentro de la hamaca para evitar la pérdida de calor por convección en la espalda."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir correctamente según tu estatura y tipo de salidas",
+    "paragraphs": [
+      "Elegir entre la Ticket to the Moon KingSize, la Original o una hamaca técnica ripstop depende de tres factores: tu estatura, si la usarás solo o acompañado y el peso máximo que toleras en la mochila. Si mides más de 1,85 m o buscas la máxima holgura para leer, descansar en jardín o dormir en diagonal en acampadas en coche o rutas cortas, los 230 cm de ancho de la KingSize justifican de sobra los 100 gramos extra.",
+      "Por el contrario, si haces trekking de varios días donde cada 100 gramos importa y siempre duermes solo, la versión Original o la Kammok Roo Double optimizan el volumen en la mochila. Comprueba siempre que tu presupuesto incluya unas correas protectoras de árboles (15–25 € adicionales) antes de comparar precios finales."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve la Ticket to the Moon KingSize para dormir dos personas toda la noche?",
+      "answer": "Aunque soporta 200 kg y mide 230 cm de ancho, dormir dos adultos toda la noche en una misma hamaca sigue siendo incómodo porque la gravedad junta ambos cuerpos hacia el centro. Es excelente para descansar o echar una siesta en pareja, pero para pernoctar es mejor usar dos hamacas individuales bajo un mismo toldo."
+    },
+    {
+      "question": "¿Cómo se lava la hamaca Ticket to the Moon KingSize sin dañar las costuras?",
+      "answer": "Retira primero los ganchos metálicos en S o átalos dentro de una bolsa de tela para lavado. Lava la hamaca en lavadora a un máximo de 30 °C con detergente suave y sin suavizante ni lejía. Déjala secar al aire libre extendida a la sombra; nunca la metas en la secadora."
+    },
+    {
+      "question": "¿Qué distancia mínima entre árboles necesito para colgar la KingSize?",
+      "answer": "Con la regla del ángulo de 30 grados, necesitas una distancia mínima aproximada de 2,8 metros entre troncos usando la longitud mínima de correa. Lo más cómodo es disponer de entre 3,2 y 4,5 metros para poder regular la altura de los anclajes sin tensión excesiva."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-camping-ultraligeras",
+    "mejores-hamacas-camping-mosquitera",
+    "eno-doublenest-analisis-opiniones",
+    "dd-frontline-hammock-analisis-opiniones"
+  ]
+}

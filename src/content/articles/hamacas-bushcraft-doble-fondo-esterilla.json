@@ -1,0 +1,212 @@
+{
+  "id": 261,
+  "slug": "hamacas-bushcraft-doble-fondo-esterilla",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "hamacas-camping-mosquitera",
+  "title": "Mejores hamacas de bushcraft con doble fondo para esterilla",
+  "metaDescription": "Modelos tácticos con bolsillo térmico inferior para insertar aislante sin que resbale de noche (DD Frontline, Amazonas Thermo, OneTigris Kompound).",
+  "primaryKeyword": "hamacas bushcraft doble capa",
+  "secondaryKeywords": [
+    "hamacas bushcraft doble capa amazon",
+    "hamacas bushcraft doble capa opiniones",
+    "hamacas bushcraft doble capa medidas",
+    "hamacas bushcraft doble capa precio"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en hamacas bushcraft doble capa con modelos reales de Amazon.",
+  "amazonBrandsModels": [
+    "DD Frontline Hammock",
+    "Amazonas Mosquito-Traveller Thermo",
+    "OneTigris Kompound"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "125–200 kg",
+    "totalLengthCm": "260–295 cm",
+    "fabricMaterial": "Poliéster transpirable / Nailon ripstop 210T doble capa",
+    "mountType": "Bolsillo inferior con velcro o cremallera para esterilla"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-18",
+  "publishedAt": "2027-04-18",
+  "updatedAt": "2027-04-18",
+  "readTime": "7 min de lectura",
+  "wordCount": 1403,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las hamacas de bushcraft con doble fondo incorporan una segunda capa textil cosida en la base con apertura por velcro o cremallera para alojar una esterilla aislante sin que se mueva al girar de noche. La DD Frontline Hammock es la referencia europea por transpirabilidad y varillas de mosquitera, la Amazonas Mosquito-Traveller Thermo destaca en ligereza (650 g) y la OneTigris Kompound ofrece cubierta térmica superior para frío intenso.",
+  "comparisonTable": {
+    "caption": "Comparativa de hamacas tácticas y de bushcraft con bolsillo para esterilla",
+    "headers": [
+      "Modelo",
+      "Dimensiones",
+      "Peso",
+      "Cierre doble fondo",
+      "Carga máx."
+    ],
+    "rows": [
+      [
+        "DD Frontline Hammock",
+        "270 × 140 cm",
+        "850 g (cuerpo)",
+        "Velcro lateral amplio",
+        "125 kg"
+      ],
+      [
+        "Amazonas Mosquito-Traveller Thermo",
+        "275 × 140 cm",
+        "650 g",
+        "Compartimento inferior integrado",
+        "200 kg"
+      ],
+      [
+        "OneTigris Kompound",
+        "260 × 130 cm",
+        "910 g",
+        "Diseño cerrado + faldón térmico",
+        "150 kg"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DD Frontline Hammock",
+      "badge": "Referencia en bushcraft",
+      "bestFor": "Salidas de bosque en 4 estaciones con esterilla de espuma o inflable estándar",
+      "capacitySpec": "125 kg",
+      "dimensionsSpec": "270 × 140 cm",
+      "priceRange": "75–95 € / USD",
+      "keySpecs": [
+        "Doble capa de poliéster 180T altamente transpirable",
+        "Cierre de velcro a lo largo del lateral para insertar la esterilla parcialmente inflada",
+        "Mosquitera ultrafina integrada con 2 varillas plegables que despejan el rostro",
+        "4 bolsillos interiores y 4 lazos inferiores para anclar underquilt o equipo",
+        "Disponible en verde oliva, coyote marrón y camuflaje Multicam"
+      ],
+      "pros": [
+        "El poliéster transpirable evita la condensación que sí aparece en hamacas impermeables",
+        "Las varillas curvas crean un espacio interior muy amplio sin agobio",
+        "Mantiene la esterilla centrada bajo la espalda durante toda la noche"
+      ],
+      "cons": [
+        "Sus 270 cm son algo justos para personas que superan el 1,88 m de altura",
+        "Las cinchas incluidas de serie son básicas y conviene mejorarlas con Whoopie Slings"
+      ],
+      "analysis": "La DD Frontline es el estándar de facto entre los aficionados al bushcraft en Europa. A diferencia de la DD Travel (que es impermeable y tiende a condensar sudor), la Frontline apuesta por un tejido de doble capa 100 % transpirable: debajo de un tarp, resulta mucho más seca y confortable. El bolsillo entre capas cuenta con pestañas de velcro generosas que permiten deslizar desde una clásica esterilla plegable tipo Z-Lite hasta una colchoneta inflable de 60 cm de ancho sin que se salga ni se arrugue bajo las caderas. Además, al poder abatir la mosquitera hacia arriba cuando no hay insectos, se convierte en una hamaca diurna muy resistente.",
+      "queryES": "DD Frontline Hammock",
+      "queryUS": "DD Frontline Hammock"
+    },
+    {
+      "name": "Amazonas Mosquito-Traveller Thermo",
+      "badge": "Más ligera y resistente (200 kg)",
+      "bestFor": "Rutas largas de bushcraft y trekking donde el peso y la carga alta importan",
+      "capacitySpec": "200 kg",
+      "dimensionsSpec": "275 × 140 cm",
+      "priceRange": "70–90 € / USD",
+      "keySpecs": [
+        "Peso contenido de solo 650 g incluyendo la mosquitera y el compartimento Thermo",
+        "Nailon ripstop 210T de alta tenacidad con carga máxima de 200 kg",
+        "Compartimento inferior reforzado para esterillas de hasta 65 cm de ancho",
+        "Varillas separadoras incluidas para tensar la mosquitera en forma de tienda",
+        "Ridgeline incluida para mantener la tensión constante de la red"
+      ],
+      "pros": [
+        "200 gramos más ligera que la mayoría de hamacas tácticas de doble capa",
+        "Capacidad de carga de 200 kg muy superior a la media",
+        "Viene en colores bosque y verde militar muy discretos"
+      ],
+      "cons": [
+        "No incluye correas de suspensión para árboles en el paquete base",
+        "La tela 210T es algo más ruidosa al moverse que el poliéster de la DD"
+      ],
+      "analysis": "La marca alemana Amazonas diseñó la Mosquito-Traveller Thermo pensando en quienes necesitan el bolsillo inferior para esterilla pero no quieren cargar con casi un kilo solo de hamaca. Con apenas 650 gramos y una resistencia certificada de 200 kg, ofrece un equilibrio brillante entre ligereza y robustez táctica. El bolsillo inferior admite esterillas rectangulares o tipo momia manteniendo el aislante firme bajo los hombros, y su mosquitera con cremallera de doble carro permite entrar y salir por ambos lados cómodamente. Es una alternativa sobresaliente si combinas bushcraft con caminatas largas hasta el campamento.",
+      "queryES": "Amazonas Mosquito Traveller Thermo",
+      "queryUS": "Amazonas Mosquito Traveller Thermo"
+    },
+    {
+      "name": "OneTigris Kompound Camping Hammock",
+      "badge": "Mejor protección contra viento frío",
+      "bestFor": "Acampada otoñal e invernal con cubierta superior extraíble",
+      "capacitySpec": "150 kg",
+      "dimensionsSpec": "260 × 130 cm",
+      "priceRange": "65–85 € / USD",
+      "keySpecs": [
+        "Nailon arrugado 210T resistente a desgarros con carga de 150 kg",
+        "Faldón superior desmontable con cremallera que retiene el calor corporal",
+        "Compatible con esterillas aislantes internas y mosquitera integrada",
+        "Incluye juego completo de correas de árbol y mosquetones de aluminio",
+        "Peso aproximado: 910 g con funda y accesorios"
+      ],
+      "pros": [
+        "La cubierta térmica superior bloquea las corrientes de aire frío sobre el saco",
+        "Viene completa con correas y mosquetones listos para colgar",
+        "Buen nivel de acabados en costuras y cremalleras YKK"
+      ],
+      "cons": [
+        "Anchura de 130 cm algo más estrecha que sus dos rivales",
+        "Con el faldón cerrado en noches húmedas conviene dejar una rendija para evitar condensación"
+      ],
+      "analysis": "OneTigris ha ganado mucha popularidad en el segmento táctico con la Kompound gracias a su enfoque invernal. Además de permitir alojar una esterilla aislante en la base para frenar la pérdida de calor inferior, añade una cubierta superior desmontable (winter top cover) que actúa como cortavientos alrededor del saco de dormir, elevando varios grados la sensación térmica interior. Si sueles acampar en montaña media durante otoño o invierno bajo un tarp amplio, este extra de protección marca una diferencia real frente a hamacas abiertas.",
+      "queryES": "OneTigris Kompound hamaca",
+      "queryUS": "OneTigris Kompound Camping Hammock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-doble-fondo",
+      "heading": "Por qué una hamaca de doble capa evita el síndrome de espalda fría",
+      "level": 2,
+      "paragraphs": [
+        "Cuando duermes dentro de una hamaca de una sola tela, el peso de tu cuerpo aplasta el relleno de pluma o fibra sintética del saco de dormir contra la espalda. Al comprimirse, el saco pierde las cámaras de aire que retienen el calor y el viento que pasa por debajo enfría los riñones y los hombros en cuestión de minutos, fenómeno conocido como síndrome de espalda fría (CBS).",
+        "Colocar una esterilla suelta sobre una hamaca simple suele acabar mal: a medianoche se desliza hacia un lado o se dobla bajo las rodillas. El diseño de doble fondo resuelve ese problema creando un bolsillo cerrado entre dos láminas de tela donde la esterilla queda atrapada exactamente bajo tu cuerpo, permitiéndote girar con libertad sin perder el aislamiento."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Si usas una esterilla inflable dentro del doble fondo,ínflala solo al 70–75 % de su capacidad. Así se adapta a la curvatura de la hamaca sin quedar rígida ni expulsarte hacia los bordes."
+      }
+    },
+    {
+      "id": "esterilla-vs-underquilt",
+      "heading": "Esterilla en doble fondo o underquilt: cuándo usar cada uno",
+      "level": 2,
+      "paragraphs": [
+        "En bushcraft, el doble fondo con esterilla tiene una ventaja práctica enorme frente al underquilt colgante: si llegas a una zona sin árboles adecuados y tienes que improvisar un vivac en el suelo bajo el tarp, ya llevas contigo la esterilla aislante lista para usar sobre la tierra húmeda.",
+        "Por debajo de 0 °C, sin embargo, una esterilla estrecha de 50 cm deja los hombros ligeramente expuestos al rozar las paredes laterales de la hamaca. En esos escenarios invernales puedes combinar la esterilla dentro del doble fondo con un underquilt ligero exterior o añadir alas laterales de espuma fina para cubrir los brazos."
+      ],
+      "bullets": [
+        "Elige esterillas de al menos 60 cm de ancho (o añade extensiones laterales de espuma EVA) para proteger los hombros.",
+        "Desliza la esterilla en el bolsillo cuando la hamaca aún no tenga peso encima y cierra bien el velcro antes de sentarte.",
+        "Evita esterillas de aluminio ultrafinas sin espuma si esperas temperaturas bajo cero: transmiten frío por contacto."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu hamaca de bushcraft con doble capa",
+    "paragraphs": [
+      "Valora primero el clima habitual de tus salidas. Si acampas todo el año en bosques templados o húmedos y buscas un modelo robusto con mosquitera amplia y gran comunidad de accesorios compatibles, la DD Frontline Hammock es la apuesta más equilibrada. Su poliéster transpirable evita que amanezcas con humedad interior.",
+      "Si necesitas aligerar la mochila para aproximaciones largas o superas los 110 kg con equipo, la Amazonas Mosquito-Traveller Thermo te da 200 kg de resistencia en apenas 650 gramos. Y si tu prioridad es bloquear el viento frío de otoño e invierno sin comprar un cubre-hamaca aparte, la OneTigris Kompound aporta ese faldón superior térmico a un precio muy competitivo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué medida de esterilla cabe en una hamaca de doble fondo?",
+      "answer": "La mayoría admite esterillas estándar de hasta 185–195 cm de largo y 55–65 cm de ancho. Las colchonetas rectangulares anchas de 75 cm suelen quedar demasiado apretadas o doblar los bordes dentro del bolsillo."
+    },
+    {
+      "question": "¿Se pasa calor en verano usando una hamaca de doble capa?",
+      "answer": "No si es transpirable como la DD Frontline o la Amazonas Thermo. En verano simplemente retiras la esterilla del bolsillo inferior y duermes directamente sobre las dos capas finas de tela, que siguen dejando pasar el aire."
+    },
+    {
+      "question": "¿Es mejor una hamaca de poliéster o de nailon ripstop para bushcraft?",
+      "answer": "El poliéster (como el de DD Frontline) transpira mejor, hace menos ruido al moverse y resiste bien los rayos UV, mientras que el nailon 210T (Amazonas, OneTigris) ofrece mejor relación peso-resistencia mecánica a la tracción."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-camping-ultraligeras",
+    "mejores-hamacas-camping-mosquitera",
+    "eno-doublenest-analisis-opiniones",
+    "dd-frontline-hammock-analisis-opiniones"
+  ]
+}

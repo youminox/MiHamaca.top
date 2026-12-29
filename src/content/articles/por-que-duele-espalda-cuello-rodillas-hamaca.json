@@ -1,0 +1,186 @@
+{
+  "id": 121,
+  "slug": "por-que-duele-espalda-cuello-rodillas-hamaca",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hamacas-colgantes-clasicas",
+  "title": "Por qué duele la espalda o las rodillas en hamaca y cómo corregirlo",
+  "metaDescription": "Causas habituales de hiperextensión poplítea y tensión cervical: comba insuficiente, hamaca demasiado corta o falta de apoyo bajo rodillas.",
+  "primaryKeyword": "dolor espalda rodillas en hamaca",
+  "secondaryKeywords": [
+    "dolor espalda rodillas en hamaca guia",
+    "dolor espalda rodillas en hamaca consejos",
+    "dolor espalda rodillas en hamaca paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica sobre dolor espalda rodillas en hamaca en español.",
+  "amazonBrandsModels": [
+    "La Siesta Brisa Classic",
+    "ENO Ridgeline estructural / Cojín rodillas"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "160–200 kg",
+    "totalLengthCm": "320–400 cm recomendados",
+    "fabricMaterial": "Algodón GOTS / HamacTex / Nailon",
+    "mountType": "Ángulo 30° + postura diagonal"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-02",
+  "publishedAt": "2027-02-02",
+  "updatedAt": "2027-02-02",
+  "readTime": "6 min de lectura",
+  "wordCount": 1134,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El dolor de espalda, cuello o rodillas en hamaca casi nunca se debe a la hamaca en sí, sino a tres errores mecánicos: colgarla demasiado tensa (sin ángulo de 30°), tumbarse recto en lugar de hacerlo en diagonal, o usar una tela demasiado corta para tu estatura. Corregir la comba al 87 % del largo total y colocar una almohada fina bajo las rodillas elimina la hiperextensión poplítea y descarga la zona lumbar.",
+  "products": [
+    {
+      "name": "La Siesta Brisa Classic",
+      "badge": "Ergonómica para descanso diario",
+      "bestFor": "Quienes sufren tensión lumbar por hamacas estrechas o demasiado cortas",
+      "capacitySpec": "160 kg",
+      "dimensionsSpec": "350 cm total (210 × 160 cm tela)",
+      "priceRange": "85–110 € / USD",
+      "keySpecs": [
+        "Longitud total de 350 cm con 160 cm de anchura en tejido HamacTex",
+        "Múltiples cuerdas de suspensión para repartir el peso corporal",
+        "Permite postura diagonal plana sin presión en hombros"
+      ],
+      "pros": [
+        "Anchura generosa que evita el efecto capullo sobre cuello y rodillas",
+        "Tejido suave resistente a la intemperie"
+      ],
+      "cons": [
+        "Necesita al menos 310 cm entre puntos de anclaje",
+        "No incluye cuerdas ni ganchos de pared"
+      ],
+      "analysis": "La La Siesta Brisa Classic demuestra la importancia de las dimensiones reales en ergonomía: sus 210 × 160 cm de superficie de descanso permiten cruzar el cuerpo en diagonal con naturalidad, evitando que el borde de la tela presione la parte posterior de las rodillas o fuerce la flexión cervical.",
+      "queryES": "La Siesta Brisa hamaca doble",
+      "queryUS": "La Siesta Brisa hammock"
+    },
+    {
+      "name": "Wise Owl Outfitters Almohada Camping Compresible",
+      "badge": "Apoyo poplíteo y cervical",
+      "bestFor": "Eliminar la hiperextensión de rodillas y descargar la nuca en hamaca",
+      "capacitySpec": "Universal",
+      "dimensionsSpec": "36 × 25 cm (Small)",
+      "priceRange": "18–25 € / USD",
+      "keySpecs": [
+        "Espuma viscoelástica desmenuzada de firmeza media",
+        "Funda suave lavable de microgamuza",
+        "Peso ligero de 250 g con bolsa de transporte"
+      ],
+      "pros": [
+        "Altura baja ideal bajo el hueco poplíteo o la nuca sin forzar el cuello",
+        "No resbala fácilmente sobre algodón o nailon"
+      ],
+      "cons": [
+        "Demasiado gruesa si se infla o expande al máximo para cuello muy corto"
+      ],
+      "analysis": "En hamacas tensas o para personas con poca flexibilidad isquiotibial, colocar un cojín bajo y moldeable como el Wise Owl justo debajo de las rodillas flexiona ligeramente la articulación (unos 10–15 grados), liberando al instante la tensión del nervio ciático y de la musculatura lumbar.",
+      "queryES": "Wise Owl almohada camping hamaca",
+      "queryUS": "Wise Owl Outfitters camping pillow"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diagnostico-dolor-hamaca",
+      "heading": "Diagnóstico rápido: qué zona te duele y cuál es la causa exacta",
+      "level": 2,
+      "paragraphs": [
+        "Cuando una hamaca provoca molestias tras 15 o 30 minutos de uso, el cuerpo está avisando de un desajuste geométrico concreto. Una hamaca bien instalada debe repartir el peso de forma homogénea desde los omóplatos hasta los talones, sin concentrar presión en la zona lumbar ni obligar a las rodillas a doblarse hacia atrás.",
+        "La siguiente tabla relaciona cada síntoma habitual con su causa mecánica y la corrección inmediata que debes aplicar antes de volver a tumbarte."
+      ],
+      "table": {
+        "caption": "Guía de síntomas, causas biomecánicas y soluciones en hamaca",
+        "headers": [
+          "Zona afectada",
+          "Causa biomecánica frecuente",
+          "Solución inmediata",
+          "Ajuste de equipo"
+        ],
+        "rows": [
+          [
+            "Parte trasera de rodillas (hueco poplíteo)",
+            "Hamaca demasiado tensa (sin comba) o pies más altos que la cadera",
+            "Aflojar cuerdas hasta ángulo de 30° y bajar extremo de pies",
+            "Colocar cojín fino bajo las rodillas"
+          ],
+          [
+            "Zona lumbar (espalda baja)",
+            "Postura recta en el eje central (efecto plátano) o hamaca corta",
+            "Tumbarse en diagonal a 20–30° respecto al eje",
+            "Usar hamaca de al menos 320–350 cm"
+          ],
+          [
+            "Cuello y trapecios",
+            "Borde de la tela presiona la cabeza o almohada demasiado alta",
+            "Bajar la cabeza hacia la zona ancha y usar soporte fino",
+            "Retirar almohadas gruesas de cama"
+          ],
+          [
+            "Hombros comprimidos",
+            "Hamaca estrecha (< 130 cm) o exceso de comba (> 40°)",
+            "Tensar ligeramente las cuerdas hasta 30°",
+            "Cambiar a hamaca doble (150–200 cm ancho)"
+          ]
+        ]
+      },
+      "bullets": [
+        "Comprueba la regla del 0,87: si tu hamaca mide 320 cm, los anclajes deben quedar a unos 278 cm de distancia efectiva.",
+        "Evita usar almohadas de dormitorio de 15 cm de grosor: en hamaca adelantan la barbilla y cargan las cervicales.",
+        "Mantén siempre el extremo de los pies entre 5 y 10 cm más bajo que el de la cabeza si notas presión en los talones."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Si te cuesta mantener la comba correcta al colgar la hamaca entre distintos árboles o soportes, instala un ridgeline estructural (cuerda fija entre los dos extremos de la tela al 83 % de su longitud) para garantizar siempre una curvatura idéntica y ergonómica."
+      }
+    },
+    {
+      "id": "hiperextension-rodillas-postura-diagonal",
+      "heading": "Cómo evitar la hiperextensión de rodillas y el efecto plátano",
+      "level": 2,
+      "paragraphs": [
+        "La hiperextensión poplítea ocurre cuando la tela tensa empuja los talones hacia arriba mientras el peso de la pelvis hunde el centro de la hamaca. Eso obliga a la articulación de la rodilla a estirarse más allá de su ángulo neutro, generando un dolor punzante detrás de la rótula a los pocos minutos.",
+        "Para corregirlo de raíz, combina dos gestos sencillos: primero, dale suficiente holgura a la suspensión para que las cuerdas formen unos 30 grados con la horizontal cuando estés sentado; segundo, desplaza los pies hacia un lado de la tela y la cabeza hacia el lado opuesto (postura diagonal). En esa posición, la tela queda plana bajo las piernas y la espalda descansa recta sin arquearse."
+      ]
+    },
+    {
+      "id": "tamano-minimo-hamaca-estatura",
+      "heading": "Relación entre tu estatura y el largo mínimo de la hamaca",
+      "level": 2,
+      "paragraphs": [
+        "Muchas hamacas promocionales o de viaje miden apenas 250 o 265 cm de largo por 120 cm de ancho. Para un niño resultan válidas, pero para un adulto de 1,75 m o más es físicamente imposible adoptar una postura diagonal plana en menos de 280 cm de tela.",
+        "Como referencia práctica, si mides hasta 1,75 m busca hamacas de al menos 300 a 320 cm de longitud total; si superas 1,80 m, apunta a modelos de 340 a 400 cm (hamacas dobles brasileñas, colombianas o modelos KingSize de camping) con al menos 150 cm de anchura."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist rápido antes de cambiar de hamaca",
+    "paragraphs": [
+      "Antes de culpar a la tela o comprar otra hamaca, mide la distancia entre tus ganchos y verifica el ángulo de las cuerdas con una simple aplicación de nivel en el móvil. En más de la mitad de los casos, aflojar 15 cm la cuerda de suspensión y acostarse en diagonal resuelve por completo el dolor cervical y lumbar sin gastar un euro."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es malo dormir de lado en una hamaca para la espalda?",
+      "answer": "No es malo si la hamaca es lo suficientemente larga (mínimo 320 cm) y ancha (más de 150 cm) para permitir una postura diagonal plana. En hamacas cortas o muy tensas, dormir de lado suele torcer la cadera y cargar la zona lumbar."
+    },
+    {
+      "question": "¿Qué altura debe tener la almohada ideal para usar en hamaca?",
+      "answer": "Mucho más baja que en una cama plana: entre 4 y 7 cm de grosor real bajo presión es suficiente, ya que la propia curva de la tela eleva ligeramente los hombros. Una almohada alta provoca flexión cervical hacia delante y dolor de nuca."
+    },
+    {
+      "question": "¿Por qué me duelen los hombros si mi hamaca es muy ancha?",
+      "answer": "Si te duelen los hombros en una hamaca ancha, normalmente significa que la has colgado demasiado floja (ángulo superior a 40 grados) y te estás tumbando en el eje central, dejando que los bordes de tela se cierren sobre tus brazos. Tensa ligeramente hasta 30 grados y cruza el cuerpo en diagonal."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-colgantes-clasicas-jardin",
+    "mejores-hamacas-dobles-matrimoniales",
+    "la-siesta-brisa-analisis-opiniones",
+    "amazonas-barbados-analisis-opiniones"
+  ]
+}

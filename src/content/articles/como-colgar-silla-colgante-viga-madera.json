@@ -1,0 +1,200 @@
+{
+  "id": 36,
+  "slug": "como-colgar-silla-colgante-viga-madera",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sillas-colgantes",
+  "title": "Cómo colgar una silla colgante en una viga de madera sin agrietarla",
+  "metaDescription": "Sección mínima de la viga, pretaladrado correcto, tirafondos pasantes vs cáncamos y uso de rodamiento giratorio 360°.",
+  "primaryKeyword": "colgar silla colgante viga de madera",
+  "secondaryKeywords": [
+    "colgar silla colgante viga de madera guia",
+    "colgar silla colgante viga de madera consejos",
+    "colgar silla colgante viga de madera paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica sobre colgar silla colgante viga de madera en español.",
+  "amazonBrandsModels": [
+    "SELEWARE Gancho Techo Giratorio 360° Acero Inoxidable 304",
+    "LA SIESTA TreeMount"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "150–300 kg (viga ≥ 100×100 mm)",
+    "totalLengthCm": "Altura libre ≥ 200 cm",
+    "fabricMaterial": "Acero Inox 304 / Cincha poliéster",
+    "mountType": "Tirafondo pretaladrado o cincha envolvente"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1315,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para colgar una silla colgante en una viga de madera sin rajarla, verifica que la viga sea estructural (sección mínima de 10 × 10 cm) y descarta los cáncamos roscados directos sin pretaladro. Puedes envolver la viga con una cincha textil sin taladrar o atornillar una placa con rodamiento giratorio 360° mediante dos tirafondos DIN 571 de 8–10 mm, realizando siempre un agujero guía previo del 70 % del diámetro del tornillo.",
+  "products": [
+    {
+      "name": "SELEWARE Gancho Techo Giratorio 360° Acero Inoxidable 304",
+      "badge": "Mejor con giro suave",
+      "bestFor": "Vigas vistas de porche o salón donde quieras giro libre sin ruidos",
+      "capacitySpec": "450 kg",
+      "dimensionsSpec": "Placa 90 × 45 mm + 2 tirafondos",
+      "priceRange": "18–26 € / USD",
+      "keySpecs": [
+        "Acero inoxidable SUS304 apto para interior y exterior",
+        "Mecanismo giratorio de 360° con cojinete de rodamiento",
+        "Incluye 2 tirafondos hexagonales para madera maciza",
+        "Mosquetón de acero inoxidable desmontable",
+        "Diseño en línea para atornillar en vigas estrechas"
+      ],
+      "pros": [
+        "Los dos tornillos en línea evitan acercarse a los bordes de la viga",
+        "Evita que las cuerdas de la silla se retuerzan al girar",
+        "No chirría gracias a su arandela de fricción integrada"
+      ],
+      "cons": [
+        "Requiere llave de vaso o carraca para apretar los tirafondos",
+        "Deja dos agujeros permanentes en la madera"
+      ],
+      "analysis": "El soporte SELEWARE con placa rectangular estrecha está pensado casi a medida para vigas de madera. Muchas placas redondas del mercado tienen 4 agujeros repartidos en círculo, lo que en una viga de 10 o 12 cm de ancho obliga a colocar dos tornillos demasiado cerca de las aristas laterales, favoreciendo que la madera se astille. Al alinear los dos tirafondos hexagonales a lo largo de la veta central de la viga, se mantiene la máxima resistencia estructural. Además, su cabezal giratorio 360° absorbe el movimiento natural de rotación de cualquier silla colgante, protegiendo tanto el tejido como las fibras de la madera frente a esfuerzos de torsión.",
+      "queryES": "SELEWARE gancho techo giratorio 360 madera",
+      "queryUS": "SELEWARE swivel ceiling hook wood beam"
+    },
+    {
+      "name": "LA SIESTA TreeMount Correa de Suspensión",
+      "badge": "Sin taladrar la viga",
+      "bestFor": "Vigas decorativas, pérgolas o viviendas de alquiler",
+      "capacitySpec": "200 kg",
+      "dimensionsSpec": "Correa poliéster 40 mm × 320 cm",
+      "priceRange": "24–32 € / USD",
+      "keySpecs": [
+        "Cinta plana de poliéster de 40 mm de ancho resistente a UV",
+        "Sistema SmartHook de poliamida con fibra de vidrio",
+        "No requiere herramientas, brocas ni tornillos",
+        "Regulación de altura al milímetro en segundos",
+        "Certificado TÜV Rheinland hasta 200 kg"
+      ],
+      "pros": [
+        "Cero perforaciones: mantiene intacta la viga de madera",
+        "Reparte el peso por toda la cara superior de la viga, no por tracción inferior",
+        "Se instala y retira en menos de un minuto"
+      ],
+      "cons": [
+        "Visible alrededor de la viga si buscas estética minimalista",
+        "La viga debe quedar exenta por arriba para poder rodearla"
+      ],
+      "analysis": "Si tu viga es vista y queda espacio libre por encima para pasar una cinta, la LA SIESTA TreeMount es la forma más segura y conservadora de colgar una silla colgante. Al rodear la viga completamente, el peso no tira de la fibra inferior de la madera mediante un tornillo, sino que apoya por compresión sobre la cara superior de la viga, que es donde mejor trabaja la madera. Su cinta plana de 40 mm no marca ni aplasta las aristas de vigas de pino o abeto laminado, y el gancho SmartHook permite ajustar la altura exacta del asiento respecto al suelo sin necesidad de hacer nudos que luego cuesta deshacer.",
+      "queryES": "LA SIESTA TreeMount correa suspension",
+      "queryUS": "LA SIESTA TreeMount tree strap"
+    }
+  ],
+  "sections": [
+    {
+      "id": "seccion-minima-viga-madera",
+      "heading": "Sección mínima de la viga y cómo comprobar que es estructural",
+      "level": 2,
+      "paragraphs": [
+        "Antes de acercar el taladro, asegúrate de que la viga es maciza o laminada estructural y no una falsa viga hueca de poliuretano o tablilla decorativa. Golpea con los nudillos: una falsa viga suena a tambor hueco. En vigas reales de madera maciza (pino, abeto, roble) o madera laminada encolada (GL24h), la sección mínima recomendada para soportar los 120–150 kg dinámicos de una silla colgante es de 10 × 10 cm (100 × 100 mm) con una luz razonable.",
+        "Evita colgar la silla en los rastreles finos del techo (listones de 4 × 6 cm) o en el extremo volado de una pérgola sin apoyo. Cuanto más cerca estés de un punto de apoyo de la viga (pilar o muro), menor será la flecha o flexión al sentarte."
+      ],
+      "callout": {
+        "label": "Por qué evitar cáncamos de rosca directa",
+        "text": "Un cáncamo cerrado atornillado directamente en la cara inferior de la viga actúa como una cuña que tiende a abrir la madera en dirección longitudinal. Además, si la silla gira, el cáncamo puede desenroscarse poco a poco."
+      }
+    },
+    {
+      "id": "comparativa-metodos-fijacion-madera",
+      "heading": "Tirafondos, varilla pasante o cincha: qué método elegir",
+      "level": 2,
+      "paragraphs": [
+        "Existen tres sistemas seguros para fijar una silla colgante a una viga de madera. La elección depende de si puedes rodear la viga por arriba, de la sección de la madera y de si prefieres una instalación oculta o reversible."
+      ],
+      "table": {
+        "caption": "Comparativa de fijaciones para silla colgante en viga de madera",
+        "headers": [
+          "Método de fijación",
+          "Daño a la viga",
+          "Resistencia estimada",
+          "Riesgo de grieta",
+          "Cuándo elegirlo"
+        ],
+        "rows": [
+          [
+            "Cincha plana envolvente (40 mm)",
+            "Ninguno",
+            "200–300 kg",
+            "Nulo",
+            "Viga exenta o pérgola exterior"
+          ],
+          [
+            "Placa con 2 tirafondos M8/M10 pretaladrados",
+            "2 taladros Ø6–7 mm",
+            "250–400 kg",
+            "Muy bajo",
+            "Viga pegada al techo, estética limpia"
+          ],
+          [
+            "Varilla pasante vertical + placa superior",
+            "1 taladro pasante Ø12 mm",
+            "450+ kg",
+            "Nulo (trabaja a compresión)",
+            "Vigas antiguas agrietadas o cargas altas"
+          ],
+          [
+            "Cáncamo simple roscado sin pretaladro",
+            "1 taladro profundo",
+            "Incierta",
+            "Alto",
+            "Desaconsejado para sillas colgantes"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "regla-del-pretaladrado-sin-grietas",
+      "heading": "La regla del 70 % en el pretaladrado paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Si optas por atornillar una placa con tirafondos hexagonales DIN 571 de 8 mm o 10 mm, el pretaladrado es obligatorio. Introducir un tornillo grueso a la fuerza en madera seca desplaza demasiada fibra lateralmente y provoca una fisura longitudinal que debilita la viga.",
+        "La regla de carpintería estructural indica perforar un agujero guía con una broca de madera que mida aproximadamente el 70 % del diámetro exterior del tirafondo (el diámetro del núcleo del tornillo sin contar los filetes de la rosca)."
+      ],
+      "bullets": [
+        "Localiza el eje central exacto de la cara inferior de la viga para dejar el máximo margen de madera a ambos lados.",
+        "Para tirafondos de Ø 8 mm, pretaladra con broca de madera de Ø 5,5 o 6 mm; para Ø 10 mm, usa broca de Ø 7 mm.",
+        "Perfora a una profundidad equivalente al largo completo del tirafondo menos 5 mm.",
+        "Lubrica ligeramente la rosca del tirafondo con cera de abeja o jabón seco (nunca aceite) para que entre suave sin calentar la madera.",
+        "Si vas a usar un soporte fijo sin rodamiento, intercala un quitavueltas giratorio entre el gancho y la silla colgante."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Altura libre y separación de paredes",
+    "paragraphs": [
+      "Una silla colgante estándar mide entre 140 y 165 cm de altura desde el aro superior hasta el borde inferior del asiento. Para que el usuario pueda sentarse con los pies ligeramente por encima del suelo (a unos 35–45 cm) y quede margen para un mosquetón o muelle amortiguador, el punto de anclaje en la viga debe estar al menos a 200–220 cm del suelo.",
+      "Respeta también un radio libre de al menos 80–90 cm alrededor del punto de cuelgue respecto a paredes, barandillas o muebles. Ese margen permite un balanceo suave sin golpear los codos ni los respaldos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es obligatorio poner un muelle entre la viga y la silla colgante?",
+      "answer": "No es obligatorio, pero sí muy recomendable en sillas de estructura rígida o sillas huevo. El muelle absorbe los picos de impacto cuando alguien se deja caer al sentarse, reduciendo el esfuerzo brusco sobre los tirafondos de la viga. En sillas de tela de algodón o poliéster, el propio tejido ya amortigua parte del peso."
+    },
+    {
+      "question": "¿Qué hago si la viga ya tiene grietas longitudinales naturales?",
+      "answer": "Las fendas o grietas superficiales por secado son normales en vigas macizas y no suelen comprometer la estructura, pero nunca atornilles un tirafondo justo dentro o al lado de una grieta abierta. En esos casos, usa una cincha envolvente o un perno pasante vertical con arandela ancha apoyada en la cara superior."
+    },
+    {
+      "question": "¿A qué distancia mínima de una pared debo colgar la silla en la viga?",
+      "answer": "Deja como mínimo 80 cm entre el centro del gancho y cualquier pared o columna cercana, aunque 95–100 cm es lo ideal si la silla tiene barra separadora ancha (110–140 cm). Así evitarás roces de la barra contra la pared al girar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sillas-colgantes-terraza-salon",
+    "mejores-sillas-huevo-colgantes-soporte",
+    "la-siesta-domingo-analisis-opiniones",
+    "la-siesta-habana-lounger-analisis"
+  ]
+}

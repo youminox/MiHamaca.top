@@ -1,0 +1,173 @@
+{
+  "id": 189,
+  "slug": "iluminar-zona-hamaca-terraza-guirnaldas-led-sin-insectos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hamacas-interior-hogar-infantil",
+  "title": "Cómo iluminar tu zona de hamaca con LED cálidos sin atraer insectos",
+  "metaDescription": "Por qué las guirnaldas ámbar por debajo de 2700 K y luz indirecta alejada de la tela reducen drásticamente los insectos nocturnos.",
+  "primaryKeyword": "iluminacion led zona hamaca sin mosquitos",
+  "secondaryKeywords": [
+    "iluminacion led zona hamaca sin mosquitos guia",
+    "iluminacion led zona hamaca sin mosquitos consejos",
+    "iluminacion led zona hamaca sin mosquitos paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica sobre iluminacion led zona hamaca sin mosquitos en español.",
+  "amazonBrandsModels": [],
+  "hammockSpecBadge": {
+    "capacityKg": "Exterior IP65",
+    "totalLengthCm": "Temperatura < 2700 K",
+    "fabricMaterial": "LED ámbar / Bombilla S14 irrompible",
+    "mountType": "Luz indirecta a > 2 m de la tela"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-10",
+  "publishedAt": "2027-03-10",
+  "updatedAt": "2027-03-10",
+  "readTime": "5 min de lectura",
+  "wordCount": 1036,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para leer o descansar en tu hamaca de noche sin convertirte en un imán para polillas y mosquitos, elige guirnaldas LED con temperatura de color cálida igual o inferior a 2200–2700 K (ámbar), evitando por completo espectros blancos fríos o con picos UV/azules. Además, instala los puntos de luz a al menos 1,5–2 metros de distancia de la tela, orientados de forma indirecta.",
+  "products": [
+    {
+      "name": "Ollny Guirnalda Luces Exterior 15m LED S14 IP65 (2200K)",
+      "badge": "Luz ámbar anti-insectos",
+      "bestFor": "Terrazas, pérgolas y jardines con hamaca colgante que buscan ambiente cálido sin deslumbramiento",
+      "capacitySpec": "IP65 impermeable",
+      "dimensionsSpec": "15 metros / 15+1 bombillas S14",
+      "priceRange": "25–38 € / USD",
+      "keySpecs": [
+        "Temperatura de color ultra cálida de 2200 K (espectro ámbar)",
+        "Bombillas S14 de plástico PET irrompible, seguras sobre tela",
+        "Grado de protección IP65 frente a lluvia y humedad nocturna",
+        "Compatible con regulador de intensidad (dimmer) exterior"
+      ],
+      "pros": [
+        "Atrae una fracción mínima de insectos frente a los focos de 4000 K",
+        "Si una bombilla golpea el soporte o cae, no deja cristales",
+        "Bajo consumo eléctrico (menos de 15 W en toda la tira)"
+      ],
+      "cons": [
+        "Requiere enchufe exterior o alargador protegido",
+        "No ofrece luz blanca suficiente si necesitas trabajar con precisión"
+      ],
+      "analysis": "Las guirnaldas con bombillas S14 en 2200 K resuelven el dilema clásico de la terraza: crean un ambiente acogedor suficiente para leer sin fatiga visual y reducen drásticamente la emisión en la banda azul-ultravioleta que orienta a polillas y pequeños dípteros. Su carcasa de policarbonato evita accidentes cerca de la hamaca y el cableado sellado IP65 aguanta todo el año a la intemperie.",
+      "queryES": "guirnalda luces exterior 2200k ip65 s14",
+      "queryUS": "outdoor string lights 2200k warm amber shatterproof"
+    },
+    {
+      "name": "Thermacell MR300 / Halo Mini Repelente Portátil",
+      "badge": "Escudo perimetral",
+      "bestFor": "Crear una zona libre de mosquitos de 20 m² bajo la hamaca sin humo ni olor",
+      "capacitySpec": "Cobertura 4,5 m de diámetro",
+      "dimensionsSpec": "Compacto portátil sin cables",
+      "priceRange": "30–45 € / USD",
+      "keySpecs": [
+        "Difusión térmica silenciosa sin llama abierta ni humo",
+        "Zona de protección de hasta 20 m² alrededor de la hamaca",
+        "Funciona con cartucho de butano y pastillas de aletrina",
+        "Sin DEET ni sprays directamente sobre la piel o la tela"
+      ],
+      "pros": [
+        "Protege piernas y espalda incluso cuando la tela se comprime",
+        "No mancha el algodón natural de la hamaca",
+        "Efectivo en 10–15 minutos si no hay viento fuerte"
+      ],
+      "cons": [
+        "Necesita recambios periódicos de pastillas y cartuchos",
+        "Pierde eficacia en terrazas muy expuestas a rachas de aire"
+      ],
+      "analysis": "Aunque la iluminación cálida evita atraer insectos voladores desde lejos, los mosquitos hembra localizan a las personas principalmente por el CO₂ de la respiración y el calor corporal. Colocar un difusor perimetral silencioso a un metro bajo la hamaca complementa perfectamente las guirnaldas de 2200 K cuando cenas o lees al atardecer en zonas húmedas.",
+      "queryES": "Thermacell repelente mosquitos terraza",
+      "queryUS": "Thermacell mosquito repeller patio"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-la-temperatura-kelvin-importa",
+      "heading": "Por qué los grados Kelvin deciden cuántos insectos te rodean",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de los insectos nocturnos poseen fotorreceptores especialmente sensibles a las longitudes de onda cortas: luz ultravioleta (300–400 nm), violeta y azul (400–490 nm). Cuando iluminas tu terraza con un foco LED blanco neutro (4000 K) o blanco frío (6000 K), el chip azul que excita el fósforo de la bombilla emite un pico intenso justo en esa franja espectral, convirtiendo tu rincón de descanso en un faro visible a decenas de metros.",
+        "Al bajar la temperatura de color a 2200 K o 2700 K (luz ámbar o blanco muy cálido), la emisión se desplaza hacia longitudes de onda largas entre el amarillo y el rojo, prácticamente invisibles o poco estimulantes para polillas, escarabajos y mosquitos. Si además reduces el flujo luminoso usando un regulador (dimmer) por debajo del 50 %, el contraste con la oscuridad disminuye y el tránsito de insectos cae en picado."
+      ],
+      "table": {
+        "caption": "Comparativa de espectros de iluminación LED en terrazas con hamaca",
+        "headers": [
+          "Temperatura de color",
+          "Tono percibido",
+          "Atracción de insectos",
+          "Uso recomendado en zona hamaca"
+        ],
+        "rows": [
+          [
+            "1800–2200 K (Ámbar)",
+            "Dorado muy cálido / vela",
+            "Muy baja (mínima)",
+            "Ideal para guirnaldas cercanas y relajación nocturna"
+          ],
+          [
+            "2700 K (Blanco cálido)",
+            "Cálido doméstico",
+            "Baja",
+            "Apta para lectura ocasional a distancia moderada"
+          ],
+          [
+            "3000–4000 K (Neutro)",
+            "Blanco limpio",
+            "Media-Alta",
+            "Solo para zonas de paso o cocina exterior alejada"
+          ],
+          [
+            "5000–6500 K (Frío)",
+            "Blanco azulado",
+            "Muy alta (efecto trampa)",
+            "Evitar por completo en zonas de descanso nocturno"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "posicion-indirecta-y-distancia-segura",
+      "heading": "Iluminación indirecta: dónde colgar la guirnalda respecto a la hamaca",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al decorar una pérgola o balcón es enroscar la guirnalda LED directamente sobre el soporte metálico de la hamaca o justo encima de la cabeza. Aunque uses bombillas de 2200 K, cualquier insecto que se acerque atraído por el calor puntual o por tu dióxido de carbono terminará chocando con los cables y cayendo sobre la tela.",
+        "La regla práctica consiste en separar la línea de luz al menos 1,5 a 2 metros de la vertical de la hamaca. Coloca las guirnaldas en el perímetro de la barandilla, tras una viga de madera o proyectando la luz contra una pared clara para obtener iluminación indirecta. Si necesitas leer un libro, utiliza una pequeña pinza de lectura de luz ámbar dirigida únicamente a las páginas, en lugar de inundar todo el patio."
+      ],
+      "bullets": [
+        "Usa bombillas S14 de policarbonato irrompible: si el viento balancea la hamaca y golpea una luminaria, no habrá cristales rotos.",
+        "Elige protección mínima IP65 para guirnaldas fijas expuestas a rocío y tormentas de verano.",
+        "Aprovecha la regla de la luz señuelo: un foco más intenso y frío a 6–8 metros en el extremo opuesto del jardín desvía a los insectos lejos de ti."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Evita guirnaldas solares baratas de luz blanca azulada; la mayoría montan LEDs de 5500 K que multiplican los mosquitos alrededor de la hamaca."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Las bombillas LED amarillas o ámbar eliminan el 100 % de los mosquitos?",
+      "answer": "No eliminan los mosquitos por completo porque estos se guían sobre todo por el CO₂ que exhalamos y el calor corporal, pero reducen drásticamente la atracción visual de polillas, mosquitos de luz y pequeños insectos voladores en comparación con LEDs blancos o fríos."
+    },
+    {
+      "question": "¿Qué grado IP necesito si dejo la guirnalda instalada todo el año en el jardín?",
+      "answer": "Busca certificación mínima IP65 en los portalámparas y el transformador. Este estándar garantiza estanqueidad total frente al polvo y resistencia a chorros de lluvia intensa sin riesgo de cortocircuitos o sulfatación."
+    },
+    {
+      "question": "¿Puedo colgar luces LED directamente en un soporte metálico de hamaca?",
+      "answer": "Es mejor evitarlo si el cable lleva tensión de 230 V, por seguridad ante rozaduras con el metal, y porque atraerás insectos justo encima de tu cara. Si quieres decorar el soporte, usa tiras de bajo voltaje (5V/12V) en tono 2200 K y colócalas en la parte baja de las patas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-interior-dormitorio-salon",
+    "la-siesta-joki-nido-colgante-infantil-analisis",
+    "songmics-gdc18w-boho-macrame-analisis",
+    "hamacas-balcones-pequenos-terrazas-estrechas"
+  ]
+}

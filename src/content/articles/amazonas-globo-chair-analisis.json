@@ -1,0 +1,212 @@
+{
+  "id": 73,
+  "slug": "amazonas-globo-chair-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "sillas-colgantes",
+  "title": "Amazonas Globo Chair: análisis del sillón esférico madera",
+  "metaDescription": "Análisis de la icónica esfera de picea laminada Amazonas Globo Chair (y Globo Royal doble): cojín impermeable, peso y soportes compatibles.",
+  "primaryKeyword": "Amazonas Globo Chair",
+  "secondaryKeywords": [
+    "Amazonas Globo Chair amazon",
+    "Amazonas Globo Chair opiniones",
+    "Amazonas Globo Chair medidas",
+    "Amazonas Globo Chair precio"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en Amazonas Globo Chair con modelos reales de Amazon.",
+  "amazonBrandsModels": [
+    "Amazonas Globo Chair",
+    "Outsunny Silla Huevo Plegable",
+    "Blumfeldt Bella Donna"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "120 kg (Individual) / 160 kg (Royal)",
+    "totalLengthCm": "121 × 118 × 69 cm",
+    "fabricMaterial": "Picea laminada FSC + Agora impermeable",
+    "mountType": "Techo/viga o soporte Globo Stand"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-07",
+  "publishedAt": "2027-01-07",
+  "updatedAt": "2027-01-07",
+  "readTime": "7 min de lectura",
+  "wordCount": 1404,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Amazonas Globo Chair es un sillón esférico colgante de gama alta fabricado en madera laminada de picea europea certificada FSC, con cojín grueso recubierto de tejido Agora repelente al agua y resistente al moho. Soporta 120 kg en su versión individual (y 160 kg en la Globo Royal doble), ofreciendo una rigidez acústica y comodidad superior frente a las sillas huevo de ratán sintético, aunque requiere techo alto o soporte específico.",
+  "comparisonTable": {
+    "caption": "Amazonas Globo Chair frente a otras sillas huevo y sillones colgantes",
+    "headers": [
+      "Modelo",
+      "Estructura",
+      "Dimensiones",
+      "Carga máx.",
+      "Incluye soporte",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Amazonas Globo Chair",
+        "Madera picea laminada FSC",
+        "121 × 118 × 69 cm",
+        "120 kg",
+        "No (se vende aparte)",
+        "490–590 €"
+      ],
+      [
+        "Outsunny Silla Huevo Plegable",
+        "Acero + ratán sintético PE",
+        "102 × 106 × 195 cm",
+        "120 kg",
+        "Sí (incluido)",
+        "190–240 €"
+      ],
+      [
+        "Blumfeldt Bella Donna",
+        "Acero galvanizado + poliéster",
+        "120 × 190 × 140 cm",
+        "130 kg",
+        "Sí (incluido)",
+        "230–290 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Amazonas Globo Chair Sillón Esférico de Madera",
+      "badge": "Protagonista analizado",
+      "bestFor": "Terrazas de diseño, porches y salones que buscan una pieza arquitectónica duradera",
+      "capacitySpec": "120 kg",
+      "dimensionsSpec": "121 × 118 × 69 cm (peso propio 18 kg)",
+      "priceRange": "490–590 € / USD",
+      "keySpecs": [
+        "Armazón esférico en madera de picea europea certificada FSC tratada en baño de inmersión",
+        "Cojín mullido extraíble en tejido Agora (100 % acrílico teñido en masa, repelente al agua)",
+        "Resistencia UV de grado 7/8 y protección antimoho para uso exterior",
+        "Herrajes galvanizados con suspensión mediante muelle espiral integrado",
+        "Disponible en versión doble Globo Royal (176 × 118 × 72 cm, 160 kg)"
+      ],
+      "pros": [
+        "Estética escultórica de madera natural muy superior al ratán plástico",
+        "Cojín grueso de calidad tapicería exterior que no se calienta ni decolora al sol",
+        "Silenciosa y extremadamente rígida gracias a la madera laminada encolada"
+      ],
+      "cons": [
+        "Inversión económica alta, especialmente si añades el soporte de pie Globo Stand",
+        "Sus 18 kg de peso exigen anclaje muy sólido en viga o soporte compatible"
+      ],
+      "analysis": "La Amazonas Globo Chair no es una silla colgante de tela convencional, sino un sillón envolvente de mobiliario arquitectónico. Su esfera está formada por arcos de madera de picea laminada a alta presión e impregnada en baño de inmersión, lo que le otorga una estabilidad estructural que no cruje ni se deforma con el tiempo. El otro gran punto fuerte está en su colchoneta gigante: utiliza tejido técnico Agora (acrílico teñido en masa similar al de los toldos náuticos), suave como el algodón al tacto pero repelente al agua, transpirable y altamente resistente a los rayos UV. Incluye un muelle helicoidal en la suspensión superior que suaviza el movimiento vertical al sentarse. Ten en cuenta que la esfera mide 121 cm de ancho y pesa 18 kg en vacío, por lo que no sirve para balcones estrechos ni falsos techos ligeros.",
+      "queryES": "Amazonas Globo Chair sillon colgante madera",
+      "queryUS": "Amazonas Globo hanging sphere chair"
+    },
+    {
+      "name": "Outsunny Silla Huevo Colgante Plegable con Soporte",
+      "badge": "Alternativa económica con soporte",
+      "bestFor": "Quienes buscan estética huevo con soporte de pie incluido por menos de la mitad de precio",
+      "capacitySpec": "120 kg",
+      "dimensionsSpec": "102 × 106 × 195 cm",
+      "priceRange": "190–240 € / USD",
+      "keySpecs": [
+        "Cesta plegable de ratán sintético PE sobre estructura de acero",
+        "Incluye soporte independiente de acero pintado al polvo",
+        "Cojín acolchado y reposacabezas incluidos",
+        "Carga máxima de 120 kg"
+      ],
+      "pros": [
+        "Incluye el soporte de pie en el precio total",
+        "La cesta metálica se pliega para guardarla con mayor facilidad"
+      ],
+      "cons": [
+        "El ratán sintético y los cojines de poliéster resisten peor el sol intenso que el tejido Agora",
+        "Menor amplitud interior y acabados menos refinados que la madera laminada"
+      ],
+      "analysis": "Si te atrae la forma envolvente de la Globo Chair pero tu presupuesto ronda los 200 euros y necesitas además el soporte de pie, la silla huevo plegable de Outsunny cumple con creces para terrazas medianas. Cambia la madera laminada por acero y ratán PE trenzado, sacrificando durabilidad a largo plazo a cambio de incluir todo el conjunto listo para usar.",
+      "queryES": "Outsunny silla huevo colgante soporte",
+      "queryUS": "Outsunny foldable egg swing chair with stand"
+    },
+    {
+      "name": "Blumfeldt Bella Donna Silla Colgante Exterior",
+      "badge": "Alternativa amplia tipo tumbona",
+      "bestFor": "Jardines que buscan un sillón colgante amplio con parasol superior integrado",
+      "capacitySpec": "130 kg",
+      "dimensionsSpec": "120 × 190 × 140 cm",
+      "priceRange": "230–290 € / USD",
+      "keySpecs": [
+        "Soporte de acero galvanizado con acabado resistente a la intemperie",
+        "Superficie acolchada amplia de 130 kg de carga",
+        "Techo parasol integrado en la parte superior",
+        "Movimiento pendular suave"
+      ],
+      "pros": [
+        "Incluye soporte independiente y techo de sombra integrado",
+        "Buena relación entre tamaño, estabilidad y precio"
+      ],
+      "cons": [
+        "Estética mucho más voluminosa que la esfera de madera Amazonas",
+        "Requiere un espacio fijo amplio en el jardín"
+      ],
+      "analysis": "La Blumfeldt Bella Donna es otra alternativa completa con soporte para quienes buscan un rincón de lectura sombreado en el jardín sin hacer obra. Aunque su diseño metálico con parasol carece del atractivo escultórico de la Amazonas Globo Chair, ofrece un asiento muy estable y protegido del sol directo por una fracción del precio.",
+      "queryES": "Blumfeldt Bella Donna silla colgante",
+      "queryUS": "Blumfeldt Bella Donna hanging lounger"
+    }
+  ],
+  "sections": [
+    {
+      "id": "globo-chair-vs-globo-royal",
+      "heading": "Globo Chair individual frente a Globo Royal doble: medidas y peso",
+      "level": 2,
+      "paragraphs": [
+        "Antes de decidirte, conviene comparar las dos versiones de la serie Globo. La Amazonas Globo Chair estándar mide 121 × 118 × 69 cm, pesa 18 kg y soporta hasta 120 kg, siendo un sillón generoso para una persona adulta. Su hermana mayor, la Globo Royal, ensancha la esfera hasta los 176 cm de ancho, pesa 28 kg y eleva la capacidad a 160 kg para alojar a dos personas cómodamente.",
+        "En ambos casos, el peso propio de la estructura de madera se suma al peso de los usuarios. Esto significa que un punto de anclaje para la Globo Chair debe estar dimensionado para al menos 150–200 kg reales (18 kg de madera + 120 kg de usuario + fuerza dinámica), y para la Globo Royal conviene contar con un anclaje certificado para 250 kg."
+      ],
+      "bullets": [
+        "Globo Chair: 121 cm ancho, 18 kg propio, carga 120 kg, altura mínima de techo 175 cm.",
+        "Globo Royal: 176 cm ancho, 28 kg propio, carga 160 kg, ideal para porches grandes.",
+        "Soporte compatible oficial: Amazonas Globo Stand (individual) o Globo Royal Stand."
+      ]
+    },
+    {
+      "id": "mantenimiento-madera-picea-y-cojin",
+      "heading": "Cómo mantener la madera de picea y el cojín Agora al exterior",
+      "level": 2,
+      "paragraphs": [
+        "La madera de picea laminada viene tratada de fábrica por inmersión para resistir la humedad ambiental, pero no es inmune al sol directo permanente ni a la lluvia invernal. Si vas a dejar la Globo Chair en una terraza descubierta, aplica un protector de madera de poro abierto (lasur o aceite exterior) cada primavera para evitar que el tono natural agrise o aparezcan microfisuras superficiales.",
+        "Por su parte, el cojín en tejido Agora es lavable a mano o con esponja suave y seca rápidamente tras un chaparrón veraniego; aun así, guardar el cojín en el interior durante los meses de invierno o cubrir la esfera con una funda transpirable prolongará su aspecto impecable durante muchos años."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Si cuelgas la Globo Chair de una viga de madera o techo de hormigón sin soporte de pie, añade un quitavueltas giratorio de acero inoxidable entre el gancho y el muelle para poder orientar la esfera hacia el sol o la sombra sin forzar la cuerda."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué debes comprobar antes de comprar la Amazonas Globo Chair",
+    "paragraphs": [
+      "Lo más importante es recordar que el paquete estándar de la Amazonas Globo Chair incluye la esfera de madera, el cojín gigante y el muelle de suspensión, pero NO incluye el soporte de pie ni el gancho de techo. Si no tienes una viga estructural maciza o un forjado de hormigón donde anclarla con seguridad, debes sumar el coste del soporte oficial Amazonas Globo Stand (o elegir una alternativa completa con soporte incluido).",
+      "Comprueba también el espacio de paso: con 121 cm de ancho y 69 cm de profundidad, la Globo Chair necesita al menos un círculo libre de 160 cm de diámetro para balancearse sin golpear barandillas ni muebles cercanos. Si encaja en tu presupuesto y espacio, es una de las piezas de descanso más cómodas y duraderas que existen."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Amazonas Globo Chair incluye el soporte de pie en el precio?",
+      "answer": "No. La Amazonas Globo Chair se vende normalmente sin soporte de pie (solo la esfera de madera, el cojín y el muelle superior) para que puedas colgarla de una viga o techo. Si necesitas soporte independiente, debes comprar el Amazonas Globo Stand por separado."
+    },
+    {
+      "question": "¿Se puede dejar la Amazonas Globo Chair fuera cuando llueve?",
+      "answer": "Su madera de picea está tratada contra la humedad y el cojín Agora es repelente al agua y resistente al moho, por lo que soporta sin problemas la intemperie estacional y chaparrones ocasionales. Sin embargo, para que dure muchos años, conviene protegerla con funda o guardarla en invierno y aceitar la madera una vez al año."
+    },
+    {
+      "question": "¿Qué altura mínima necesito para colgar la Globo Chair?",
+      "answer": "La esfera mide 118 cm de alto y el muelle superior suma unos centímetros adicionales, por lo que necesitas una altura libre mínima de 175 a 190 cm desde el suelo hasta el punto de enganche en el techo o viga."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sillas-colgantes-terraza-salon",
+    "mejores-sillas-huevo-colgantes-soporte",
+    "la-siesta-domingo-analisis-opiniones",
+    "como-colgar-silla-colgante-viga-madera"
+  ]
+}

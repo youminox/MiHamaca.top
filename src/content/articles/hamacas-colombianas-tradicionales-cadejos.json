@@ -1,0 +1,261 @@
+{
+  "id": 239,
+  "slug": "hamacas-colombianas-tradicionales-cadejos",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "hamacas-colgantes-clasicas",
+  "title": "Mejores hamacas colombianas tradicionales con cadejos",
+  "metaDescription": "Por qué los cadejos abiertos y bordes reforzados colombianos reparten mejor el peso: comparativa de La Siesta Carolina, Modesta y Tropilex.",
+  "primaryKeyword": "hamacas colombianas",
+  "secondaryKeywords": [
+    "hamacas colombianas amazon",
+    "hamacas colombianas opiniones",
+    "hamacas colombianas medidas",
+    "hamacas colombianas precio"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en hamacas colombianas con modelos reales de Amazon.",
+  "amazonBrandsModels": [
+    "La Siesta Carolina",
+    "La Siesta Modesta",
+    "Tropilex Doble Colombiana",
+    "La Siesta Brisa"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "120–160 kg",
+    "totalLengthCm": "300–350 cm",
+    "fabricMaterial": "Algodón orgánico / Polipropileno",
+    "mountType": "2 puntos / soporte 300–320 cm"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-06",
+  "publishedAt": "2027-04-06",
+  "updatedAt": "2027-04-06",
+  "readTime": "8 min de lectura",
+  "wordCount": 1546,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las hamacas colombianas tradicionales destacan por su gran número de cadejos (cordones de suspensión abiertos) y sus bordes dobles reforzados antidesgarro, logrando una adaptación anatómica superior sin necesidad de telas excesivamente pesadas. La Siesta Carolina es la referencia en algodón doble, la Modesta sobresale en tejido orgánico GOTS individual y la La Siesta Brisa manda en resistencia exterior.",
+  "comparisonTable": {
+    "caption": "Comparativa de las mejores hamacas colombianas tradicionales con cadejos en Amazon",
+    "headers": [
+      "Modelo",
+      "Material",
+      "Superficie tela",
+      "Largo total",
+      "Cordones (brazos)",
+      "Carga máx."
+    ],
+    "rows": [
+      [
+        "La Siesta Carolina",
+        "100 % algodón",
+        "230 × 160 cm",
+        "350 cm",
+        "76 por lado",
+        "160 kg"
+      ],
+      [
+        "La Siesta Modesta",
+        "Algodón orgánico GOTS",
+        "200 × 140 cm",
+        "300 cm",
+        "52 por lado",
+        "120 kg"
+      ],
+      [
+        "Tropilex Doble Colombiana",
+        "70 % algodón / 30 % poliéster",
+        "230 × 160 cm",
+        "350 cm",
+        "Múltiples cadejos",
+        "160 kg"
+      ],
+      [
+        "La Siesta Brisa",
+        "Polipropileno HamacTex",
+        "230 × 160 cm",
+        "350 cm",
+        "76 por lado",
+        "160 kg"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "La Siesta Carolina Hamaca Doble Colombiana",
+      "badge": "Mejor valorada",
+      "bestFor": "Quienes buscan la ergonomía clásica colombiana en algodón puro",
+      "capacitySpec": "160 kg",
+      "dimensionsSpec": "230 × 160 cm (350 cm total)",
+      "priceRange": "85–105 € / USD",
+      "keySpecs": [
+        "100 % algodón de fibra larga sin pelusas",
+        "76 cordones de suspensión abiertos por cada extremo",
+        "Bordes reforzados de doble tejido resistentes al desgarro",
+        "Superficie de 230 × 160 cm (distancia mínima 310 cm)",
+        "Lavable a máquina en programa delicado a 30 °C"
+      ],
+      "pros": [
+        "76 cadejos que reparten la presión de forma uniforme en espalda y piernas",
+        "Bordes dobles muy duraderos que no ceden tras meses de uso",
+        "Tejido transpirable y agradable para siestas diarias en verano"
+      ],
+      "cons": [
+        "No incluye cuerdas ni ganchos de fijación",
+        "Debe recogerse si llueve varios días seguidos"
+      ],
+      "analysis": "La Siesta Carolina encarna todo lo que hace especial a una hamaca colombiana frente a diseños más simples. Su secreto no está en un gramaje exagerado, sino en los 76 cordones individuales que salen de cada extremo de la tela y en el tejido doble de los bordes laterales. Al acostarte en diagonal, cada sección de la espalda queda sujeta por varios hilos independientes que se adaptan a la curva lumbar sin crear puntos de presión. Sus 160 cm de ancho proporcionan un apoyo generoso para una persona alta o para compartir un rato de lectura en pareja, siempre dentro del límite de 160 kg.",
+      "queryES": "La Siesta Carolina hamaca",
+      "queryUS": "La Siesta Carolina double hammock"
+    },
+    {
+      "name": "La Siesta Modesta Hamaca Individual Orgánica",
+      "badge": "Mejor calidad-precio",
+      "bestFor": "Balcones, dormitorios interiores o espacios estrechos de 270–300 cm",
+      "capacitySpec": "120 kg",
+      "dimensionsSpec": "200 × 140 cm (300 cm total)",
+      "priceRange": "65–85 € / USD",
+      "keySpecs": [
+        "Algodón orgánico certificado GOTS sin blanquear ni teñir",
+        "52 cordones de suspensión abiertos por lado",
+        "Largo total compacto de 300 cm (distancia mínima 270 cm)",
+        "Bordes reforzados antidesgarro",
+        "Capacidad máxima de 120 kg"
+      ],
+      "pros": [
+        "Cabe en terrazas pequeñas y soportes cortos donde no entra una doble",
+        "Algodón ecológico hipoalergénico de tacto natural",
+        "Muy ligera (1,2 kg) para colgar y descolgar a diario"
+      ],
+      "cons": [
+        "Ancho de 140 cm pensado estrictamente para una sola persona",
+        "Capacidad limitada a 120 kg"
+      ],
+      "analysis": "Si quieres disfrutar de la comodidad colombiana dentro de casa o en un balcón urbano donde apenas tienes 280 cm entre paredes, la La Siesta Modesta es la candidata ideal. Con 300 cm de largo total y una distancia mínima de colgado de 270 cm, entra donde las hamacas dobles de 350 cm tocarían el suelo. Al estar confeccionada con algodón orgánico certificado GOTS sin tintes químicos agresivos, ofrece una textura suave perfecta para habitaciones infantiles, salas de lectura o terrazas tranquilas. Mantiene los bordes dobles y 52 cadejos por lado, suficientes para un adulto de hasta 120 kg.",
+      "queryES": "La Siesta Modesta hamaca",
+      "queryUS": "La Siesta Modesta hammock"
+    },
+    {
+      "name": "Tropilex Doble Colombiana",
+      "badge": "Gran opción artesanal",
+      "bestFor": "Quienes prefieren mezcla algodón-poliéster más estable en humedad",
+      "capacitySpec": "160 kg",
+      "dimensionsSpec": "230 × 160 cm (350 cm total)",
+      "priceRange": "70–90 € / USD",
+      "keySpecs": [
+        "Tejido 70 % algodón y 30 % poliéster (400 g/m²)",
+        "Cadejos abiertos tradicionales colombianos",
+        "Superficie de 230 × 160 cm y 350 cm de largo",
+        "Bolsa de transporte a juego incluida",
+        "Capacidad máxima de 160 kg"
+      ],
+      "pros": [
+        "El 30 % de poliéster reduce la deformación y acelera el secado",
+        "Precio ligeramente más contenido que La Siesta Carolina",
+        "Tela algo más gruesa para quienes prefieren sensación tupida"
+      ],
+      "cons": [
+        "Menor transpirabilidad pura que el 100 % algodón orgánico",
+        "Gama de colores más limitada"
+      ],
+      "analysis": "La Tropilex Doble Colombiana combina el patrón clásico de cadejos abiertos con una tela de 400 g/m² en mezcla de algodón y poliéster. Frente a la Carolina de La Siesta, resulta algo más densa al tacto y tolera mejor las noches de rocío costero gracias a ese 30 % sintético que impide que las fibras absorban demasiada humedad ambiental. Mantiene unas dimensiones idénticas de 230 × 160 cm y 160 kg de resistencia, convirtiéndose en una alternativa muy equilibrada si buscas estética colombiana tradicional con un mantenimiento algo menos delicado.",
+      "queryES": "Tropilex hamaca colombiana doble",
+      "queryUS": "Tropilex Colombian double hammock"
+    },
+    {
+      "name": "La Siesta Brisa Hamaca Exterior HamacTex",
+      "badge": "Alternativa premium",
+      "bestFor": "Jardines expuestos al sol y lluvia donde la hamaca queda fija todo el verano",
+      "capacitySpec": "160 kg",
+      "dimensionsSpec": "230 × 160 cm (350 cm total)",
+      "priceRange": "95–120 € / USD",
+      "keySpecs": [
+        "Fibra funcional HamacTex (100 % polipropileno)",
+        "Secado ultrarrápido y alta resistencia a rayos UV",
+        "76 cordones de suspensión abiertos",
+        "Bordes reforzados de doble hilo",
+        "Capacidad de carga de 160 kg"
+      ],
+      "pros": [
+        "Puede quedarse bajo lluvia y sol directo sin pudrirse ni perder color",
+        "Tacto sorprendentemente suave parecido al algodón",
+        "Seca en menos de una hora tras un chaparrón de verano"
+      ],
+      "cons": [
+        "Precio más alto que las versiones de algodón",
+        "Genera algo menos de frescor natural en olas de calor seco"
+      ],
+      "analysis": "La La Siesta Brisa resuelve el gran dilema de las hamacas colombianas clásicas: qué hacer si no tienes ganas de descolgarla cada vez que amenaza tormenta. Fabricada con fibra HamacTex de polipropileno desarrollada específicamente para exterior, imita la suavidad del algodón manteniendo la misma arquitectura de 76 cadejos y bordes dobles que la Carolina. No absorbe agua, resiste la decoloración solar durante varias temporadas y se limpia con un simple manguerazo. Es la inversión más práctica para jardines abiertos, piscinas y segundas residencias.",
+      "queryES": "La Siesta Brisa hamaca",
+      "queryUS": "La Siesta Brisa outdoor hammock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importan-los-cadejos-abiertos",
+      "heading": "Por qué los cadejos abiertos reparten mejor el peso que un nudo único",
+      "level": 2,
+      "paragraphs": [
+        "El rasgo distintivo de la tradición colombiana es el cadejo abierto: en lugar de recoger toda la tela en un frunce único o coser unas pocas cintas gruesas en los extremos, el telar remata la lona dejando salir decenas de cordones individuales (entre 50 y 80 por lado) que convergen en el ojo de fijación.",
+        "Mecánicamente, multiplicar el número de hilos reduce la tensión que soporta cada centímetro de borde. Cuando cambias de postura dentro de la hamaca, solo se tensan los cadejos correspondientes a la zona donde cargas más peso, permitiendo que el resto de la tela acompañe la forma del cuerpo sin arrugas molestas ni tirones bruscos."
+      ],
+      "bullets": [
+        "Hamaca individual: busca al menos 48–52 cordones por extremo.",
+        "Hamaca doble: lo óptimo son entre 65 y 80 cordones por extremo.",
+        "Bordes reforzados: comprueba que las orillas tengan doble pasada de hilo para evitar desgarros."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Al colgar una hamaca colombiana por primera vez, estira suavemente los cadejos con la mano para que ninguno quede cruzado sobre otro antes de subirte; así evitas tensiones asimétricas."
+      }
+    },
+    {
+      "id": "algodon-gots-frente-hamactex",
+      "heading": "Algodón orgánico GOTS frente a fibra HamacTex de exterior",
+      "level": 2,
+      "paragraphs": [
+        "La elección del material depende directamente de dónde estará colgada la hamaca. Si va bajo techo, en un porche cubierto, en una habitación o en una terraza donde la recoges por la noche, el algodón orgánico GOTS ofrece el tacto más fresco, transpirable y agradable para la piel.",
+        "Si la hamaca va a vivir a la intemperie junto a la piscina o entre dos pinos durante meses, el algodón acabará manchándose de humedad. En ese escenario, el polipropileno HamacTex de la La Siesta Brisa conserva el diseño ergonómico colombiano pero elimina el riesgo de moho y decoloración."
+      ]
+    },
+    {
+      "id": "postura-diagonal-y-distancia-minima",
+      "heading": "Cómo colgarla para aprovechar su anchura de 160 cm",
+      "level": 2,
+      "paragraphs": [
+        "Las hamacas colombianas dobles suelen medir 350 cm de extremo a extremo. Necesitan una distancia mínima entre puntos de anclaje de 310 cm y una altura aproximada de 150–160 cm para dibujar la curva natural en forma de plátano.",
+        "Una vez colgada, nunca te tumbes alineado con el eje longitudinal como en una cama rectangular: siéntate en el centro, gira el tronco unos 30 grados en diagonal y apoya los pies hacia la esquina opuesta. Con 160 cm de ancho de tela, tu espalda quedará prácticamente plana."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu hamaca colombiana ideal",
+    "paragraphs": [
+      "Empieza midiendo la separación exacta entre tus dos puntos de fijación. Si tienes menos de 300 cm (por ejemplo, entre 270 y 295 cm), descarta los modelos dobles de 350 cm y ve directo a la La Siesta Modesta de 300 cm; quedarás a buena altura y con la comba correcta.",
+      "Si cuentas con más de 310 cm y buscas comodidad máxima para leer o dormir la siesta, elige una doble de 160 cm de ancho: La Siesta Carolina si estará protegida del agua, Tropilex si prefieres mezcla más estable, o La Siesta Brisa si va a recibir sol y lluvia directa todo el verano."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué las hamacas colombianas no llevan barra de madera?",
+      "answer": "Porque la barra separadora mantiene la tela tensa como un columpio plano y vuelve inestable la hamaca ante cualquier movimiento. Sin barra, los cadejos abiertos envuelven el cuerpo con seguridad y permiten dormir en diagonal con la espalda recta."
+    },
+    {
+      "question": "¿Cuántos kilos aguanta una hamaca colombiana doble de 76 cadejos?",
+      "answer": "Los modelos de referencia como La Siesta Carolina, Brisa o Tropilex Doble están certificados hasta 160 kg, suficientes para un adulto grande con total holgura o dos personas de complexión ligera."
+    },
+    {
+      "question": "¿Se enredan los cadejos al lavar la hamaca?",
+      "answer": "Si la metes suelta en la lavadora, sí se enredarán. Para evitarlo, ata firmemente cada extremo de los cadejos con una cinta de tela antes de lavarla a 30 °C dentro de una funda de almohada cerrada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-colgantes-clasicas-jardin",
+    "mejores-hamacas-dobles-matrimoniales",
+    "la-siesta-brisa-analisis-opiniones",
+    "amazonas-barbados-analisis-opiniones"
+  ]
+}

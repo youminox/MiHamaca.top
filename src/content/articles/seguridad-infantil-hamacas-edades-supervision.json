@@ -1,0 +1,188 @@
+{
+  "id": 98,
+  "slug": "seguridad-infantil-hamacas-edades-supervision",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hamacas-interior-hogar-infantil",
+  "title": "Seguridad infantil en hamacas: edades, altura y uso supervisado",
+  "metaDescription": "Prevención de enredos en cuerdas, altura máxima al suelo, certificados TÜV y diferencias entre nido infantil y hamaca de adultos.",
+  "primaryKeyword": "seguridad hamacas para niños",
+  "secondaryKeywords": [
+    "seguridad hamacas para niños guia",
+    "seguridad hamacas para niños consejos",
+    "seguridad hamacas para niños paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica sobre seguridad hamacas para niños en español.",
+  "amazonBrandsModels": [],
+  "hammockSpecBadge": {
+    "capacityKg": "15 kg (bebé) / 80 kg (nido infantil)",
+    "totalLengthCm": "Altura libre ≤ 25–35 cm del suelo",
+    "fabricMaterial": "Algodón orgánico GOTS certificado",
+    "mountType": "1 punto con eslabón giratorio TÜV"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-20",
+  "publishedAt": "2027-01-20",
+  "updatedAt": "2027-01-20",
+  "readTime": "6 min de lectura",
+  "wordCount": 1216,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los niños menores de 3 años nunca deben usar hamacas convencionales de adultos ni nidos colgantes por riesgo de vuelco, atrapamiento en cuerdas y asfixia posicional. De 3 a 9 años el modelo seguro es el nido colgante infantil cerrado en saco, colgado a un máximo de 25–35 cm del suelo sobre alfombra acolchada, con eslabón giratorio anti-torsión, certificado TÜV Rheinland y supervisión directa de un adulto.",
+  "products": [
+    {
+      "name": "La Siesta Joki Nido Colgante Infantil",
+      "badge": "Certificado TÜV y GOTS",
+      "bestFor": "Niños de 3 a 9 años en dormitorios infantiles, cuartos de juego o porches cubiertos",
+      "capacitySpec": "80 kg",
+      "dimensionsSpec": "70 × 150 cm (altura mínima techo 200 cm)",
+      "priceRange": "75–105 € / USD",
+      "keySpecs": [
+        "Algodón orgánico certificado GOTS suave y libre de tintes tóxicos",
+        "Certificado de seguridad infantil TÜV Rheinland con carga de 80 kg",
+        "Eslabón giratorio de seguridad integrado que impide que la cuerda se retuerza y rompa",
+        "Cojín extraíble de poliéster de 70 cm de diámetro con funda lavable a 30 °C",
+        "Sin cordones largos sueltos en el interior para evitar enredos"
+      ],
+      "pros": [
+        "El diseño en saco cerrado evita caídas laterales si el niño se mueve",
+        "El eslabón giratorio evita el efecto peonza descontrolado y protege la suspensión",
+        "Incluye sistema de fijación SmartSwivel seguro para vigas u hormigón"
+      ],
+      "cons": [
+        "No apto para menores de 3 años por normativa europea de estrangulamiento y asfixia",
+        "Requiere un anclaje en techo de hormigón o viga maciza capaz de soportar tirones dinámicos"
+      ],
+      "analysis": "El La Siesta Joki es la referencia técnica en seguridad infantil porque sustituye las decenas de cordones finos de una hamaca clásica por una única suspensión superior cerrada con eslabón giratorio integrado. Ese detalle evita que los niños den vueltas sobre sí mismos retorciendo la cuerda hasta fatigarse o soltarse, y el tejido GOTS garantiza ausencia de químicos irritantes.",
+      "queryES": "La Siesta Joki nido colgante infantil",
+      "queryUS": "La Siesta Joki kids hanging nest"
+    },
+    {
+      "name": "Amazonas Koala Hamaca Bebé con Soporte",
+      "badge": "Para recién nacidos (0–9 meses)",
+      "bestFor": "Bebés de 0 a 9 meses bajo vigilancia constante para siestas diurnas suaves",
+      "capacitySpec": "15 kg",
+      "dimensionsSpec": "161 × 55 × 45 cm (con soporte incluido)",
+      "priceRange": "95–125 € / USD",
+      "keySpecs": [
+        "Incluye soporte bajo de madera de haya sin necesidad de taladrar",
+        "Arnés de seguridad de braguita integrado para impedir que el bebé ruede fuera",
+        "Tejido de algodón 100 % sin blanqueantes con botones laterales de ajuste",
+        "Capacidad máxima de 15 kg diseñada específicamente para los primeros 9 meses",
+        "Altura mínima al suelo para máxima estabilidad antivuelco"
+      ],
+      "pros": [
+        "Cinturón integrado que sujeta la pelvis del bebé de forma segura",
+        "El soporte ancho y bajo impide cualquier vuelco lateral",
+        "Se monta y pliega en minutos para llevar de una habitación a otra"
+      ],
+      "cons": [
+        "Vida útil corta: deja de servir en cuanto el bebé empieza a sentarse solo (~9 meses)",
+        "No sustituye a una cuna de colchón firme para el sueño nocturno sin vigilancia"
+      ],
+      "analysis": "La Amazonas Koala demuestra por qué un bebé nunca debe meterse en una hamaca de adulto improvisada: incorpora un arnés de sujeción pélvica, botones laterales para regular la apertura de la tela sin que tape la cara y un soporte propio de centro de gravedad muy bajo. Debe usarse exclusivamente en periodos cortos de descanso diurno con un adulto en la misma estancia.",
+      "queryES": "Amazonas Koala hamaca bebe soporte",
+      "queryUS": "Amazonas Koala baby hammock with stand"
+    }
+  ],
+  "sections": [
+    {
+      "id": "riesgos-reales-por-franja-de-edad",
+      "heading": "Riesgos reales según la edad y por qué no valen las hamacas de adultos",
+      "level": 2,
+      "paragraphs": [
+        "Colocar a un niño pequeño en una hamaca clásica de adultos conlleva tres peligros concretos que suelen subestimarse. En bebés menores de un año, una tela profunda que flexiona el cuello hacia el pecho puede provocar asfixia posicional en silencio. Entre 1 y 3 años, el riesgo principal es el vuelco repentino al intentar trepar y el enredo del cuello o extremidades entre los cordones de suspensión de los extremos.",
+        "Incluso a partir de los 4 años, las hamacas con barra separadora de madera resultan muy inestables para el juego infantil: basta con que el niño cargue el peso en un borde para que la barra gire 180 grados y lo lance de cabeza contra el suelo. Por eso la normativa infantil prioriza diseños en saco cerrado (nidos colgantes) o hamacas sin barra colgadas muy cerca del pavimento."
+      ],
+      "callout": {
+        "label": "Altura máxima de seguridad",
+        "text": "Con el niño sentado o tumbado dentro, el punto más bajo de la hamaca o nido infantil nunca debe superar los 25–35 cm desde el suelo, siempre sobre una alfombra gruesa o tatami."
+      }
+    },
+    {
+      "id": "tabla-seguridad-infantil-por-edades",
+      "heading": "Guía de seguridad infantil por edades: modelo, altura y supervisión",
+      "level": 2,
+      "paragraphs": [
+        "Cada etapa de desarrollo motor exige un tipo de sujeción, una altura libre y un nivel de vigilancia distinto. La siguiente tabla resume los criterios técnicos recomendados antes de instalar cualquier sistema colgante en una habitación o jardín infantil."
+      ],
+      "table": {
+        "caption": "Criterios de seguridad en hamacas según la edad del menor",
+        "headers": [
+          "Franja de edad",
+          "Modelo recomendado",
+          "Altura máxima al suelo",
+          "Supervisión",
+          "Riesgo principal a evitar"
+        ],
+        "rows": [
+          [
+            "0 – 9 meses (hasta 15 kg)",
+            "Hamaca de bebé con arnés y soporte bajo",
+            "15 – 25 cm",
+            "Continua (solo siestas diurnas)",
+            "Asfixia posicional si la barbilla toca el pecho"
+          ],
+          [
+            "1 – 3 años",
+            "No recomendada (solo uso en brazos o suelo)",
+            "—",
+            "No apta sin sujeción directa",
+            "Enredo en cuerdas y caídas al intentar trepar"
+          ],
+          [
+            "3 – 9 años",
+            "Nido colgante infantil con eslabón giratorio",
+            "25 – 35 cm",
+            "Supervisión adulta activa",
+            "Golpes contra paredes o torsión excesiva de la cuerda"
+          ],
+          [
+            "10+ años",
+            "Hamaca clásica sin barra (algodón o nailon)",
+            "35 – 45 cm",
+            "Reglas claras de uso (sin saltar)",
+            "Saltar de pie dentro de la tela o usarla dos niños a la vez"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "certificados-y-reglas-de-instalacion-en-dormitorio",
+      "heading": "Certificados TÜV, eslabón giratorio y distancia libre a paredes",
+      "level": 2,
+      "paragraphs": [
+        "Al comprar un nido colgante o silla infantil, busca siempre dos sellos reales en la ficha técnica: la certificación de seguridad mecánica TÜV Rheinland (o equivalente GS) que garantiza pruebas de carga dinámica y resistencia de costuras, y el sello textil GOTS o OEKO-TEX Standard 100 que descarta pesticidas, metales pesados o tintes alergénicos en telas que estarán en contacto con la piel.",
+        "En la instalación dentro del dormitorio, deja un radio libre de al menos 120 centímetros alrededor del punto de anclaje para que, al balancearse, el niño no choque contra esquinas de escritorios, estanterías o radiadores. Utiliza siempre un eslabón giratorio metálico entre el gancho del techo y la cuerda: los niños adoran girar en el nido, y sin un rodamiento giratorio la cuerda trenzada se retuerce hasta deshilacharse o reventar."
+      ],
+      "bullets": [
+        "Prohíbe estrictamente que dos o más niños suban a la vez al nido colgante o usen la hamaca como trampolín.",
+        "Evita instalar mosquetones abiertos de ferretería barata sin cierre de rosca donde puedan pillarse los dedos.",
+        "Revisa mensualmente el taco del techo (solo hormigón o viga maciza, nunca escayola ni pladur) y el desgaste del cordón."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Pueden dormir los bebés toda la noche en una hamaca para bebés?",
+      "answer": "No. Las organizaciones pediátricas recomiendan exclusivamente un colchón firme y plano en cuna para el sueño nocturno sin vigilancia. Las hamacas de bebé con arnés están pensadas únicamente para ratos cortos de descanso diurno bajo observación directa de un adulto."
+    },
+    {
+      "question": "¿Por qué es obligatorio el eslabón giratorio en un nido colgante infantil?",
+      "answer": "Porque los niños giran continuamente sobre el eje vertical. Sin un eslabón giratorio (swivel), la cuerda acumula torsión y, al soltarse de golpe, hace girar al niño a gran velocidad causando mareos o golpes, además de desgastar prematuramente las fibras de la cuerda en el punto de enganche."
+    },
+    {
+      "question": "¿Puedo colgar un nido infantil del techo de escayola del dormitorio?",
+      "answer": "Nunca. Un falso techo de escayola o pladur no soporta carga dinámica. Debes perforar hasta alcanzar la viga o forjado de hormigón armado superior utilizando varilla roscada y taco químico o de expansión larga, o bien usar un soporte autoportante tipo C en el suelo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-interior-dormitorio-salon",
+    "la-siesta-joki-nido-colgante-infantil-analisis",
+    "songmics-gdc18w-boho-macrame-analisis",
+    "hamacas-balcones-pequenos-terrazas-estrechas"
+  ]
+}

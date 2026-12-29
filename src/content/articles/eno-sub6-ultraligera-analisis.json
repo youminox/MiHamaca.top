@@ -1,0 +1,220 @@
+{
+  "id": 88,
+  "slug": "eno-sub6-ultraligera-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "hamacas-camping-mosquitera",
+  "title": "ENO Sub6 (165 g): análisis de la hamaca ultraligera",
+  "metaDescription": "Probamos la ENO Sub6 de 165 gramos con tela ripstop 30D y líneas Dyneema: qué sacrificas en ancho para lograr peso récord en trekking.",
+  "primaryKeyword": "ENO Sub6",
+  "secondaryKeywords": [
+    "ENO Sub6 amazon",
+    "ENO Sub6 opiniones",
+    "ENO Sub6 medidas",
+    "ENO Sub6 precio"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en ENO Sub6 con modelos reales de Amazon.",
+  "amazonBrandsModels": [
+    "ENO Sub6",
+    "Ticket to the Moon Lightest",
+    "DD SuperLight Hammock"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "136 kg (300 lb)",
+    "totalLengthCm": "267 × 119 cm (165 gramos)",
+    "fabricMaterial": "Nailon ripstop 30D + Líneas Dyneema",
+    "mountType": "Compatible con Helios Straps (se venden aparte)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-15",
+  "publishedAt": "2027-01-15",
+  "updatedAt": "2027-01-15",
+  "readTime": "7 min de lectura",
+  "wordCount": 1459,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La ENO Sub6 es una de las hamacas comerciales más ligeras del mundo con solo 165 gramos (menos de 6 onzas), lograda mediante nailon ripstop 30D y lazos de Dyneema sin mosquetones metálicos. Resulta brillante para trekking ultraligero y bikepacking de día, pero sus 267 × 119 cm sacrifican anchura y longitud frente a modelos como la Ticket to the Moon Lightest para dormir varias noches seguidas.",
+  "comparisonTable": {
+    "caption": "Comparativa de la ENO Sub6 frente a hamacas ultraligeras de trekking",
+    "headers": [
+      "Modelo",
+      "Peso real",
+      "Dimensiones",
+      "Tejido",
+      "Carga máxima",
+      "Uso ideal"
+    ],
+    "rows": [
+      [
+        "ENO Sub6 Ultralight",
+        "165 g",
+        "267 × 119 cm",
+        "Nailon ripstop 30D + Dyneema",
+        "136 kg",
+        "Peso mínimo absoluto y descanso rápido"
+      ],
+      [
+        "Ticket to the Moon Lightest",
+        "228 g",
+        "320 × 140 cm",
+        "Nailon crinkle 34 g/m²",
+        "150 kg",
+        "Dormir cómodo en rutas de varios días"
+      ],
+      [
+        "DD SuperLight Hammock",
+        "270 g",
+        "270 × 140 cm",
+        "Nailon ripstop 30D",
+        "100 kg",
+        "Acampada ligera con sistema propio"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ENO Sub6 Ultralight Hammock (165 g)",
+      "badge": "Peso récord en bolsillo",
+      "bestFor": "Senderistas ultraligeros, trail runners y bikepacking minimalista",
+      "capacitySpec": "136 kg (300 lb)",
+      "dimensionsSpec": "267 × 119 cm (empaquetada 10 × 7 cm)",
+      "priceRange": "65–85 € / USD",
+      "keySpecs": [
+        "Peso pluma de 165 gramos con bolsa de compresión integrada",
+        "Tejido de nailon tafetán ripstop 30D transpirable",
+        "Lazos de conexión en fibra Dyneema con toggles de aluminio",
+        "Soporta hasta 136 kg pese a su grosor ultrafino",
+        "Costuras triples reforzadas en los canales extremos"
+      ],
+      "pros": [
+        "Cabe literalmente en el bolsillo de un pantalón o bolsa de cuadro de bici",
+        "Las líneas Dyneema ahorran peso y ruido frente a mosquetones de acero",
+        "Seca en minutos si se humedece con la condensación"
+      ],
+      "cons": [
+        "Ancho estrecho (119 cm) y largo corto (267 cm) para dormir toda la noche",
+        "No incluye correas para árboles; hay que comprar las Helios aparte"
+      ],
+      "analysis": "La ENO Sub6 nació con un objetivo obsesivo: bajar de las 6 onzas (170 g) en una hamaca comercial sin perder la capacidad de soportar 136 kg. Para conseguir esos 165 gramos, Eagles Nest Outfitters sustituyó el nailon 70D de su famosa SingleNest por un tejido ripstop 30D casi translúcido y reemplazó los pesados mosquetones de aluminio por toggles de aluminio ultraligeros enganchados a cabos de Dyneema. En la mochila apenas existe: ocupa el tamaño de una manzana. Sin embargo, ese recorte también afecta a las medidas de la tela (267 × 119 cm). Si mides menos de 1,75 m y buscas un descanso ligero a mitad de ruta o un vivac puntual de verano, es imbatible; si mides más de 1,80 m y planeas dormir cinco noches seguidas, notarás que te falta tela para cruzar en diagonal.",
+      "queryES": "ENO Sub6 hamaca ultraligera",
+      "queryUS": "ENO Sub6 ultralight hammock"
+    },
+    {
+      "name": "Ticket to the Moon Lightest Hammock",
+      "badge": "Mejor confort ultraligero para dormir",
+      "bestFor": "Travesías de varios días donde quieres dormir plano sin llevar peso extra",
+      "capacitySpec": "150 kg",
+      "dimensionsSpec": "320 × 140 cm (228 g)",
+      "priceRange": "69–85 € / USD",
+      "keySpecs": [
+        "Longitud completa de 320 cm por 140 cm de ancho real",
+        "Peso muy contenido de 228 gramos en bolsa de nailon",
+        "Tejido especial crinkle nailon 34 g/m² de gran suavidad",
+        "Lazos de Dyneema con mosquetones ultraligeros de 6 kN incluidos",
+        "Garantía de 10 años del fabricante"
+      ],
+      "pros": [
+        "53 cm más larga y 21 cm más ancha que la ENO Sub6 por solo 63 g más",
+        "Permite postura diagonal ergonómica para adultos de hasta 1,95 m",
+        "Incluye mosquetones ligeros listos para usar con correas"
+      ],
+      "cons": [
+        "Tampoco incluye correas para árboles en el paquete",
+        "Ocupa algo más de volumen en la mochila que la Sub6"
+      ],
+      "analysis": "La Ticket to the Moon Lightest es la rival más peligrosa de la ENO Sub6 porque plantea una pregunta muy sensata: ¿merece la pena ahorrar 63 gramos a cambio de perder medio metro de longitud? Con 320 × 140 cm y 228 gramos totales, la Lightest ofrece dimensiones reales de hamaca para dormir toda la noche en diagonal, algo en lo que la Sub6 queda justa. Su nailon crinkle de 34 g/m² es ligeramente más elástico y silencioso al moverse, y soporta hasta 150 kg. Para senderistas que priorizan el descanso nocturno por encima de ahorrar el peso de una barrita energética, suele ser la opción más equilibrada.",
+      "queryES": "Ticket to the Moon Lightest hamaca",
+      "queryUS": "Ticket to the Moon Lightest hammock"
+    },
+    {
+      "name": "DD SuperLight Hammock",
+      "badge": "Alternativa compacta de acampada",
+      "bestFor": "Usuarios del ecosistema DD Hammocks (tarp y whoopie slings)",
+      "capacitySpec": "100 kg",
+      "dimensionsSpec": "270 × 140 cm (270 g)",
+      "priceRange": "55–75 € / USD",
+      "keySpecs": [
+        "Nailon ripstop de una sola capa (270 g solo cuerpo de hamaca)",
+        "Incluye sistema de suspensión SuperLight Whoopie Slings y Tree Huggers",
+        "Anchura generosa de 140 cm para su longitud de 270 cm",
+        "Bolsillo lateral integrado para objetos pequeños",
+        "Límite de peso estricto de 100 kg"
+      ],
+      "pros": [
+        "Viene completa con correas y mosquetones ultraligeros de serie",
+        "Más ancha (140 cm) que la ENO Sub6",
+        "Precio muy competitivo al incluir la suspensión"
+      ],
+      "cons": [
+        "Capacidad máxima limitada a 100 kg (frente a 136 kg de la ENO)",
+        "Largo de 270 cm algo justo para personas muy altas"
+      ],
+      "analysis": "A diferencia de la ENO Sub6, que obliga a comprar las correas aparte, la DD SuperLight llega lista para colgar entre árboles con sus whoopie slings y protectores de corteza incluidos. Con 270 × 140 cm ofrece más anchura lateral que la Sub6, lo que mejora la estabilidad al girarse dormido. Su principal limitación es el techo de carga de 100 kg, por lo que no es apta para usuarios pesados o con equipo dentro de la hamaca.",
+      "queryES": "DD SuperLight Hammock",
+      "queryUS": "DD SuperLight hammock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-consigue-165-gramos-nailon-30d",
+      "heading": "Cómo logra los 165 gramos: nailon 30D y toggles de aluminio",
+      "level": 2,
+      "paragraphs": [
+        "Para bajar la báscula hasta los 165 gramos, ENO redujo cada gramo superfluo sin comprometer la seguridad hasta los 136 kg. El tejido ripstop 30D es mucho más fino que el 70D tradicional: al tacto parece tela de paracaídas ligera o de saco de dormir de alta gama, con una retícula antidesgarro que frena cualquier pinchazo accidental.",
+        "El otro ahorro clave está en los extremos. En lugar de mosquetones pesados de 40 gramos por unidad, la Sub6 utiliza dos pequeños cilindros de aluminio (toggles) unidos a cabos de Dyneema. Se introducen directamente en los bucles de las correas Helios, reduciendo el volumen en la mano y eliminando ruidos metálicos."
+      ],
+      "callout": {
+        "label": "Cuidado con objetos afilados en bolsillos",
+        "text": "Un tejido de 30 deniers resiste muy bien la tracción humana, pero es vulnerable a cremalleras abiertas de chaquetas, navajas en el bolsillo trasero o hebillas metálicas. Vacía los bolsillos antes de tumbarte en la ENO Sub6."
+      }
+    },
+    {
+      "id": "ergonomia-267x119-para-dormir",
+      "heading": "Realidad de sus 267 × 119 cm: siestas vs pernoctas largas",
+      "level": 2,
+      "paragraphs": [
+        "La medida estándar recomendada por los expertos en acampada para dormir toda la noche en diagonal son 300–335 cm de largo por 140–150 cm de ancho. Con 267 × 119 cm, la ENO Sub6 es claramente una hamaca compacta de perfil estrecho.",
+        "Si mides entre 1,60 y 1,75 m, puedes dormir razonablemente bien añadiendo una línea de cresta estructural (ridgeline) que mantenga una comba constante del 83 %. Para personas de más de 1,80 m, los hombros quedan algo apretados por el borde y es preferible usarla como hamaca de descanso diurno o elegir la Ticket to the Moon Lightest."
+      ]
+    },
+    {
+      "id": "compatibilidad-correas-helios-y-accesorios",
+      "heading": "Suspensión compatible y peso real del conjunto completo",
+      "level": 2,
+      "paragraphs": [
+        "Recuerda que los 165 gramos corresponden únicamente a la hamaca. Para colgarla de dos árboles necesitas correas compatibles con su sistema de toggle, siendo las ENO Helios Ultralight (122 gramos el par) su pareja natural. Sumando hamaca y correas, el conjunto completo de descanso se queda en 287 gramos, menos que una botella de agua pequeña.",
+        "Si ya tienes correas con bucles convencionales como las ENO Atlas, también puedes conectar los toggles de la Sub6 pasando el lazo de Dyneema por el bucle de la cinta y bloqueándolo con el propio cilindro metálico."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo merece la pena comprar la ENO Sub6",
+    "paragraphs": [
+      "Compra la ENO Sub6 si practicas senderismo ultraligero, trail o bikepacking y cada gramo en la mochila cuenta para llevar un asiento/cama de emergencia o descanso al mediodía. En ese escenario, su tamaño empaquetado de 10 × 7 cm y sus 165 gramos no tienen rival directo con 136 kg de resistencia.",
+      "Si tu objetivo principal es dormir cómodo varias noches seguidas en acampada con hamaca, añade 60 gramos extra a tu presupuesto de peso y ve directo a la Ticket to the Moon Lightest (320 × 140 cm) o a una hamaca con mosquitera integrada como la DD Frontline."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Incluye la ENO Sub6 las correas para atar a los árboles?",
+      "answer": "No, la ENO Sub6 se vende únicamente con su bolsa de compresión y los lazos de Dyneema con toggles de aluminio en los extremos. Para colgarla entre árboles debes adquirir aparte unas correas como las ENO Helios (ultraligeras, 122 g) o las ENO Atlas."
+    },
+    {
+      "question": "¿Se puede usar la ENO Sub6 con un underquilt aislante en invierno?",
+      "answer": "Sí, es compatible con underquilts estándar como el ENO Ember o Vulcan, aunque al ser más corta (267 cm) conviene ajustar bien los elásticos extremos del aislante para que no queden huecos de aire frío en los hombros o los pies."
+    },
+    {
+      "question": "¿Es frágil la tela de nailon 30D frente a la 70D normal?",
+      "answer": "Frente a la tracción de tu peso no es frágil (aguanta 136 kg certificados), pero sí es más sensible a roces contra cortezas rugosas, chispas de hoguera o botones metálicos de pantalones vaqueros. Con un uso cuidadoso dura muchas temporadas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-camping-ultraligeras",
+    "mejores-hamacas-camping-mosquitera",
+    "eno-doublenest-analisis-opiniones",
+    "dd-frontline-hammock-analisis-opiniones"
+  ]
+}

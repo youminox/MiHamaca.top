@@ -1,0 +1,176 @@
+{
+  "id": 138,
+  "slug": "altura-suelo-punto-mas-bajo-hamaca-sentarse",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "anclajes-correas-accesorios",
+  "title": "A qué altura del suelo debe quedar la hamaca al sentarse (40–50 cm)",
+  "metaDescription": "Cómo comprobar la comba real con peso encima para entrar y salir sin esfuerzo ni rozar el pavimento del jardín o dormitorio.",
+  "primaryKeyword": "altura del suelo hamaca",
+  "secondaryKeywords": [
+    "altura del suelo hamaca guia",
+    "altura del suelo hamaca consejos",
+    "altura del suelo hamaca paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica sobre altura del suelo hamaca en español.",
+  "amazonBrandsModels": [],
+  "hammockSpecBadge": {
+    "capacityKg": "Universal",
+    "totalLengthCm": "40–50 cm al suelo (con peso)",
+    "fabricMaterial": "Algodón o Nailon (varía elongación)",
+    "mountType": "2 puntos a 30° de caída"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-11",
+  "publishedAt": "2027-02-11",
+  "updatedAt": "2027-02-11",
+  "readTime": "6 min de lectura",
+  "wordCount": 1240,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El punto más bajo de una hamaca debe quedar entre 40 y 50 cm del suelo cuando estás sentado encima (la altura aproximada de una silla estándar). En vacío, antes de subirte, la hamaca debe colgar más arriba —entre 55 y 70 cm del pavimento—, porque el tejido y la suspensión ceden entre 15 y 25 cm bajo tu peso. Si al sentarte rozas el suelo o debes saltar para subir, la altura está mal ajustada.",
+  "products": [
+    {
+      "name": "ENO Atlas Hammock Straps",
+      "badge": "Ajuste rápido de altura sin nudos",
+      "bestFor": "Ajustar en segundos la altura exacta al suelo en árboles de distintos grosores sin deshacer nudos.",
+      "capacitySpec": "181 kg (el par)",
+      "dimensionsSpec": "280 cm × 2,5 cm (15 puntos de anclaje por correa)",
+      "priceRange": "30–38 € / USD",
+      "keySpecs": [
+        "30 puntos de ajuste combinados (15 bucles por correa) para regular la altura al centímetro",
+        "Cinta de poliéster sin elongación (no cede con el paso de las horas)",
+        "Ancho de 2,5 cm respetuoso con la corteza del árbol"
+      ],
+      "pros": [
+        "Permite subir o bajar la hamaca un bucle en 10 segundos si queda baja",
+        "El poliéster no se estira durante la noche como las cuerdas de nailon"
+      ],
+      "cons": [
+        "Pesan 255 g (algo más que unas correas ultraligeras de Dyneema)"
+      ],
+      "analysis": "El motivo número uno por el que una hamaca acaba tocando el suelo a medianoche es usar cuerdas elásticas de nailon o polipropileno barato que ceden bajo el peso. Las correas ENO Atlas de poliéster rígido mantienen la altura fija y sus 15 bucles por lado te permiten afinar esos 40–50 cm al suelo sin pelearte con nudos apretados.",
+      "queryES": "ENO Atlas correas hamaca",
+      "queryUS": "ENO Atlas hammock straps"
+    },
+    {
+      "name": "La Siesta CasaMount Anclaje Pared/Techo",
+      "badge": "Regulación precisa en interior",
+      "bestFor": "Dormitorios, salones y terrazas donde necesitas regular la altura exacta tras perforar la pared o el techo.",
+      "capacitySpec": "200 kg",
+      "dimensionsSpec": "Cuerda regulable 300 cm + gancho SmartHook",
+      "priceRange": "28–38 € / USD",
+      "keySpecs": [
+        "Gancho SmartHook con regulación continua de longitud sin nudos",
+        "Soporta 200 kg con placa multipunto de 4 tornillos Fischer",
+        "Permite descolgar la hamaca al instante para ganar espacio"
+      ],
+      "pros": [
+        "Corrige fácilmente el estiramiento natural de una hamaca de algodón nueva",
+        "Incluye tacos de alta calidad para hormigón, ladrillo macizo y madera"
+      ],
+      "cons": [
+        "En ladrillo hueco requiere taco químico y tamiz (no incluido)"
+      ],
+      "analysis": "Cuando instalas una hamaca en pared interior, los primeros días el algodón nuevo suele estirarse entre 10 y 15 cm. El regulador SmartHook del kit CasaMount permite recoger cuerda en segundos para devolver el punto más bajo de la hamaca a la altura ergonómica de 45 cm.",
+      "queryES": "La Siesta CasaMount anclaje hamaca",
+      "queryUS": "La Siesta CasaMount hammock mount"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-40-50-cm-es-la-medida-exacta",
+      "heading": "Por qué 40–50 cm con peso es la altura ergonómica universal",
+      "level": 2,
+      "paragraphs": [
+        "La referencia de 40 a 50 cm desde el punto más bajo de la tela hasta el suelo no es un capricho estético: coincide exactamente con la altura estándar del asiento de una silla de comedor o un sofá (45 cm). A esa altura, puedes acercarte de espaldas, apoyar las plantas de los pies firmemente en el suelo y sentarte con las rodillas formando un ángulo natural de 90 grados sin esfuerzo lumbar.",
+        "Si la hamaca queda por encima de los 55–60 cm con tu peso encima, tendrás que dar un pequeño salto o trepar de lado para entrar, un gesto incómodo y propenso a resbalones en personas mayores o niños. Por el contrario, si desciende por debajo de 30 cm, levantarte te obligará a hacer fuerza con las rodillas desde muy abajo y correrás el riesgo de golpear los talones o los glúteos contra piedras o baldosas si te balanceas."
+      ],
+      "table": {
+        "caption": "Altura orientativa en vacío vs con peso según el material de la hamaca",
+        "headers": [
+          "Tipo de hamaca",
+          "Descenso con peso (elongación)",
+          "Altura en vacío recomendada",
+          "Altura final sentado (objetivo)"
+        ],
+        "rows": [
+          [
+            "Algodón clásico nuevo (sin pre-estirar)",
+            "20–28 cm",
+            "65–72 cm",
+            "42–48 cm"
+          ],
+          [
+            "Algodón ya asentado / HamacTex",
+            "15–20 cm",
+            "60–65 cm",
+            "42–48 cm"
+          ],
+          [
+            "Nailon 210T (70D) camping",
+            "15–22 cm",
+            "60–68 cm",
+            "42–48 cm"
+          ],
+          [
+            "Ripstop 40D / Monolite + ridgeline",
+            "10–15 cm",
+            "55–60 cm",
+            "42–48 cm"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "prueba-del-asiento-paso-a-paso",
+      "heading": "Cómo comprobar la altura real en 3 pasos antes de darla por buena",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente es medir la hamaca cuando está vacía y dar el montaje por terminado. Una hamaca de algodón brasileño de 350 cm puede colgar a 65 cm del suelo sin nadie encima y hundirse hasta los 38 cm en cuanto se sienta un adulto de 80 kg, tanto por la flexión natural de la tela como por el pequeño deslizamiento de los nudos y correas.",
+        "Para ajustarla bien a la primera, cuelga los dos extremos respetando la regla de los 30 grados (altura de anclajes ≈ mitad de la distancia entre puntos). Luego siéntate en el centro exacto de la tela, deja caer todo tu peso durante cinco segundos y comprueba si puedes tocar el suelo con las plantas de los pies manteniendo los muslos casi horizontales. Si un amigo puede pasar la mano en vertical más un palmo por debajo de tu cadera (unos 40–45 cm), la altura es perfecta."
+      ],
+      "bullets": [
+        "Si vas a usar un underquilt de acampada debajo, deja 5 cm extra de margen (45–50 cm con peso) para que el aislante no roce el suelo húmedo.",
+        "En hamacas infantiles o nidos bajos, reduce la altura final a 25–35 cm sobre una alfombra o colchoneta.",
+        "Si dos personas van a usar la hamaca doble a la vez, haz la prueba de altura con ambos sentados."
+      ]
+    },
+    {
+      "id": "que-hacer-si-queda-demasiado-baja",
+      "heading": "Soluciones rápidas si tu hamaca toca el suelo al sentarte",
+      "level": 2,
+      "paragraphs": [
+        "Cuando una hamaca roza el pavimento, la tentación inmediata es tensar las cuerdas en horizontal lo máximo posible hasta dejarla casi plana. Eso es un error grave: al reducir el ángulo por debajo de 15 grados, la fuerza de tracción sobre los anclajes de pared o los árboles se multiplica peligrosamente y la hamaca se vuelve dura e incómoda para dormir en diagonal.",
+        "La solución correcta es subir los dos puntos de anclaje en la pared o en los árboles manteniendo siempre el ángulo de 30 grados y la comba suave. Por cada 10 cm que subas ambos anclajes en vertical, el punto más bajo de la hamaca subirá exactamente 10 cm del suelo sin añadir ni un kilo extra de tensión lateral. Si usas un soporte metálico fijo que no permite subir los ganchos, acorta un eslabón de la cadena en ambos lados o añade una línea de cumbrera (ridgeline) estructural del 83% de la longitud de la hamaca."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Recuerda la proporción geométrica básica: si tu pared o árbol no permite subir más el gancho y la hamaca queda baja, acortar la cuerda manteniendo la distancia horizontal aplana la comba y dispara la carga sobre el taco. Siempre que puedas, sube el punto de fijación en vertical antes de tensar más la tela."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿A qué altura debo colocar los ganchos en la pared para que la hamaca quede a 45 cm del suelo?",
+      "answer": "Depende de la distancia entre paredes y del largo de tu hamaca, usando la regla de altura ≈ distancia / 2 para lograr un ángulo de 30°. Como orientación rápida, para una distancia de 3,20 metros entre anclajes, los ganchos suelen quedar entre 150 y 165 cm del suelo."
+    },
+    {
+      "question": "¿Por qué mi hamaca nueva de algodón toca el suelo después de una semana?",
+      "answer": "Las fibras naturales de algodón nuevo y sus cabos trenzados ceden entre un 5% y un 10% durante los primeros días de uso bajo carga. Es completamente normal: basta con recoger un eslabón de la cadena o ajustar el tensor SmartHook para recuperar los 40–50 cm ideales."
+    },
+    {
+      "question": "¿Qué altura debe quedar entre el suelo y una silla colgante?",
+      "answer": "Al igual que en una hamaca tradicional, el asiento de una silla colgante o silla huevo debe quedar entre 40 y 50 cm del suelo cuando estás sentado encima. De este modo tus pies apoyan cómodamente para impulsarte o frenar el balanceo sin forzar las rodillas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-anclajes-ganchos-techo-pared-hamaca",
+    "mejores-correas-arboles-tree-straps-hamacas",
+    "la-siesta-casamount-anclaje-pared-techo-analisis",
+    "eno-atlas-hammock-straps-analisis"
+  ]
+}

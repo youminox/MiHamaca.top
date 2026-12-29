@@ -1,0 +1,190 @@
+{
+  "id": 64,
+  "slug": "diferencia-carga-estatica-dinamica-rotura-hamacas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hamacas-con-soporte",
+  "title": "Carga estática, carga dinámica y límite de rotura (kN) en hamacas",
+  "metaDescription": "Qué significan los 150 kg o 25 kN de las fichas técnicas y cuánto margen real necesitas cuando dos personas se suben de golpe.",
+  "primaryKeyword": "carga estatica vs dinamica hamaca",
+  "secondaryKeywords": [
+    "carga estatica vs dinamica hamaca guia",
+    "carga estatica vs dinamica hamaca consejos",
+    "carga estatica vs dinamica hamaca paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica sobre carga estatica vs dinamica hamaca en español.",
+  "amazonBrandsModels": [
+    "La Siesta CasaMount",
+    "Black Diamond Positron Screwgate"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "120–250 kg (trabajo) / 12–25 kN (rotura)",
+    "totalLengthCm": "Factor seguridad 5:1 a 10:1",
+    "fabricMaterial": "Acero, Aluminio 7075, Dyneema, Algodón",
+    "mountType": "Cálculo de tensión a 30°"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-02",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "readTime": "7 min de lectura",
+  "wordCount": 1302,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La carga estática es el peso máximo que soporta una hamaca o anclaje en reposo absoluto, mientras que la carga dinámica multiplica ese peso por 1,5 o 2 veces al dejarte caer, sentarte de golpe o balancearte. El límite de rotura en kilonewtons (kN, donde 1 kN ≈ 101,9 kg) indica cuándo parte el material: para seguridad real, divide la rotura entre 5 o busca siempre un margen mínimo de 50 kg sobre el peso combinado de los ocupantes.",
+  "products": [
+    {
+      "name": "La Siesta CasaMount",
+      "badge": "Anclaje certificado TÜV",
+      "bestFor": "Instalaciones domésticas que exigen carga de trabajo certificada real",
+      "capacitySpec": "200 kg carga de trabajo certificada",
+      "dimensionsSpec": "2 placas MultiSpot de 4 tornillos + 2 cuerdas de 300 cm",
+      "priceRange": "28–35 € / USD",
+      "keySpecs": [
+        "Certificación independiente TÜV Rheinland hasta 200 kg de uso diario",
+        "Reparto de tracción en 4 puntos por placa para reducir pico en cada taco",
+        "Cuerda de poliéster de 7 mm con baja elongación",
+        "Tacos Fischer UX 8 × 50 mm incluidos"
+      ],
+      "pros": [
+        "Cifra de carga testada en laboratorio con margen de seguridad dinámico incluido",
+        "Evita depender de mosquetones genéricos sin homologar"
+      ],
+      "cons": [
+        "Limitado a 200 kg de trabajo, no apto para tres adultos a la vez",
+        "No incluye rodamiento giratorio para sillas colgantes"
+      ],
+      "analysis": "Cuando una marca europea como La Siesta certifica 200 kg bajo norma TÜV, esa cifra no es el punto en el que se parte la cuerda, sino la carga máxima de trabajo recomendada contemplando el uso cotidiano y el balanceo suave. En ensayos destructivos, estas placas y cuerdas soportan fuerzas muy superiores antes de ceder. Frente a ganchos sin marca que anuncian cifras infladas de 500 kg en papel fino, contar con un ensayo verificado te asegura que las costuras y los tacos soportarán el pico de carga al sentarte.",
+      "queryES": "La Siesta CasaMount anclaje hamaca",
+      "queryUS": "La Siesta CasaMount hammock hanging kit"
+    },
+    {
+      "name": "Black Diamond Positron Screwgate",
+      "badge": "Mosquetón homologado 25 kN",
+      "bestFor": "Sustituir mosquetones dudosos de hamacas económicas por piezas de escalada",
+      "capacitySpec": "25 kN eje mayor (~2,549 kg rotura)",
+      "dimensionsSpec": "Longitud 103 mm | Apertura 21 mm | Peso 56 g",
+      "priceRange": "12–16 € / USD",
+      "keySpecs": [
+        "Resistencia certificada CE/UIAA de 25 kN en eje longitudinal",
+        "8 kN en eje transversal y 8 kN con gatillo abierto",
+        "Cierre de rosca manual que impide aperturas accidentales",
+        "Nariz Keylock sin dientes para no enganchar las correas"
+      ],
+      "pros": [
+        "Margen de seguridad enorme frente a los mosquetones de ferretería",
+        "Ligero (56 g) y compatible con casi todas las correas daisy-chain"
+      ],
+      "cons": [
+        "Debe trabajar siempre alineado longitudinalmente; nunca en carga transversal",
+        "Se vende por unidad (necesitas dos para una hamaca)"
+      ],
+      "analysis": "Muchos accidentes en hamacas de camping ocurren por mosquetones baratos de aluminio blando o acero sin soldar que se abren al superar los 120 kg dinámicos. Un mosquetón de escalada como el Black Diamond Positron ofrece 25 kN de resistencia longitudinal (más de 2,5 toneladas de fuerza de rotura). Incluso aplicando un factor de seguridad conservador de 10:1, sigue trabajando sin fatiga por encima de los 250 kg reales, aportando tranquilidad total en acampada o jardín.",
+      "queryES": "Black Diamond Positron Screwgate mosqueton",
+      "queryUS": "Black Diamond Positron Screwgate carabiner"
+    }
+  ],
+  "sections": [
+    {
+      "id": "carga-estatica-vs-dinamica-explicada",
+      "heading": "Por qué 150 kg de carga estática no equivalen a dos personas de 75 kg",
+      "level": 2,
+      "paragraphs": [
+        "En la ficha técnica de casi cualquier hamaca verás una cifra llamativa: «soporta 150 kg» o «probada hasta 200 kg». Esa medición suele corresponder a una prueba de carga estática: se coloca peso muerto de forma lenta y progresiva en el centro de la tela hasta comprobar que no cede durante unos minutos.",
+        "En la vida real nadie levita suavemente dentro de una hamaca. Al dejarte caer sentado de golpe, apoyar todo tu peso sobre un solo codo o dar un impulso para balancearte, generas una aceleración vertical que crea picos de carga dinámica de entre 1,5 y 2,2 veces tu peso corporal. Si dos personas de 75 kg se sientan al mismo tiempo con algo de impulso en una hamaca de 150 kg justos, el pico instantáneo supera fácilmente los 230 kg."
+      ],
+      "callout": {
+        "label": "Regla práctica de margen",
+        "text": "Suma el peso de quienes usarán la hamaca y añade al menos un 40 %–50 % de margen extra. Para dos adultos que suman 150 kg, busca modelos de 200 a 250 kg reales."
+      }
+    },
+    {
+      "id": "que-son-los-kilonewtons-kn",
+      "heading": "Cómo convertir kilonewtons (kN) a kilogramos y qué es el límite de rotura",
+      "level": 2,
+      "paragraphs": [
+        "En correas de acampada, anillas y mosquetones técnicos es habitual encontrar la resistencia expresada en kilonewtons (kN) en lugar de kilogramos. Un kilonewton equivale aproximadamente a 101,97 kilogramos-fuerza en la Tierra (redondeando de forma práctica, 1 kN ≈ 100 kg).",
+        "Sin embargo, el valor en kN grabado en un mosquetón o una cinta Dyneema representa su carga mínima de rotura (MBS, Minimum Breaking Strength), es decir, la fuerza exacta a la que la pieza se parte en una máquina de tracción. Nunca debes trabajar cerca de ese límite; en ingeniería textil y de suspensión se aplica un coeficiente de seguridad de 5:1 a 10:1."
+      ],
+      "table": {
+        "caption": "Equivalencia práctica entre kN de rotura y carga segura de trabajo en hamacas",
+        "headers": [
+          "Resistencia rotura (MBS)",
+          "Equivalencia bruta",
+          "Carga segura trabajo (factor 7:1)",
+          "Componente típico"
+        ],
+        "rows": [
+          [
+            "5 kN",
+            "~510 kg",
+            "~70–75 kg",
+            "Cordino fino de tarp o accesorio no estructural"
+          ],
+          [
+            "12 kN",
+            "~1,220 kg",
+            "~175 kg",
+            "Mosquetón ligero de aluminio sin homologar o cinta básica"
+          ],
+          [
+            "22 – 25 kN",
+            "~2,240 – 2,550 kg",
+            "~320 – 360 kg",
+            "Mosquetón de escalada homologado / Whoopie sling Dyneema"
+          ],
+          [
+            "30 kN+",
+            "~3,060 kg+",
+            "~430 kg+",
+            "Cinta plana de poliéster industrial o anclaje inox M10"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "el-angulo-multiplica-la-tension",
+      "heading": "El factor olvidado: cómo el ángulo de colgado dispara la carga en los anclajes",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con una hamaca y un mosquetón de primera calidad, puedes sobrecargar los anclajes de pared o los árboles si tensas demasiado las correas. Cuando una hamaca cuelga en el ángulo recomendado de 30 grados respecto a la horizontal, cada extremo soporta una tensión igual al 100 % del peso suspendido.",
+        "Si intentas dejarla casi plana, por ejemplo a 10 grados, la tensión en cada cuerda y taco de pared se dispara hasta casi el triple del peso corporal (288 %). A 5 grados, una persona de 80 kg ejerce más de 450 kg de tirón horizontal sobre cada pared, suficiente para arrancar tacos de hormigón mal instalados o partir correas económicas."
+      ],
+      "bullets": [
+        "Mantén siempre una comba visible con un ángulo cercano a 30° en las cuerdas laterales.",
+        "Evita saltar dentro de la hamaca o dejar que los niños la usen como columpio brusco de gran amplitud.",
+        "Desconfía de los mosquetones con etiqueta «Not for climbing» si no especifican carga en kN."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Lista de comprobación rápida para no quedarte corto de resistencia",
+    "paragraphs": [
+      "Al evaluar un conjunto de hamaca, soporte o anclajes, busca siempre el eslabón más débil de la cadena: de nada sirve tener una tela de 300 kg y mosquetones de 25 kN si la atornillas a la pared con dos tacos de plástico de 6 mm. Verifica que tela, cuerdas, mosquetones y anclajes compartan una capacidad coherente.",
+      "Para uso individual hasta 90 kg, un sistema certificado a 150 kg ofrece un margen cómodo frente a cargas dinámicas habituales. Para uso en pareja o familiar, exige soportes y telas de al menos 200 kg de carga de trabajo real, y sustituye cualquier mosquetón sin marca por modelos homologados de 22–25 kN."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos kilos aguanta realmente una hamaca de 150 kg si me siento de golpe?",
+      "answer": "Una hamaca bien fabricada de 150 kg suele tener un margen oculto antes de romperse, pero sentarse de golpe genera picos de 220–250 kg que fatigan las costuras y estiran las fibras prematuramente. Si pesas más de 100 kg o te sientas con impulso, elige un modelo de 200 kg."
+    },
+    {
+      "question": "¿Es seguro usar mosquetones de ferretería en una hamaca?",
+      "answer": "Depende del tipo. Los mosquetones ligeros de aluminio decorativo (los de llavero) son peligrosos y se abren con menos de 50 kg. Si compras en ferretería, exige mosquetones de acero galvanizado o inoxidable de al menos 8 mm de grosor con carga de trabajo grabada, o mejor aún, usa mosquetones de escalada de 22–25 kN."
+    },
+    {
+      "question": "¿Por qué se rompen antes las cuerdas si cuelgo la hamaca muy tensa?",
+      "answer": "Por trigonometría: cuanto más horizontal está la cuerda, mayor es la fuerza de tracción necesaria para sostener un peso vertical. A 30 grados la tensión en cada lado equivale al peso total; a 10 grados casi se triplica, multiplicando el estrés sobre hilos, nudos y paredes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-calidad-precio",
+    "mejores-hamacas-con-soporte-jardin-terraza",
+    "mejores-soportes-universales-hamacas",
+    "vivere-uhsdo9-analisis-opiniones"
+  ]
+}

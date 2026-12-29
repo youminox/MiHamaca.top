@@ -1,0 +1,258 @@
+{
+  "id": 59,
+  "slug": "amazonas-brasil-silla-colgante-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "sillas-colgantes",
+  "title": "Amazonas Brasil: análisis de la silla hamaca gigante",
+  "metaDescription": "Evaluamos la Amazonas Brasil con barra de madera de 1,10 m y tejido 400 g/m²: amplitud real, altura de techo necesaria y comparativa.",
+  "primaryKeyword": "Amazonas Brasil silla colgante",
+  "secondaryKeywords": [
+    "Amazonas Brasil silla colgante amazon",
+    "Amazonas Brasil silla colgante opiniones",
+    "Amazonas Brasil silla colgante medidas",
+    "Amazonas Brasil silla colgante precio"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en Amazonas Brasil silla colgante con modelos reales de Amazon.",
+  "amazonBrandsModels": [
+    "Amazonas Brasil",
+    "La Siesta Habana",
+    "Songmics GAC002"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "120 kg",
+    "totalLengthCm": "160 × 130 cm (barra 110 cm)",
+    "fabricMaterial": "85 % algodón / 15 % poliéster 400 g/m²",
+    "mountType": "1 punto techo/viga (mín. 195 cm)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-31",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "readTime": "9 min de lectura",
+  "wordCount": 1838,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Amazonas Brasil es una silla colgante de gran relación calidad-precio con lona gruesa de 400 g/m² y barra separadora de madera de 110 cm. Su asiento de 160 × 130 cm ofrece buena anchura de hombros y cabe bajo techos bajos desde 195 cm, aunque sus 120 kg de carga máxima y la ausencia de eslabón giratorio de serie la sitúan un escalón por debajo de la La Siesta Habana.",
+  "comparisonTable": {
+    "caption": "Comparativa de la Amazonas Brasil frente a sus dos competidoras directas en Amazon",
+    "headers": [
+      "Modelo",
+      "Superficie tela",
+      "Barra y tejido",
+      "Carga máx.",
+      "Altura mín.",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Amazonas Brasil",
+        "160 × 130 cm",
+        "Madera 110 cm / 400 g/m²",
+        "120 kg",
+        "195 cm",
+        "50–70 € / USD"
+      ],
+      [
+        "La Siesta Habana Comfort",
+        "180 × 115 cm",
+        "Bambú 110 cm / Algodón GOTS",
+        "130 kg",
+        "200 cm",
+        "105–135 € / USD"
+      ],
+      [
+        "Songmics GAC002",
+        "150 × 120 cm",
+        "Madera 100 cm / 320 g/m² + cojines",
+        "150 kg (estática)",
+        "200 cm",
+        "40–55 € / USD"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Amazonas Brasil",
+      "badge": "Mejor valorada",
+      "bestFor": "Quienes buscan una silla hamaca de lona muy gruesa y amplia de hombros por menos de 70 € para porche o dormitorio.",
+      "capacitySpec": "120 kg",
+      "dimensionsSpec": "160 × 130 cm (barra 110 cm)",
+      "priceRange": "50–70 € / USD",
+      "keySpecs": [
+        "Tejido brasileño de 400 g/m² (85 % algodón reciclado y 15 % poliéster)",
+        "Barra separadora de madera dura de 110 cm con ranuras de retención",
+        "Superficie de asiento de 160 × 130 cm con peso total de 2,7 kg",
+        "Capacidad máxima certificada de 120 kg",
+        "Altura mínima de instalación desde 195 cm"
+      ],
+      "pros": [
+        "El gramaje de 400 g/m² aporta una firmeza lumbar muy superior a sillas económicas de 280–320 g/m²",
+        "Sus 130 cm de anchura evitan que los brazos queden oprimidos al leer",
+        "Cuesta prácticamente la mitad que las sillas colgantes de gama alta alemana"
+      ],
+      "cons": [
+        "No incluye eslabón giratorio superior ni kit de anclaje al techo",
+        "Con 160 cm de longitud de tela no permite estirar las piernas por completo dentro"
+      ],
+      "analysis": "La Amazonas Brasil traslada el saber hacer de las hamacas brasileñas clásicas al formato de silla colgante de un solo punto. Su rasgo diferencial frente a la mayoría de modelos de Amazon en el rango de 45–65 € es la densidad real del tejido: 400 gramos por metro cuadrado, reforzados con un 15 % de poliéster para reducir el estiramiento excesivo con el paso de los meses. Esa combinación evita que el culo se hunda formando una bolsa profunda y mantiene una postura muy cómoda para leer o balancearse suavemente. La barra de madera de 110 cm abre bien la tela a la altura de los hombros (130 cm de anchura útil), aunque sus 160 cm de largo significan que está pensada para sentarse con las piernas hacia fuera, no para tumbarse estirado. Tampoco incorpora giratorio de 360 grados en la argolla superior, un accesorio económico que conviene añadir aparte si quieres rotar sin retorcer los cordones.",
+      "queryES": "Amazonas Brasil silla colgante",
+      "queryUS": "Amazonas Brasil hanging chair"
+    },
+    {
+      "name": "La Siesta Habana",
+      "badge": "Alternativa premium",
+      "bestFor": "Usuarios que priorizan algodón orgánico certificado, eslabón giratorio integrado y mayor largo de respaldo.",
+      "capacitySpec": "130 kg (Comfort) / 160 kg (Kingsize)",
+      "dimensionsSpec": "180 × 115 cm (barra bambú 110 cm)",
+      "priceRange": "105–135 € / USD",
+      "keySpecs": [
+        "100 % algodón orgánico certificado GOTS de fibra larga",
+        "Barra de bambú caramelizado FSC con alta resistencia a humedad",
+        "Eslabón giratorio metálico integrado de 360° en la suspensión",
+        "Orillos dobles reforzados y mayor densidad de cordones de reparto"
+      ],
+      "pros": [
+        "Sus 180 cm de largo de tela permiten apoyar mejor la cabeza hacia atrás",
+        "El giratorio integrado evita que la cuerda se enrolle y se desgaste por torsión",
+        "Tacto más suave y fresco en contacto directo con la piel"
+      ],
+      "cons": [
+        "Precio cercano al doble que la Amazonas Brasil",
+        "Es 15 cm más estrecha en la versión Comfort (115 cm frente a 130 cm)"
+      ],
+      "analysis": "La La Siesta Habana es la rival natural cuando se compara la Amazonas Brasil con un producto de gama superior. Aunque cuesta unos 50–60 € más, justifica la diferencia en tres detalles técnicos: incorpora de serie el eslabón giratorio de acero, utiliza algodón orgánico certificado GOTS en lugar de mezcla reciclada, y ofrece 20 cm más de longitud de tela en su talla Comfort (180 cm frente a 160 cm). En la práctica, personas de más de 1,75 m notan que la Habana sostiene mejor la nuca cuando se reclinan hacia atrás, mientras que la Amazonas Brasil ofrece algo más de holgura lateral en caderas y hombros por menos dinero.",
+      "queryES": "La Siesta Habana silla colgante",
+      "queryUS": "La Siesta Habana hanging chair"
+    },
+    {
+      "name": "Songmics GAC002",
+      "badge": "Mejor calidad-precio",
+      "bestFor": "Quienes quieren una silla colgante económica con dos cojines incluidos y bolsillo lateral para uso ocasional.",
+      "capacitySpec": "150 kg (carga estática)",
+      "dimensionsSpec": "150 × 120 cm (barra 100 cm)",
+      "priceRange": "40–55 € / USD",
+      "keySpecs": [
+        "Mezcla 70 % algodón y 30 % poliéster de 320 g/m²",
+        "Incluye 2 cojines acolchados de poliéster y bolsillo interior",
+        "Barra de madera de 100 cm y cadena metálica básica",
+        "Capacidad estática declarada de 150 kg"
+      ],
+      "pros": [
+        "Incluye dos cojines mullidos sin coste adicional",
+        "Barra más corta (100 cm) que facilita encajarla en esquinas estrechas",
+        "Precio muy accesible para habitaciones juveniles"
+      ],
+      "cons": [
+        "Tela más fina (320 g/m²) y más corta (150 cm) que la Amazonas Brasil",
+        "Los cojines se empapan rápido si se dejan en exterior descubierto"
+      ],
+      "analysis": "La Songmics GAC002 compite por debajo en precio añadiendo el gancho comercial de dos cojines a juego y un pequeño bolsillo para el libro o el móvil. Sin embargo, al comparar la estructura textil frente a la Amazonas Brasil se percibe rápidamente dónde está el recorte: su lona baja a 320 g/m², la barra mide 100 cm en lugar de 110 cm y el largo útil se queda en 150 cm. Para niños o adolescentes funciona muy bien y resulta cómoda gracias a los cojines, pero un adulto que busque estabilidad textil sin depender de almohadones encontrará mucha mayor durabilidad en la lona de 400 g/m² de Amazonas.",
+      "queryES": "Songmics silla colgante con cojines",
+      "queryUS": "Songmics hanging chair with cushions"
+    }
+  ],
+  "sections": [
+    {
+      "id": "barra-110-cm-y-lona-400-gm2",
+      "heading": "Amplitud real de la barra de 1,10 m y tejido de 400 g/m²",
+      "level": 2,
+      "paragraphs": [
+        "El nombre comercial «gigante» de la Amazonas Brasil hace referencia a la anchura de su barra separadora (110 cm) y a la generosa cota transversal de su tela (130 cm). En muchas sillas colgantes baratas, las barras de 85 o 95 cm cierran la tela sobre los hombros y obligan a encoger los brazos al leer. Con 110 cm de separación superior, la lona cae abierta y permite apoyar los codos con naturalidad o cruzar las piernas sobre el asiento.",
+        "Por su parte, el tejido de 400 g/m² con un 85 % de algodón reciclado y 15 % de poliéster aporta un tacto firme que no cede en exceso bajo el peso pélvico. Ese pequeño porcentaje de poliéster cumple una función técnica muy práctica: frena el estiramiento progresivo que sufre el algodón 100 % tras meses de carga y acelera ligeramente el secado tras una limpieza."
+      ],
+      "bullets": [
+        "Anchura útil de 130 cm: cómoda incluso para espaldas anchas o para sentarse con un niño.",
+        "Madera dura barnizada con muescas laterales para impedir que las cuerdas resbalen hacia el centro.",
+        "Peso contenido de 2,7 kg que permite descolgarla y guardarla en un armario en invierno."
+      ],
+      "callout": {
+        "label": "Accesorio muy recomendable",
+        "text": "Añade un eslabón giratorio (quitavueltas) de acero inoxidable entre el mosquetón del techo y la argolla de la Amazonas Brasil; evitará que los cordones se retuerzan cuando gires sobre la silla."
+      }
+    },
+    {
+      "id": "altura-techo-y-espacio-minimo",
+      "heading": "Altura de techo mínima, distancia a la pared y soporte compatible",
+      "level": 2,
+      "paragraphs": [
+        "Una de las ventajas prácticas de la Amazonas Brasil frente a modelos XL de 210 cm es su altura mínima de montaje: solo requiere 195 cm libres desde el suelo hasta el punto de anclaje. Esto la hace compatible con techos estándar de piso (240–250 cm, añadiendo una cadena o cuerda de regulación de 35–45 cm), porches bajos y la mayoría de soportes metálicos de pie de 205–215 cm.",
+        "Para calcular la altura de asiento correcta, cuelga la silla de modo que la parte inferior del tejido quede a unos 45–50 cm del suelo en vacío; al sentarte, el conjunto descenderá entre 8 y 12 cm según tu peso y la elasticidad del punto de suspensión. Además, deja al menos 75 cm libres desde el centro del anclaje hacia cualquier pared trasera o barandilla para balancearte sin rozar la barra de madera."
+      ],
+      "table": {
+        "caption": "Guía de instalación para la Amazonas Brasil según ubicación",
+        "headers": [
+          "Ubicación",
+          "Altura de anclaje",
+          "Extensión superior necesaria",
+          "Precaución clave"
+        ],
+        "rows": [
+          [
+            "Techo de salón (250 cm)",
+            "250 cm",
+            "40–50 cm de cadena o cuerda",
+            "Taco metálico M10 en hormigón o vigueta"
+          ],
+          [
+            "Porche o pérgola (215 cm)",
+            "215 cm",
+            "15–20 cm + mosquetón",
+            "Cinta plana rodeando viga de madera"
+          ],
+          [
+            "Soporte de pie (ej. Amazonas Luna)",
+            "215–225 cm",
+            "0–10 cm (gancho directo)",
+            "Comprobar base estable en suelo nivelado"
+          ],
+          [
+            "Balcón estrecho (< 100 cm fondo)",
+            "200–240 cm",
+            "Según altura techo",
+            "Riesgo de golpear barandilla con barra de 110 cm"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "limpieza-y-durabilidad-exterior",
+      "heading": "Uso en exterior, lluvia y lavado de la lona",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el 15 % de poliéster mejora la estabilidad dimensional, la Amazonas Brasil sigue siendo mayoritariamente algodón. Si la instalas en un porche cubierto o bajo un árbol en días secos, durará muchas temporadas manteniendo su color; en cambio, si queda expuesta a lluvia continua y sol intenso todo el verano, absorberá humedad y puede desarrollar manchas de moho en la zona de los cordones.",
+        "Para lavarla, desata o desliza los bucles laterales de la barra de madera (haciendo una foto previa del orden de los cordones) y lava únicamente la tela a mano o en lavadora a 30 °C en ciclo delicado sin lejía. Déjala secar al aire libre completamente antes de volver a enhebrar la barra de madera."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo elegir la Amazonas Brasil frente a otras sillas colgantes",
+    "paragraphs": [
+      "La Amazonas Brasil es la compra más equilibrada si buscas una silla colgante de tela gruesa (400 g/m²), amplia de hombros y con buena calidad constructiva sin llegar a los 110–140 € de la gama alta europea. Funciona especialmente bien en salones, habitaciones amplias y porches techados con techos desde 195 cm.",
+      "Solo conviene mirar otras alternativas en tres casos: si va a estar permanentemente a la intemperie bajo lluvia (mejor la La Siesta Domingo en polipropileno HamacTex), si pesas entre 120 y 150 kg (sube a una La Siesta Kingsize de 160 kg) o si quieres tumbar el cuerpo entero dentro de la silla, donde necesitarás un modelo Lounger de 210 cm de largo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Amazonas Brasil incluye el soporte metálico o el gancho para el techo?",
+      "answer": "No. El paquete estándar incluye la silla colgante de tela con sus cordones de suspensión y la barra separadora de madera de 110 cm. Para colgarla deberás comprar aparte el kit de anclaje adecuado a tu techo o viga (como el Amazonas Power Hook con eslabón giratorio) o un soporte de suelo compatible."
+    },
+    {
+      "question": "¿Es cómoda para personas altas de más de 1,80 m?",
+      "answer": "Para sentarse erguido o ligeramente reclinado con un cojín lumbar resulta muy cómoda en anchura gracias a sus 130 cm. Sin embargo, con 160 cm de largo de tela, si mides más de 1,80 m notarás que la parte superior no cubre completamente la cabeza al reclinarte del todo; para apoyar cabeza y pies es mejor una talla Kingsize de 210 cm."
+    },
+    {
+      "question": "¿Se puede girar 360 grados en la Amazonas Brasil?",
+      "answer": "De serie no trae eslabón giratorio integrado, por lo que si giras repetidamente sobre ti mismo retorcerás el cordón superior. La solución es muy sencilla y barata: intercalar un giratorio de acero inoxidable o un gancho de techo con rodamiento integrado (Power Hook) entre el anclaje y la argolla de la silla."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sillas-colgantes-terraza-salon",
+    "mejores-sillas-huevo-colgantes-soporte",
+    "la-siesta-domingo-analisis-opiniones",
+    "como-colgar-silla-colgante-viga-madera"
+  ]
+}

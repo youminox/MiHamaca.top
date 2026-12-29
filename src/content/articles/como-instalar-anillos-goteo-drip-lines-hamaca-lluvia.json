@@ -1,0 +1,189 @@
+{
+  "id": 42,
+  "slug": "como-instalar-anillos-goteo-drip-lines-hamaca-lluvia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tarps-aislantes-lluvia",
+  "title": "Cómo poner anillos de goteo (drip lines) para que no entre agua",
+  "metaDescription": "El truco imprescindible de camping bajo lluvia: corta el recorrido del agua por las correas antes de que empape tu saco o hamaca.",
+  "primaryKeyword": "anillos de goteo drip lines hamaca",
+  "secondaryKeywords": [
+    "anillos de goteo drip lines hamaca guia",
+    "anillos de goteo drip lines hamaca consejos",
+    "anillos de goteo drip lines hamaca paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica sobre anillos de goteo drip lines hamaca en español.",
+  "amazonBrandsModels": [],
+  "hammockSpecBadge": {
+    "capacityKg": "No altera la carga de la suspensión",
+    "totalLengthCm": "2 trozos de 25–30 cm de cordino",
+    "fabricMaterial": "Paracord, cordino o anillos aluminio",
+    "mountType": "Bajo el tarp, a 15–25 cm del borde"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1330,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los anillos de goteo (drip lines) se colocan atando un trozo corto de cordino o intercalando un mosquetón en cada correa de suspensión, siempre por debajo de la cobertura del tarp (a unos 15–25 cm hacia dentro del borde). Al crear una interrupción vertical con un extremo colgando hacia el suelo, rompen la tensión superficial del agua que baja por el tronco y desvían las gotas antes de que empapen la hamaca.",
+  "products": [
+    {
+      "name": "DD Hammocks Tarp 3x3 Impermeable",
+      "badge": "Cobertura lluvia 3000 mm",
+      "bestFor": "Acampada en hamaca bajo lluvia intensa que exige margen suficiente para colocar anillos de goteo",
+      "capacitySpec": "19 puntos de anclaje reforzados",
+      "dimensionsSpec": "300 × 300 cm",
+      "priceRange": "50–65 € / USD",
+      "keySpecs": [
+        "Tejido de poliéster 190T con revestimiento impermeable PU 3000 mm",
+        "Costura central termosellada de fábrica para cero filtraciones",
+        "Superficie cuadrada de 3 × 3 metros (4,24 m en montaje diamante)",
+        "Incluye 4 piquetas, 4 vientos de tensión y bolsa de transporte",
+        "Peso contenido de 790 g sin piquetas"
+      ],
+      "pros": [
+        "En montaje diagonal (diamante) cubre más de 4,2 metros, dejando margen sobrado para los drip lines",
+        "Resiste aguaceros continuos y viento fuerte sin calar",
+        "Permite múltiples configuraciones cerradas tipo puerta contra lluvia lateral"
+      ],
+      "cons": [
+        "El poliéster 190T ocupa algo más de volumen en la mochila que el silnailon ultraligero",
+        "Conviene sellar o comprobar la línea de cumbrera si se tensa al límite durante tormentas"
+      ],
+      "analysis": "De nada sirve instalar anillos de goteo si tu toldo es demasiado corto y las gotas caen directamente sobre los extremos de la hamaca. El DD Tarp 3x3 ofrece una diagonal de 4,24 metros al montarlo en rombo, lo que garantiza que tanto los extremos fruncidos de la hamaca como los primeros 30–40 cm de las correas queden totalmente secos bajo techo. Ese margen interior es exactamente donde debes situar los drip lines para que intercepten el agua que escurre desde la corteza del árbol.",
+      "queryES": "DD Hammocks Tarp 3x3 impermeable",
+      "queryUS": "DD Hammocks Tarp 3x3 waterproof"
+    },
+    {
+      "name": "ENO Atlas Suspension System",
+      "badge": "Correas compatibles con goteo",
+      "bestFor": "Campistas que buscan correas sin elasticidad con bucles que facilitan romper el flujo del agua",
+      "capacitySpec": "181 kg (el par)",
+      "dimensionsSpec": "280 × 2,5 cm (30 puntos de ajuste)",
+      "priceRange": "32–42 € / USD",
+      "keySpecs": [
+        "Cinta de poliéster Polyfilament sin estiramiento que respeta la corteza de los árboles",
+        "30 puntos de ajuste combinados mediante costuras reforzadas (daisy chain)",
+        "Capacidad conjunta certificada de 181 kg (400 lb)",
+        "Longitud de 2,8 metros por correa válida para troncos anchos",
+        "Peso total de 255 g con funda de transporte"
+      ],
+      "pros": [
+        "Los bucles cosidos junto al mosquetón actúan como punto natural de ruptura para el agua",
+        "No ceden durante la noche, manteniendo fija la altura bajo el tarp",
+        "Fáciles de combinar con un cordino Prusik de goteo si llueve fuerte"
+      ],
+      "cons": [
+        "Las cintas planas de poliéster absorben algo más de agua superficial que los cordinos de Dyneema",
+        "Más pesadas que un sistema ultraligero de cincha + whoopie sling"
+      ],
+      "analysis": "Las correas ENO Atlas simplifican la gestión de la lluvia gracias a su diseño de cadena de bucles (daisy chain) combinado con mosquetones metálicos. Al enganchar el mosquetón de la hamaca en un bucle intermedio bajo el tarp, el tramo sobrante de correa que cuelga hacia abajo funciona como un desvío natural. Si además añades un pequeño lazo de paracord justo por delante del mosquetón, detienes por completo el goteo capilar en tormentas prolongadas.",
+      "queryES": "ENO Atlas correas hamaca arboles",
+      "queryUS": "ENO Atlas hammock straps"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-entra-agua-en-la-hamaca-bajo-el-tarp",
+      "heading": "Por qué se moja tu hamaca aunque el tarp sea 100 % impermeable",
+      "level": 2,
+      "paragraphs": [
+        "Muchos campistas despiertan en mitad de una noche de lluvia con los extremos del saco de dormir o del underquilt empapados y asumen erróneamente que el toldo tiene una fuga. En realidad, el culpable casi siempre es el escurrimiento por las correas de suspensión. Cuando llueve con intensidad, la copa del árbol canaliza litros de agua tronco abajo.",
+        "Al llegar a la cinta o cuerda que rodea el árbol, el agua sigue el camino de menor resistencia: desciende por la inclinación de 30 grados de la correa debido a la gravedad y a la tensión superficial, pasa por debajo del borde del tarp como si fuera un tobogán y termina acumulándose justo en los extremos de la hamaca, donde el tejido actúa como una esponja y absorbe la humedad hacia tu espalda."
+      ],
+      "callout": {
+        "label": "Ubicación obligatoria",
+        "text": "Coloca los anillos de goteo siempre POR DENTRO de la sombra del tarp (a 15–25 cm del borde). Si los pones fuera del toldo, la lluvia volverá a mojar la correa más adelante."
+      }
+    },
+    {
+      "id": "metodos-para-hacer-anillos-de-goteo",
+      "heading": "Tres métodos fiables para instalar anillos de goteo paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "El objetivo técnico de un anillo de goteo (drip line) es ofrecer al agua un punto más bajo hacia el que caer verticalmente, venciendo la adherencia que la mantiene pegada a la correa inclinada. No necesitas comprar accesorios caros: puedes crearlo en treinta segundos con material que ya llevas en la mochila.",
+        "El método más limpio y universal es el cordino con nudo Prusik o nudo simple: corta dos trozos de paracord, cordino de 3 mm o incluso un cordón de bota de algodón de unos 25 cm. Átalos alrededor de cada correa de suspensión dejando que los dos rabos cuelguen hacia el suelo unos 10 cm. Cuando el agua baje por la correa y toque el nudo, se desviará por los extremos colgantes y caerá a tierra."
+      ],
+      "table": {
+        "caption": "Comparativa de métodos de anillos de goteo bajo lluvia intensa",
+        "headers": [
+          "Método de drip line",
+          "Material necesario",
+          "Eficacia en aguacero",
+          "Peso añadido",
+          "Ventaja principal"
+        ],
+        "rows": [
+          [
+            "Cordino con nudo Prusik",
+            "25 cm de cordino o paracord",
+            "Muy alta (95–100 %)",
+            "4 g por par",
+            "Deslizable bajo el tarp sin desmontar la hamaca"
+          ],
+          [
+            "Mosquetón o anillo metálico",
+            "El propio mosquetón o anilla",
+            "Alta (85–90 %)",
+            "0 g (ya incluido)",
+            "El metal frío y el ángulo recto rompen el flujo del agua"
+          ],
+          [
+            "Trozo de tela / pañuelo atado",
+            "Tira de algodón o microfibra",
+            "Alta (90 %)",
+            "6 g",
+            "Excelente solución de emergencia sin nudos técnicos"
+          ],
+          [
+            "Cinta Daisy Chain colgante",
+            "Correa con bucles sobrantes",
+            "Media-Alta (80 %)",
+            "0 g",
+            "Dejar el sobrante de cinta colgando bajo el mosquetón"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "errores-comunes-al-colocar-drip-lines",
+      "heading": "Errores comunes que anulan el efecto del drip line",
+      "level": 2,
+      "paragraphs": [
+        "El fallo número uno es atar el cordino demasiado tenso y sin rabos colgantes: si cortas los extremos al ras del nudo, el agua simplemente rodea el bulto y continúa bajando por la correa hacia tu hamaca. Asegúrate siempre de dejar al menos 8 a 12 centímetros de cordino colgando en vertical hacia el suelo.",
+        "El segundo error frecuente ocurre con las correas planas de poliéster muy anchas (4–5 cm). Si la correa queda totalmente horizontal y plana en lugar de cantar en vertical, el agua puede deslizarse por el borde inferior sin tocar un nudo flojo. En esos casos, gira media vuelta la cinta o pasa un nudo Prusik bien apretado que abrace toda la anchura de la cincha, o bien intercala un mosquetón justo dentro del perímetro cubierto por el tarp."
+      ],
+      "bullets": [
+        "Comprueba que el punto de goteo cae sobre el suelo libre y no encima de tu mochila o calzado.",
+        "Si acampas con viento lateral fuerte, acerca los anillos de goteo unos 30 cm hacia el interior del tarp.",
+        "En sistemas con Whoopie Slings de Dyneema, el propio nudo del bucle continuo junto a un pequeño cordino Prusik detiene el agua al instante."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Los mosquetones de la hamaca ya funcionan como anillos de goteo?",
+      "answer": "En lluvias ligeras o moderadas sí, porque el salto metálico del mosquetón rompe la continuidad de la cinta y hace caer la mayoría de las gotas desde su base inferior. Sin embargo, en tormentas fuertes o si la hamaca está muy tensa, conviene añadir un cordino de goteo 15 cm antes del mosquetón para tener doble barrera."
+    },
+    {
+      "question": "¿Sirve el paracord o es mejor un cordón de algodón para hacer el drip line?",
+      "answer": "Ambos funcionan bien si dejan rabos de al menos 10 cm colgando hacia abajo. El algodón absorbe el agua con mayor facilidad y la canaliza hacia la punta, mientras que el paracord o cordino sintético no se pudre, pesa menos y se desliza mejor si haces un nudo Prusik."
+    },
+    {
+      "question": "¿Dónde exactamente debo colocar los drip lines respecto al tarp?",
+      "answer": "Siempre bajo la parte seca del tarp, aproximadamente a 15–25 cm hacia el interior desde el borde del toldo. Si los colocas por fuera del tarp, aunque detengan el agua del tronco, la lluvia que cae del cielo volverá a mojar el tramo de correa restante."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-toldos-tarp-impermeables-hamacas",
+    "mejores-underquilts-aislantes-termicos-hamaca",
+    "dd-tarp-3x3-impermeable-analisis",
+    "onetigris-night-protector-underquilt-analisis"
+  ]
+}

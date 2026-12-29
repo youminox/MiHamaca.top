@@ -1,0 +1,197 @@
+{
+  "id": 40,
+  "slug": "como-calcular-si-soporte-universal-sirve-tu-hamaca",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hamacas-con-soporte",
+  "title": "Cómo saber si un soporte universal sirve para tu hamaca actual",
+  "metaDescription": "Diferencia clave entre largo de tela y largo total de argolla a argolla para no comprar un soporte demasiado corto ni tocar el tubo inferior.",
+  "primaryKeyword": "compatibilidad soporte universal hamaca",
+  "secondaryKeywords": [
+    "compatibilidad soporte universal hamaca guia",
+    "compatibilidad soporte universal hamaca consejos",
+    "compatibilidad soporte universal hamaca paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica sobre compatibilidad soporte universal hamaca en español.",
+  "amazonBrandsModels": [],
+  "hammockSpecBadge": {
+    "capacityKg": "160–204 kg",
+    "totalLengthCm": "270–400 cm (argolla a argolla)",
+    "fabricMaterial": "Acero o madera laminada",
+    "mountType": "Soporte universal regulable"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1384,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para saber si un soporte universal sirve para tu hamaca debes medir el largo total de argolla a argolla (incluyendo los brazos de cuerda), nunca solo el largo de la tela. Un soporte compatible debe tener una distancia entre ganchos de al menos el 85 al 90 % de ese largo total, o bien ser extensible para ajustarse a esa medida sin que tu espalda roce el tubo inferior al tumbarte.",
+  "products": [
+    {
+      "name": "Vivere UHS9 Soporte Universal de Acero",
+      "badge": "Estándar compacto (hasta 330 cm)",
+      "bestFor": "Hamacas clásicas y de camping de entre 250 y 330 cm de largo total",
+      "capacitySpec": "204 kg",
+      "dimensionsSpec": "274 × 122 × 110 cm",
+      "priceRange": "85–115 € / USD",
+      "keySpecs": [
+        "Distancia útil entre postes de 274 cm (9 pies) con 6 alturas de gancho",
+        "Acero de alta resistencia con recubrimiento en polvo anticorrosión",
+        "Capacidad de carga de 204 kg (450 lb) apta para hamacas dobles",
+        "Montaje rápido sin herramientas mediante pasadores de bloqueo",
+        "Compatible con hamacas brasileñas medianas y modelos de nailon 210T/70D"
+      ],
+      "pros": [
+        "Los 6 niveles de ganchos permiten subir la hamaca si queda ligeramente holgada",
+        "Estructura compacta fácil de ubicar en terrazas y patios medianos",
+        "Muy buena relación estabilidad-precio dentro de los soportes de acero"
+      ],
+      "cons": [
+        "Demasiado corto para hamacas XXL brasileñas o mexicanas de 380–400 cm",
+        "No incluye cadenas de extensión para hamacas cortas de barra separadora"
+      ],
+      "analysis": "El Vivere UHS9 es el estándar de referencia cuando buscas un soporte universal compacto, pero conviene entender su límite físico: sus 274 cm entre extremos funcionan de maravilla con hamacas de 270 a 330 cm de largo total (usando los ganchos superiores para las más largas). Si intentas colgar una hamaca tradicional de 380 cm sin acortar sus cuerdas, la comba será excesiva y acabarás tocando la barra central de acero al sentarte.",
+      "queryES": "Vivere UHS9 soporte universal hamaca acero",
+      "queryUS": "Vivere UHS9 universal steel hammock stand"
+    },
+    {
+      "name": "La Siesta Nautico Cool Soporte Universal",
+      "badge": "Regulable en largo y altura",
+      "bestFor": "Hamacas individuales, dobles y familiares desde 290 hasta 365 cm",
+      "capacitySpec": "160 kg",
+      "dimensionsSpec": "290–365 × 115 × 100–125 cm",
+      "priceRange": "125–160 € / USD",
+      "keySpecs": [
+        "Tubo telescópico regulable en longitud de 290 a 365 cm",
+        "Altura ajustable entre 100 y 125 cm según la comba deseada",
+        "Sistema PlugTube de encaje rápido sin tornillería compleja",
+        "Acero galvanizado y pintado al polvo para exterior todo el año",
+        "Capacidad certificada de 160 kg con amplia base estabilizadora"
+      ],
+      "pros": [
+        "Se adapta tanto a hamacas individuales cortas como a dobles largas",
+        "Permite regular la tensión exacta sin hacer nudos improvisados en las cuerdas",
+        "Resistencia superior a la intemperie frente a tubos pintados básicos"
+      ],
+      "cons": [
+        "Capacidad máxima de 160 kg, inferior a los 204 kg de los modelos de tubo más ancho",
+        "En su extensión máxima de 365 cm necesita un espacio libre considerable"
+      ],
+      "analysis": "La gran ventaja del La Siesta Nautico Cool frente a un soporte universal rígido es su barra telescópica regulable entre 290 y 365 cm. Esa horquilla cubre prácticamente todo el catálogo de hamacas clásicas sin barra separadora, desde modelos individuales de 290 cm hasta hamacas dobles de 350–365 cm. Al poder variar tanto la separación como la altura de los brazos, mantienes siempre el ángulo óptimo de 30 grados.",
+      "queryES": "La Siesta Nautico Cool soporte hamaca regulable",
+      "queryUS": "La Siesta Nautico universal hammock stand"
+    }
+  ],
+  "sections": [
+    {
+      "id": "largo-de-tela-vs-largo-total",
+      "heading": "El error más caro: confundir el largo de tela con el largo total",
+      "level": 2,
+      "paragraphs": [
+        "Cuando revisas la ficha de una hamaca en internet verás casi siempre dos medidas longitudinales: la superficie de descanso o largo de tela (por ejemplo, 200 × 140 cm o 230 × 160 cm) y el largo total de argolla a argolla (entre 300 y 400 cm). El fallo más habitual al comprar un soporte universal es fijarse en los 210 cm de la tela y asumir que cualquier soporte de 270 cm sobrará espacio.",
+        "En realidad, los brazos de cuerda o las correas de suspensión forman parte estructural de la hamaca y determinan la altura de caída. Una hamaca brasileña con 220 cm de tela suele tener entre 340 y 360 cm de largo total de argolla a argolla. Si la cuelgas en un soporte de 274 cm sin ajustar nada, la relación entre distancia de postes y largo de hamaca cae al 76 %, creando una curva en U tan profunda que tu cadera golpeará el tubo central."
+      ],
+      "callout": {
+        "label": "Regla de oro",
+        "text": "Mide tu hamaca extendida en el suelo de punta a punta de las argollas o mosquetones. Multiplica esa cifra por 0,87: ese es el largo mínimo ideal entre los ganchos del soporte."
+      }
+    },
+    {
+      "id": "tabla-compatibilidad-largo-hamaca-soporte",
+      "heading": "Tabla de compatibilidad según el largo total de tu hamaca",
+      "level": 2,
+      "paragraphs": [
+        "Para comprobar la compatibilidad real no basta con mirar si la etiqueta dice «universal». Necesitas cruzar el largo total de tu hamaca con la distancia útil entre los ganchos de anclaje del soporte y su altura máxima respecto al suelo. La siguiente tabla resume los cuatro rangos habituales del mercado y qué solución requiere cada uno."
+      ],
+      "table": {
+        "caption": "Compatibilidad entre largo total de hamaca y soporte universal",
+        "headers": [
+          "Largo total hamaca (argolla a argolla)",
+          "Largo ideal del soporte",
+          "Altura mínima de ganchos",
+          "¿Sirve soporte de 274 cm?",
+          "Ajuste recomendado"
+        ],
+        "rows": [
+          [
+            "250–280 cm (camping / infantil)",
+            "240–270 cm",
+            "100–110 cm",
+            "Sí (con cadenas o correas)",
+            "Añadir 15–25 cm de cadena por lado si queda muy tensa"
+          ],
+          [
+            "290–330 cm (individual / doble compacta)",
+            "260–300 cm",
+            "110–120 cm",
+            "Sí (ajuste directo)",
+            "Colocar ganchos en posición media o alta"
+          ],
+          [
+            "340–370 cm (doble clásica / brasileña)",
+            "300–340 cm",
+            "120–140 cm",
+            "Justo (requiere acortar)",
+            "Preferible soporte de 320–365 cm o acortar cuerdas"
+          ],
+          [
+            "380–420 cm (familiar / King / barra)",
+            "350–400 cm",
+            "140–160 cm",
+            "No compatible",
+            "Exige soporte largo de madera laminada o acero XL"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hamaca-con-barra-vs-sin-barra",
+      "heading": "Diferencia entre hamacas con barra separadora y hamacas clásicas",
+      "level": 2,
+      "paragraphs": [
+        "El tipo de hamaca también cambia el cálculo de compatibilidad. Las hamacas clásicas sin barra (brasileñas, colombianas o de camping) están diseñadas para colgarse con una comba pronunciada a 30 grados de inclinación; por eso requieren que el soporte sea más corto que el largo total de la hamaca (aproximadamente un 85–90 % de su longitud).",
+        "En cambio, las hamacas con barra separadora de madera funcionan casi tensas y planas, con una caída mínima. Si tu hamaca tiene barras separadoras y mide 320 cm de argolla a argolla, necesitarás un soporte de al menos 330 a 360 cm (más largo que la hamaca) para poder añadir eslabones de cadena y dejarla estirada sin tocar el suelo."
+      ],
+      "bullets": [
+        "Si tu hamaca es ligeramente larga para el soporte, puedes hacer un nudo de alondra doble o acortar las cuerdas en los extremos, pero nunca superes los 25–30 cm de acortamiento para no deformar la caída.",
+        "Si tu hamaca es demasiado corta, la solución es limpia y segura: intercala un tramo de cadena galvanizada o dos correas cortas entre la argolla y el gancho del soporte.",
+        "Verifica siempre que la altura libre bajo el centro de la tela, contigo tumbado dentro, sea de al menos 25–35 cm sobre el tubo inferior."
+      ]
+    },
+    {
+      "id": "como-medir-tu-hamaca-en-casa",
+      "heading": "Cómo medir tu hamaca paso a paso antes de comprar el soporte",
+      "level": 2,
+      "paragraphs": [
+        "Extiende la hamaca en el suelo sin aplicar fuerza excesiva, simplemente estirando las cuerdas de los extremos hasta que queden rectas. Coloca una cinta métrica desde el borde exterior de una argolla (o bucle de nailon) hasta el borde exterior de la opuesta. Apunta también si incluye mosquetones o cadenas, ya que añaden entre 10 y 20 cm adicionales.",
+        "Con esa cifra en mano, revisa las especificaciones del soporte buscando la «distancia entre ganchos» o «longitud interior útil», no solo la medida exterior de las patas, que suele ser 10 o 15 cm mayor por la inclinación de los postes. Si tu hamaca tiene barra separadora, asegúrate además de que la anchura de la base del soporte supere la longitud de la barra para evitar vuelcos laterales."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar una hamaca de 350 cm en un soporte universal de 274 cm?",
+      "answer": "Solo si acortas las cuerdas de ambos extremos unos 20–25 cm por lado y subes los ganchos al nivel más alto del soporte. Aun así, si pesas más de 90 kg o la tela es muy elástica (como el algodón grueso), corres el riesgo de rozar el tubo inferior al sentarte."
+    },
+    {
+      "question": "¿Qué pasa si mi hamaca es más corta que el soporte universal?",
+      "answer": "Es el escenario más fácil de resolver. Basta con añadir una cadena metálica resistente o una eslinga regulable entre cada argolla de la hamaca y el gancho del soporte para ganar los centímetros que faltan y mantener el ángulo de 30 grados."
+    },
+    {
+      "question": "¿Todos los soportes universales sirven para hamacas con barra separadora?",
+      "answer": "No. Las hamacas con barra separadora suelen ser más largas y necesitan colgarse mucho más tensas que las hamacas clásicas. Muchos soportes compactos de 270–290 cm no ofrecen suficiente longitud ni anchura de base para estabilizar una hamaca con barra."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-calidad-precio",
+    "mejores-hamacas-con-soporte-jardin-terraza",
+    "mejores-soportes-universales-hamacas",
+    "vivere-uhsdo9-analisis-opiniones"
+  ]
+}

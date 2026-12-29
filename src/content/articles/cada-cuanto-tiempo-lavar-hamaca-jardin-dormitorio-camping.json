@@ -1,0 +1,159 @@
+{
+  "id": 277,
+  "slug": "cada-cuanto-tiempo-lavar-hamaca-jardin-dormitorio-camping",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hamacas-colgantes-clasicas",
+  "title": "Cada cuánto tiempo conviene lavar una hamaca según su uso",
+  "metaDescription": "Frecuencia recomendada para hamacas de dormir a diario, uso estacional de jardín y rutas de acampada sin desgastar las fibras.",
+  "primaryKeyword": "cada cuanto lavar una hamaca",
+  "secondaryKeywords": [
+    "cada cuanto lavar una hamaca guia",
+    "cada cuanto lavar una hamaca consejos",
+    "cada cuanto lavar una hamaca paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica sobre cada cuanto lavar una hamaca en español.",
+  "amazonBrandsModels": [
+    "La Siesta Habana",
+    "Amazonas Silk Traveller"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "120–200 kg",
+    "totalLengthCm": "280–380 cm",
+    "fabricMaterial": "Algodón orgánico / Polipropileno / Nailon 210T",
+    "mountType": "Mantenimiento y lavado según entorno"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-26",
+  "publishedAt": "2027-04-26",
+  "updatedAt": "2027-04-26",
+  "readTime": "5 min de lectura",
+  "wordCount": 955,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La frecuencia ideal de lavado depende del entorno: una hamaca usada para dormir a diario en dormitorio debe lavarse cada 2 a 4 semanas como si fuera ropa de cama; una hamaca de jardín o porche se lava al inicio y al final de la temporada (2 veces al año); y una hamaca de camping en nailon solo requiere limpieza puntual cada 3–5 salidas o tras barro, resina o sudor intenso.",
+  "products": [
+    {
+      "name": "La Siesta Habana",
+      "badge": "Algodón fácil cuidado",
+      "bestFor": "Uso diario en dormitorio o terraza cubierta donde se agradece un algodón orgánico lavable a máquina.",
+      "capacitySpec": "160 kg",
+      "dimensionsSpec": "210 × 160 cm (350 cm total)",
+      "priceRange": "105–135 € / USD",
+      "keySpecs": [
+        "100 % algodón orgánico certificado GOTS suave al contacto",
+        "Tejido colombiano de alta densidad con orillos reforzados",
+        "Lavable a máquina a 30 °C en ciclo delicado",
+        "76 cordones de suspensión resistentes a lavados frecuentes"
+      ],
+      "pros": [
+        "Soporta lavados periódicos sin deshilacharse en los bordes",
+        "Tacto transpirable muy agradable si duermes en ella cada noche",
+        "No irrita la piel al carecer de blanqueantes químicos agresivos"
+      ],
+      "cons": [
+        "Tarda varias horas en secar al aire tras el lavado",
+        "Conviene atar bien los cordones en una bolsa de lavado"
+      ],
+      "analysis": "Cuando sustituyes el colchón por una hamaca en el dormitorio, el tejido acumula sudor y aceites corporales al mismo ritmo que unas sábanas. La La Siesta Habana está confeccionada en algodón orgánico de fibra larga con orillos dobles que resisten lavados mensuales a 30 °C sin perder tensión en los cordones.",
+      "queryES": "La Siesta Habana hamaca algodón orgánico",
+      "queryUS": "La Siesta Habana organic cotton hammock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "frecuencia-segun-entorno-uso",
+      "heading": "Frecuencia de lavado según dónde y cuánto uses tu hamaca",
+      "level": 2,
+      "paragraphs": [
+        "Lavar una hamaca más veces de las necesarias acorta la vida útil de sus costuras y desgasta el apresto protector de las fibras, pero espaciar demasiado la limpieza permite que el sudor, el polen y la humedad debiliten el tejido desde dentro. La regla práctica es adaptar el calendario al nivel de contacto directo con la piel y a la exposición ambiental.",
+        "En un dormitorio interior, si duermes directamente sobre la tela sin saco ni sábana bajera, el sudor nocturno penetra en el algodón cada noche. En cambio, en un jardín o camping donde te tumbas vestido durante ratos cortos, la suciedad principal proviene del polvo en suspensión, excrementos de aves, crema solar o humedad del rocío."
+      ],
+      "table": {
+        "caption": "Calendario recomendado de limpieza según uso y material",
+        "headers": [
+          "Escenario de uso",
+          "Frecuencia de lavado completo",
+          "Mantenimiento intermedio",
+          "Detergente recomendado"
+        ],
+        "rows": [
+          [
+            "Dormitorio (uso diario nocturno)",
+            "Cada 2–4 semanas",
+            "Airear 15 min al despertar",
+            "Detergente neutro líquido sin suavizante"
+          ],
+          [
+            "Porche o terraza cubierta",
+            "2 veces al año (primavera y otoño)",
+            "Sacudir polvo semanalmente",
+            "Jabón suave o neutro a 30 °C"
+          ],
+          [
+            "Jardín descubierto / piscina",
+            "Cada 6–8 semanas en verano",
+            "Aclarado con manguera tras cloro o crema",
+            "Jabón neutro + cepillo blando"
+          ],
+          [
+            "Acampada y trekking (Nailon 210T)",
+            "Cada 3–5 rutas o al notar olor",
+            "Limpiar manchas locales con paño húmedo",
+            "Agua fría con jabón técnico o Marsella"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-alargar-tiempo-entre-lavados",
+      "heading": "Cómo espaciar los lavados sin perder higiene ni frescor",
+      "level": 2,
+      "paragraphs": [
+        "Si utilizas la hamaca para dormir en casa, colocar una sábana fina de algodón o un protector ligero sobre la zona central reduce a la mitad la frecuencia de lavado de la hamaca completa. Lavar una sábana cada semana cuesta cinco minutos, mientras que desmontar, atar los cordones y secar una hamaca brasileña lleva medio día.",
+        "En exteriores junto a la piscina, el enemigo silencioso es la combinación de protector solar y agua clorada. Si te tumbas recién salido del agua, los aceites de la crema fijan el polvo del ambiente creando cercos amarillentos difíciles de quitar. Colocar una toalla grande de microfibra o algodón sobre la tela evita el 90 % de esas manchas."
+      ],
+      "bullets": [
+        "Desmonta y guarda la hamaca si no vas a usarla durante más de dos semanas seguidas.",
+        "Cepilla en seco las hojas secas, polen o tierra antes de mojar la tela.",
+        "Evita el suavizante textil: recubre las fibras con una película cerosa que atrapa olores y resta agarre en los nudos."
+      ]
+    },
+    {
+      "id": "senales-aviso-lavado-urgente",
+      "heading": "Señales de que tu hamaca pide un lavado inmediato",
+      "level": 2,
+      "paragraphs": [
+        "Más allá del calendario orientativo, existen tres síntomas claros que obligan a limpiar la hamaca cuanto antes. El primero es el olor a humedad o tierra mojada tras haber estado guardada o colgada bajo lluvia; suele indicar proliferación incipiente de moho que, si no se frena con agua tibia y un poco de bicarbonato o vinagre blanco diluido, debilita el algodón.",
+        "El segundo aviso son las manchas orgánicas ácidas (excrementos de pájaros, fruta caída de árboles o savia fresca), que pueden corroer tintes y fibras si se secan al sol durante semanas. El tercero es la rigidez notable en las zonas de apoyo de cabeza y pies por acumulación de sal del sudor o agua de mar."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "En hamacas de camping de nailon 210T con tratamiento DWR (repelente al agua), lava siempre a mano en bañera con agua fría y jabón neutro sin enzimas; los detergentes convencionales con blanqueadores degradan el recubrimiento hidrofóbico."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se estropea una hamaca de algodón si la lavo todos los meses?",
+      "answer": "Si la lavas a mano o en lavadora a 30 °C con programa delicado, sin suavizante ni lejía y con los cordones bien atados dentro de una funda, una hamaca de algodón de buena densidad (350–450 g/m²) aguanta perfectamente lavados mensuales durante años."
+    },
+    {
+      "question": "¿Cómo quito una mancha de moho si olvidé la hamaca húmeda fuera?",
+      "answer": "Cepilla en seco las esporas superficiales al aire libre y sumerge la zona en agua tibia con bicarbonato de sodio o vinagre blanco de limpieza durante 30 minutos. Luego lava con jabón neutro y deja secar por completo al sol suave de la mañana."
+    },
+    {
+      "question": "¿Hay que lavar una hamaca nueva antes de usarla por primera vez?",
+      "answer": "No es obligatorio en modelos de exterior o camping, pero sí recomendable si vas a dormir en ella en dormitorio o si la van a usar bebés y niños pequeños sobre algodón sin tratar, para eliminar cualquier polvo residual de fabricación."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-colgantes-clasicas-jardin",
+    "mejores-hamacas-dobles-matrimoniales",
+    "la-siesta-brisa-analisis-opiniones",
+    "amazonas-barbados-analisis-opiniones"
+  ]
+}

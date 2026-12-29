@@ -1,0 +1,248 @@
+{
+  "id": 119,
+  "slug": "hamacas-portatiles-plegables-playa",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "hamacas-interior-hogar-infantil",
+  "title": "Mejores hamacas portátiles plegables para llevar a la playa",
+  "metaDescription": "Tejidos que repelen arena, secan al sol en 10 minutos y caben en cualquier mochila (La Siesta Colibri, Ticket to the Moon y combos plegables).",
+  "primaryKeyword": "hamacas portatiles playa",
+  "secondaryKeywords": [
+    "hamacas portatiles playa amazon",
+    "hamacas portatiles playa opiniones",
+    "hamacas portatiles playa medidas",
+    "hamacas portatiles playa precio"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en hamacas portatiles playa con modelos reales de Amazon.",
+  "amazonBrandsModels": [
+    "La Siesta Colibri 3.0",
+    "Ticket to the Moon Original",
+    "Wise Owl DoubleOwl",
+    "Best Choice Products Double Hammock Stand"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "180–204 kg",
+    "totalLengthCm": "275–320 cm (plegada 20 cm)",
+    "fabricMaterial": "Nailon 210T / Seda paracaídas / Acero",
+    "mountType": "Correas palmera o soporte plegable"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-01",
+  "publishedAt": "2027-02-01",
+  "updatedAt": "2027-02-01",
+  "readTime": "8 min de lectura",
+  "wordCount": 1677,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las mejores hamacas portátiles para la playa combinan nailon de paracaídas 210T o seda transpirable que no retiene granos de arena y seca en menos de diez minutos al salir del agua. Para playas con palmeras o pinos destacan la La Siesta Colibri 3.0 (con correas integradas) y la Ticket to the Moon Original; si no hay árboles disponibles, un combo plegable con soporte de acero desmontable resuelve el problema en el maletero.",
+  "comparisonTable": {
+    "caption": "Comparativa de las mejores hamacas portátiles plegables para playa",
+    "headers": [
+      "Modelo",
+      "Formato",
+      "Peso",
+      "Carga máx.",
+      "Tejido / Secado",
+      "Incluye soporte/correas"
+    ],
+    "rows": [
+      [
+        "La Siesta Colibri 3.0",
+        "Colgante ultraligera",
+        "740 g (single)",
+        "180 kg",
+        "Seda paracaídas (10 min)",
+        "Sí (correas 4 cm + mosquetones)"
+      ],
+      [
+        "Ticket to the Moon Original",
+        "Colgante clásica",
+        "600 g",
+        "200 kg",
+        "Nailon 68 g/m² (10–15 min)",
+        "Ganchos S (correas aparte)"
+      ],
+      [
+        "Wise Owl DoubleOwl",
+        "Colgante doble económica",
+        "740 g",
+        "227 kg",
+        "Nailon 210T (10–15 min)",
+        "Sí (correas 2,7 m + mosquetones)"
+      ],
+      [
+        "Best Choice Products Stand",
+        "Hamaca + soporte plegable",
+        "11,5 kg",
+        "204 kg",
+        "Poliéster/algodón + acero",
+        "Sí (soporte completo + funda)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "La Siesta Colibri 3.0",
+      "badge": "Mejor valorada",
+      "bestFor": "Playas con pinos o palmeras donde buscas montaje rápido sin dañar la corteza",
+      "capacitySpec": "180 kg",
+      "dimensionsSpec": "300 × 170 cm (Single) / 215 cm (Double)",
+      "priceRange": "65–85 € / USD",
+      "keySpecs": [
+        "Tejido transpirable de seda de paracaídas de secado ultrarrápido",
+        "Sistema EasyAdjust con correas anchas de 4 cm respetuosas con árboles",
+        "Capacidad de 180 kg y peso de 740 g en versión individual",
+        "Bolsa de transporte integrada que sirve como bolsillo lateral o manta de playa"
+      ],
+      "pros": [
+        "Listo para colgar nada más abrir la bolsa gracias a las correas EasyAdjust incluidas",
+        "Correas extra anchas de 4 cm ideales para palmeras delicadas",
+        "Se sacude la arena con un solo golpe y seca en 10 minutos al sol"
+      ],
+      "cons": [
+        "Precio superior a las hamacas genéricas de nailon 210T",
+        "Los mosquetones de aluminio requieren enjuague con agua dulce si tocan arena mojada"
+      ],
+      "analysis": "La Siesta Colibri 3.0 destaca frente a la competencia playera por resolver el detalle que casi siempre falla en la playa: las correas. Muchos ayuntamientos y parques naturales prohíben colgar cuerdas finas en palmeras y pinos costeros porque estrangulan la corteza. El sistema EasyAdjust de la Colibri incorpora cintas de poliéster de 40 mm de ancho con ganchos planos que se ajustan en segundos sin necesidad de hacer nudos complejos. Su tejido de nailon trilobal ofrece un tacto fresco incluso a 35 °C y se convierte en una manta de picnic improvisada si desenganchas los extremos. Tras darte un baño, basta con escurrirte un minuto antes de tumbarte: el agua evapora rápido y la arena seca resbala sin incrustarse en la trama.",
+      "queryES": "La Siesta Colibri 3.0 hamaca viaje",
+      "queryUS": "La Siesta Colibri 3.0 travel hammock"
+    },
+    {
+      "name": "Ticket to the Moon Original",
+      "badge": "Más cómoda y duradera",
+      "bestFor": "Viajeros frecuentes que valoran suavidad en piel y 320 cm de largo",
+      "capacitySpec": "200 kg",
+      "dimensionsSpec": "320 × 200 cm",
+      "priceRange": "45–60 € / USD",
+      "keySpecs": [
+        "Nailon de paracaídas certificado OEKO-TEX de 68 g/m²",
+        "Longitud generosa de 320 cm por 200 cm de ancho",
+        "Peso de 600 g y carga certificada de 200 kg",
+        "Bolsa Express Moon Bag en forma de media luna"
+      ],
+      "pros": [
+        "Tejido más suave y menos ruidoso con el viento que el nailon 210T estándar",
+        "Resiste muy bien la salinidad y los lavados frecuentes",
+        "320 cm reales para tumbarse completamente estirado"
+      ],
+      "cons": [
+        "No incluye correas para árboles en la caja básica",
+        "Los ganchos en S de acero deben enjuagarse si se mojan con agua salada"
+      ],
+      "analysis": "Si vas a pasar tardes enteras leyendo en un pinar junto al mar, la Ticket to the Moon Original resulta más confortable que las hamacas 210T económicas. Su tejido elástico de 68 g/m² no cruje con la brisa marina ni deja sensación plástica sobre la piel con crema solar. Con 600 gramos y un tamaño plegado similar al de una botella de agua, cabe en cualquier bolso de playa junto a la toalla. Eso sí, recuerda comprar aparte unas correas Moon Straps para poder fijarla a palmeras gruesas o postes de sombrillas autorizados.",
+      "queryES": "Ticket to the Moon Original hamaca",
+      "queryUS": "Ticket to the Moon Original hammock"
+    },
+    {
+      "name": "Wise Owl Outfitters DoubleOwl",
+      "badge": "Mejor calidad-precio",
+      "bestFor": "Escapadas de playa ocasionales con presupuesto ajustado y kit completo",
+      "capacitySpec": "227 kg",
+      "dimensionsSpec": "305 × 198 cm",
+      "priceRange": "30–42 € / USD",
+      "keySpecs": [
+        "Nailon de paracaídas 210T con triple costura reforzada",
+        "Incluye dos correas de árbol de 2,7 m con 5 bucles cada una",
+        "Mosquetones metálicos de serie incluidos en la bolsa",
+        "Peso total del conjunto de unos 740 g"
+      ],
+      "pros": [
+        "Trae todo lo necesario para colgarla por menos de 40 €",
+        "Muy ligera y fácil de limpiar tras un día de arena",
+        "Buena anchura para compartir asiento o tumbarse en diagonal"
+      ],
+      "cons": [
+        "El nailon 210T es algo más rígido y menos transpirable que la seda de La Siesta",
+        "Los mosquetones de acero básicos pueden oxidarse si no se secan tras la playa"
+      ],
+      "analysis": "Para quienes buscan una hamaca de batalla que pueda ir en el maletero todo el verano sin miedo a manchas de protector solar o niños subiendo con arena en los pies, la Wise Owl DoubleOwl es la compra más práctica por precio. Incluye de serie correas con múltiples bucles (daisy chain) que permiten regular la tensión en un minuto sin saber hacer nudos. Aunque su nailon 210T retiene un poco más de calor en días sin viento que la seda de Ticket to the Moon, cumple con creces para siestas tras el baño y ocupa un espacio mínimo.",
+      "queryES": "Wise Owl DoubleOwl hamaca portatil",
+      "queryUS": "Wise Owl Outfitters DoubleOwl hammock"
+    },
+    {
+      "name": "Best Choice Products Double Hammock with Space Saving Stand",
+      "badge": "Mejor sin árboles",
+      "bestFor": "Playas abiertas sin palmeras ni postes donde llevar el soporte en el coche",
+      "capacitySpec": "204 kg",
+      "dimensionsSpec": "290 × 120 × 110 cm (soporte)",
+      "priceRange": "95–130 € / USD",
+      "keySpecs": [
+        "Soporte tubular de acero desmontable en 5 piezas sin herramientas",
+        "Incluye bolsa de transporte con asa para el maletero",
+        "Hamaca brasileña de mezcla algodón/poliéster de secado medio",
+        "Capacidad máxima de 204 kg (450 lb)"
+      ],
+      "pros": [
+        "Funciona en cualquier playa abierta, cala de grava o camping sin sombra natural",
+        "Se monta en menos de 5 minutos mediante pasadores rápidos",
+        "Altura regulable en 6 posiciones gracias a los ganchos laterales"
+      ],
+      "cons": [
+        "Pesa más de 11 kg: inviable para caminar lejos desde el aparcamiento",
+        "El acero pintado requiere limpieza si se apoya directamente sobre arena húmeda"
+      ],
+      "analysis": "En el 80 % de las playas mediterráneas o atlánticas no hay dos árboles a 3 metros de distancia donde colgar una hamaca. Ahí es donde cobra sentido un kit desmontable como el de Best Choice Products. Aunque no es una hamaca de mochila —pesa unos 11,5 kg dentro de su bolsa alargada—, cabe en cualquier maletero y se arma en cinco minutos sin llaves ni tornillos. El detalle técnico importante en playa es colocar cuatro pequeños calzos de plástico o madera bajo las patas del soporte sobre arena blanda para evitar que los tubos se hundan desnivelando la estructura, y pasar un paño húmedo al regresar para retirar el salitre.",
+      "queryES": "hamaca con soporte plegable portatil playa",
+      "queryUS": "Best Choice Products double hammock with stand"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tejidos-arena-salitre-secado",
+      "heading": "Qué tejidos repelen la arena y resisten mejor el sol y el salitre",
+      "level": 2,
+      "paragraphs": [
+        "Llevar una hamaca tradicional de algodón grueso a la playa suele acabar en frustración: los granos de arena fina se quedan atrapados entre las hebras trenzadas, el tejido absorbe el agua del bañador y tarda horas en secarse, y la humedad salina acaba debilitando el algodón si se guarda sin aclarar.",
+        "Para uso playero, los tejidos ganadores son el nailon de paracaídas 210T y la seda de paracaídas de 68–70 g/m². Su fibra lisa y no porosa impide que la arena se clave en el entramado; basta una sacudida enérgica antes de plegarla para dejarla limpia. Además, su baja absorción de agua permite que el sol y la brisa sequen la superficie en 10 a 15 minutos."
+      ],
+      "bullets": [
+        "Evita el algodón 100 % si vas a tumbarte recién salido del mar.",
+        "Elige colores claros o medios si la hamaca estará a pleno sol, ya que los oscuros acumulan calor superficial.",
+        "Enjuaga los mosquetones y anillas de acero con agua dulce al llegar a casa para frenar la corrosión marina."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Nunca dejes una hamaca de nailon colgada de forma permanente durante semanas a pleno sol de playa: la radiación UV intensa degrada las fibras sintéticas de 210T mucho más rápido que el uso intermitente en sombra."
+      }
+    },
+    {
+      "id": "donde-colgar-playa-normativa",
+      "heading": "Dónde colgarla en la playa y qué hacer si no hay árboles",
+      "level": 2,
+      "paragraphs": [
+        "Antes de atar una hamaca a dos palmeras o pinos en primera línea, conviene comprobar la normativa local y el diámetro del tronco. Muchas playas protegidas prohíben sujetar cuerdas a dunas o arbolado joven. Cuando sí está permitido en pinares marítimos o zonas recreativas, utiliza siempre correas planas de al menos 2,5 a 4 cm de ancho para no dañar la corteza.",
+        "Si frecuentas playas abiertas de arena sin arbolado, tienes dos alternativas reales: un soporte metálico plegable de maletero (como el de Best Choice Products) o hamacas tumbona hinchables/plegables de suelo, aunque estas últimas no ofrecen la ergonomía suspendida de una hamaca clásica."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir correctamente según tu forma de ir a la playa",
+    "paragraphs": [
+      "Si vas andando o en transporte público a calas con pinar, el peso y el volumen mandan: quédate con la La Siesta Colibri 3.0 (si quieres correas anchas integradas) o la Ticket to the Moon Original (si priorizas tacto suave y longitud de 320 cm). Ambas caben en un rincón de la mochila sin notarlas.",
+      "Si viajas en coche en familia hacia playas abiertas sin sombra natural, una hamaca colgante se quedará guardada en la bolsa por falta de postes. En ese caso, un soporte plegable de montaje rápido sin herramientas es la única vía para disfrutar de una hamaca real frente al mar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede meter una hamaca de nailon de playa en la lavadora?",
+      "answer": "Sí, tanto las hamacas de nailon 210T como las de seda de paracaídas se pueden lavar a máquina a 30 °C en ciclo suave tras quitar los mosquetones o ganchos metálicos. Usa detergente neutro, evita el suavizante y déjala secar al aire sin usar secadora."
+    },
+    {
+      "question": "¿Cuánto peso soporta una hamaca portátil de playa?",
+      "answer": "Las hamacas portátiles individuales y dobles de nailon de paracaídas suelen soportar entre 180 kg y 227 kg de carga estática gracias a sus costuras triples y cintas de refuerzo en los extremos. El punto crítico real suele ser la resistencia de las ramas o postes donde la sujetes."
+    },
+    {
+      "question": "¿Cómo evitar que la arena entre dentro de la bolsa de la hamaca al recogerla?",
+      "answer": "No dejes que los extremos de la tela toquen el suelo mientras desenganchas las correas: suelta primero un lado, ve recogiendo la tela en acordeón sobre tu brazo, sacude la base con firmeza y métela directamente en la bolsa integrada mientras sigue suspendida del otro extremo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-interior-dormitorio-salon",
+    "como-colgar-hamaca-larga-habitacion-terraza-corta",
+    "es-bueno-dormir-hamaca-todas-noches-espalda",
+    "como-sustituir-cama-por-hamaca-dormitorio"
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "id": 161,
+  "slug": "como-reciclar-reutilizar-lona-barras-hamaca-vieja",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hamacas-interior-hogar-infantil",
+  "title": "Cómo reciclar o reutilizar la tela y madera de una hamaca vieja",
+  "metaDescription": "Ideas prácticas sostenibles: cojines de exterior, bolsas de playa, columpios para juguetes o compostaje de algodón 100% natural.",
+  "primaryKeyword": "reutilizar hamaca vieja ideas",
+  "secondaryKeywords": [
+    "reutilizar hamaca vieja ideas guia",
+    "reutilizar hamaca vieja ideas consejos",
+    "reutilizar hamaca vieja ideas paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica sobre reutilizar hamaca vieja ideas en español.",
+  "amazonBrandsModels": [],
+  "hammockSpecBadge": {
+    "capacityKg": "N/A (guía de reciclaje y reutilización)",
+    "totalLengthCm": "Aprovechamiento de lonas 200–250 cm y barras 80–120 cm",
+    "fabricMaterial": "Algodón, poliéster, nailon 210T y madera dura",
+    "mountType": "Upcycling doméstico y gestión de residuos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-23",
+  "publishedAt": "2027-02-23",
+  "updatedAt": "2027-02-23",
+  "readTime": "5 min de lectura",
+  "wordCount": 1001,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Antes de tirar una hamaca vieja con desgarros o cuerdas cedidas, puedes aprovechar su lona de alto gramaje (300–400 g/m²) para coser fundas de cojines de terraza, bolsas de playa, mantas de pícnic o un columpio organizador de peluches. Las barras separadoras de madera sirven como percheros o estantes, y solo el algodón 100% sin tintes sintéticos es compostable.",
+  "products": [
+    {
+      "name": "Amazonas Elltex Hamaca de Exterior Resistente a UV",
+      "badge": "Alternativa duradera",
+      "bestFor": "Quienes sustituyen una hamaca quemada por el sol y quieren tejido resistente a la intemperie",
+      "capacitySpec": "150–200 kg según modelo",
+      "dimensionsSpec": "310–340 × 140–150 cm",
+      "priceRange": "70–105 € / USD",
+      "keySpecs": [
+        "Tejido Elltex (mezcla algodón reciclado y poliéster resistente a UV)",
+        "Gramaje alto de ~400 g/m² suave como el algodón pero inmune al moho rápido",
+        "No destiñe ni se pudre tan rápido tras lluvias ocasionales",
+        "Compatible con soportes estándar y árboles"
+      ],
+      "pros": [
+        "Alarga mucho la vida útil frente al algodón puro en terrazas muy soleadas",
+        "Tacto suave sin sensación plástica"
+      ],
+      "cons": [
+        "Al contener poliéster, no es compostable al final de su vida útil"
+      ],
+      "analysis": "Si tu hamaca anterior se ha rasgado por degradación solar tras dos veranos al aire libre, reponerla con una lona de fibra mixta tratada contra rayos UV como la serie Elltex de Amazonas evita repetir el mismo problema. Conserva el tacto agradable del algodón para la siesta, pero soporta mucho mejor la humedad nocturna y la radiación solar directa antes de necesitar reciclaje.",
+      "queryES": "Amazonas hamaca Elltex exterior",
+      "queryUS": "Amazonas Elltex outdoor hammock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "evaluar-estado-antes-de-reutilizar",
+      "heading": "Paso previo: qué partes son recuperables y cuándo NO debe usarse para carga",
+      "level": 2,
+      "paragraphs": [
+        "Cuando una hamaca muestra hilos rotos en el centro de la cama, quemaduras solares que vuelven quebradizo el tejido o moho profundo en los lazos de suspensión, nunca debe repararse con parches para seguir soportando el peso de una persona. La degradación por rayos UV debilita toda la urdimbre por igual, aunque el desgarro visible parezca pequeño.",
+        "Sin embargo, esa misma lona conserva resistencia de sobra para usos sin carga humana. Lo primero es lavar la tela a 30–40 °C con jabón neutro (y un chorro de vinagre blanco si tiene olor a humedad), separar las cuerdas desgastadas y revisar si las barras de madera tienen grietas estructurales o solo barniz levantado."
+      ],
+      "bullets": [
+        "Descarta para colgar personas cualquier tela que cruja o se desgarre al pellizcarla con fuerza.",
+        "Conserva mosquetones metálicos, guardacabos y argollas de acero si no presentan deformación ni óxido profundo.",
+        "Corta las cuerdas de los extremos por la base de la tela para obtener metros de cordino útil para atar plantas o paquetes."
+      ]
+    },
+    {
+      "id": "tabla-ideas-segun-material",
+      "heading": "Qué hacer con cada componente según el material de tu hamaca",
+      "level": 2,
+      "paragraphs": [
+        "No todas las hamacas se reciclan ni se reutilizan igual. Una lona gruesa brasileña de 400 g/m² es un tesoro para proyectos de tapicería exterior, mientras que una hamaca de camping en nailon ripstop 210T resulta perfecta para confeccionar fundas impermeables o bolsas ultraligeras."
+      ],
+      "table": {
+        "caption": "Guía de reutilización y reciclaje por tipo de componente y material",
+        "headers": [
+          "Componente / Material",
+          "Proyecto de reutilización (Upcycling)",
+          "¿Compostable o reciclable?",
+          "Herramientas mínimas"
+        ],
+        "rows": [
+          [
+            "Lona de algodón 100% (300–400 g/m²)",
+            "Fundas de cojines, bolsas tote, delantales, mantas de pícnic",
+            "Compostable (cortada en tiras, si no lleva tintes sintéticos)",
+            "Tijeras de tela, máquina de coser o aguja gruesa"
+          ],
+          [
+            "Lona mixta algodón / poliéster",
+            "Cojines de jardín, cestas de tela, cama para mascotas",
+            "No compostable; punto limpio o contenedor textil",
+            "Tijeras, hilo de poliéster, cremallera o velcro"
+          ],
+          [
+            "Nailon 210T / Paracaídas (camping)",
+            "Bolsas estancas ligeras, funda de mochila, toldo de sombra pequeño",
+            "No compostable; reutilizar o contenedor textil",
+            "Tijeras, cinta de nailon, bies"
+          ],
+          [
+            "Barras separadoras (madera maciza / bambú)",
+            "Perchero de pared, soporte de macetas colgantes, toallero rústico",
+            "Madera sin barniz: reciclaje madera / punto limpio",
+            "Lija grano 120–240, aceite de linaza o lasur"
+          ],
+          [
+            "Cuerdas de suspensión y cadejos",
+            "Macramé decorativo, tutores de huerto, amarre de jardín",
+            "Algodón: compost; poliéster/nailon: reutilización",
+            "Tijeras y mechero (para sellar puntas sintéticas)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "proyectos-practicos-hogar-jardin",
+      "heading": "Cuatro proyectos prácticos paso a paso con tu hamaca vieja",
+      "level": 2,
+      "paragraphs": [
+        "1. Red colgante infantil para peluches y juguetes: si la lona está sana en una esquina o tienes una hamaca pequeña de tela, recórtala en triángulo de unos 120 × 120 × 150 cm, dobla los bordes con un dobladillo simple y fíjala en la esquina de una habitación mediante tres alcayatas pequeñas. Aprovecharás los colores originales de la hamaca sin soportar más de 5–8 kg de juguetes.",
+        "2. Fundas de cojines y bolsas de playa resistentes: una hamaca doble de 230 × 150 cm da tela suficiente para cuatro cojines cuadrados de 50 × 50 cm y una bolsa amplia de playa usando las propias cuerdas de los extremos como asas trenzadas. Al ser tejidos de alto gramaje, resisten mucho mejor el roce de la arena y la hierba que las lonas de tapicería finas.",
+        "3. Perchero o porta-macetas con las barras de madera: lija las barras separadoras de 90–120 cm para retirar el barniz viejo, aprovecha los orificios originales por donde pasaban las cuerdas para colgarlas en horizontal desde la pared o el techo y tendrás un soporte rústico ideal para colgar macetas ligeras o toallas en el baño."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Si decides compostar tiras de una hamaca de algodón 100% natural, retira primero cualquier etiqueta de poliéster, costura con hilo sintético o arandela metálica; el algodón puro tarda entre 3 y 6 meses en descomponerse en compostero activo."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede coser una hamaca rasgada para seguir usándola para dormir?",
+      "answer": "Solo si se trata de un pinchazo minúsculo en nailon ripstop reparado con parche específico en una hamaca nueva. Si la tela se ha rasgado por vejez o exposición solar, las fibras cercanas están debilitadas y puede abrirse por completo bajo el peso de una persona."
+    },
+    {
+      "question": "¿Dónde se tira una hamaca vieja si no la puedo reutilizar?",
+      "answer": "Separa primero las partes metálicas y las barras de madera para llevarlas al punto limpio. La lona limpia y seca puede depositarse en contenedores de reciclaje textil (muchas gestoras la trituran para relleno aislante industrial)."
+    },
+    {
+      "question": "¿Cómo aprovechar los trozos de hamaca para mascotas?",
+      "answer": "Doblando la tela en dos o tres capas y rellenándola con cojines viejos obtendrás una funda muy resistente y lavable para cama de perro. El gramaje de 350–400 g/m² aguanta bien las uñas sin deshilacharse rápido."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-interior-dormitorio-salon",
+    "la-siesta-joki-nido-colgante-infantil-analisis",
+    "songmics-gdc18w-boho-macrame-analisis",
+    "hamacas-balcones-pequenos-terrazas-estrechas"
+  ]
+}

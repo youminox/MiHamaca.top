@@ -1,0 +1,179 @@
+{
+  "id": 262,
+  "slug": "como-lavar-hamaca-barra-separadora-madera-fija",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hamacas-colgantes-clasicas",
+  "title": "Cómo lavar una hamaca con barra de madera fija sin estropearla",
+  "metaDescription": "Limpieza manual con cepillo de cerdas suaves y jabón neutro en horizontal protegiendo las barras barnizadas contra humedad prolongada.",
+  "primaryKeyword": "lavar hamaca con barra de madera",
+  "secondaryKeywords": [
+    "lavar hamaca con barra de madera guia",
+    "lavar hamaca con barra de madera consejos",
+    "lavar hamaca con barra de madera paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica sobre lavar hamaca con barra de madera en español.",
+  "amazonBrandsModels": [
+    "La Siesta Alabama",
+    "Amazonas Tahiti"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "120–180 kg",
+    "totalLengthCm": "310–400 cm",
+    "fabricMaterial": "Algodón acolchado / Poliéster + Barra madera dura",
+    "mountType": "Limpieza manual en horizontal sin inmersión de madera"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-18",
+  "publishedAt": "2027-04-18",
+  "updatedAt": "2027-04-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 1127,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una hamaca con barra separadora de madera fija nunca debe meterse en la lavadora ni sumergirse por completo. Para limpiarla sin agrietar la madera ni oxidar las anillas, extiéndela en horizontal sobre el césped o una superficie limpia, cepilla el polvo en seco, frota la tela con un cepillo de cerdas suaves y agua tibia con jabón neutro manteniendo las barras secas, aclara con manguera suave sin empapar la madera y sécala a la sombra.",
+  "products": [
+    {
+      "name": "Cepillo textil de cerdas suaves de crin o nailon blando",
+      "badge": "Herramienta recomendada",
+      "bestFor": "Desincrustar polen, polvo y manchas sin deshilachar el algodón ni el poliéster",
+      "capacitySpec": "Uso manual en seco y húmedo",
+      "dimensionsSpec": "15 × 5 cm",
+      "priceRange": "8–14 € / USD",
+      "keySpecs": [
+        "Cerdas suaves que no levantan pelusa ni rompen las costuras acolchadas",
+        "Mango ergonómico de madera o plástico antideslizante",
+        "Apto para limpiar lonas, toldos y hamacas de exterior"
+      ],
+      "pros": [
+        "Limpia en profundidad las costuras y pliegues donde se acumula la suciedad",
+        "Mucho más delicado con el tejido que los estropajos abrasivos"
+      ],
+      "cons": [
+        "Debe aclararse bien tras usarlo con jabón para no dejar restos"
+      ],
+      "analysis": "Cuando lavas una hamaca con barra en horizontal, un trapo liso apenas arrastra la suciedad incrustada en la trama del algodón o del poliéster acolchado. Un cepillo de cerdas blandas permite trabajar en movimientos circulares suaves con espuma de jabón neutro, levantando el polen y las manchas de humedad sin rasgar las fibras ni dañar el recubrimiento hidrofugado.",
+      "queryES": "cepillo cerdas suaves tapiceria madera",
+      "queryUS": "soft bristle upholstery cleaning brush"
+    },
+    {
+      "name": "Aceite de teca o lasur protector para madera exterior",
+      "badge": "Mantenimiento de la barra",
+      "bestFor": "Nutrir las barras separadoras de bambú, eucalipto o pino tras la limpieza anual",
+      "capacitySpec": "Bote 500–750 ml",
+      "dimensionsSpec": "Rendimiento 8–10 m²",
+      "priceRange": "12–18 € / USD",
+      "keySpecs": [
+        "Protege contra grietas por secado solar y humedad ambiental",
+        "Acabado mate o satinado transpirable que no se desconcha",
+        "Fácil aplicación con brocha o paño tras lijado muy fino"
+      ],
+      "pros": [
+        "Alarga varios años la vida útil de las barras expuestas al jardín",
+        "Previene el grisáceo de la madera y la aparición de astillas"
+      ],
+      "cons": [
+        "Hay que esperar 24 horas de secado total antes de volver a plegar la tela sobre la barra"
+      ],
+      "analysis": "Muchas roturas de hamacas con barra empiezan en realidad por una madera reseca y agrietada que termina partiéndose bajo tensión en uno de los orificios por donde pasan las cuerdas. Aplicar una capa ligera de aceite protector una vez al año, justo después de limpiar la hamaca al inicio de la primavera, sella los poros de la madera y mantiene su elasticidad natural.",
+      "queryES": "aceite de teca exterior madera",
+      "queryUS": "teak oil outdoor wood protector"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-sumergir-barra",
+      "heading": "Por qué el agua prolongada arruina la barra separadora",
+      "level": 2,
+      "paragraphs": [
+        "Las barras separadoras de madera fija suelen estar fabricadas en pino tratado, eucalipto, fresno o bambú laminado, perforadas con entre 12 y 24 taladros por donde atraviesan los cordones de suspensión. Si metes la hamaca en una bañera o la dejas en remojo, el agua penetra precisamente por esos orificios interiores donde no llega el barniz superficial.",
+        "Al absorber humedad, la madera se hincha y, cuando vuelve a secarse al sol, se contrae de golpe generando fisuras longitudinales alrededor de los agujeros. Además, las hamacas acolchadas con relleno de fibra poliéster pueden deformarse si se centrifugan o se cuelgan chorreando con todo el peso del agua concentrado en un extremo."
+      ],
+      "table": {
+        "caption": "Qué hacer y qué evitar según el componente de la hamaca con barra",
+        "headers": [
+          "Componente",
+          "Método seguro",
+          "Error a evitar",
+          "Frecuencia"
+        ],
+        "rows": [
+          [
+            "Tela de algodón / poliéster",
+            "Cepillo suave + jabón neutro en horizontal",
+            "Lavadora, lejía o hidrolimpiadora a presión",
+            "1–2 veces por temporada"
+          ],
+          [
+            "Barras de madera barnizada",
+            "Paño húmedo bien escurrido + secado inmediato",
+            "Sumergir en bañera o secar al sol fuerte",
+            "Cada limpieza + aceite anual"
+          ],
+          [
+            "Cuerdas de suspensión",
+            "Agua jabonosa suave sin retorcer",
+            "Desmontar nudos sin fotografiar el orden",
+            "Al limpiar la tela"
+          ],
+          [
+            "Anillas y cadenas metálicas",
+            "Secar con trapo al terminar y lubricar si chirrían",
+            "Dejar agua estancada en eslabones de acero",
+            "Tras lluvia o lavado"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-horizontal",
+      "heading": "Protocolo paso a paso de lavado manual en horizontal",
+      "level": 2,
+      "paragraphs": [
+        "Elige un día templado sin viento fuerte y extiende la hamaca completamente plana sobre un suelo limpio, una lona plástica o césped recién cortado y seco. Si está colgada, también puedes cepillarla en seco primero para retirar hojas, telarañas y polvo acumulado entre las cuerdas. Mezcla en un cubo agua tibia (máximo 30 °C) con un tapón de jabón líquido neutro o jabón de Marsella.",
+        "Sumerge el cepillo de cerdas suaves en la solución jabonosa, escurre el exceso y frota la superficie textil por secciones desde el centro hacia los bordes, evitando salpicar directamente las barras de madera. Para las zonas más próximas a los taladros de la barra, utiliza una esponja escurrida. Aclara la tela con una regadera o manguera de chorro suave inclinada hacia el centro para que el agua escurra fuera de la madera y seca las barras al instante con una toalla limpia."
+      ],
+      "bullets": [
+        "Si hay manchas de moho por haberla guardado húmeda, trata la zona con una mezcla al 50 % de agua y vinagre blanco antes de enjabonar.",
+        "Nunca uses pistola a presión (Kärcher): deshilacha el algodón y levanta el barniz de la madera.",
+        "No la cuelgues en vertical mientras esté empapada si es un modelo acolchado pesado; déjala escurrir sobre dos caballetes o una mesa de jardín."
+      ]
+    },
+    {
+      "id": "secado-y-almacenaje",
+      "heading": "Secado completo y conservación fuera de temporada",
+      "level": 2,
+      "paragraphs": [
+        "Una vez aclarada, presiona suavemente con toallas secas las zonas más gruesas (como los bordes cosidos o la almohada integrada) para absorber el exceso de agua sin retorcer la tela. Déjala extendida a la sombra con buena ventilación, dándole la vuelta cada dos horas hasta que tanto el interior del acolchado como los extremos de las cuerdas estén completamente secos.",
+        "Al terminar el verano, repite esta limpieza antes de guardarla en una bolsa transpirable de algodón o rafia dentro de un trastero seco. Guardar una hamaca con restos de crema solar, sudor o humedad ambiental es la causa principal de manchas negras permanentes y debilitamiento de las cuerdas al año siguiente."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Si tu hamaca tiene barras desmontables con mosquetones o pasadores (como algunos modelos de La Siesta), sí puedes retirar las barras de madera y lavar únicamente la tela siguiendo las instrucciones de la etiqueta."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede usar bicarbonato o quitamanchas en una hamaca con barra?",
+      "answer": "Puedes usar una pasta suave de agua y bicarbonato sobre manchas localizadas de tela blanca o clara, aclarando muy bien después. Evita lejía, amoniaco y quitamanchas agresivos que destiñen el tejido y debilitan las cuerdas."
+    },
+    {
+      "question": "¿Cómo quito el verde o verdín de la madera de la barra separadora?",
+      "answer": "Limpia la barra con un paño húmedo y jabón neutro, deja secar por completo a la sombra, pasa una lija muy fina (grano 240–320) en el sentido de la veta y aplica una mano fina de aceite de teca o lasur al agua."
+    },
+    {
+      "question": "¿Puedo colgar la hamaca recién lavada para que se seque más rápido?",
+      "answer": "Sí en modelos de tela fina de una sola capa, siempre a la sombra. En hamacas acolchadas muy pesadas es mejor secarlas primero en horizontal sobre dos sillas o una mesa para que el peso del agua no deforme las costuras."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-colgantes-clasicas-jardin",
+    "mejores-hamacas-dobles-matrimoniales",
+    "la-siesta-brisa-analisis-opiniones",
+    "amazonas-barbados-analisis-opiniones"
+  ]
+}

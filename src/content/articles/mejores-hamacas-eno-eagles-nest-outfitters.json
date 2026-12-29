@@ -1,0 +1,278 @@
+{
+  "id": 244,
+  "slug": "mejores-hamacas-eno-eagles-nest-outfitters",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "hamacas-camping-mosquitera",
+  "title": "Mejores hamacas y accesorios ENO: guía completa de gama",
+  "metaDescription": "Comparamos ENO DoubleNest, SingleNest, JungleNest, Sub6, correas Atlas, toldo ProFly y aislante Vulcan para montar tu equipo en Amazon.",
+  "primaryKeyword": "hamacas ENO",
+  "secondaryKeywords": [
+    "hamacas ENO amazon",
+    "hamacas ENO opiniones",
+    "hamacas ENO medidas",
+    "hamacas ENO precio"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) centrada en hamacas ENO con modelos reales de Amazon.",
+  "amazonBrandsModels": [
+    "ENO DoubleNest",
+    "ENO SingleNest",
+    "ENO JungleNest",
+    "ENO Sub6",
+    "ENO Atlas Straps",
+    "ENO ProFly"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "136–181 kg según modelo",
+    "totalLengthCm": "270–305 cm",
+    "fabricMaterial": "Nailon FreeWave 70D / Ripstop 30D / SilNylon",
+    "mountType": "Correas Atlas / Helios sin nudos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-09",
+  "publishedAt": "2027-04-09",
+  "updatedAt": "2027-04-09",
+  "readTime": "9 min de lectura",
+  "wordCount": 1745,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Dentro del catálogo de Eagles Nest Outfitters (ENO), la ENO DoubleNest es el modelo más polivalente para excursiones y uso ocasional de fin de semana, mientras que la ENO JungleNest es la única preparada de serie para dormir en zonas con mosquitos gracias a su red integrada y ridgeline fija. Si buscas ligereza extrema en travesías, la ENO Sub6 baja a solo 164 g, y las correas Atlas siguen siendo el complemento más robusto de la marca.",
+  "comparisonTable": {
+    "caption": "Comparativa de las principales hamacas y accesorios ENO disponibles en Amazon",
+    "headers": [
+      "Modelo ENO",
+      "Dimensiones",
+      "Peso aprox.",
+      "Carga máx.",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "ENO DoubleNest",
+        "290 × 188 cm",
+        "538 g",
+        "181 kg",
+        "Excursiones, campamento y uso doble puntual"
+      ],
+      [
+        "ENO SingleNest",
+        "290 × 147 cm",
+        "454 g",
+        "181 kg",
+        "Senderismo ligero individual de un día"
+      ],
+      [
+        "ENO JungleNest",
+        "305 × 147 cm",
+        "567 g",
+        "136 kg",
+        "Pernocta en bosque con mosquitera integrada"
+      ],
+      [
+        "ENO Sub6",
+        "267 × 120 cm",
+        "164 g",
+        "136 kg",
+        "Ultraligero minimalista y bikepacking"
+      ],
+      [
+        "ENO Atlas Straps",
+        "274 cm (par)",
+        "255 g",
+        "181 kg",
+        "Suspensión rápida con 30 bucles de ajuste"
+      ],
+      [
+        "ENO ProFly Rain Tarp",
+        "320 × 193 cm",
+        "624 g",
+        "—",
+        "Toldo hexagonal impermeable para lluvia"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ENO DoubleNest Hammock",
+      "badge": "La más vendida de la marca",
+      "bestFor": "Excursionistas, campistas recreativos y parejas que descansan al aire libre",
+      "capacitySpec": "181 kg (400 lb)",
+      "dimensionsSpec": "290 × 188 cm",
+      "priceRange": "75–90 € / USD",
+      "keySpecs": [
+        "Tejido FreeWave de nailon 70D de tacto suave y secado rápido",
+        "Costuras triples entrelazadas de alta resistencia",
+        "Bolsa de compresión integrada que sirve de bolsillo lateral colgada",
+        "Incluye mosquetones de aluminio 7075 aptos para las correas de la marca"
+      ],
+      "pros": [
+        "Anchura enorme de 188 cm que permite tumbarse en diagonal o sentarse de lado",
+        "Durabilidad contrastada con costuras triples que aguantan años de uso intenso",
+        "Se recoge en su propia bolsa en menos de treinta segundos"
+      ],
+      "cons": [
+        "No incluye correas de árbol en la caja; hay que comprarlas aparte",
+        "Con 290 cm de largo se queda justa para dormir varias noches si mides más de 1,80 m"
+      ],
+      "analysis": "La ENO DoubleNest es probablemente la hamaca de acampada recreativa más reconocida del mercado. Su éxito radica en el tejido FreeWave 70D, notablemente más suave y menos ruidoso que los nailon económicos de 210T, combinado con una anchura de casi 1,90 metros que da mucha seguridad al entrar y salir. Aunque la marca la comercializa como doble, en la práctica funciona mejor como una hamaca individual muy espaciosa o para sentarse dos personas a charlar en un mirador. Si tu objetivo es dormir varias noches seguidas en ruta, ten en cuenta que sus 290 cm de largo resultan algo compactos para estaturas altas y necesitarás añadir correas Atlas o Helios por separado.",
+      "queryES": "ENO DoubleNest hamaca",
+      "queryUS": "ENO DoubleNest hammock"
+    },
+    {
+      "name": "ENO JungleNest Hammock",
+      "badge": "Mejor para dormir en montaña",
+      "bestFor": "Campistas que duermen en el bosque y necesitan mosquitera y postura plana",
+      "capacitySpec": "136 kg (300 lb)",
+      "dimensionsSpec": "305 × 147 cm",
+      "priceRange": "110–135 € / USD",
+      "keySpecs": [
+        "Longitud ampliada a 10 pies (305 cm) con nailon ripstop 40D",
+        "Mosquitera integrada extraíble con cremallera curva de doble carro",
+        "Línea estructural (ridgeline) fija con organizador interior colgante",
+        "Peso contenido de 567 g incluyendo la red antimosquitos"
+      ],
+      "pros": [
+        "Incluye ridgeline fija que garantiza la caída perfecta en cada árbol",
+        "Más larga que la DoubleNest para dormir con las piernas más estiradas",
+        "Malla fina transpirable que bloquea mosquitos y jejenes sin sensación de agobio"
+      ],
+      "cons": [
+        "Capacidad máxima limitada a 136 kg frente a los 181 kg de las versiones 70D",
+        "Tampoco incluye correas de suspensión en el paquete estándar"
+      ],
+      "analysis": "Mientras la DoubleNest está pensada para el día, la ENO JungleNest es la respuesta seria de la marca para pernoctar. Al estirar el cuerpo hasta los 305 cm y reducir el ancho a 147 cm, elimina el exceso de tela suelta en los bordes y mejora la alineación diagonal. Su gran baza es la línea estructural (ridgeline) integrada de serie: mantiene siempre la misma tensión de reposo independientemente de lo separados que estén los árboles, además de sostener la mosquitera alejada de la cara sin necesidad de cuerdas improvisadas. Con 567 gramos en la báscula, es una opción muy equilibrada para rutas de varios días en climas templados.",
+      "queryES": "ENO JungleNest hamaca mosquitera",
+      "queryUS": "ENO JungleNest hammock"
+    },
+    {
+      "name": "ENO SingleNest Hammock",
+      "badge": "Compacta para un solo usuario",
+      "bestFor": "Senderistas individuales que buscan menos volumen en la mochila que la DoubleNest",
+      "capacitySpec": "181 kg (400 lb)",
+      "dimensionsSpec": "290 × 147 cm",
+      "priceRange": "60–75 € / USD",
+      "keySpecs": [
+        "Nailon FreeWave 70D con costuras triples",
+        "Peso de 454 g y volumen plegado muy reducido",
+        "Anchura individual de 147 cm más recogida al balancearse"
+      ],
+      "pros": [
+        "84 gramos más ligera y más económica que la DoubleNest",
+        "Menos tela sobrante alrededor de la cara cuando te tumbas en solitario"
+      ],
+      "cons": [
+        "Menos margen para cruzar el cuerpo en diagonal que la versión doble",
+        "Sin correas incluidas en la caja"
+      ],
+      "analysis": "La ENO SingleNest comparte exactamente la misma longitud y resistencia de 181 kg que la DoubleNest, pero recorta la anchura a 147 cm. Para excursiones de un día, pausas en bicicleta o viajeros con mochila pequeña, resulta más fácil de empaquetar y evita que los faldones laterales te tapen la vista del paisaje. No es la mejor opción si mides más de 1,80 m y planeas dormir toda la noche, pero como hamaca ligera de apoyo diario cumple con sobrada fiabilidad.",
+      "queryES": "ENO SingleNest hamaca",
+      "queryUS": "ENO SingleNest hammock"
+    },
+    {
+      "name": "ENO Sub6 Ultralight Hammock",
+      "badge": "La más ligera de ENO",
+      "bestFor": "Amantes del ultraligero, trail runners y bikepacking",
+      "capacitySpec": "136 kg (300 lb)",
+      "dimensionsSpec": "267 × 120 cm",
+      "priceRange": "75–90 € / USD",
+      "keySpecs": [
+        "Tejido ripstop de nailon 30D de 164 gramos de peso total",
+        "Cuerdas Dyneema integradas en los extremos con toggles de aluminio",
+        "Tamaño empaquetado similar al de una manzana"
+      ],
+      "pros": [
+        "Peso pluma de solo 164 g que pasa totalmente desapercibido en cualquier mochila",
+        "Combinada con las correas Helios forma un sistema completo por debajo de 300 g"
+      ],
+      "cons": [
+        "Dimensiones muy justas (267 × 120 cm), poco apta para personas altas o dormilones inquietos",
+        "El tejido 30D exige más cuidado frente a hebillas, cremalleras y ramas"
+      ],
+      "analysis": "La ENO Sub6 lleva la filosofía minimalista al extremo dentro de la marca. Pesa menos que una botella de agua pequeña y cabe en el bolsillo de un pantalón cargo, pero exige aceptar sus compromisos: su longitud de 267 cm y anchura de 120 cm están pensadas para siestas técnicas o noches ligeras en verano para usuarios de complexión media. Su punto fuerte es sustituir los pesados mosquetones metálicos por bucles de Dyneema y topes de aluminio, ahorrando decenas de gramos en los extremos.",
+      "queryES": "ENO Sub6 hamaca ultraligera",
+      "queryUS": "ENO Sub6 ultralight hammock"
+    },
+    {
+      "name": "ENO Atlas Suspension System + ProFly Tarp",
+      "badge": "Accesorios clave del ecosistema",
+      "bestFor": "Completar cualquier hamaca ENO con montaje rápido y protección frente a la lluvia",
+      "capacitySpec": "181 kg (Atlas Straps)",
+      "dimensionsSpec": "Atlas 274 cm / ProFly 320 × 193 cm",
+      "priceRange": "35–95 € / USD por accesorio",
+      "keySpecs": [
+        "Correas Atlas de poliéster de 2,5 cm con 30 puntos de anclaje sin nudos",
+        "Toldo ProFly en ripstop 210D con recubrimiento PU y costuras selladas",
+        "Seis puntos de anclaje en el ProFly para tensado rápido ante ráfagas"
+      ],
+      "pros": [
+        "Las correas Atlas permiten ajustar la altura en segundos sin saber hacer nudos",
+        "El ProFly ofrece buena cobertura diagonal frente a lluvia moderada"
+      ],
+      "cons": [
+        "Las correas Atlas pesan 255 g; si buscas menos peso es mejor elegir las ENO Helios"
+      ],
+      "analysis": "Una peculiaridad importante al comprar ENO en Amazon es que sus hamacas vienen sin correas de árbol. Las ENO Atlas son las más populares por su sencillez: rodeas el tronco, pasas la cinta por el bucle principal y enganchas el mosquetón en cualquiera de sus 15 anillas por lado. Si además vas a pernoctar, el toldo ENO ProFly de corte hexagonal añade 624 g y cubre sobradamente la DoubleNest o la JungleNest frente a chubascos nocturnos.",
+      "queryES": "ENO Atlas correas ProFly toldo",
+      "queryUS": "ENO Atlas hammock straps ProFly rain tarp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-entender-gama-eno-sin-equivocarse",
+      "heading": "Cómo entender la gama ENO sin equivocarse al comprar",
+      "level": 2,
+      "paragraphs": [
+        "Eagles Nest Outfitters organiza su catálogo por escenario de uso y densidad de tejido. El error más frecuente entre compradores primerizos en Amazon es adquirir la DoubleNest pensando que es la mejor para dormir varias noches en montaña o que incluye correas en la caja. En realidad, ENO separa la hamaca del sistema de suspensión para que elijas entre las resistentes correas Atlas (255 g) o las ligeras Helios de Dyneema (122 g).",
+        "Si tu objetivo es el descanso recreativo, la playa o llevarla en el maletero del coche, la serie FreeWave 70D (SingleNest y DoubleNest) es prácticamente indestructible. Si en cambio buscas pernocta seria en bosque con insectos, debes mirar directamente hacia la JungleNest y sumar un toldo como el ProFly y un aislante inferior tipo Vulcan Underquilt cuando las noches bajen de 15 °C."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Recuerda añadir un juego de correas al carrito si compras tu primera hamaca ENO: ni la SingleNest, ni la DoubleNest ni la JungleNest traen cintas de árbol incluidas de serie."
+      }
+    },
+    {
+      "id": "complementos-eno-para-frio-y-lluvia",
+      "heading": "Aislamiento y refugio: ProFly Tarp y Vulcan Underquilt",
+      "level": 2,
+      "paragraphs": [
+        "Dormir en una hamaca de nailon sin aislamiento inferior provoca pérdida de calor por convección en la espalda incluso con temperaturas suaves de 16 o 18 °C, ya que tu propio peso aplasta el saco de dormir debajo del cuerpo. Para evitarlo, ENO ofrece el aislante colgante Vulcan Underquilt, que se suspende por debajo de la hamaca sin comprimirse y mantiene una cámara de aire caliente.",
+        "Para la lluvia, el toldo ProFly (320 × 193 cm) es el estándar versátil de la marca gracias a su forma hexagonal que bloquea el agua sin añadir peso excesivo. Si acampas en zonas expuestas a viento fuerte, conviene añadir piquetas de aluminio en los cuatro vértices laterales y orientar la cumbrera en dirección al viento dominante."
+      ],
+      "bullets": [
+        "Atlas Straps: máxima durabilidad y facilidad de ajuste sin nudos (255 g).",
+        "Helios Straps: mitad de peso (122 g) usando cuerda Dyneema microajustable.",
+        "Vulcan Underquilt: rango de confort aproximado de -1 °C a 10 °C según saco superior."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué modelo ENO elegir según tu perfil de uso",
+    "paragraphs": [
+      "Para un primer contacto con la marca, excursiones de domingo, jardín o viajes informales, la ENO DoubleNest combinada con unas correas Atlas es la apuesta más segura y duradera. Su tela amplia perdona errores de colocación y aguanta hasta 181 kg sin esfuerzo.",
+      "Para dormir en el monte varias noches seguidas con mosquitos, elige la ENO JungleNest: te ahorra comprar mosquitera aparte y su ridgeline fija mejora mucho la postura. Y si cuentas cada gramo en rutas largas de verano, la Sub6 junto con correas Helios reduce el volumen de descanso al tamaño de un puño."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las hamacas ENO incluyen las correas para atar a los árboles?",
+      "answer": "No, las hamacas ENO como DoubleNest, SingleNest, JungleNest o Sub6 incluyen únicamente la hamaca y sus mosquetones o conectores finales. Las correas de suspensión (Atlas o Helios) deben comprarse por separado."
+    },
+    {
+      "question": "¿Pueden dormir dos adultos en una ENO DoubleNest?",
+      "answer": "Aunque soporta 181 kg, dormir dos adultos toda la noche en una misma hamaca de 290 × 188 cm resulta incómodo porque la gravedad empuja ambos cuerpos hacia el centro. Está pensada para descansar sentado en pareja o dormir solo con mucha amplitud."
+    },
+    {
+      "question": "¿Qué diferencia hay entre las correas ENO Atlas y las Helios?",
+      "answer": "Las Atlas están hechas íntegramente de cinta de poliéster con bucles cosidos, pesan 255 g y son muy rápidas de usar. Las Helios combinan cinta de protección para el árbol con cuerda Dyneema tipo whoopie sling, pesando solo 122 g."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-camping-ultraligeras",
+    "mejores-hamacas-camping-mosquitera",
+    "eno-doublenest-analisis-opiniones",
+    "dd-frontline-hammock-analisis-opiniones"
+  ]
+}

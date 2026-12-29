@@ -1,0 +1,254 @@
+{
+  "id": 21,
+  "slug": "songmics-gdc102-hamaca-con-soporte-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "hamacas-con-soporte",
+  "title": "Songmics GDC102 con soporte metálico: análisis y opiniones",
+  "metaDescription": "Revisamos la hamaca doble Songmics GDC102 con soporte de acero ajustable (240 kg): estabilidad, altura en 5 puntos y duelo con Vivere.",
+  "primaryKeyword": "Songmics GDC102",
+  "secondaryKeywords": [
+    "Songmics GDC102 amazon",
+    "Songmics GDC102 opiniones",
+    "Songmics GDC102 medidas",
+    "Songmics GDC102 precio"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en Songmics GDC102 con modelos reales de Amazon.",
+  "amazonBrandsModels": [
+    "Songmics GDC102",
+    "Vivere UHSDO9",
+    "Amazon Basics Hamaca Doble Soporte"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "240 kg",
+    "totalLengthCm": "300 cm (soporte)",
+    "fabricMaterial": "Algodón-poliéster 380 g/m²",
+    "mountType": "Soporte acero 5 niveles"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "9 min de lectura",
+  "wordCount": 1752,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Songmics GDC102 es una de las hamacas dobles con soporte más robustas de Amazon gracias a su capacidad certificada de 240 kg, un tejido mixto de 380 g/m² y un bastidor de acero de 300 cm con 5 niveles de altura. Supera en margen de carga a la Vivere UHSDO9 (204 kg) y ofrece mejor ajuste que la alternativa de Amazon Basics, aunque su estructura ocupa algo más de largo.",
+  "comparisonTable": {
+    "caption": "Duelo directo: Songmics GDC102 frente a sus dos rivales principales con soporte",
+    "headers": [
+      "Modelo",
+      "Carga máxima",
+      "Largo soporte",
+      "Tejido",
+      "Niveles de altura",
+      "Superficie tela"
+    ],
+    "rows": [
+      [
+        "Songmics GDC102",
+        "240 kg",
+        "300 cm",
+        "70 % algodón / 30 % poliéster (380 g/m²)",
+        "5 posiciones",
+        "210 × 150 cm"
+      ],
+      [
+        "Vivere UHSDO9",
+        "204 kg",
+        "274 cm",
+        "100 % algodón tupido",
+        "6 posiciones",
+        "240 × 160 cm"
+      ],
+      [
+        "Amazon Basics Hamaca Doble Soporte",
+        "181 kg",
+        "274 cm",
+        "100 % algodón",
+        "6 posiciones",
+        "235 × 150 cm"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Songmics GDC102",
+      "badge": "Producto analizado",
+      "bestFor": "Parejas o usuarios altos que priorizan rigidez estructural y 240 kg de carga",
+      "capacitySpec": "240 kg",
+      "dimensionsSpec": "Tela 210 × 150 cm / Soporte 300 × 90 × 95 cm",
+      "priceRange": "95–125 € / USD",
+      "keySpecs": [
+        "Estructura tubular de acero con recubrimiento en polvo negro de 300 cm de largo",
+        "Capacidad de carga estática probada de hasta 240 kg",
+        "Tela doble de 380 g/m² (70 % algodón y 30 % poliéster)",
+        "Ajuste rápido de altura en 5 orificios por cada brazo del soporte",
+        "Topes antideslizantes en las cuatro patas y montaje sin herramientas"
+      ],
+      "pros": [
+        "Capacidad de 240 kg líder en su rango de precio, ideal para uso compartido sin crujidos",
+        "Mezcla algodón-poliéster de 380 g/m² que cede menos y seca más rápido que el algodón puro",
+        "Soporte de 300 cm compatible a futuro con otras hamacas de hasta 330 cm"
+      ],
+      "cons": [
+        "Los 300 cm de largo del bastidor exigen terrazas algo más amplias que la Vivere (274 cm)",
+        "Superficie útil de tela (210 cm) ligeramente más corta que en hamacas brasileñas clásicas"
+      ],
+      "analysis": "El punto fuerte de la Songmics GDC102 está en la ingeniería de su bastidor. Mientras muchos conjuntos económicos se quedan en 274 cm de envergadura con tubos más finos, Songmics estira la base hasta los 300 cm y refuerza las uniones con pasadores de bloqueo metálicos que aguantan hasta 240 kg. En la práctica, esa cifra aporta una tranquilidad enorme cuando dos adultos se sientan juntos o cuando te tumbas de golpe sin miedo a flexiones laterales. Su tela mezcla un 70 % de algodón para mantener un tacto cálido y transpirable con un 30 % de poliéster que aporta estabilidad dimensional: no se da de sí tan rápido como el algodón 100 % y resiste mejor el desgaste por roce en los extremos. Los 5 niveles de regulación permiten afinar la altura del centro para que quede a unos 45 cm del suelo según el peso del usuario. Es una compra muy equilibrada si tienes espacio para los 3 metros de base y quieres máxima solidez.",
+      "queryES": "Songmics GDC102 hamaca doble con soporte",
+      "queryUS": "Songmics GDC102 double hammock with steel stand"
+    },
+    {
+      "name": "Vivere UHSDO9",
+      "badge": "Rival directo",
+      "bestFor": "Quienes prefieren algodón 100 % más largo y un soporte algo más compacto",
+      "capacitySpec": "204 kg",
+      "dimensionsSpec": "Tela 240 × 160 cm / Soporte 274 cm",
+      "priceRange": "115–145 € / USD",
+      "keySpecs": [
+        "Soporte de acero de 274 cm con acabado en polvo resistente",
+        "Tela 100 % algodón brasileño de 240 × 160 cm",
+        "Capacidad máxima de 204 kg",
+        "Incluye bolsa de transporte con cremallera",
+        "Montaje en 10 minutos sin llaves ni destornilladores"
+      ],
+      "pros": [
+        "Tela 30 cm más larga y 10 cm más ancha que la Songmics GDC102",
+        "Soporte de 274 cm que encaja mejor en terrazas urbanas medianas",
+        "Tacto de algodón puro muy suave y amplia variedad de colores rayados"
+      ],
+      "cons": [
+        "Capacidad máxima inferior (204 kg frente a los 240 kg de Songmics)",
+        "El algodón 100 % se estira más durante las primeras semanas y tarda más en secar"
+      ],
+      "analysis": "La Vivere UHSDO9 es el competidor natural de la Songmics GDC102 y gana en dos aspectos concretos: dimensiones de la tela y compacidad de la base. Su paño de 240 × 160 cm ofrece mayor holgura para personas de más de 1,85 m que disfrutan cruzándose en diagonal, y su bastidor de 274 cm ahorra 26 cm valiosos en balcones o patios estrechos. A cambio, cuesta habitualmente entre 15 y 25 euros más y su límite de 204 kg deja algo menos de margen para dos personas corpulentas que la Songmics.",
+      "queryES": "Vivere UHSDO9 hamaca doble soporte acero",
+      "queryUS": "Vivere UHSDO9 double cotton hammock with stand"
+    },
+    {
+      "name": "Amazon Basics Hamaca Doble Soporte",
+      "badge": "Alternativa económica",
+      "bestFor": "Presupuestos ajustados para uso individual amplio o pareja ligera",
+      "capacitySpec": "181 kg",
+      "dimensionsSpec": "Tela 235 × 150 cm / Soporte 274 cm",
+      "priceRange": "80–105 € / USD",
+      "keySpecs": [
+        "Soporte metálico tubular de 274 cm de longitud",
+        "Tela de algodón de 235 × 150 cm",
+        "Capacidad máxima de 181 kg",
+        "6 posiciones de enganche en los extremos",
+        "Incluye funda de transporte"
+      ],
+      "pros": [
+        "Precio de entrada atractivo cuando está en oferta",
+        "Montaje sencillo y buena superficie de tela para una persona"
+      ],
+      "cons": [
+        "Límite de 181 kg notablemente inferior al de Songmics GDC102 (240 kg)",
+        "Pintura y soldaduras menos refinadas si queda expuesta a humedad constante"
+      ],
+      "analysis": "La propuesta de Amazon Basics replica la geometría clásica de 274 cm, pero recorta la capacidad certificada hasta los 181 kg. Para una sola persona funciona perfectamente y su tela de algodón de 235 × 150 cm es cómoda; sin embargo, si planeas usarla en pareja con frecuencia, la diferencia de precio frente a la Songmics GDC102 es pequeña y compensa dar el salto a los 240 kg y mayor grosor de tejido.",
+      "queryES": "Amazon Basics hamaca doble con soporte",
+      "queryUS": "Amazon Basics double hammock with stand"
+    }
+  ],
+  "sections": [
+    {
+      "id": "analisis-estructura-acero-y-estabilidad",
+      "heading": "Análisis de la estructura de acero y estabilidad en 5 niveles",
+      "level": 2,
+      "paragraphs": [
+        "El soporte de la Songmics GDC102 está formado por cinco piezas tubulares de acero con recubrimiento en polvo negro mate que se ensamblan mediante botones de resorte y tuercas de mariposa sin necesidad de herramienta adicional. Al alcanzar los 300 cm de longitud total y 90 cm de ancho en los pies transversales, la huella en el suelo es muy estable: incluso balanceándote con suavidad, las patas con topes de goma evitan desplazamientos sobre baldosas o tarima exterior.",
+        "Cada brazo inclinado integra cinco orificios espaciados verticalmente donde se enganchan las cadenas o argollas de la tela. Esta regulación resulta imprescindible porque permite adaptar la curvatura en sonrisa de 30 grados tanto a un usuario ligero de 60 kg como a una pareja de 170 kg combinados. En el primer caso conviene usar los puntos intermedios; con cargas altas, subir al cuarto o quinto nivel evita que el centro toque el suelo."
+      ],
+      "bullets": [
+        "Tiempo real de montaje entre una persona: unos 10–12 minutos.",
+        "Peso total del conjunto embalado: aproximadamente 14,5 kg.",
+        "Patas con tapones plásticos que protegen suelos de gres o madera de terraza."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Si dejas el soporte montado en jardín sobre césped húmedo, revisa cada temporada las uniones inferiores de los tubos y aplica un toque de vaselina o spray anticorrosivo en los tornillos."
+      }
+    },
+    {
+      "id": "tejido-380-gm2-frente-a-algodon-puro",
+      "heading": "Tejido de 380 g/m²: ventajas reales frente al algodón 100 %",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los aciertos de la Songmics GDC102 es abandonar el algodón puro fino de 250 g/m² en favor de una mezcla 70 % algodón y 30 % poliéster con un gramaje de 380 g/m². Al tacto sigue resultando cálida, mate y transpirable para echar una siesta en pantalón corto, pero el aporte sintético frena el estiramiento progresivo que sufren las telas puramente vegetales tras varias semanas de tensión.",
+        "Otro beneficio práctico es la resistencia a la tracción en los extremos donde convergen los cordones de suspensión. La tela soporta sin deformarse la carga dinámica al sentarse y secará antes que un algodón grueso si la sorprende un chaparrón puntual. Aun así, no es un tejido impermeable tipo HamacTex: conviene descolgar la tela en segundos y guardarla bajo techo cuando llueva varios días seguidos."
+      ],
+      "table": {
+        "caption": "Comportamiento práctico del tejido Songmics GDC102 según escenario de uso",
+        "headers": [
+          "Escenario de uso",
+          "Comportamiento GDC102",
+          "Recomendación"
+        ],
+        "rows": [
+          [
+            "Uso diario individual (70–95 kg)",
+            "Muy firme, sin hundimiento lumbar",
+            "Posición 2 o 3 en el soporte"
+          ],
+          [
+            "Uso en pareja (140–190 kg)",
+            "Estable y silenciosa dentro de los 240 kg",
+            "Posición 4 o 5 para mantener 45 cm libres"
+          ],
+          [
+            "Sol intenso y rocío nocturno",
+            "Resiste bien UV moderado; absorbe rocío",
+            "Recoger la tela por la noche"
+          ],
+          [
+            "Lavado de mantenimiento",
+            "Lavable a mano o programa delicado 30 °C",
+            "Secar al aire sin secadora"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "medidas-espacio-minimo-y-compatibilidad",
+      "heading": "Medidas exactas: ¿cabe en tu terraza o balcón?",
+      "level": 2,
+      "paragraphs": [
+        "Antes de pulsar comprar en Amazon, saca el metro y comprueba el espacio libre. El soporte de la Songmics GDC102 mide 300 cm de largo de punta a punta y 90 cm de ancho en la base. A esa huella debes sumar al menos 40 cm libres a uno de los lados para poder sentarte cómodamente sin tropezar con la barandilla o una maceta. En balcones estrechos de menos de 320 cm de largo, este modelo no cabrá.",
+        "La ventaja de sus 300 cm de envergadura es la compatibilidad futura: si dentro de unos años quieres cambiar la tela original por otra hamaca brasileña o de exterior (por ejemplo de 310 a 330 cm de largo total), el bastidor te servirá sin problemas regulando la altura de los ganchos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo elegir Songmics GDC102 y cuándo optar por Vivere UHSDO9",
+    "paragraphs": [
+      "Elige la Songmics GDC102 si buscas la mayor capacidad de carga posible (240 kg) al menor coste, si vais a usarla dos adultos con frecuencia o si prefieres una tela que se estire menos con el paso de los meses. Sus 300 cm de soporte también la hacen más versátil para recambios futuros de hamacas estándar.",
+      "Por el contrario, da el salto a la Vivere UHSDO9 si tu terraza mide justo entre 285 y 300 cm (donde los 274 cm del soporte Vivere marcan la diferencia entre caber o no caber), si mides más de 1,85 m y valoras esos 30 cm extra de tela (240 × 160 cm), o si te enamora el tacto 100 % algodón puro. Ambas se montan en diez minutos sin herramientas y lideran con justicia las ventas en Amazon."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Songmics GDC102 aguanta realmente 240 kg entre dos personas?",
+      "answer": "Sí, su estructura de acero de 300 cm y las juntas reforzadas están probadas para una carga estática de 240 kg. Para dos adultos que sumen entre 140 y 190 kg ofrece un margen de seguridad cómodo incluso al sentarse y levantarse, siempre que los pasadores queden bien apretados."
+    },
+    {
+      "question": "¿Incluye bolsa de transporte o funda para guardarla?",
+      "answer": "Dependiendo del lote y el color en Amazon, algunos packs de Songmics GDC102 incluyen bolsa para la tela, mientras que el soporte metálico desmontado en 5 tubos se guarda en su caja o en un rincón del trastero. Revisa la ficha exacta del vendedor antes de confirmar el pedido."
+    },
+    {
+      "question": "¿Se puede dejar el soporte metálico de la Songmics GDC102 todo el año fuera?",
+      "answer": "El acero lleva recubrimiento en polvo anticorrosivo y resiste bien el exterior durante primavera y verano. Sin embargo, para evitar oxidación en las uniones interiores de los tubos por agua estancada, conviene desmontarlo en invierno o cubrirlo con una funda impermeable tras retirar la tela."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-calidad-precio",
+    "mejores-hamacas-con-soporte-jardin-terraza",
+    "mejores-soportes-universales-hamacas",
+    "vivere-uhsdo9-analisis-opiniones"
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "id": 72,
+  "slug": "la-siesta-carolina-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "hamacas-colgantes-clasicas",
+  "title": "La Siesta Carolina: análisis de la hamaca colombiana doble",
+  "metaDescription": "Reseña técnica de la La Siesta Carolina tejida en Colombia: bordes reforzados anti-desgarro, tallas (Single/Double/Kingsize) y durabilidad.",
+  "primaryKeyword": "La Siesta Carolina",
+  "secondaryKeywords": [
+    "La Siesta Carolina amazon",
+    "La Siesta Carolina opiniones",
+    "La Siesta Carolina medidas",
+    "La Siesta Carolina precio"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en La Siesta Carolina con modelos reales de Amazon.",
+  "amazonBrandsModels": [
+    "La Siesta Carolina",
+    "Tropilex Doble Colombiana",
+    "Amazonas Barbados"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "160 kg (Doble) / 200 kg (Kingsize)",
+    "totalLengthCm": "350 cm (Doble) / 400 cm (Kingsize)",
+    "fabricMaterial": "100 % algodón orgánico certificado GOTS",
+    "mountType": "2 puntos 30° (mín. 310 cm)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-07",
+  "publishedAt": "2027-01-07",
+  "updatedAt": "2027-01-07",
+  "readTime": "7 min de lectura",
+  "wordCount": 1358,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La La Siesta Carolina (en talla Double de 350 × 160 cm) es una de las hamacas clásicas colombianas mejor acabadas del mercado gracias a su algodón orgánico certificado GOTS, sus 76 cuerdas de suspensión y sus bordes reforzados a prueba de desgarros. Soporta 160 kg y ofrece una suavidad y transpirabilidad superiores para porches y jardines sombreados, aunque requiere guardarse ante lluvia continua.",
+  "comparisonTable": {
+    "caption": "La Siesta Carolina Doble frente a sus alternativas directas",
+    "headers": [
+      "Modelo",
+      "Material",
+      "Medidas tela",
+      "Largo total",
+      "Carga máx.",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "La Siesta Carolina Double",
+        "100 % algodón orgánico GOTS",
+        "230 × 160 cm",
+        "350 cm",
+        "160 kg",
+        "85–110 €"
+      ],
+      [
+        "Tropilex Doble Colombiana",
+        "70 % algodón / 30 % poliéster",
+        "230 × 160 cm",
+        "350 cm",
+        "160 kg",
+        "65–85 €"
+      ],
+      [
+        "Amazonas Barbados",
+        "85 % algodón / 15 % poliéster (400 g/m²)",
+        "230 × 150 cm",
+        "340 cm",
+        "200 kg",
+        "65–85 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "La Siesta Carolina Double Algodón Orgánico",
+      "badge": "Protagonista analizado",
+      "bestFor": "Descanso diario bajo sombra de árboles, porches cubiertos e interiores amplios",
+      "capacitySpec": "160 kg",
+      "dimensionsSpec": "350 cm largo total (tela 230 × 160 cm)",
+      "priceRange": "85–110 € / USD",
+      "keySpecs": [
+        "Tejido 100 % algodón orgánico de fibra larga con certificación GOTS",
+        "Fabricación artesanal en Colombia con bordes reforzados mediante doble trama",
+        "76 cordones de suspensión que distribuyen la carga de forma uniforme",
+        "Disponible en tallas Single (140 cm), Double (160 cm) y Kingsize (180 cm)",
+        "Lavable a máquina a 30 °C en programa suave"
+      ],
+      "pros": [
+        "Tacto ultrasuave y frescor insuperable en verano sin electricidad estática",
+        "Orillo reforzado muy resistente a roces y deshilachados con el paso de los años",
+        "76 cuerdas de reparto que eliminan puntos de presión en espalda y caderas"
+      ],
+      "cons": [
+        "El algodón puro absorbe humedad si queda fuera bajo lluvia y tarda en secar",
+        "No incluye cuerdas ni mosquetones de montaje en la caja"
+      ],
+      "analysis": "La La Siesta Carolina representa la esencia de la hamaca tradicional colombiana llevada a estándares de control de calidad europeos. Frente a hamacas genéricas con apenas 20 o 30 cordones en los extremos, la versión Double integra 76 cabos de suspensión que abren el lienzo de 160 cm de manera uniforme y evitan que los bordes se claven en la nuca o detrás de las rodillas. El detalle técnico más importante está en su orillo: la densidad de hilos se duplica en los laterales de la tela, justo donde la mayoría de hamacas económicas empiezan a deshilacharse tras dos temporadas. Al estar tejida en algodón orgánico de fibra larga GOTS, su suavidad es difícil de igualar en interiores o porches sombreados, aunque conviene tener presente que no es un tejido impermeable para dejar abandonado bajo tormentas.",
+      "queryES": "La Siesta Carolina hamaca doble algodon",
+      "queryUS": "La Siesta Carolina organic cotton double hammock"
+    },
+    {
+      "name": "Tropilex Doble Colombiana",
+      "badge": "Alternativa más económica",
+      "bestFor": "Presupuestos algo más ajustados que prefieren mezcla con poliéster",
+      "capacitySpec": "160 kg",
+      "dimensionsSpec": "350 cm largo total (tela 230 × 160 cm)",
+      "priceRange": "65–85 € / USD",
+      "keySpecs": [
+        "70 % algodón y 30 % poliéster certificado OEKO-TEX",
+        "Medidas idénticas de 230 × 160 cm y 350 cm de largo total",
+        "Lazo abierto colombiano para enganche rápido",
+        "Bolsa de almacenamiento a juego incluida"
+      ],
+      "pros": [
+        "Cuesta unos 20–25 euros menos con dimensiones equivalentes",
+        "El 30 % de poliéster reduce el estiramiento y seca más rápido"
+      ],
+      "cons": [
+        "Tacto ligeramente menos fresco que el algodón orgánico 100 %",
+        "Menor número de cuerdas de suspensión que la Carolina"
+      ],
+      "analysis": "Si te atrae el formato colombiano de 350 × 160 cm pero quieres gastar algo menos o buscas una tela que ceda menos con la humedad nocturna, la Tropilex Doble es la alternativa más directa. Comparte medidas exactas y estética de colores vivos, cambiando el algodón puro por una mezcla 70/30 muy práctica para terrazas semiabiertas.",
+      "queryES": "Tropilex hamaca doble colombiana",
+      "queryUS": "Tropilex double Colombian hammock"
+    },
+    {
+      "name": "Amazonas Barbados Hamaca Brasileña",
+      "badge": "Alternativa de mayor carga (200 kg)",
+      "bestFor": "Quienes priorizan gramaje extragrueso de 400 g/m² y carga de 200 kg",
+      "capacitySpec": "200 kg",
+      "dimensionsSpec": "340 cm largo total (tela 230 × 150 cm)",
+      "priceRange": "65–85 € / USD",
+      "keySpecs": [
+        "Gramaje extragrueso de 400 g/m² (85 % algodón reciclado, 15 % poliéster)",
+        "Capacidad máxima de 200 kg",
+        "Superficie de 230 × 150 cm",
+        "Compatible con soportes de 300 a 340 cm"
+      ],
+      "pros": [
+        "Soporta 40 kg más de carga nominal que la Carolina Double",
+        "Tejido más denso y robusto al tacto"
+      ],
+      "cons": [
+        "10 cm más estrecha (150 cm frente a 160 cm de La Siesta)",
+        "Menos fresca en días de calor húmedo por su grosor de 400 g/m²"
+      ],
+      "analysis": "La Amazonas Barbados compite en precio por debajo de la Carolina ofreciendo una tela más pesada (400 g/m²) y 200 kg de carga máxima. Es preferible si la van a usar dos adultos de peso combinado elevado, mientras que la La Siesta Carolina gana en anchura útil (160 cm), suavidad del algodón orgánico y frescor veraniego.",
+      "queryES": "Amazonas Barbados hamaca doble",
+      "queryUS": "Amazonas Barbados double hammock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tallas-carolina-single-double-kingsize",
+      "heading": "Single, Double o Kingsize: qué talla de La Siesta Carolina elegir",
+      "level": 2,
+      "paragraphs": [
+        "La Siesta comercializa la familia Carolina en tres tamaños claramente diferenciados: Single (140 cm de ancho, 300 cm de largo, 120 kg), Double (160 cm de ancho, 350 cm de largo, 160 kg) y Kingsize (180 cm de ancho, 400 cm de largo, 200 kg). Aunque parezca lógico comprar la Single para una persona, en hamacas sin barra esa elección suele ser un error ergonómico.",
+        "La talla Double (160 cm) es el punto dulce para casi cualquier usuario individual: te da espacio de sobra para tumbarte en diagonal a 30 grados con la espalda recta, y permite compartirla puntualmente con un niño o pareja. Reserva la talla Single solo para balcones o árboles muy próximos (270 cm de separación), y elige la Kingsize únicamente si dispones de 360 cm libres entre anclajes y la usarán dos adultos habitualmente."
+      ],
+      "bullets": [
+        "Single (300 × 140 cm): distancia mínima 270 cm; carga 120 kg.",
+        "Double (350 × 160 cm): distancia mínima 310 cm; carga 160 kg (la más recomendada).",
+        "Kingsize (400 × 180 cm): distancia mínima 360 cm; carga 200 kg."
+      ]
+    },
+    {
+      "id": "cuidado-algodon-gots",
+      "heading": "Cómo cuidar y lavar el algodón orgánico para que dure diez años",
+      "level": 2,
+      "paragraphs": [
+        "El algodón orgánico de fibra larga de la Carolina no lleva tratamientos químicos hidrofugantes artificiales, lo que explica su tacto natural sobre la piel pero exige un cuidado básico. Nunca la guardes húmeda dentro de una bolsa cerrada, ya que aparecerán manchas negras de moho en 48 horas; si se moja por un rocío matutino, déjala extendida al sol hasta que seque por completo.",
+        "Para limpiarla al final del verano, ata las puntas de las cuerdas de cada extremo con una cinta de tela para evitar enredos y métela en la lavadora en ciclo delicado a 30 °C sin suavizante ni secadora. Cuélgala después para que seque al aire manteniendo su forma original."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Si buscas exactamente el mismo diseño y medidas de la La Siesta Carolina pero quieres dejarla todo el verano bajo la lluvia sin preocuparte, elige su hermana sintética: la La Siesta Brisa en fibra HamacTex."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra: para quién es la La Siesta Carolina",
+    "paragraphs": [
+      "La La Siesta Carolina Double es una compra sobresaliente si valoras la calidad textil artesanal, la certificación ecológica GOTS sin químicos agresivos y el confort de dormir en diagonal en un porche, salón o jardín sombreado. Sus bordes reforzados y sus 76 cuerdas de reparto justifican el pequeño sobreprecio frente a hamacas económicas que pierden tensión en un par de temporadas.",
+      "Antes de añadirla al carrito, verifica dos detalles: mide que tengas al menos 310 cm entre tus árboles o postes (o usa un soporte de 320–360 cm como el La Siesta Nautico o Canoa) y recuerda adquirir por separado un kit de correas o fijación a pared si aún no dispones de anclajes."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La La Siesta Carolina incluye cuerdas o correas para colgarla?",
+      "answer": "No, la La Siesta Carolina viene únicamente con la hamaca y su bolsa o banda de presentación, sin correas para árboles ni ganchos de pared. Si la vas a colgar entre árboles, necesitarás un kit de correas anchas tipo tree straps de al menos 3 metros."
+    },
+    {
+      "question": "¿Cuánto cede el algodón de la La Siesta Carolina con el uso?",
+      "answer": "Como toda hamaca tejida en algodón 100 %, durante las primeras 10 a 15 horas de uso la trama se asienta y puede alargarse entre un 5 % y un 8 % (unos 15 a 20 cm en total). Conviene colgarla inicialmente un poco más alta y reajustar las correas tras la primera semana."
+    },
+    {
+      "question": "¿Cabe la La Siesta Carolina Double en un soporte estándar de 275 cm como el Vivere 9SB?",
+      "answer": "Queda demasiado justa porque la Carolina Double mide 350 cm de largo total. Aunque podrías colgarla acortando las cuerdas o en el orificio más alto, funcionará mucho mejor en soportes de 310 a 360 cm como el La Siesta Nautico o el Sunnydaze de 12 pies."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-colgantes-clasicas-jardin",
+    "mejores-hamacas-dobles-matrimoniales",
+    "la-siesta-brisa-analisis-opiniones",
+    "amazonas-barbados-analisis-opiniones"
+  ]
+}

@@ -1,0 +1,262 @@
+{
+  "id": 255,
+  "slug": "hamacas-impermeables-exterior-lluvia-uv",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "hamacas-colgantes-clasicas",
+  "title": "Mejores hamacas impermeables resistentes a lluvia y rayos UV",
+  "metaDescription": "Guía de hamacas para dejar todo el verano fuera sin moho: HamacTex (La Siesta Brisa), EllTex (Amazonas Salsa) y acrílico Sunbrella.",
+  "primaryKeyword": "hamacas impermeables exterior",
+  "secondaryKeywords": [
+    "hamacas impermeables exterior amazon",
+    "hamacas impermeables exterior opiniones",
+    "hamacas impermeables exterior medidas",
+    "hamacas impermeables exterior precio"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en hamacas impermeables exterior con modelos reales de Amazon.",
+  "amazonBrandsModels": [
+    "La Siesta Brisa",
+    "Amazonas Salsa",
+    "Vivere Sunbrella",
+    "Fatboy Headdemock Superb"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "150–205 kg",
+    "totalLengthCm": "310–350 cm",
+    "fabricMaterial": "HamacTex / EllTex / Sunbrella / Olefin",
+    "mountType": "Exterior continuo (30° o soporte)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-15",
+  "publishedAt": "2027-04-15",
+  "updatedAt": "2027-04-15",
+  "readTime": "8 min de lectura",
+  "wordCount": 1632,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las mejores hamacas impermeables para exterior no llevan plásticos rígidos, sino fibras hidrofóbicas de secado rápido que imitan el tacto del algodón sin pudrirse. La La Siesta Brisa (HamacTex) lidera en resistencia al agua y facilidad de lavado; la Amazonas Salsa (EllTex) ofrece tacto muy suave a menor precio; y la Vivere Sunbrella destaca en resistencia UV extrema para zonas muy soleadas.",
+  "comparisonTable": {
+    "caption": "Comparativa de hamacas resistentes a lluvia y rayos UV para exterior",
+    "headers": [
+      "Modelo",
+      "Fibra técnica",
+      "Medidas de tela",
+      "Largo total",
+      "Carga máx.",
+      "Secado tras lluvia"
+    ],
+    "rows": [
+      [
+        "La Siesta Brisa",
+        "HamacTex (100 % polipropileno)",
+        "230 × 160 cm",
+        "350 cm",
+        "160 kg",
+        "Muy rápido (1–2 horas)"
+      ],
+      [
+        "Amazonas Salsa",
+        "EllTex (55 % algodón / 45 % poliéster)",
+        "210 × 140 cm",
+        "310 cm",
+        "150 kg",
+        "Rápido (2–4 horas)"
+      ],
+      [
+        "Vivere Sunbrella",
+        "Acrílico Sunbrella teñido en masa",
+        "240 × 160 cm",
+        "360 cm",
+        "204 kg",
+        "Muy rápido (1–2 horas)"
+      ],
+      [
+        "Fatboy Headdemock Superb",
+        "Olefin hidrofóbico + relleno rápido",
+        "270 × 138 cm",
+        "Soporte 330 cm",
+        "150 kg",
+        "Moderado-rápido (acolchada)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "La Siesta Brisa",
+      "badge": "Mejor fibra todo-clima",
+      "bestFor": "Jardines húmedos o costeros donde la hamaca se queda fuera todo el verano",
+      "capacitySpec": "160 kg",
+      "dimensionsSpec": "230 × 160 cm (largo total 350 cm)",
+      "priceRange": "85–110 € / USD",
+      "keySpecs": [
+        "Tejido HamacTex (polipropileno desarrollado específicamente para exterior)",
+        "Bordes reforzados dobles resistentes al desgarro",
+        "76 cuerdas de suspensión para distribución uniforme de presión",
+        "Secado ultrarrápido y resistente al moho",
+        "Lavable a máquina a 30 °C en ciclo suave"
+      ],
+      "pros": [
+        "No absorbe agua dentro de la fibra, por lo que seca en poco tiempo al salir el sol",
+        "Tacto sorprendentemente cercano al algodón pese a ser 100 % sintética",
+        "Colores muy estables frente a la radiación ultravioleta"
+      ],
+      "cons": [
+        "Con 350 cm de largo total necesita distancia mínima de unos 310 cm",
+        "Algo más cara que las hamacas estándar de algodón o EllTex"
+      ],
+      "analysis": "La La Siesta Brisa es la referencia indiscutible si buscas despreocuparte de recoger la hamaca cada vez que amenaza tormenta. Su secreto está en la fibra HamacTex: al ser polipropileno con acabado textil mate, el agua de lluvia pasa entre el tramado sin empapar el núcleo del hilo. Eso impide que aparezcan manchas negras de moho incluso en climas atlánticos húmedos. Además, sus 160 cm de ancho (talla doble Kingsize/Classic según versión) permiten tumbarse en diagonal con una postura ergonómica idéntica a una hamaca colombiana tradicional.",
+      "queryES": "La Siesta Brisa hamaca exterior",
+      "queryUS": "La Siesta Brisa outdoor hammock"
+    },
+    {
+      "name": "Amazonas Salsa",
+      "badge": "Mejor tacto suave económico",
+      "bestFor": "Balcones y terrazas medianas que buscan suavidad de algodón con resistencia extra",
+      "capacitySpec": "150 kg",
+      "dimensionsSpec": "210 × 140 cm (largo total 310 cm)",
+      "priceRange": "55–75 € / USD",
+      "keySpecs": [
+        "Tejido EllTex (Extra Long Lasting Textile): 55 % algodón reciclado y 45 % poliéster",
+        "Largo total compacto de 310 cm ideal para espacios reducidos",
+        "Capacidad de carga de 150 kg con peso propio de solo 1,4 kg",
+        "Tejido resistente a la intemperie y decoloración UV",
+        "Compatible con soportes de 3 metros (ej. Amazonas Sumo)"
+      ],
+      "pros": [
+        "Tacto muy suave y acogedor gracias a su porcentaje de algodón",
+        "Precio muy accesible para una hamaca apta para exterior",
+        "Sus 310 cm caben en soportes cortos y terrazas estrechas"
+      ],
+      "cons": [
+        "Al llevar un 55 % de algodón tarda algo más en secar que el HamacTex puro",
+        "Conviene guardarla en invierno si hay heladas o lluvias continuas"
+      ],
+      "analysis": "La Amazonas Salsa utiliza la mezcla patentada EllTex para lograr el punto intermedio entre el confort del algodón brasileño y la resistencia de los polímeros. Al tacto se siente prácticamente igual que una hamaca tradicional de salón, pero el 45 % de poliéster protege la estructura frente a la pudrición por rocío y frena la pérdida de color bajo el sol. Su longitud total de 310 cm es una bendición para terrazas urbanas donde una hamaca de 350 o 400 cm no cabe entre paredes.",
+      "queryES": "Amazonas Salsa hamaca EllTex",
+      "queryUS": "Amazonas Salsa weather resistant hammock"
+    },
+    {
+      "name": "Vivere Sunbrella",
+      "badge": "Máxima resistencia UV",
+      "bestFor": "Zonas de sol extremo (Mediterráneo, sur de España, piscina) y uso intenso",
+      "capacitySpec": "204 kg",
+      "dimensionsSpec": "240 × 160 cm (largo total 360 cm)",
+      "priceRange": "135–175 € / USD",
+      "keySpecs": [
+        "Lona acrílica Sunbrella 100 % teñida en solución (pigmento integrado en la fibra)",
+        "Resistencia superior a rayos UV, cloro de piscina y salinidad marina",
+        "Capacidad de carga de 204 kg con cuerdas de poliéster reforzado",
+        "Repelente a manchas de crema solar, lluvia y moho",
+        "Compatible con soportes universales de 275–330 cm"
+      ],
+      "pros": [
+        "El tejido acrílico Sunbrella es el estándar náutico: no se decolora en años",
+        "Capacidad de 204 kg apta para dos adultos sin fatiga del tejido",
+        "Muy fácil de limpiar con agua y jabón neutro tras salpicaduras"
+      ],
+      "cons": [
+        "Tejido más rígido y menos envolvente al principio que el algodón",
+        "Precio superior al de modelos de polipropileno estándar"
+      ],
+      "analysis": "Si tu hamaca va a estar expuesta ocho horas diarias al sol directo de verano o junto a una piscina con cloro, el tejido acrílico Sunbrella de la Vivere marca la diferencia. A diferencia de las telas teñidas por inmersión tras ser tejidas, el pigmento de Sunbrella se inyecta en el polímero líquido antes de extruir el hilo, por lo que el sol no puede lavar el color. Además, soporta 204 kg con solvencia y resiste sin problemas el contacto con piel mojada con agua salada o clorada.",
+      "queryES": "Vivere Sunbrella hamaca doble",
+      "queryUS": "Vivere Sunbrella double hammock"
+    },
+    {
+      "name": "Fatboy Headdemock Superb",
+      "badge": "Acolchada todo-clima con soporte",
+      "bestFor": "Quienes desean una hamaca acolchada resistente al agua sin árboles",
+      "capacitySpec": "150 kg",
+      "dimensionsSpec": "270 × 138 cm (con soporte incluido)",
+      "priceRange": "450–550 € / USD",
+      "keySpecs": [
+        "Funda exterior en tejido técnico Olefin repelente al agua y suciedad",
+        "Resistencia UV alta con clasificación de solidez cromática exterior",
+        "Estructura metálica desmontable con tratamiento anticorrosión",
+        "Relleno de poliéster hidrofóbico de secado rápido",
+        "Incluye almohada y bolsa de transporte"
+      ],
+      "pros": [
+        "No requiere árboles ni instalación en pared",
+        "El Olefin repele manchas y gotas de lluvia ligera con una pasada de paño",
+        "Comodidad mullida superior para siestas largas"
+      ],
+      "cons": [
+        "Inversión elevada frente a hamacas colgantes tradicionales",
+        "Si cae un diluvio continuo conviene inclinarla o cubrirla para acelerar el secado"
+      ],
+      "analysis": "La versión Superb de la Fatboy Headdemock sustituyó los antiguos tejidos de poliéster por fibra Olefin, elevando drásticamente su resistencia a la intemperie. Es la opción ideal cuando buscas la comodidad de un colchón exterior pero no quieres lidiar con fundas de algodón que se empapan al primer chaparrón. Aunque pesa unos 23 kg con su estructura de acero, permite moverla por el jardín para seguir la sombra.",
+      "queryES": "Fatboy Headdemock Superb",
+      "queryUS": "Fatboy Headdemock Superb outdoor hammock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "impermeable-no-significa-plastico",
+      "heading": "Por qué una hamaca de jardín no debe ser de lona plástica impermeable",
+      "level": 2,
+      "paragraphs": [
+        "Cuando buscamos una hamaca impermeable solemos imaginar un tejido recubierto de PVC o poliuretano como el de una tienda de campaña. Sin embargo, dormir o descansar en verano sobre una lona estanca es insoportable: el aire no circula, el sudor se acumula en la espalda y el agua de lluvia forma un charco en el centro de la hamaca.",
+        "Las verdaderas hamacas resistentes a la intemperie utilizan fibras sintéticas hidrofóbicas (como polipropileno HamacTex, acrílico Sunbrella u Olefin) tejidas en trama abierta transpirable. No retienen el agua en el hilo y dejan que la lluvia atraviese la tela hacia el suelo, secándose en cuanto deja de llover."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Después de una lluvia fuerte, sacude suavemente la hamaca por el borde inferior para soltar las gotas retenidas por tensión superficial entre los hilos; acelerarás el secado a la mitad de tiempo."
+      }
+    },
+    {
+      "id": "hamactex-vs-elltex-vs-sunbrella",
+      "heading": "HamacTex, EllTex o Sunbrella: qué fibra conviene según tu clima",
+      "level": 2,
+      "paragraphs": [
+        "En climas húmedos o lluviosos del norte donde cuesta varios días seguidos que salga el sol fuerte, el polipropileno 100 % (HamacTex) o el acrílico puro (Sunbrella) son la apuesta más segura porque tienen una absorción de humedad prácticamente nula (inferior al 0,1 %).",
+        "En zonas de clima seco con lluvias esporádicas donde valoras un tacto muy mullido desde el primer día, la mezcla EllTex de Amazonas (55 % algodón, 45 % poliéster) ofrece mayor suavidad pagando un pequeño peaje en tiempo de secado. En cambio, si el sol pega con fuerza durante diez horas al día junto al mar, el acrílico teñido en masa Sunbrella es el que mejor conserva los colores."
+      ],
+      "bullets": [
+        "HamacTex (polipropileno): secado ultrarrápido, ligero y resistente al moho.",
+        "EllTex (algodón + poliéster): tacto más cálido y económico, ideal bajo pérgola o en clima seco.",
+        "Sunbrella (acrílico náutico): imbatible contra radiación UV extrema, salitre y cloro."
+      ]
+    },
+    {
+      "id": "cuidado-de-cuerdas-y-herrajes",
+      "heading": "No olvides los herrajes: acero inoxidable frente a galvanizado",
+      "level": 2,
+      "paragraphs": [
+        "De poco sirve comprar una hamaca de fibra técnica si la cuelgas con mosquetones de acero zincado barato. Tras dos semanas de lluvia y humedad, el óxido del herraje mancha de color naranja las cuerdas textiles y debilita los eslabones.",
+        "Asegúrate de montar siempre anclajes, cadenas y mosquetones en acero inoxidable AISI 304 o 316 (imprescindible cerca de la costa). Además, aunque la hamaca aguante todo el verano fuera, desmontarla y guardarla seca durante los meses de heladas invernales multiplicará su vida útil."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu hamaca resistente al exterior sin equivocarte",
+    "paragraphs": [
+      "Empieza midiendo la distancia disponible entre tus puntos de sujeción. Si tienes un balcón o terraza justa de unos 290–310 cm, la Amazonas Salsa (310 cm de largo total) encajará sin forzar ángulos, mientras que la La Siesta Brisa o la Vivere Sunbrella piden al menos 310–330 cm de luz libre entre ganchos.",
+      "Después, valora tu prioridad entre tacto y resistencia pura. Para terrazas descubiertas en zonas lluviosas, el HamacTex de la La Siesta Brisa ofrece el mejor equilibrio entre precio, confort y secado instantáneo. Si buscas el acabado más duradero bajo sol implacable y piscina, da el salto al acrílico Sunbrella de Vivere.",
+      "Por último, recuerda que ninguna hamaca colgante resiste bien el roce contra paredes rugosas de ladrillo o cemento: deja siempre suficiente holgura lateral para balancearte sin desgastar los bordes."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Una hamaca impermeable deja pasar el agua o hace charco?",
+      "answer": "Las hamacas de exterior como HamacTex o Sunbrella son transpirables e hidrofóbicas: dejan pasar el agua a través de la trama sin formar charcos, pero la fibra no la absorbe y seca muy rápido al viento."
+    },
+    {
+      "question": "¿Puedo dejar una hamaca HamacTex o Sunbrella fuera en invierno?",
+      "answer": "Aunque resisten heladas puntuales mejor que el algodón, dejarlas todo el invierno bajo nieve, suciedad y hielo innecesariamente acelera el desgaste de las cuerdas. Lo ideal es lavarlas y guardarlas secas al terminar la temporada."
+    },
+    {
+      "question": "¿Qué diferencia hay entre EllTex y HamacTex?",
+      "answer": "EllTex mezcla un 55 % de algodón con 45 % de poliéster, logrando un tacto más suave y tradicional, pero absorbe algo más de humedad. HamacTex es 100 % polipropileno técnico, seca mucho más rápido y resiste mejor lluvias continuas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-colgantes-clasicas-jardin",
+    "mejores-hamacas-dobles-matrimoniales",
+    "la-siesta-brisa-analisis-opiniones",
+    "amazonas-barbados-analisis-opiniones"
+  ]
+}

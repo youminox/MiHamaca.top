@@ -1,0 +1,242 @@
+{
+  "id": 219,
+  "slug": "hamacas-soporte-madera-laminada-curvada",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "hamacas-con-soporte",
+  "title": "Mejores hamacas con soporte de madera laminada curvada",
+  "metaDescription": "Comparamos los arcos de alerce, picea FSC y pino tratado (La Siesta Canoa, Amazonas Apollo, Vivere Madera y Outsunny) por estética y durabilidad.",
+  "primaryKeyword": "hamacas con soporte de madera",
+  "secondaryKeywords": [
+    "hamacas con soporte de madera amazon",
+    "hamacas con soporte de madera opiniones",
+    "hamacas con soporte de madera medidas",
+    "hamacas con soporte de madera precio"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en hamacas con soporte de madera con modelos reales de Amazon.",
+  "amazonBrandsModels": [
+    "La Siesta Canoa",
+    "Amazonas Apollo",
+    "Vivere Combo Madera Pino",
+    "Outsunny Soporte Madera Toldo"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "120–204 kg",
+    "totalLengthCm": "350–440 cm",
+    "fabricMaterial": "Alerce FSC / Picea autoclave / Pino",
+    "mountType": "Arco laminado encolado autoportante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-26",
+  "publishedAt": "2027-03-26",
+  "updatedAt": "2027-03-26",
+  "readTime": "7 min de lectura",
+  "wordCount": 1407,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los soportes de madera laminada curvada combinan estética de jardín con una estabilidad estructural superior a las vigas macizas sin tratar, ya que el encolado por capas evita torsiones y grietas. Para uso intensivo con hamacas familiares, el La Siesta Canoa de alerce FSC lidera en resistencia (200 kg); el Amazonas Apollo ofrece la mejor relación calidad-precio europea (160 kg); el Vivere de pino es ideal en combo completo; y el Outsunny añade toldo integrado para sol directo.",
+  "comparisonTable": {
+    "caption": "Comparativa de soportes y combos con arco de madera laminada",
+    "headers": [
+      "Modelo",
+      "Tipo de madera",
+      "Largo × Alto",
+      "Carga máx.",
+      "Incluye hamaca"
+    ],
+    "rows": [
+      [
+        "La Siesta Canoa (Family)",
+        "Alerce siberiano/europeo FSC",
+        "440 × 162 cm",
+        "200 kg",
+        "No (solo soporte)"
+      ],
+      [
+        "Amazonas Apollo",
+        "Picea FSC en autoclave",
+        "357 × 131 cm",
+        "160 kg",
+        "No (solo soporte)"
+      ],
+      [
+        "Vivere Combo Madera Pino",
+        "Pino tratado laminado",
+        "365 × 125 cm",
+        "204 kg (450 lbs)",
+        "Sí (algodón/poliéster)"
+      ],
+      [
+        "Outsunny Soporte Madera Toldo",
+        "Alerce / Pino barnizado",
+        "390 × 185 cm",
+        "120–150 kg",
+        "Sí (con barra y toldo)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "La Siesta Canoa",
+      "badge": "Mejor valorado",
+      "bestFor": "Quienes buscan máxima durabilidad exterior y capacidad para hamacas dobles o familiares",
+      "capacitySpec": "200 kg",
+      "dimensionsSpec": "440 × 162 × 145 cm (versión Family)",
+      "priceRange": "450–590 € / USD",
+      "keySpecs": [
+        "Madera de alerce europeo certificado FSC de alta densidad",
+        "Laminado a alta presión con adhesivos resistentes a la intemperie",
+        "Sistema patentado QuickExtend para regular la altura sin herramientas",
+        "Herrajes de acero inoxidable y patas anchas antivuelco"
+      ],
+      "pros": [
+        "El alerce resiste la humedad natural mejor que el pino común",
+        "Soporta 200 kg reales en versión doble y familiar",
+        "Regulación de tensión milimétrica en segundos"
+      ],
+      "cons": [
+        "Precio elevado y peso cercano a los 31 kg",
+        "Requiere un espacio amplio (más de 4,5 metros en versión Family)"
+      ],
+      "analysis": "El La Siesta Canoa es la referencia absoluta en arcos de madera laminada para jardín. A diferencia de los soportes de pino blando que dependen por completo del barniz superficial, el alerce contiene resinas naturales que frenan la pudrición y la carcoma. Su sistema QuickExtend permite tensar o aflojar la hamaca mediante una cuerda integrada en los extremos sin pelear con cadenas metálicas pesadas, manteniendo el conjunto silencioso al balancearse.",
+      "queryES": "La Siesta Canoa soporte madera hamaca",
+      "queryUS": "La Siesta Canoa wooden hammock stand"
+    },
+    {
+      "name": "Amazonas Apollo",
+      "badge": "Mejor calidad-precio",
+      "bestFor": "Terrazas y jardines medianos que buscan madera FSC europea a precio razonable",
+      "capacitySpec": "160 kg",
+      "dimensionsSpec": "357 × 131 × 104 cm",
+      "priceRange": "260–340 € / USD",
+      "keySpecs": [
+        "Madera de picea europea certificada FSC",
+        "Tratamiento en autoclave contra hongos e intemperie",
+        "Compatible con hamacas de 250 a 340 cm de largo total",
+        "Peso de 22 kg con herrajes galvanizados incluidos"
+      ],
+      "pros": [
+        "Longitud contenida de 357 cm fácil de ubicar en patios",
+        "Excelente rigidez gracias al laminado encolado multicapa",
+        "Precio muy competitivo frente a modelos de alerce"
+      ],
+      "cons": [
+        "Carga máxima de 160 kg, justa para dos adultos corpulentos",
+        "Conviene nutrir la madera con aceite protector cada primavera"
+      ],
+      "analysis": "El Amazonas Apollo resuelve el problema de espacio de los arcos gigantes de más de 4 metros. Con 357 cm de envergadura, admite casi cualquier hamaca clásica individual o doble estándar (como la Amazonas Barbados o la La Siesta Brisa) sin ocupar todo el césped. La picea tratada en autoclave ofrece una gran resistencia estructural y, con un repaso anual de lasur o aceite de teca, mantiene su tono cálido durante años.",
+      "queryES": "Amazonas Apollo soporte hamaca madera",
+      "queryUS": "Amazonas Apollo wooden hammock stand"
+    },
+    {
+      "name": "Vivere Combo Madera Pino",
+      "badge": "Mejor pack completo",
+      "bestFor": "Compradores que quieren soporte de madera y hamaca listos para estrenar en un solo pedido",
+      "capacitySpec": "204 kg (450 lbs)",
+      "dimensionsSpec": "365 × 125 × 120 cm",
+      "priceRange": "290–380 € / USD",
+      "keySpecs": [
+        "Arco de pino laminado con acabado protector barnizado",
+        "Incluye hamaca doble de algodón o poliéster de 240 × 160 cm",
+        "Capacidad certificada de 204 kg (450 lbs)",
+        "Cadenas y ganchos en S regulables incluidos"
+      ],
+      "pros": [
+        "Incluye hamaca doble de ancho generoso sin compras extra",
+        "Capacidad de carga superior a la media (204 kg)",
+        "Montaje sencillo en unos 20–30 minutos entre dos personas"
+      ],
+      "cons": [
+        "El barniz de fábrica puede cuartearse si pasa el invierno bajo lluvia",
+        "Los ganchos metálicos generan algo de fricción en el ojal de la hamaca"
+      ],
+      "analysis": "Vivere traslada la alta capacidad de carga de su famoso soporte metálico UHSDO9 a una versión de pino laminado curvado de gran presencia visual. Es la alternativa más práctica si no quieres calcular longitudes entre soporte y tela por separado, ya que la hamaca incluida encaja con la curvatura exacta del arco. Para alargar la vida del pino en climas húmedos, es recomendable aplicar una mano extra de protector al agua tras el primer verano.",
+      "queryES": "Vivere soporte madera hamaca doble",
+      "queryUS": "Vivere solid pine arc hammock stand"
+    },
+    {
+      "name": "Outsunny Soporte Madera Toldo",
+      "badge": "Con sombra integrada",
+      "bestFor": "Áticos, piscinas y jardines sin árboles expuestos al sol de mediodía",
+      "capacitySpec": "120–150 kg",
+      "dimensionsSpec": "390 × 120 × 185 cm",
+      "priceRange": "190–260 € / USD",
+      "keySpecs": [
+        "Estructura de madera de alerce/pino con barra superior para toldo",
+        "Toldo textil de poliéster de 160–180 g/m² resistente al agua ligera",
+        "Hamaca de algodón/poliéster con barras separadoras incluida",
+        "Cadenas de acero para regular la altura de tumbado"
+      ],
+      "pros": [
+        "Protege del sol directo sin necesidad de sombrilla adicional",
+        "Precio económico para incluir estructura, hamaca y pérgola",
+        "Diseño llamativo ideal para zonas de piscina"
+      ],
+      "cons": [
+        "Tornillería y acabado de barniz más básicos que La Siesta o Amazonas",
+        "El toldo ofrece resistencia al viento limitada: conviene retirarlo en días de rachas"
+      ],
+      "analysis": "El conjunto de Outsunny añade un valor diferencial claro en terrazas soleadas: dos pilares curvos superiores que sostienen un toldo de poliéster sobre la hamaca. Aunque su capacidad real (120–150 kg según lote) está pensada para una persona o uso moderado y su tornillería requiere un reapriete tras las primeras semanas de asentamiento, ofrece una estación completa de sombra y descanso por menos de lo que cuesta un arco de gama alta solo.",
+      "queryES": "Outsunny hamaca soporte madera toldo",
+      "queryUS": "Outsunny wooden hammock stand canopy"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-madera-laminada-y-no-maciza",
+      "heading": "Por qué los arcos deben ser laminados (glulam) y no de una sola pieza",
+      "level": 2,
+      "paragraphs": [
+        "Un arco de hamaca soporta esfuerzos de flexión y compresión continuos cada vez que alguien se tumba y se balancea. Si se fabricara doblando al vapor un único tablón macizo, la madera tendería a recuperar su forma recta o a agrietarse a lo largo de la veta con los cambios estacionales de humedad y temperatura.",
+        "La madera laminada encolada (glulam) resuelve este problema uniendo entre 6 y 10 láminas finas de madera seleccionada con colas estructurales impermeables (generalmente poliuretano o melamina D4) bajo prensas hidráulicas. Al alternar la orientación de las fibras, se neutralizan las tensiones internas, aumentando la resistencia a la carga hasta en un 40 % respecto a una viga maciza del mismo grosor."
+      ],
+      "bullets": [
+        "Alerce (Larch): madera semidura rica en resinas naturales; la más duradera en exteriores húmedos.",
+        "Picea (Spruce) en autoclave: ligera y resistente tras recibir tratamiento químico a presión contra hongos.",
+        "Pino tratado: económico y fácil de trabajar, aunque exige mantenimiento periódico con lasur o aceite."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Coloca el soporte sobre losas, grava o tarima en lugar de césped húmedo directo; el contacto constante con tierra mojada pudre las patas incluso en maderas tratadas en autoclave."
+      }
+    },
+    {
+      "id": "mantenimiento-y-tornilleria-arcos-madera",
+      "heading": "Mantenimiento estacional para que el arco dure más de 10 años",
+      "level": 2,
+      "paragraphs": [
+        "Aunque los arcos de madera laminada salen de fábrica protegidos, la radiación ultravioleta degrada la lignina superficial y abre microporos por donde entra el agua de lluvia. Cada primavera conviene limpiar la estructura con agua jabonosa suave, lijar ligeramente con grano fino (180–220) si el poro está levantado y aplicar un protector a poro abierto (lasur al agua o aceite para madera de exterior) que deje transpirar la humedad sin pelarse como los barnices plásticos.",
+        "Igualmente importante es revisar los pernos pasantes que unen el arco principal con las patas transversales al inicio de cada temporada. La madera se dilata en invierno y se contrae en verano, por lo que reapretar las tuercas una vez al año elimina crujidos y holguras laterales."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el arco de madera adecuado para tu hamaca",
+    "paragraphs": [
+      "Comprueba siempre la compatibilidad entre el largo de tu hamaca y la distancia entre los ganchos del soporte: una hamaca clásica de 350 cm necesita un arco de al menos 355 a 400 cm entre extremos para colgar con la comba ergonómica correcta. Si piensas compartirla en pareja, no bajes de 180–200 kg de carga certificada y prioriza alerce o pino laminado de sección gruesa."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede dejar un soporte de madera laminada fuera todo el invierno?",
+      "answer": "Los modelos de alerce FSC o picea tratada en autoclave resisten el invierno en exterior si no están sumergidos en charcos, aunque cubrirlos con una funda transpirable o guardar la pieza central bajo techo duplica su vida útil y evita grietas por heladas."
+    },
+    {
+      "question": "¿Es mejor un soporte de madera o uno de acero?",
+      "answer": "La madera laminada gana en estética de jardín, no se calienta al tacto bajo el sol y no sufre corrosión interna en zonas costeras. El acero gana en ligereza, facilidad de plegado y precio más económico."
+    },
+    {
+      "question": "¿Qué hamacas caben en el soporte Amazonas Apollo?",
+      "answer": "Con sus 357 cm de longitud total, el Amazonas Apollo admite hamacas cuyo largo total (de ojal a ojal) esté entre 250 y 340 cm, cubriendo la mayoría de modelos individuales y dobles estándar sin barra."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-calidad-precio",
+    "mejores-hamacas-con-soporte-jardin-terraza",
+    "mejores-soportes-universales-hamacas",
+    "vivere-uhsdo9-analisis-opiniones"
+  ]
+}

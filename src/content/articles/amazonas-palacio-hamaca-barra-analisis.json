@@ -1,0 +1,254 @@
+{
+  "id": 100,
+  "slug": "amazonas-palacio-hamaca-barra-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "hamacas-colgantes-clasicas",
+  "title": "Amazonas Palacio: análisis de la hamaca jacquard con barra",
+  "metaDescription": "Análisis de la lujosa Amazonas Palacio de 200 kg con tejido jacquard de 450 g/m² y flecos macramé hechos a mano en Brasil.",
+  "primaryKeyword": "Amazonas Palacio",
+  "secondaryKeywords": [
+    "Amazonas Palacio amazon",
+    "Amazonas Palacio opiniones",
+    "Amazonas Palacio medidas",
+    "Amazonas Palacio precio"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en Amazonas Palacio con modelos reales de Amazon.",
+  "amazonBrandsModels": [
+    "Amazonas Palacio",
+    "La Siesta Alabama Kingsize",
+    "Tropilex Vegas"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "200 kg",
+    "totalLengthCm": "360 cm (tela 240 × 160 cm)",
+    "fabricMaterial": "Algodón brasileño jacquard (450 g/m²)",
+    "mountType": "2 puntos a 340–400 cm / Soporte XL"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-22",
+  "publishedAt": "2027-01-22",
+  "updatedAt": "2027-01-22",
+  "readTime": "9 min de lectura",
+  "wordCount": 1759,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Amazonas Palacio es una hamaca doble con barra separadora pensada para jardines señoriales y porches cubiertos. Fabricada en Brasil con tejido jacquard de 450 g/m², superficie útil de 240 × 160 cm y flecos de macramé hechos a mano, soporta hasta 200 kg reales. Al llevar barras de 140 cm exige un soporte XL de al menos 350 cm y resguardo frente a la lluvia, frente a opciones sintéticas todo tiempo como La Siesta Alabama.",
+  "comparisonTable": {
+    "caption": "Comparativa de la Amazonas Palacio frente a otras hamacas dobles con barra separadora",
+    "headers": [
+      "Modelo",
+      "Dimensiones tela",
+      "Largo total",
+      "Capacidad",
+      "Gramaje y tejido",
+      "Uso exterior"
+    ],
+    "rows": [
+      [
+        "Amazonas Palacio",
+        "240 × 160 cm",
+        "360 cm",
+        "200 kg",
+        "450 g/m² algodón jacquard brasileño",
+        "Porche o recoger bajo lluvia"
+      ],
+      [
+        "La Siesta Alabama Kingsize",
+        "210 × 140 cm",
+        "400 cm",
+        "160 kg",
+        "HamacTex acolchado (polipropileno)",
+        "Todo tiempo (UV e impermeable)"
+      ],
+      [
+        "Tropilex Vegas",
+        "230 × 140 cm",
+        "350 cm",
+        "160 kg",
+        "400 g/m² mezcla algodón-poliéster",
+        "Moderado (guardar tras tormenta)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Amazonas Palacio Hamaca Jacquard con Barra",
+      "badge": "Mejor valorada",
+      "bestFor": "Quienes buscan una hamaca doble de lujo artesanal en algodón grueso para porche, pérgola o jardín seco.",
+      "capacitySpec": "200 kg",
+      "dimensionsSpec": "240 × 160 cm (largo 360 cm)",
+      "priceRange": "155–195 € / USD",
+      "keySpecs": [
+        "Superficie de descanso gigante: 240 × 160 cm (longitud total 360 cm)",
+        "Tejido jacquard brasileño de muy alto gramaje: 450 g/m² (85 % algodón reciclado / 15 % poliéster)",
+        "Barras separadoras de madera dura de 140 cm de ancho",
+        "Remates laterales en verandas de macramé trenzadas a mano",
+        "Capacidad máxima certificada de 200 kg para dos adultos",
+        "Peso aproximado: 4,4 kg con bolsa de tela a juego"
+      ],
+      "pros": [
+        "El gramaje de 450 g/m² aporta una firmeza y un tacto textil muy superiores a cualquier hamaca estándar de 280–320 g/m²",
+        "Los 160 cm de ancho con barra de 140 cm permiten tumbarse dos personas lado a lado sin sensación de estrechez",
+        "Estética artesanal brasileña con tejido jacquard y flecos de macramé ideales como pieza central del jardín"
+      ],
+      "cons": [
+        "No cabe en soportes estándar de 300 cm; exige un soporte de 360–400 cm (como el Amazonas Apollo o Olymp)",
+        "Su peso de 4,4 kg y el algodón natural obligan a guardarla bajo techo si llueve varios días seguidos"
+      ],
+      "analysis": "La Amazonas Palacio representa la gama alta tradicional de la marca alemana fabricada en sus talleres de Brasil. Lo primero que llama la atención al sacarla de la bolsa es la densidad del tejido: 450 gramos por metro cuadrado en telar jacquard con un 85 % de algodón y un 15 % de poliéster para estabilizar la tensión. Esta mezcla evita que la tela se dé de sí tras varias temporadas con dos adultos encima, manteniendo los 200 kg de aguante sin deformarse. A diferencia de las hamacas sin barra que envuelven el cuerpo en capullo, las maderas de 140 cm mantienen la tela abierta para tomar el sol, leer en pareja o echar la siesta boca arriba. Eso sí, requiere una planificación cuidadosa del espacio: con 360 cm totales y una distancia mínima de colgado de 340 cm, no sirve para terrazas cortas ni para estructuras económicas de 3 metros.",
+      "queryES": "Amazonas Palacio hamaca barra",
+      "queryUS": "Amazonas Palacio Spreader Bar Hammock"
+    },
+    {
+      "name": "La Siesta Alabama Kingsize",
+      "badge": "Todo tiempo",
+      "bestFor": "Jardines descubiertos sin porche donde la hamaca va a permanecer montada bajo el sol y la lluvia.",
+      "capacitySpec": "160 kg",
+      "dimensionsSpec": "210 × 140 cm (largo 400 cm)",
+      "priceRange": "185–225 € / USD",
+      "keySpecs": [
+        "Tejido acolchado en fibra HamacTex (100 % polipropileno exterior)",
+        "Cojín reposacabezas extraíble y lavable integrado",
+        "Barras separadoras de bambú certificado FSC de 140 cm",
+        "Longitud total de 400 cm (distancia mínima recomendada 360–400 cm)",
+        "Capacidad máxima de 160 kg",
+        "Secado rápido e inmunidad frente a moho y rayos UV"
+      ],
+      "pros": [
+        "Resiste tormentas de verano y sol intenso sin pudrirse ni perder el tono",
+        "El acolchado integrado y la almohada incluida aportan confort tipo tumbona de piscina",
+        "Cuerdas de suspensión múltiples que reparten la carga de forma homogénea"
+      ],
+      "cons": [
+        "Requiere aún más separación (400 cm de largo total) que la Amazonas Palacio",
+        "Capacidad de 160 kg frente a los 200 kg de la Palacio, y tacto sintético menos cálido en interiores"
+      ],
+      "analysis": "La Siesta Alabama Kingsize es la alternativa directa para quien se enamora del formato amplio con barra pero sabe que no va a descolgar la hamaca cada vez que caiga un chaparrón. Mientras el algodón jacquard y los flecos de la Amazonas Palacio absorben agua y tardan horas en secar, el polipropileno HamacTex de la Alabama repele la humedad y vuelve a estar usable en veinte minutos. Su superficie útil es algo más corta (210 × 140 cm frente a 240 × 160 cm) y soporta 160 kg en lugar de 200 kg, por lo que si buscas amplitud máxima para dos personas altas bajo techo, la Palacio sigue ganando en tacto y espacio.",
+      "queryES": "La Siesta Alabama Kingsize hamaca",
+      "queryUS": "La Siesta Alabama Kingsize Hammock"
+    },
+    {
+      "name": "Tropilex Vegas Hamaca con Barra",
+      "badge": "Mejor calidad-precio",
+      "bestFor": "Quienes desean una hamaca doble con barra de madera y buen gramaje (400 g/m²) a un precio más contenido.",
+      "capacitySpec": "160 kg",
+      "dimensionsSpec": "230 × 140 cm (largo 350 cm)",
+      "priceRange": "105–135 € / USD",
+      "keySpecs": [
+        "Superficie de tela de 230 × 140 cm (longitud total 350 cm)",
+        "Tejido 70 % algodón y 30 % poliéster de 400 g/m²",
+        "Barra separadora de madera Shorea certificada FSC",
+        "Capacidad máxima de 160 kg",
+        "Incluye bolsa de almacenamiento a juego",
+        "Distancia mínima de colgado desde 310 cm"
+      ],
+      "pros": [
+        "Ahorra entre 50 y 60 euros frente a la Amazonas Palacio manteniendo un gramaje notable de 400 g/m²",
+        "Sus 350 cm totales encajan en soportes ligeramente más cortos (desde 310–320 cm)",
+        "Sin flecos delicados, mucho más sencilla de limpiar y guardar"
+      ],
+      "cons": [
+        "Menor capacidad máxima (160 kg) y menor anchura de tela (140 cm frente a 160 cm)",
+        "Acabado visual más sobrio, sin el trabajo artesanal de jacquard ni macramé brasileño"
+      ],
+      "analysis": "Tropilex Vegas ocupa el punto intermedio racional para presupuestos ajustados. Con 230 cm de largo de tela y 400 g/m², ofrece suficiente espacio para que una persona alta se tumbe recta o dos personas compartan un rato de descanso hasta 160 kg. Su ventaja práctica frente a la Palacio es que admite separaciones desde 310 cm si se cuelga algo más alta, aunque no alcanza el acabado suntuoso del jacquard ni los 200 kg de resistencia estructural de Amazonas.",
+      "queryES": "Tropilex Vegas hamaca barra",
+      "queryUS": "Tropilex Vegas Spreader Bar Hammock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ergonomia-y-estabilidad-hamaca-con-barra",
+      "heading": "Cómo cambia la postura en una hamaca con barra de 140 cm",
+      "level": 2,
+      "paragraphs": [
+        "Las hamacas con barra separadora funcionan de manera muy distinta a las hamacas brasileñas o colombianas sin palo. Al mantener los extremos abiertos a 140 cm de ancho, la tela queda mucho más tensa y plana, similar a una cama flotante suspendida. Eso elimina la sensación de quedar atrapado en un capullo y te permite tumbarte boca arriba, leer mirando al frente o tomar el sol de forma uniforme.",
+        "Sin embargo, esa misma rigidez exige prestar atención al centro de gravedad al subir y bajar. En la Amazonas Palacio, con 160 cm de tela sobre una barra de 140 cm, el margen lateral es muy generoso: siéntate primero exactamente en el centro longitudinal de la lona antes de subir las piernas. Colgarla demasiado floja o demasiado alta aumenta el balanceo; en modelos con barra, la tensión debe ser algo mayor que en hamacas sin barra (entre 15° y 25° en las cuerdas)."
+      ],
+      "bullets": [
+        "Para uso individual: puedes tumbarte completamente recto o ligeramente cruzado con espacio de sobra para cojines.",
+        "Para dos personas: los 160 cm de ancho permiten estar hombro con hombro sin aplastar los brazos.",
+        "Altura recomendada al sentarse: unos 45–50 cm sobre el suelo para entrar con naturalidad."
+      ],
+      "callout": {
+        "label": "Regla clave en hamacas con barra",
+        "text": "A diferencia de las hamacas sin barra (que requieren 30° de caída y mucha curva), una hamaca con barra como la Amazonas Palacio necesita tensarse más firme para evitar que vuelque lateralmente al entrar."
+      }
+    },
+    {
+      "id": "espacio-y-soportes-compatibles-360-cm",
+      "heading": "Distancia mínima y soportes compatibles para sus 360 cm totales",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar la Amazonas Palacio, mide con precisión la distancia entre tus árboles, pilares o postes. La hamaca mide 360 cm de argolla a argolla. Si intentas montarla en un soporte estándar de 300 cm, las anillas sobresaldrán por fuera de los ganchos y la tela arrastrará por el suelo.",
+        "La distancia mínima de colgado recomendada por el fabricante es de 340 cm, siendo óptimo disponer de 350 a 390 cm (con ayuda de cadenas o correas si los árboles están más separados). Si necesitas soporte metálico o de madera sin obras, debes buscar estructuras XL de al menos 350–400 cm de longitud útil, como el Amazonas Olymp (madera de abeto, 395 cm) o el Amazonas Apollo / Troja."
+      ],
+      "table": {
+        "caption": "Requisitos de instalación y soportes recomendados para Amazonas Palacio",
+        "headers": [
+          "Tipo de instalación",
+          "Separación entre puntos",
+          "Altura de anclaje",
+          "Compatibilidad"
+        ],
+        "rows": [
+          [
+            "Árboles o pilares de obra",
+            "340–360 cm (directo)",
+            "135–150 cm del suelo",
+            "Óptima (tensión firme)"
+          ],
+          [
+            "Árboles separados (con correas)",
+            "370–450 cm",
+            "155–180 cm del suelo",
+            "Óptima añadiendo Smartrope o T-Strap"
+          ],
+          [
+            "Soporte de madera XL (ej. Olymp)",
+            "395 cm totales",
+            "Altura fija del soporte",
+            "Totalmente compatible"
+          ],
+          [
+            "Soporte estándar de 300 cm",
+            "300 cm",
+            "Insuficiente",
+            "NO compatible (queda en el suelo)"
+          ]
+        ]
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo cuidar una hamaca jacquard de algodón y decidir tu compra",
+    "paragraphs": [
+      "El tejido jacquard de 450 g/m² de la Amazonas Palacio es una obra textil pensada para durar décadas si se respeta su naturaleza. Al tener un 85 % de algodón reciclado y flecos trenzados a mano, no debe quedarse a la intemperie bajo tormentas ni guardarse húmeda en su bolsa, ya que podrían aparecer manchas de moho. Lo ideal es colgarla bajo un porche techado, una pérgola con toldo o desengancharla de sus mosquetones al terminar el fin de semana.",
+      "Para limpiarla, el fabricante recomienda lavado a mano en agua tibia con jabón neutro (nunca en lavadora con las barras de madera ni en secadora) y secado extendido a la sombra. Si cumples ese mínimo cuidado y dispones de al menos 3,40 metros libres entre anclajes, pocas hamacas en el mercado ofrecen una presencia estética y una sensación de solidez tan alta para dos personas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cabe la Amazonas Palacio en un soporte universal de 3 metros?",
+      "answer": "No. La Amazonas Palacio mide 360 cm de longitud total y necesita al menos 340 cm de distancia entre ganchos para quedar tensa y separada del suelo. Necesitarás un soporte XL de entre 360 y 400 cm, o bien anclarla entre dos árboles o pilares sólidos."
+    },
+    {
+      "question": "¿Se puede dejar fuera todo el verano si llueve?",
+      "answer": "No es recomendable. Aunque lleva un 15 % de poliéster para dar estabilidad, el 85 % restante es algodón y las barras son de madera. Puede soportar una llovizna ocasional si se seca rápido al sol, pero conviene guardarla bajo techo cuando llueva o por la noche si hay mucha humedad."
+    },
+    {
+      "question": "¿Es mejor una hamaca con barra como la Palacio o sin barra?",
+      "answer": "Depende del uso. Con barra (Palacio) la tela queda abierta y plana, ideal para tomar el sol, leer o tumbarse dos personas lado a lado mirando el jardín. Sin barra resulta más envolvente, estable y cómoda para dormir profundamente en posición diagonal toda la noche."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-colgantes-clasicas-jardin",
+    "mejores-hamacas-dobles-matrimoniales",
+    "la-siesta-brisa-analisis-opiniones",
+    "amazonas-barbados-analisis-opiniones"
+  ]
+}

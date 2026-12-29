@@ -1,0 +1,212 @@
+{
+  "id": 214,
+  "slug": "silla-colgante-tela-vs-silla-huevo-ratan",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "sillas-colgantes",
+  "title": "Silla colgante de tela vs silla huevo de ratán: cuál conviene",
+  "metaDescription": "Espacio ocupado, instalación sin taladrar, comodidad lumbar y resistencia a la intemperie entre sillas hamaca textiles y sillones cesta.",
+  "primaryKeyword": "silla colgante tela vs silla huevo",
+  "secondaryKeywords": [
+    "silla colgante tela vs silla huevo amazon",
+    "silla colgante tela vs silla huevo opiniones",
+    "silla colgante tela vs silla huevo medidas",
+    "silla colgante tela vs silla huevo precio"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) centrada en silla colgante tela vs silla huevo con modelos reales de Amazon.",
+  "amazonBrandsModels": [
+    "La Siesta Domingo",
+    "Outsunny Silla Huevo Plegable",
+    "Blumfeldt Biarritz"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "120–150 kg según modelo",
+    "totalLengthCm": "Diámetro 95–115 cm",
+    "fabricMaterial": "HamacTex textil vs Ratán PE + acero",
+    "mountType": "Techo / Soporte C independiente"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-24",
+  "publishedAt": "2027-03-24",
+  "updatedAt": "2027-03-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1366,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La silla colgante de tela (como la La Siesta Domingo) gana en ergonomía lumbar, ligereza (3 kg) y facilidad para guardarla en invierno, siendo ideal si puedes colgarla del techo o una pérgola. La silla huevo de ratán sintético con soporte incluido (como Outsunny Plegable o Blumfeldt Biarritz) gana si no puedes taladrar y buscas un sillón rígido decorativo de pie fijo en terraza.",
+  "comparisonTable": {
+    "caption": "Comparativa directa: silla colgante de tela frente a silla huevo de ratán",
+    "headers": [
+      "Criterio técnico",
+      "Silla colgante de tela (La Siesta Domingo)",
+      "Silla huevo plegable (Outsunny)",
+      "Silla huevo fija (Blumfeldt Biarritz)"
+    ],
+    "rows": [
+      [
+        "Instalación",
+        "1 punto techo/viga (o soporte C aparte)",
+        "Incluye soporte de pie (sin taladrar)",
+        "Incluye soporte de pie (sin taladrar)"
+      ],
+      [
+        "Espacio en suelo",
+        "0 m² (suspendida) / 100 cm giro",
+        "Base 105 × 105 cm (cesta plegable)",
+        "Base 100 × 100 cm (estructura fija)"
+      ],
+      [
+        "Comodidad lumbar",
+        "Adaptable al cuerpo sin puntos duros",
+        "Depende del grosor del cojín",
+        "Muy mullida con cojín envolvente"
+      ],
+      [
+        "Almacenamiento invierno",
+        "Cabe en un cajón (3 kg)",
+        "Cesta plegable plana (24 kg total)",
+        "Voluminosa (26 kg, requiere funda)"
+      ],
+      [
+        "Carga máxima",
+        "130 kg",
+        "120 kg",
+        "130 kg"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "La Siesta Domingo",
+      "badge": "Mejor silla colgante de tela",
+      "bestFor": "Balcones pequeños, porches con viga o salones donde se busca ligereza y postura ergonómica.",
+      "capacitySpec": "130 kg",
+      "dimensionsSpec": "Tela 155 × 115 cm (barra bambú 110 cm)",
+      "priceRange": "95–130 € / USD",
+      "keySpecs": [
+        "Tejido HamacTex de polipropileno impermeable y resistente a rayos UV",
+        "Eslabón giratorio integrado de acero inoxidable para rotar 360°",
+        "Barra separadora de bambú certificado FSC de 110 cm",
+        "Peso ligero de apenas 2,9 kg fácil de descolgar"
+      ],
+      "pros": [
+        "Se adapta a la curvatura natural de la espalda sin presionar hombros ni coxis",
+        "No ocupa suelo en el balcón y se guarda doblada en cualquier armario",
+        "Resiste lluvia ligera y sol directo sin pudrirse ni decolorarse"
+      ],
+      "cons": [
+        "Requiere taladrar viga/techo o comprar un soporte en C por separado",
+        "Si te levantas, la tela cae vertical y no mantiene forma de sillón rígido"
+      ],
+      "analysis": "La La Siesta Domingo representa la máxima expresión de la silla hamaca textil para exteriores. Frente a los sillones cesta rígidos, su tela flexible de 155 × 115 cm distribuye el peso de manera continua desde los muslos hasta la nuca, evitando la típica molestia cervical cuando el cojín de una silla huevo se aplasta con el uso. Al pesar menos de 3 kg y contar con tejido HamacTex hidrofóbico, puedes dejarla colgada todo el verano en el balcón y recogerla en diez segundos si llega una tormenta invernal.",
+      "queryES": "La Siesta Domingo silla colgante",
+      "queryUS": "La Siesta Domingo hanging chair"
+    },
+    {
+      "name": "Outsunny Silla Huevo Plegable",
+      "badge": "Mejor silla huevo práctica",
+      "bestFor": "Terrazas de alquiler sin taladros donde se necesita plegar la cesta para guardarla o moverla.",
+      "capacitySpec": "120 kg",
+      "dimensionsSpec": "101 × 101 × 195 cm (cesta plegable)",
+      "priceRange": "175–230 € / USD",
+      "keySpecs": [
+        "Cesta de ratán sintético PE trenzado sobre bastidor metálico plegable",
+        "Incluye soporte autoportante de acero con base circular ancha",
+        "Cojín grueso de poliéster repelente al agua con reposacabezas atado",
+        "Cadena superior y muelle amortiguador de acero incluidos"
+      ],
+      "pros": [
+        "Lista para usar en patio o terraza sin hacer ningún agujero en el techo",
+        "La cesta se pliega en plano para reducir el volumen de almacenaje",
+        "Sensación de refugio cerrado muy apreciada para leer al aire libre"
+      ],
+      "cons": [
+        "El cojín requiere guardarse bajo techo cuando llueve con intensidad",
+        "Base circular de 101 cm que ocupa espacio fijo en el suelo"
+      ],
+      "analysis": "La Outsunny Silla Huevo Plegable soluciona el mayor defecto histórico de los sillones colgantes de ratán: el volumen imposible de guardar en un trastero. Gracias a las bisagras laterales de su cesta, el huevo se pliega casi por completo cuando termina la temporada. Incluye el soporte de acero con muelle superior y un cojín envolvente cómodo, convirtiéndose en la alternativa directa sin obras frente a una silla textil cuando vives de alquiler o tu terraza no tiene techo.",
+      "queryES": "Outsunny silla huevo colgante plegable",
+      "queryUS": "Outsunny foldable egg hanging chair"
+    },
+    {
+      "name": "Blumfeldt Biarritz",
+      "badge": "Mejor sillón huevo robusto",
+      "bestFor": "Jardines amplios y porches donde la silla permanecerá montada como mueble fijo decorativo.",
+      "capacitySpec": "130 kg",
+      "dimensionsSpec": "100 × 105 × 195 cm (26 kg)",
+      "priceRange": "210–270 € / USD",
+      "keySpecs": [
+        "Cesta rígida de poliratán resistente a intemperie sobre acero galvanizado",
+        "Cojín extragrueso de 12 cm lavable con funda desenfundable",
+        "Base metálica de 4 apoyos con gran estabilidad antivuelco",
+        "Suspensión por cadena y muelle de acero de alta resistencia"
+      ],
+      "pros": [
+        "Estabilidad estructural superior gracias a su cesta rígida sin bisagras",
+        "Cojín de 12 cm muy confortable para sesiones largas de lectura",
+        "Presencia estética de mueble de diseño en jardín o salón amplio"
+      ],
+      "cons": [
+        "Muy voluminosa para trasladar o guardar dentro de casa",
+        "Cuesta más de limpiar entre el trenzado de poliratán que una tela lisa"
+      ],
+      "analysis": "La Blumfeldt Biarritz apuesta por la solidez de una cesta de una sola pieza con trenzado de poliratán de alta densidad y un cojín de 12 cm de espesor. A diferencia de los modelos plegables que pueden presentar ligeros crujidos en las bisagras con el paso de los años, la Biarritz se siente firme y silenciosa como un sillón de salón suspendido. Es la opción idónea si tienes un rincón fijo en el jardín y prefieres protegerla en invierno con una funda impermeable exterior en lugar de desmontarla.",
+      "queryES": "Blumfeldt Biarritz silla colgante",
+      "queryUS": "Blumfeldt Biarritz hanging egg chair"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ergonomia-lumbar-y-postura",
+      "heading": "Ergonomía lumbar: tela envolvente frente a cesta rígida con cojín",
+      "level": 2,
+      "paragraphs": [
+        "A nivel postural, ambos formatos ofrecen sensaciones completamente distintas. Una silla colgante de tela funciona como una hamaca corta: el tejido se amolda a la forma exacta de tu columna vertebral y reparte la presión de manera uniforme sin puntos duros. Además, puedes variar la inclinación simplemente deslizando la cadera más adelante o atrás dentro de la tela.",
+        "La silla huevo de ratán sintético, en cambio, tiene una carcasa rígida invariable. Su comodidad depende al 100% de la densidad del cojín incluido: cuando el cojín es grueso (como los 12 cm de la Blumfeldt Biarritz) resulta acogedora y permite cruzar las piernas dentro de la cesta, pero si la espuma cede tras dos veranos o te apoyas en un borde descubierto, notarás la rejilla metálica detrás de la espalda."
+      ]
+    },
+    {
+      "id": "espacio-instalacion-e-intemperie",
+      "heading": "Espacio ocupado, instalación sin taladrar y resistencia al clima",
+      "level": 2,
+      "paragraphs": [
+        "Si vives en un piso con balcón estrecho de 90 o 100 cm de fondo, una silla huevo con soporte de pie bloqueará prácticamente todo el paso. En ese escenario, colgar una silla de tela del techo del balcón superior permite recogerla a un lado cuando no la usas y deja el suelo completamente despejado para limpiar o colocar macetas.",
+        "Por el contrario, si tu terraza es abierta (sin techo superior) o estás en una vivienda de alquiler donde no puedes perforar vigas de hormigón, las sillas huevo autoportantes de Outsunny o Blumfeldt resuelven el problema en 15 minutos sin taladro. En resistencia exterior, el ratán PE soporta bien el sol, pero recuerda meter sus cojines en casa cuando llueva."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "En cualquier silla huevo con soporte de pie, lubrica una vez al año el gancho del muelle superior con una gota de grasa de silicona o PTFE para evitar chirridos metálicos al balancearte."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen de compra: qué tipo de silla colgante te conviene más",
+    "paragraphs": [
+      "Elige una silla colgante de tela como la La Siesta Domingo si tienes un punto de anclaje fiable en techo o pérgola, valoras poder guardarla en un cajón durante el invierno o buscas la mejor adaptación lumbar para leer durante horas sin que el cojín pierda forma.",
+      "Elige una silla huevo de ratán sintético si no puedes ni quieres taladrar y buscas un conjunto todo-en-uno decorativo para el jardín o una terraza amplia. Quédate con la Outsunny Plegable si necesitas guardarla en un trastero pequeño en otoño, o con la Blumfeldt Biarritz si va a permanecer montada como pieza central fija."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto espacio libre necesita una silla huevo para balancearse sin golpear el soporte?",
+      "answer": "Aunque la base mide unos 100–105 cm de diámetro, conviene dejar un margen libre de al menos 130 × 130 cm alrededor para que la cesta no choque contra paredes, barandillas o mesas auxiliares al balancearse suavemente."
+    },
+    {
+      "question": "¿Es más segura una silla huevo con soporte que una silla de tela colgada del techo?",
+      "answer": "Ambas son completamente seguras si respetan su carga máxima (120–150 kg). La silla con soporte elimina cualquier error de instalación en techos huecos o pladur, mientras que la silla de tela colgada de una viga maciza o forjado de hormigón con anclaje homologado soporta incluso cargas dinámicas mayores."
+    },
+    {
+      "question": "¿Se puede poner una silla colgante de tela en el soporte de una silla huevo?",
+      "answer": "Sí, siempre que el soporte de pie tenga al menos 205–210 cm de altura desde el suelo hasta el gancho superior y la silla de tela no sea excesivamente larga. Es una combinación muy práctica si quieres la comodidad textil sin hacer agujeros en el techo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sillas-colgantes-terraza-salon",
+    "mejores-sillas-huevo-colgantes-soporte",
+    "la-siesta-domingo-analisis-opiniones",
+    "como-colgar-silla-colgante-viga-madera"
+  ]
+}

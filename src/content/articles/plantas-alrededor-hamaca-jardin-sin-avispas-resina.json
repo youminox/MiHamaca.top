@@ -1,0 +1,165 @@
+{
+  "id": 280,
+  "slug": "plantas-alrededor-hamaca-jardin-sin-avispas-resina",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hamacas-colgantes-clasicas",
+  "title": "Qué plantas poner cerca de tu hamaca sin atraer avispas ni resina",
+  "metaDescription": "Aromáticas repelentes (lavanda, citronela, romero y albahaca) frente a pinos resinosos o frutales maduros que atraen insectos.",
+  "primaryKeyword": "plantas cerca de hamaca sin insectos",
+  "secondaryKeywords": [
+    "plantas cerca de hamaca sin insectos guia",
+    "plantas cerca de hamaca sin insectos consejos",
+    "plantas cerca de hamaca sin insectos paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica sobre plantas cerca de hamaca sin insectos en español.",
+  "amazonBrandsModels": [
+    "La Siesta Habana",
+    "Covacure Mosquitera 210T"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "150–200 kg",
+    "totalLengthCm": "290–360 cm",
+    "fabricMaterial": "Entorno vegetal / Aromáticas repelentes",
+    "mountType": "Jardín sin resina ni avispas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-28",
+  "publishedAt": "2027-04-28",
+  "updatedAt": "2027-04-28",
+  "readTime": "5 min de lectura",
+  "wordCount": 958,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las mejores plantas para rodear una hamaca son aromáticas como citronela, romero, albahaca, menta en maceta y geranio limón, que ahuyentan mosquitos con bajo atractivo para avispas. Evita situar la hamaca bajo pinos, abetos o cipreses —su resina es casi imposible de quitar de la tela— y aléjate de higueras, ciruelos o setos de floración muy dulce.",
+  "products": [
+    {
+      "name": "Covacure Mosquitera 210T",
+      "badge": "Escudo antiinsectos",
+      "bestFor": "Jardines cercanos a estanques, huertos o zonas arboladas donde los mosquitos aparecen al caer la tarde.",
+      "capacitySpec": "200 kg",
+      "dimensionsSpec": "290 × 140 cm",
+      "priceRange": "28–38 € / USD",
+      "keySpecs": [
+        "Red mosquitera fina integrada con cierre de cremallera doble",
+        "Tejido nailon 210T que no absorbe savia ni olores con facilidad",
+        "Incluye correas y mosquetones para colgar entre árboles o postes",
+        "Se puede voltear 180° para usar abierta durante las horas sin insectos"
+      ],
+      "pros": [
+        "Bloquea el 100 % de mosquitos, moscas negras y tábanos al atardecer",
+        "Fácil de limpiar si cae alguna hoja o polvo del jardín",
+        "Precio económico para tenerla como hamaca secundaria de jardín"
+      ],
+      "cons": [
+        "Estética de acampada menos decorativa que el algodón brasileño",
+        "El nailon resulta menos mullido que una tela de 400 g/m²"
+      ],
+      "analysis": "Si tu jardín linda con un arroyo o una zona húmeda donde ni las plantas aromáticas frenan por completo a los mosquitos del crepúsculo, tener una hamaca con malla integrada como la Covacure Mosquitera 210T te permite echar la siesta al aire libre sin picaduras y limpiarla con un paño húmedo si cae polvo vegetal.",
+      "queryES": "Covacure hamaca mosquitera jardín",
+      "queryUS": "Covacure hammock mosquito net garden"
+    }
+  ],
+  "sections": [
+    {
+      "id": "plantas-aromaticas-repelentes-seguras",
+      "heading": "Plantas aromáticas recomendadas para rodear tu rincón de descanso",
+      "level": 2,
+      "paragraphs": [
+        "Rodear la base del soporte o los laterales del porche con macetas de especies ricas en aceites esenciales crea una barrera olfativa agradable para las personas y molesta para los mosquitos comunes. La albahaca de hoja pequeña, la citronela (Cymbopogon), el romero rastrero y el geranio limonero liberan compuestos volátiles cuando reciben sol o los roza la brisa.",
+        "La lavanda merece una mención aparte: ahuyenta polillas y mosquitos con eficacia, pero durante su pico de floración en junio y julio atrae abejas y abejorros. Si la plantas, sitúala a 2 o 3 metros del borde de la hamaca en lugar de justo debajo de tus manos para disfrutar del aroma sin zumbidos pegados al oído."
+      ],
+      "table": {
+        "caption": "Guía de plantas y árboles alrededor de una hamaca de jardín",
+        "headers": [
+          "Especie vegetal",
+          "Efecto frente a insectos",
+          "Riesgo de resina o manchas",
+          "Ubicación ideal"
+        ],
+        "rows": [
+          [
+            "Citronela / Geranio limón",
+            "Repele mosquitos eficazmente",
+            "Nulo",
+            "En maceta junto a cabecera y pies"
+          ],
+          [
+            "Romero / Albahaca",
+            "Disuade mosquitos y moscas",
+            "Nulo",
+            "Jardineras cercanas o borde de terraza"
+          ],
+          [
+            "Lavanda (Lavandula)",
+            "Repele mosquitos; atrae abejas en flor",
+            "Nulo",
+            "A 2–3 metros de distancia de la tela"
+          ],
+          [
+            "Pinos, abetos y cipreses",
+            "Atrae procesionaria o chinches",
+            "Muy alto (gotas de resina pegajosa)",
+            "Evitar colgar o situar debajo"
+          ],
+          [
+            "Higuera, ciruelo o naranjo",
+            "Atrae avispas por fruta madura",
+            "Alto (savia y fruta caída)",
+            "Mantener alejados al menos 4–5 metros"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "arboles-resina-frutales-avispas",
+      "heading": "Por qué evitar coníferas, frutales y setos con melaza",
+      "level": 2,
+      "paragraphs": [
+        "El peor enemigo textil en un jardín es la resina de pino, abeto o cedro. En los días calurosos de verano, estas coníferas exudan gotas diminutas casi invisibles que caen desde las ramas altas sobre la hamaca. Una vez incrustada en el algodón o en las fibras de poliéster, la resina se endurece y requiere alcohol isopropílico o disolventes suaves que pueden dañar el tinte.",
+        "De forma similar, colgar una hamaca bajo una higuera, un melocotonero o cerca de enredaderas con pulgón (que segregan melaza dulce) convierte tu zona de descanso en un imán para avispas y hormigas. Basta con que caiga un higo maduro junto al soporte para atraer avispas durante toda la tarde."
+      ],
+      "bullets": [
+        "Planta la menta o hierbabuena siempre en maceta independiente: es invasiva si la pones en tierra.",
+        "Poda las ramas bajas de arbustos ornamentales que puedan rozar los extremos de la hamaca al mecerse.",
+        "Evita fuentes de agua estancada en los platos de las macetas cercanas; vacía los platillos cada 3 días para cortar larvas de mosquito."
+      ]
+    },
+    {
+      "id": "diseno-jardinera-funcional",
+      "heading": "Cómo distribuir las macetas para maximizar el efecto protector",
+      "level": 2,
+      "paragraphs": [
+        "Los aceites esenciales de las plantas aromáticas solo actúan en un radio corto, normalmente entre 1 y 1,5 metros alrededor de la mata. Por eso resulta mucho más efectivo colocar tres o cuatro macetas medianas de albahaca, citronela y romero en los puntos donde suele estancarse el aire (bajo la hamaca o junto a los pilares del porche) que tener un único macizo alejado.",
+        "Además, rozar suavemente las hojas de citronela o romero con la mano al sentarte libera de golpe una nube aromática fresca que dura unos 30–40 minutos, justo el tiempo ideal de una siesta de verano sin necesidad de encender espirales de humo."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Si ya te ha caído una gota de resina de pino en una hamaca de algodón, no frotes en caliente: pon un cubito de hielo envuelto en plástico sobre la mancha para congelar y quebrar la resina sólida, y retira los restos con alcohol de farmacia a toques suaves."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿La citronela en maceta basta para no tener ni un mosquito en la hamaca?",
+      "answer": "Ayuda a reducir las picaduras en entornos urbanos o jardines secos, pero no es un escudo absoluto al anochecer en zonas muy húmedas. Funciona mejor combinada con otras aromáticas (albahaca, romero) y evitando agua estancada cerca."
+    },
+    {
+      "question": "¿Puedo colgar mi hamaca entre dos pinos maduros si uso funda protectora?",
+      "answer": "Estructuralmente los pinos aguantan bien si son gruesos, pero seguirán soltando acículas secas y gotas de resina sobre la tela cada vez que haga calor. Si es tu única opción, conviene cubrir la hamaca con una funda o recogerla tras cada uso."
+    },
+    {
+      "question": "¿Qué árboles dan buena sombra sin atraer avispas ni manchar la hamaca?",
+      "answer": "Los mejores árboles para sombrear una hamaca son la morera sin fruto, el arce, el fresno, el liquidámbar o la catalpa. Ofrecen copas frondosas en verano, no sueltan resina pegajosa y no producen frutos dulces que atraigan avispas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-colgantes-clasicas-jardin",
+    "mejores-hamacas-dobles-matrimoniales",
+    "la-siesta-brisa-analisis-opiniones",
+    "amazonas-barbados-analisis-opiniones"
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "id": 135,
+  "slug": "acero-pintura-polvo-vs-galvanizado-inox-soportes-hamaca",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hamacas-con-soporte",
+  "title": "Acero al polvo vs galvanizado vs inox en soportes de hamaca",
+  "metaDescription": "Cómo elegir el metal adecuado según vivas en clima seco interior o a menos de 5 km del mar para evitar óxido prematuro.",
+  "primaryKeyword": "acero polvo vs galvanizado soporte hamaca",
+  "secondaryKeywords": [
+    "acero polvo vs galvanizado soporte hamaca guia",
+    "acero polvo vs galvanizado soporte hamaca consejos",
+    "acero polvo vs galvanizado soporte hamaca paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica sobre acero polvo vs galvanizado soporte hamaca en español.",
+  "amazonBrandsModels": [],
+  "hammockSpecBadge": {
+    "capacityKg": "150–250 kg",
+    "totalLengthCm": "275–400 cm",
+    "fabricMaterial": "Acero recubierto / Galvanizado / Inox 304",
+    "mountType": "Soporte de pie universal"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-09",
+  "publishedAt": "2027-02-09",
+  "updatedAt": "2027-02-09",
+  "readTime": "6 min de lectura",
+  "wordCount": 1210,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El acero con pintura al polvo (powder-coated) es la opción estándar y más económica para interiores y jardines de clima seco, siempre que no reciba golpes que salten la laca. Si el soporte va a dormir todo el año bajo la lluvia o cerca de piscinas, necesitas acero galvanizado (mejor en caliente o doble capa). Para terrazas a menos de 5 km del mar, el único metal que resiste el salitre sin oxidarse es el acero inoxidable AISI 304/316 o el aluminio anodizado.",
+  "products": [
+    {
+      "name": "Vivere UHSDO9 (Acero con pintura al polvo)",
+      "badge": "Estándar clima seco / terraza",
+      "bestFor": "Quienes buscan un soporte universal de 275 cm fácil de montar para patio interior, terraza cubierta o clima seco.",
+      "capacitySpec": "204 kg",
+      "dimensionsSpec": "275 × 120 × 110 cm",
+      "priceRange": "110–140 € / USD",
+      "keySpecs": [
+        "Tubos de acero de alta resistencia con acabado electrostático al polvo",
+        "Ensamblaje rápido sin herramientas mediante botones a presión",
+        "Incluye hamaca doble de algodón y bolsa de transporte"
+      ],
+      "pros": [
+        "Excelente relación rigidez-precio y estética limpia en varios colores",
+        "Montaje en 5 minutos y fácil de guardar en invierno"
+      ],
+      "cons": [
+        "Si se raya en las juntas de tubo y queda a la lluvia, aparece óxido superficial",
+        "No recomendado para exposición marina directa sin funda"
+      ],
+      "analysis": "El Vivere UHSDO9 es el mejor ejemplo de soporte de acero con pintura al polvo bien ejecutado. Sus tubos gruesos soportan 204 kg y su recubrimiento plástico aguanta perfectamente en porches, salones y jardines de interior. Basta con retocar cualquier rasguño con pintura antioxidante y guardar las juntas secas en invierno para que dure muchos años.",
+      "queryES": "Vivere UHSDO9 soporte hamaca acero",
+      "queryUS": "Vivere UHSDO9 hammock stand"
+    },
+    {
+      "name": "La Siesta Nautico (Acero galvanizado / intemperie)",
+      "badge": "Mejor para exterior húmedo",
+      "bestFor": "Jardines expuestos a lluvia frecuente y humedad ambiental donde un soporte pintado básico acabaría pelándose.",
+      "capacitySpec": "160–200 kg (según versión)",
+      "dimensionsSpec": "320–365 cm regulable",
+      "priceRange": "180–240 € / USD",
+      "keySpecs": [
+        "Acero tratado con recubrimiento en polvo sobre base anticorrosiva",
+        "Sistema Plug & Tube regulable en altura y longitud",
+        "Compatible con hamacas largas clásicas sin barra"
+      ],
+      "pros": [
+        "Mayor protección frente a humedad ambiental y rocío nocturno",
+        "Longitud regulable para dar la comba exacta de 30°"
+      ],
+      "cons": [
+        "Precio superior al de los soportes básicos de pintura simple",
+        "Peso elevado (~22 kg) menos práctico para mover cada día"
+      ],
+      "analysis": "Cuando el soporte va a permanecer montado sobre el césped durante toda la primavera y el verano, la humedad ascendente del riego y el rocío atacan primero las soldaduras y los orificios de los tornillos. Los soportes de gama media-alta con tratamiento galvanizado previo al pintado multiplican la vida útil frente a la corrosión.",
+      "queryES": "La Siesta Nautico soporte hamaca acero",
+      "queryUS": "La Siesta Nautico hammock stand"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-entre-recubrimientos-metalicos",
+      "heading": "Cómo funciona cada protección metálica frente al agua y al oxígeno",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de los soportes de hamaca del mercado están fabricados en acero al carbono porque ofrece una resistencia estructural excelente a bajo coste. Sin embargo, el acero al carbono se oxida en cuanto entra en contacto con humedad y oxígeno. Lo que cambia por completo su precio y durabilidad es la barrera protectora aplicada encima.",
+        "La pintura al polvo (powder coating) aplica una resina termoplástica electrostática horneada que sella el tubo como una piel plástica. Es muy estética y resistente al roce suave, pero si una piedra o un tornillo araña la capa hasta el metal desnudo, el agua se filtra por debajo y levanta ampollas de óxido. El acero galvanizado, en cambio, recubre el acero con una capa de zinc que actúa como protección catódica: aunque aparezca un pequeño arañazo, el zinc se sacrifica oxidándose antes que el hierro interior."
+      ],
+      "table": {
+        "caption": "Comparativa de resistencia a la corrosión según clima y distancia al mar",
+        "headers": [
+          "Material / Acabado",
+          "Interior y clima seco",
+          "Jardín húmedo / lluvia",
+          "Zona costera (< 5 km mar)",
+          "Mantenimiento anual"
+        ],
+        "rows": [
+          [
+            "Acero con pintura al polvo",
+            "Excelente (10+ años)",
+            "Media (requiere funda/retoque)",
+            "Baja (óxido en 6–12 meses)",
+            "Limpieza y retoque de arañazos"
+          ],
+          [
+            "Acero galvanizado + polvo",
+            "Excelente (15+ años)",
+            "Alta (resiste riego y lluvia)",
+            "Media-Baja (enjuague frecuente)",
+            "Lavar juntas y revisar tornillos"
+          ],
+          [
+            "Acero galvanizado en caliente",
+            "Excelente (20+ años)",
+            "Muy alta",
+            "Media (pátina gris protectora)",
+            "Mínimo"
+          ],
+          [
+            "Acero inoxidable AISI 304/316",
+            "Ilimitada",
+            "Excelente",
+            "Alta (316 ideal en primera línea)",
+            "Agua dulce ocasional"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "puntos-criticos-de-corrosion",
+      "heading": "Por qué los soportes se oxidan por dentro y cómo evitarlo",
+      "level": 2,
+      "paragraphs": [
+        "Quien deja un soporte de acero pintado al polvo en el jardín suele sorprenderse al ver manchas naranjas saliendo por las uniones aunque la pintura exterior parezca intacta. Esto sucede porque los tubos huecos rara vez están pintados con el mismo espesor por su cara interna: al llover, el agua entra por los botones de presión o por las ranuras de los ganchos y queda estancada en el fondo del tubo inferior.",
+        "Para frenar esa corrosión interna, asegúrate de que los tapones de goma de las patas estén bien sellados y perfora un pequeño orificio de drenaje de 4 mm en la parte inferior si tu soporte acumula agua tras la lluvia. Además, aplicar un poco de cera protectora o spray de silicona en los pasadores y tornillos antes de montarlo evita que las piezas queden soldadas por el óxido al desmontar al final del verano."
+      ],
+      "bullets": [
+        "Sustituye los tornillos o ganchos de acero zincado baratos por tornillería Inox A2/A4 si vives cerca de la costa.",
+        "No arrastres las patas del soporte por cemento rugoso para no levantar la pintura inferior.",
+        "En primera línea de playa (< 1 km del mar), prioriza madera tratada (alerce), aluminio o acero inoxidable."
+      ]
+    },
+    {
+      "id": "cuando-compensa-pagar-por-inox-o-aluminio",
+      "heading": "Cuándo compensa invertir en acero inoxidable o aluminio",
+      "level": 2,
+      "paragraphs": [
+        "Un soporte completo de hamaca fabricado íntegramente en acero inoxidable AISI 304 o 316 es raro y caro en el mercado doméstico porque el coste del tubo grueso se multiplica por tres o cuatro frente al acero pintado. Sin embargo, sí es muy fácil y económico aplicar el criterio inoxidable en los herrajes críticos: ganchos en S, mosquetones, cadenas de regulación y placas de anclaje.",
+        "Si tu presupuesto no alcanza un soporte íntegro de aluminio anodizado o inoxidable para una terraza costera, la estrategia más inteligente es combinar un soporte galvanizado con pintura epoxi de buena calidad, sellar las juntas con grasa marina y reemplazar todas las cadenas y mosquetones originales por acero inoxidable 316. Así evitas que las manchas de óxido manchen la tela clara de tu hamaca."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Si ves agua de color naranja goteando sobre el suelo de gres de tu terraza tras una lluvia, no esperes: desmonta ese tramo de tubo, seca el interior, lija el foco de óxido y aplica dos capas de esmalte antioxidante directo sobre metal antes de que perfore la pared del tubo."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El acero con pintura al polvo se oxida si se moja con la lluvia?",
+      "answer": "Mientras la capa de pintura al polvo esté intacta, el agua resbala sin oxidar el acero. El problema aparece en cuanto un golpe, un tornillo o el roce de la cadena salta la pintura y deja el acero expuesto, o cuando entra agua por dentro del tubo hueco sin pintar."
+    },
+    {
+      "question": "¿Qué acero resiste mejor cerca de la piscina con cloro o junto al mar?",
+      "answer": "El ambiente salino marino y los vapores de cloro atacan rápidamente tanto a la pintura al polvo simple como al zincado fino. Para zonas a menos de 5 km del mar o junto a piscinas de agua salada, lo más recomendable es aluminio, madera de alerce tratada o acero inoxidable AISI 316."
+    },
+    {
+      "question": "¿Puedo repintar un soporte de hamaca oxidado?",
+      "answer": "Sí, siempre que el óxido sea superficial y no haya debilitado las soldaduras ni adelgazado las paredes del tubo. Limpia con cepillo de alambre y lija de grano 120, aplica un convertidor de óxido o imprimación epoxi y termina con esmalte sintético antioxidante para exteriores."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-calidad-precio",
+    "mejores-hamacas-con-soporte-jardin-terraza",
+    "mejores-soportes-universales-hamacas",
+    "vivere-uhsdo9-analisis-opiniones"
+  ]
+}

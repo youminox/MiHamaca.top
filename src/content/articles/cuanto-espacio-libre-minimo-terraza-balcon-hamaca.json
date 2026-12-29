@@ -1,0 +1,192 @@
+{
+  "id": 55,
+  "slug": "cuanto-espacio-libre-minimo-terraza-balcon-hamaca",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hamacas-con-soporte",
+  "title": "Cuánto espacio libre mínimo necesitas para una hamaca o silla",
+  "metaDescription": "Medidas exactas de largo, ancho y radio libre de balanceo para terrazas, patios y balcones antes de comprar soporte o taladrar.",
+  "primaryKeyword": "espacio minimo para poner una hamaca",
+  "secondaryKeywords": [
+    "espacio minimo para poner una hamaca guia",
+    "espacio minimo para poner una hamaca consejos",
+    "espacio minimo para poner una hamaca paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica sobre espacio minimo para poner una hamaca en español.",
+  "amazonBrandsModels": [
+    "Vivere UHSDO9",
+    "Songmics GAC002"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "150–204 kg",
+    "totalLengthCm": "270–370 cm (soporte) / 110×110 cm (silla)",
+    "fabricMaterial": "Acero / Algodón / Poliéster",
+    "mountType": "Soporte de pie o anclaje entre muros"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1317,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El espacio libre mínimo para instalar una hamaca clásica con soporte compacto es de 290 cm de largo por 130 cm de ancho, dejando margen para no rozar la barandilla al balancearte. Si tu balcón mide menos de 260 cm de largo o es muy estrecho (menos de 110 cm), la única opción cómoda y segura es una silla colgante de techo o con soporte tipo C, que necesita apenas 115 × 115 cm de huella.",
+  "products": [
+    {
+      "name": "Vivere UHSDO9",
+      "badge": "Soporte compacto",
+      "bestFor": "Terrazas y patios de tamaño medio que buscan una hamaca doble con soporte metálico sin taladros",
+      "capacitySpec": "204 kg",
+      "dimensionsSpec": "277 × 122 × 110 cm (soporte montado)",
+      "priceRange": "115–145 € / USD",
+      "keySpecs": [
+        "Soporte universal de acero con recubrimiento en polvo de 277 cm de largo",
+        "Ancho de patas de 122 cm para máxima estabilidad lateral",
+        "Montaje sin herramientas en 5 minutos mediante pasadores",
+        "Incluye hamaca doble de algodón 100 % y bolsa de transporte"
+      ],
+      "pros": [
+        "Uno de los soportes de hamaca doble más cortos del mercado (277 cm frente a 320–360 cm de modelos con barra)",
+        "Aguanta 204 kg reales sin flexar en exceso",
+        "Se desmonta en piezas cortas para guardar en trastero en invierno"
+      ],
+      "cons": [
+        "Con 277 cm sigue sin caber en balcones urbanos estrechos de 2 metros",
+        "El acero puede oxidarse si se deja bajo lluvia constante con rasguños"
+      ],
+      "analysis": "Muchos compradores devuelven su primer soporte de hamaca porque asumen que cualquier terraza sirve, sin comprobar que los soportes universales largos miden entre 320 y 360 cm. El Vivere UHSDO9 recorta la envergadura total hasta los 277 cm gracias a un diseño sin barra separadora que aprovecha la caída natural de la tela brasileña. Aun así, necesitas contar con al menos 290 cm libres de largo y 135 cm de ancho para entrar y salir cómodo.",
+      "queryES": "Vivere UHSDO9 hamaca con soporte",
+      "queryUS": "Vivere double hammock with space saving steel stand"
+    },
+    {
+      "name": "Songmics GAC002",
+      "badge": "Para balcones pequeños",
+      "bestFor": "Balcones estrechos o terrazas urbanas donde no cabe una hamaca tumbada de 3 metros",
+      "capacitySpec": "150 kg",
+      "dimensionsSpec": "150 × 128 cm (tela) / 100 cm (barra)",
+      "priceRange": "45–60 € / USD",
+      "keySpecs": [
+        "Ocupación de huella en planta cercana a 105 × 105 cm en reposo",
+        "Barra separadora de 100 cm que evita que la tela envuelva los hombros",
+        "Incluye cadena metálica y 2 cojines",
+        "Carga máxima: 150 kg"
+      ],
+      "pros": [
+        "Cabe en balcones de apenas 1,30 m de profundidad si se orienta paralelo a la barandilla",
+        "Permite disfrutar del aire libre leyendo o tomando café sin invadir la puerta",
+        "Se descuelga del mosquetón en dos segundos cuando llueve"
+      ],
+      "cons": [
+        "Requiere techo superior o soporte tipo C aparte (el soporte C suele medir ~110 × 110 cm de base)",
+        "No permite tumbarse completamente estirado como una hamaca clásica"
+      ],
+      "analysis": "Cuando el metro dice que no hay espacio para una hamaca tradicional, forzar un modelo corto suele acabar en dolor de espalda o golpes contra la barandilla. En esos balcones urbanos de 1,20 a 1,50 metros de fondo, la Songmics GAC002 colgada del techo del balcón superior ofrece un rincón ergonómico real sin obstruir el paso hacia el interior.",
+      "queryES": "Songmics GAC002 silla colgante",
+      "queryUS": "Songmics GAC002 hanging chair"
+    }
+  ],
+  "sections": [
+    {
+      "id": "medidas-minimas-hamaca-vs-soporte",
+      "heading": "Por qué no debes medir solo el largo de la hamaca en vacío",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más habituales al medir una terraza es leer que una hamaca mide 280 cm de largo y asumir que cabe en un espacio de 285 cm. En realidad, la distancia necesaria depende de si la cuelgas entre dos paredes con comba de 30 grados o si utilizas un soporte metálico o de madera. Cuando usas anclajes en pared, la hamaca forma una curva natural cuya distancia horizontal entre puntos equivale aproximadamente al 85–87 % del largo total de la hamaca (fórmula 0,87 × largo). Es decir, una hamaca de 320 cm necesita unos 278 cm entre paredes.",
+        "En cambio, si compras un soporte independiente, no manda la tela, sino las patas del chasis. Los soportes compactos de acero tipo Vivere miden alrededor de 275–280 cm de punta a punta, pero los soportes de madera laminada en arco o los modelos pensados para hamacas con barra separadora alcanzan fácilmente los 340 a 400 cm de longitud total. Además, debes sumar un pasillo lateral mínimo de 30 cm por el lado de entrada para poder sentarte sin chocar con la pared o las macetas."
+      ],
+      "bullets": [
+        "Hamaca individual entre paredes (300 cm): mínimo 260–270 cm de largo libre × 120 cm de ancho.",
+        "Hamaca doble en soporte metálico compacto: mínimo 290 cm de largo × 135 cm de ancho.",
+        "Hamaca con barra separadora + soporte madera: mínimo 360–400 cm de largo × 150 cm de ancho.",
+        "Silla colgante (1 punto techo o soporte C): mínimo 125 × 125 cm libres en planta."
+      ]
+    },
+    {
+      "id": "tabla-medidas-balcon-terraza-patio",
+      "heading": "Tabla de dimensiones mínimas reales incluyendo el radio de balanceo",
+      "level": 2,
+      "paragraphs": [
+        "A la huella estática que ocupa el mueble o la tela hay que añadir siempre el margen dinámico de balanceo y la altura libre de seguridad. En una hamaca doble colgada a 30 grados, cuando te tumbas en postura diagonal tus caderas y hombros sobresalen lateralmente respecto a la línea recta entre los dos anclajes. Si colocas la hamaca a menos de 55 cm de la pared trasera, cada vez que te muevas rozarás el revoco o la barandilla.",
+        "En balcones estrechos de pisos urbanos (habitualmente entre 90 y 120 cm de fondo), este margen lateral es el factor limitante. Por debajo de 115 cm de ancho útil resulta incómodo sentarse de lado para subir a una hamaca tumbada; en esos casos, orientar una silla colgante de frente al paisaje o ligeramente en diagonal aprovecha mucho mejor los metros cuadrados disponibles."
+      ],
+      "table": {
+        "caption": "Espacio mínimo recomendado (con margen de uso y balanceo) según configuración",
+        "headers": [
+          "Tipo de hamaca / instalación",
+          "Largo mínimo libre",
+          "Ancho mínimo libre",
+          "Altura libre mínima"
+        ],
+        "rows": [
+          [
+            "Silla colgante (anclaje techo)",
+            "120 cm",
+            "120 cm",
+            "210 cm"
+          ],
+          [
+            "Silla colgante con soporte tipo C",
+            "125 cm",
+            "125 cm",
+            "215 cm"
+          ],
+          [
+            "Hamaca individual entre paredes (sin barra)",
+            "275 cm",
+            "125 cm",
+            "160 cm (anclajes)"
+          ],
+          [
+            "Hamaca doble con soporte acero compacto",
+            "295 cm",
+            "140 cm",
+            "120 cm"
+          ],
+          [
+            "Hamaca americana con barra + soporte",
+            "370 cm",
+            "155 cm",
+            "140 cm"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Si tu balcón tiene barandilla metálica baja (90–100 cm), nunca apoyes ni ates la hamaca a los barrotes de la barandilla: no están calculados para soportar esfuerzos horizontales de tracción de 150 kg hacia dentro."
+      }
+    },
+    {
+      "id": "como-medir-antes-de-comprar",
+      "heading": "Checklist en 3 pasos antes de comprar tu hamaca o soporte",
+      "level": 2,
+      "paragraphs": [
+        "Antes de añadir una hamaca o un soporte al carrito, coge el metro y comprueba tres obstáculos que suelen pasar desapercibidos: el barrido de las puertas abatibles que salen a la terraza, la ubicación de los aparatos de aire acondicionado y la altura de los toldos extensibles. Una puerta balconera de 80 cm de hoja puede golpear el soporte metálico cada vez que alguien entra o sale.",
+        "Por último, simula la altura de colgado si vas a taladrar paredes. Como regla práctica de ergonomía, el punto más bajo de la hamaca vacía debe quedar a unos 45–50 cm del suelo para que al sentarte con tu peso descienda hasta unos 35–40 cm (la altura de una silla estándar) y te permita levantarte sin esfuerzo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cabe una hamaca tumbada en un balcón de 2,5 metros de largo?",
+      "answer": "Es demasiado justo para una hamaca clásica cómoda. La mayoría de hamacas de adultos miden entre 280 y 350 cm de largo total y necesitan al menos 270–290 cm libres para no quedar tan tensas que resulten inestables o tan flojas que toquen el suelo. En balcones de 2,5 m la mejor solución es una silla colgante."
+    },
+    {
+      "question": "¿Qué ancho mínimo debe tener una terraza para poner un soporte de hamaca?",
+      "answer": "Las patas de un soporte metálico universal suelen medir entre 105 y 122 cm de ancho. Sin embargo, para poder sentarte de lado y balancearte suavemente sin chocar con la pared o la barandilla, necesitas un ancho útil libre de al menos 135 a 145 cm."
+    },
+    {
+      "question": "¿Puedo poner una hamaca en diagonal en una terraza cuadrada pequeña?",
+      "answer": "Sí, aprovechar la diagonal es uno de los mejores recursos. Por ejemplo, en un patio o terraza cuadrada de 2,20 × 2,20 metros, la diagonal mide 3,11 metros (según el teorema de Pitágoras), distancia suficiente para colocar un soporte compacto de 277 cm o colgar una hamaca individual de pared a pared."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-calidad-precio",
+    "mejores-hamacas-con-soporte-jardin-terraza",
+    "mejores-soportes-universales-hamacas",
+    "vivere-uhsdo9-analisis-opiniones"
+  ]
+}

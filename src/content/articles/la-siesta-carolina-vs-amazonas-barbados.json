@@ -1,0 +1,196 @@
+{
+  "id": 272,
+  "slug": "la-siesta-carolina-vs-amazonas-barbados",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "hamacas-colgantes-clasicas",
+  "title": "La Siesta Carolina vs Amazonas Barbados: duelo clásico doble",
+  "metaDescription": "Enfrentamos la hamaca colombiana La Siesta Carolina con la brasileña Amazonas Barbados (400 g/m²): tejido, carga y confort diagonal.",
+  "primaryKeyword": "La Siesta Carolina vs Amazonas Barbados",
+  "secondaryKeywords": [
+    "La Siesta Carolina vs Amazonas Barbados amazon",
+    "La Siesta Carolina vs Amazonas Barbados opiniones",
+    "La Siesta Carolina vs Amazonas Barbados medidas",
+    "La Siesta Carolina vs Amazonas Barbados precio"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) centrada en La Siesta Carolina vs Amazonas Barbados con modelos reales de Amazon.",
+  "amazonBrandsModels": [
+    "La Siesta Carolina",
+    "Amazonas Barbados"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "160–200 kg",
+    "totalLengthCm": "340–350 cm",
+    "fabricMaterial": "Algodón puro vs Algodón 400 g/m²",
+    "mountType": "Soporte o 2 puntos a 30°"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-24",
+  "publishedAt": "2027-04-24",
+  "updatedAt": "2027-04-24",
+  "readTime": "6 min de lectura",
+  "wordCount": 1257,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Amazonas Barbados es superior si buscas máxima robustez, soporte de carga de 200 kg, tejido extragrueso de 400 g/m² y un precio más económico. La La Siesta Carolina gana en ligereza, tacto 100% algodón puro sin mezclas sintéticas, orillos reforzados antidesgarro y mayor anchura útil (160 cm frente a 150 cm) para tumbarse en diagonal.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: La Siesta Carolina Double frente a Amazonas Barbados",
+    "headers": [
+      "Especificación",
+      "La Siesta Carolina Double",
+      "Amazonas Barbados"
+    ],
+    "rows": [
+      [
+        "Estilo tradicional",
+        "Hamaca colombiana (ojales abiertos)",
+        "Hamaca brasileña (brazos largos anudados)"
+      ],
+      [
+        "Composición y gramaje",
+        "100% algodón puro (~280–300 g/m²)",
+        "85% algodón reciclado / 15% poliéster (400 g/m²)"
+      ],
+      [
+        "Superficie de tela (L × A)",
+        "230 × 160 cm",
+        "230 × 150 cm"
+      ],
+      [
+        "Longitud total y distancia mínima",
+        "350 cm (mín. 310 cm entre anclajes)",
+        "340 cm (mín. 310 cm entre anclajes)"
+      ],
+      [
+        "Carga máxima",
+        "160 kg (TÜV)",
+        "200 kg"
+      ],
+      [
+        "Peso aproximado",
+        "1,4 kg",
+        "1,8 kg"
+      ],
+      [
+        "Precio orientativo",
+        "85–105 € / USD",
+        "60–78 € / USD"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "La Siesta Carolina Double",
+      "badge": "Mejor tacto y anchura",
+      "bestFor": "Usuarios que priorizan 100% algodón natural, 160 cm de ancho y ligereza",
+      "capacitySpec": "160 kg",
+      "dimensionsSpec": "350 × 160 cm (tela 230 × 160 cm)",
+      "priceRange": "85–105 € / USD",
+      "keySpecs": [
+        "100% algodón puro de fibra larga sin poliéster",
+        "Anchura de tela de 160 cm con orillos de trama doble antidesgarro",
+        "76 cordones de suspensión para reparto homogéneo del peso",
+        "Ojal abierto tradicional colombiano fácil de colgar",
+        "Lavable a máquina a 30 °C en programa delicado"
+      ],
+      "pros": [
+        "10 cm extra de ancho que facilitan la postura diagonal sin pliegues tensos",
+        "Algodón 100% natural más fresco y transpirable en noches calurosas",
+        "Orillos laterales reforzados con doble hilo que evitan deshilachados"
+      ],
+      "cons": [
+        "Precio entre 20 y 30 € superior al de la Amazonas Barbados",
+        "Carga máxima de 160 kg frente a los 200 kg de su rival"
+      ],
+      "analysis": "La Siesta Carolina encarna la tradición textil colombiana aplicada al descanso moderno. Su mayor argumento frente a la Amazonas Barbados es la pureza del tejido: al ser 100% algodón de fibra larga, transpira mejor bajo el calor estival y ofrece una caída más fluida alrededor de los hombros. Además, sus 160 cm de ancho frente a los 150 cm de la Barbados otorgan un margen extra muy agradecido cuando te tumbas atravesado en diagonal. Otro detalle constructivo propio de La Siesta son los orillos dobles reforzados y los 76 cordones finos de suspensión, que eliminan cualquier tirón puntual en la costura de unión. Es la elección ideal para terrazas cubiertas, salones o jardines donde se busca frescura y un acabado textil refinado.",
+      "queryES": "La Siesta Carolina hamaca doble",
+      "queryUS": "La Siesta Carolina double hammock"
+    },
+    {
+      "name": "Amazonas Barbados",
+      "badge": "Mejor calidad-precio y carga",
+      "bestFor": "Quienes buscan tela gruesa de 400 g/m², 200 kg de carga y precio ajustado",
+      "capacitySpec": "200 kg",
+      "dimensionsSpec": "340 × 150 cm (tela 230 × 150 cm)",
+      "priceRange": "60–78 € / USD",
+      "keySpecs": [
+        "Tejido brasileño extragrueso de 400 g/m² de gran densidad",
+        "Mezcla de 85% algodón reciclado y 15% poliéster de refuerzo",
+        "Capacidad de carga certificada hasta 200 kg",
+        "Cuerpo de tela de 230 × 150 cm con 340 cm de largo total",
+        "Incluye bolsa de tela a juego para transporte y almacenaje"
+      ],
+      "pros": [
+        "Tela muy gruesa y mullida que aporta sensación de solidez inmediata",
+        "Soporta hasta 200 kg, ideal para compartir en pareja con margen",
+        "Excelente relación calidad-precio por debajo de 75 € en la mayoría de colores"
+      ],
+      "cons": [
+        "10 cm más estrecha (150 cm) y 400 g más pesada en mano",
+        "Tarda más tiempo en secar si se moja por su alto gramaje de 400 g/m²"
+      ],
+      "analysis": "La Amazonas Barbados es uno de los mayores éxitos de ventas en Europa por una combinación muy difícil de igualar: tela gruesa de 400 g/m², capacidad de 200 kg y un precio claramente inferior al de sus competidoras directas. Al tumbarse en ella se percibe de inmediato la escuela brasileña: un tejido denso, con cuerpo y algo menos elástico que el colombiano, que transmite mucha seguridad incluso cuando se suben dos personas a la vez o niños jugando. El 15% de poliéster mezclado con algodón reciclado refuerza la resistencia mecánica de las fibras frente al estiramiento y los lavados. Su único compromiso frente a la Carolina es que cede 10 cm de anchura (150 cm) y resulta algo más calurosa en pleno agosto debido al grosor del paño.",
+      "queryES": "Amazonas Barbados hamaca doble",
+      "queryUS": "Amazonas Barbados double hammock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "algodon-puro-frente-a-gramaje-400",
+      "heading": "Algodón puro colombiano frente a tela brasileña de 400 g/m²",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia de tacto entre ambas hamacas se nota nada más sacarlas de la bolsa. La La Siesta Carolina emplea algodón puro de gramaje medio (~280–300 g/m²), lo que se traduce en una tela más flexible, ligera y fresca que se amolda al cuerpo con suavidad. En climas secos y muy calurosos, esa ligereza evita acumular calor en la espalda.",
+        "La Amazonas Barbados sube el listón hasta los 400 g/m² mezclando un 85 % de algodón reciclado con un 15 % de poliéster. Esa densidad extra aporta un efecto casi acolchado sobre cordones de soporte o arrugas, aguanta mejor el trote diario con niños o mascotas y eleva la carga máxima a 200 kg. A cambio, pesa 1,8 kg y tarda bastante más en secar tras un lavado."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Aunque la Carolina mide 350 cm y la Barbados 340 cm, ambas comparten una tela útil de 230 cm y requieren exactamente la misma distancia mínima de 310 cm entre puntos de anclaje o en un soporte de suelo."
+      }
+    },
+    {
+      "id": "anchura-diagonal-y-compatibilidad-soportes",
+      "heading": "Anchura para dormir en diagonal y compatibilidad con soportes",
+      "level": 2,
+      "paragraphs": [
+        "Si mides más de 1,80 m y quieres usar la hamaca para dormir siestas largas en diagonal, los 160 cm de ancho de la La Siesta Carolina te darán un punto extra de amplitud en los hombros y las rodillas frente a los 150 cm de la Barbados. En cambio, si buscas la hamaca principalmente para sentarte en pareja o balancearte en el jardín, los 200 kg de carga de la Barbados ofrecen mayor tranquilidad estructural.",
+        "En cuanto a instalación, ambas funcionan sin problemas en soportes universales de 310 a 360 cm (como el Amazonas Apollo, el Madera o el La Siesta Nautico). Recuerda dejar una buena flecha en la curvatura para que la tela no quede tensa como una tabla; en hamacas sin barra separadora, la comodidad nace de colgarlas flojas a unos 30°."
+      ],
+      "bullets": [
+        "Distancia mínima entre ganchos: 310 cm para ambos modelos.",
+        "Altura recomendada de anclaje: 145–155 cm a 310 cm de distancia.",
+        "Ninguna es impermeable: recógelas o usa funda protectora si llueve varios días."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuál elegir entre La Siesta Carolina y Amazonas Barbados",
+    "paragraphs": [
+      "Elige la Amazonas Barbados si buscas la mejor relación resistencia-precio del mercado clásico, si vais a subir dos personas con frecuencia (hasta 200 kg) o si prefieres una tela gruesa de 400 g/m² con mucho cuerpo y bajo mantenimiento frente al uso familiar intenso.",
+      "Elige la La Siesta Carolina si valoras el tacto 100% algodón puro sin fibras sintéticas, vives en una zona muy calurosa donde se agradece un tejido más fino y transpirable, o quieres los 160 cm de anchura extra para descansar en diagonal con total holgura."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál de las dos resiste mejor si se queda fuera en verano?",
+      "answer": "Ninguna está fabricada con fibra sintética 100% intemperie como el HamacTex, por lo que ambas deben protegerse de lluvias continuadas. Sin embargo, el 15% de poliéster de la Amazonas Barbados resiste ligeramente mejor la tracción tras exposiciones puntuales al sol que el algodón puro."
+    },
+    {
+      "question": "¿Se pueden lavar ambas en la lavadora de casa?",
+      "answer": "Sí. Ata primero los cordones de ambos extremos con una cinta de algodón para que no se enreden en el tambor y selecciona un programa delicado a 30 °C sin centrifugado fuerte. Seca siempre colgada al aire, nunca en secadora."
+    },
+    {
+      "question": "¿Incluyen cuerdas o soporte para colgarlas?",
+      "answer": "No. Tanto la La Siesta Carolina como la Amazonas Barbados se venden únicamente como cuerpo de hamaca con su bolsa de tela. Necesitarás adquirir aparte ganchos de pared, correas para árboles o un soporte compatible de al menos 310 cm."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-colgantes-clasicas-jardin",
+    "mejores-hamacas-dobles-matrimoniales",
+    "la-siesta-brisa-analisis-opiniones",
+    "amazonas-barbados-analisis-opiniones"
+  ]
+}

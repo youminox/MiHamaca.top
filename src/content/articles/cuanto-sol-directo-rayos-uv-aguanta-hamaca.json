@@ -1,0 +1,191 @@
+{
+  "id": 223,
+  "slug": "cuanto-sol-directo-rayos-uv-aguanta-hamaca",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hamacas-colgantes-clasicas",
+  "title": "Cuánto sol directo (rayos UV) aguanta una hamaca antes de debilitarse",
+  "metaDescription": "Degradación fotoquímica de fibras de nailon, algodón y polipropileno estabilizado UV, y señales visuales de fibra fatigada.",
+  "primaryKeyword": "rayos uv sol directo hamaca duracion",
+  "secondaryKeywords": [
+    "rayos uv sol directo hamaca duracion guia",
+    "rayos uv sol directo hamaca duracion consejos",
+    "rayos uv sol directo hamaca duracion paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica sobre rayos uv sol directo hamaca duracion en español.",
+  "amazonBrandsModels": [
+    "La Siesta Brisa",
+    "Amazonas Salsa EllTex"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "150–180 kg",
+    "totalLengthCm": "310–350 cm",
+    "fabricMaterial": "Polipropileno HamacTex / EllTex / Nailon",
+    "mountType": "Exterior expuesto vs. sombra parcial"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-28",
+  "publishedAt": "2027-03-28",
+  "updatedAt": "2027-03-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1187,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El sol directo degrada las fibras de una hamaca a ritmos muy distintos según el material: el nailon ultraligero pierde hasta un 40–50 % de su resistencia tras 150–250 horas de sol intenso; el algodón natural aguanta entre 1 y 2 veranos completos antes de debilitarse; y el polipropileno estabilizado UV (HamacTex) o las mezclas EllTex resisten entre 3 y 5 temporadas de exposición exterior continua.",
+  "products": [
+    {
+      "name": "La Siesta Brisa",
+      "badge": "Máxima resistencia UV",
+      "bestFor": "Jardines y terrazas soleadas donde la hamaca se queda colgada toda la temporada",
+      "capacitySpec": "160 kg (Doble)",
+      "dimensionsSpec": "230 × 160 cm (largo total 350 cm)",
+      "priceRange": "95–125 € / USD",
+      "keySpecs": [
+        "Fibra funcional HamacTex (100 % polipropileno estabilizado UV)",
+        "Resistencia a la intemperie, lluvia y decoloración solar",
+        "Secado rápido y tacto similar al algodón",
+        "76+ cordones de suspensión de alta tenacidad"
+      ],
+      "pros": [
+        "No se pudre ni pierde resistencia mecánica con el sol de verano",
+        "Mantiene la intensidad del color mucho más tiempo que el algodón",
+        "Puede mojarse y secarse al aire sin deterioro por hongos"
+      ],
+      "cons": [
+        "Precio superior al de hamacas clásicas de algodón",
+        "Tacto ligeramente menos cálido que el algodón orgánico puro"
+      ],
+      "analysis": "La La Siesta Brisa está concebida específicamente para el problema de la radiación solar continua. Su fibra HamacTex incorpora aditivos estabilizadores UV integrados en la masa del polímero antes de hilarlo, lo que impide que los fotones ultravioleta rompan las cadenas moleculares de la tela. Es la opción más fiable si no quieres descolgar la hamaca cada día.",
+      "queryES": "La Siesta Brisa hamaca exterior",
+      "queryUS": "La Siesta Brisa weatherproof hammock"
+    },
+    {
+      "name": "Amazonas Salsa EllTex",
+      "badge": "Híbrido algodón-poliéster",
+      "bestFor": "Quienes buscan tacto suave de algodón con protección UV mejorada",
+      "capacitySpec": "150 kg",
+      "dimensionsSpec": "210 × 140 cm (largo total 310 cm)",
+      "priceRange": "60–80 € / USD",
+      "keySpecs": [
+        "Tejido EllTex (55 % algodón, 45 % poliéster resistente UV)",
+        "Suavidad cercana al algodón tradicional",
+        "Soporta lluvia ocasional y sol sin deshacerse",
+        "Peso ligero de 1,4 kg"
+      ],
+      "pros": [
+        "Equilibrio muy logrado entre confort natural y resistencia solar",
+        "Precio más accesible que el polipropileno puro",
+        "Colores duraderos aptos para terrazas abiertas"
+      ],
+      "cons": [
+        "El componente de algodón sigue requiriendo secado tras lluvias fuertes",
+        "Capacidad de 150 kg pensada sobre todo para uso individual o pareja ligera"
+      ],
+      "analysis": "El tejido EllTex de la Amazonas Salsa añade un 45 % de poliéster tratado frente a los rayos UV a la base de algodón, frenando la degradación fotoquímica que sufrían las hamacas brasileñas clásicas al dejarlas al sol. Mantiene la transpirabilidad en agosto pero multiplica la vida útil de los cordones y la lona.",
+      "queryES": "Amazonas Salsa EllTex hamaca",
+      "queryUS": "Amazonas Salsa EllTex hammock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "degradacion-fotoquimica-por-material",
+      "heading": "Cómo destruyen los rayos UV cada tipo de fibra textil",
+      "level": 2,
+      "paragraphs": [
+        "La radiación ultravioleta (especialmente la banda UV-A y UV-B entre 290 y 400 nm) tiene energía suficiente para romper los enlaces químicos de los polímeros orgánicos y sintéticos, un proceso conocido como fotodegradación. A simple vista solo parece que el color se aclara, pero por dentro las cadenas moleculares de la fibra se acortan y pierden su capacidad de estirarse sin partirse.",
+        "El material más vulnerable al sol directo continuo es paradójicamente el nailon de las hamacas de acampada (210T o 70D): al ser hilos finísimos sin aditivos UV pesados para mantener el bajo peso, apenas 150 a 250 horas de sol de mediodía pueden reducir su carga de rotura a la mitad. El algodón tradicional resiste más gracias al grosor de su hilo (380–450 g/m²), pero la combinación de sol fuerte y humedad nocturna degrada la celulosa en una o dos temporadas si queda fijo a la intemperie."
+      ],
+      "bullets": [
+        "Nailon 210T / 70D: diseñado para acampada bajo sombra de árboles; nunca lo dejes montado fijo en una terraza soleada.",
+        "Algodón puro: resiste bien la sombra parcial, pero pierde color y fibra tras 1–2 veranos de sol directo diario.",
+        "Poliéster / EllTex / HamacTex (PP estabilizado UV): formulados para soportar 3 a 5 temporadas de exposición exterior."
+      ]
+    },
+    {
+      "id": "tabla-vida-util-radiacion-uv",
+      "heading": "Vida útil estimada al sol directo y señales de fibra fatigada",
+      "level": 2,
+      "paragraphs": [
+        "No todas las zonas sufren el mismo desgaste: una hamaca colgada en un patio soleado del sur de España, México o California recibe casi el doble de índice UV acumulado al año que otra bajo árboles caducifolios en el norte de Europa. Además, los cordones de suspensión (cadejos) suelen fallar antes que el paño central porque reciben luz por todos sus ángulos y soportan tensión constante.",
+        "Antes de tumbarte en una hamaca que ha pasado varios meses al sol, realiza la prueba del pellizco y el sonido: si al frotar o tirar con firmeza de un borde decolorado escuchas un chasquido seco similar al papel rasgándose, o si ves pelusa blanquecina pulverulenta al doblar la tela, la fibra ha perdido su elasticidad y es peligrosa."
+      ],
+      "table": {
+        "caption": "Resistencia real a la radiación UV directa según el tejido de la hamaca",
+        "headers": [
+          "Material de la hamaca",
+          "Tolerancia al sol directo",
+          "Vida útil en exterior fijo",
+          "Señal típica de fatiga UV"
+        ],
+        "rows": [
+          [
+            "Nailon paracaídas (210T / 70D)",
+            "Baja (150–250 h de sol intenso)",
+            "1–2 meses si se deja fija",
+            "Tela quebradiza, brillos mates y rasgado fácil"
+          ],
+          [
+            "Algodón natural (350–450 g/m²)",
+            "Media (decoloración progresiva)",
+            "1–2 veranos completos",
+            "Hilos rígidos, polvo blanco al doblar y decoloración"
+          ],
+          [
+            "Mezcla EllTex (Algodón + Poliéster)",
+            "Alta",
+            "2–4 temporadas de verano",
+            "Pérdida gradual de tono en zonas más tensas"
+          ],
+          [
+            "Polipropileno UV (HamacTex)",
+            "Muy alta",
+            "3–5+ temporadas",
+            "Ligero endurecimiento superficial tras varios años"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Descolgar la hamaca y meterla en una funda opaca cuando no la uses alarga su vida útil entre 3 y 5 veces, incluso en modelos resistentes al sol como HamacTex o EllTex."
+      }
+    },
+    {
+      "id": "como-proteger-hamaca-del-sol",
+      "heading": "Medidas sencillas para multiplicar la vida útil en terraza",
+      "level": 2,
+      "paragraphs": [
+        "La forma más eficaz de frenar el daño solar sin renunciar a tener la hamaca lista es instalar una funda protectora tipo calcetín (hammock sleeve) que se desliza sobre la tela cuando no está en uso, o simplemente soltar un extremo y recogerla bajo el alero de la pared. Evitar las horas pico de sol (de 12:00 a 17:00) reduce más del 70 % de la dosis UV diaria acumulada.",
+        "Si la hamaca tiene barras separadoras de madera barnizada, recuerda que el sol también reseca y agrieta el barniz antes que la tela; aplicar un protector UV para madera una vez al año evita que las varillas se astillen bajo carga."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué tejido comprar según cuántas horas de sol tengas",
+    "paragraphs": [
+      "Si tu hamaca va a estar bajo pérgola o sombra de árboles y la recoges en invierno, el algodón de 400 g/m² te dará el mejor tacto. Si recibe sol directo más de 4 horas al día y prefieres dejarla colgada todo el verano, elige polipropileno estabilizado UV (HamacTex) o tejido mixto EllTex."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué se decolora tan rápido una hamaca de camping si la dejo en la terraza?",
+      "answer": "Las hamacas de camping de nailon 210T o 70D están diseñadas para viajar en mochila y usarse bajo la sombra de los árboles. Sus fibras finas carecen de estabilizadores UV pesados y sufren degradación fotoquímica severa si quedan expuestas al sol directo diario."
+    },
+    {
+      "question": "¿El spray impermeabilizante protege también contra los rayos UV?",
+      "answer": "Los sprays impermeabilizantes estándar (DWR) repelen el agua pero apenas bloquean la radiación ultravioleta. Existen protectores textiles específicos con filtro UV (como los usados en toldos náuticos), aunque su efecto es temporal y hay que reaplicarlos cada temporada."
+    },
+    {
+      "question": "¿Cómo sé si una hamaca quemada por el sol sigue siendo segura?",
+      "answer": "Haz una prueba de tensión manual sobre las zonas más decoloradas y sobre los cadejos cercanos al ojal: si la tela cruje, se siente áspera como cartón o cede un hilo al tirar con fuerza, retírala de inmediato."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-colgantes-clasicas-jardin",
+    "mejores-hamacas-dobles-matrimoniales",
+    "la-siesta-brisa-analisis-opiniones",
+    "amazonas-barbados-analisis-opiniones"
+  ]
+}

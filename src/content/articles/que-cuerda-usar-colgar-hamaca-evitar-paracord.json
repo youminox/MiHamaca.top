@@ -1,0 +1,182 @@
+{
+  "id": 213,
+  "slug": "que-cuerda-usar-colgar-hamaca-evitar-paracord",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "anclajes-correas-accesorios",
+  "title": "Qué cuerda usar para colgar una hamaca y por qué evitar el paracord",
+  "metaDescription": "Poliéster trenzado y Dyneema frente al nailon elástico del paracord 550 que se estira de noche hasta hacerte tocar el suelo.",
+  "primaryKeyword": "que cuerda usar para hamaca",
+  "secondaryKeywords": [
+    "que cuerda usar para hamaca guia",
+    "que cuerda usar para hamaca consejos",
+    "que cuerda usar para hamaca paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica sobre que cuerda usar para hamaca en español.",
+  "amazonBrandsModels": [
+    "ENO Atlas Hammock Straps",
+    "La Siesta TreeMount"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "Rotura > 500 kg (carga trabajo 150–200 kg)",
+    "totalLengthCm": "250–300 cm por lado",
+    "fabricMaterial": "Poliéster estático / UHMWPE Dyneema",
+    "mountType": "Correa plana árbol + cuerda estática"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-23",
+  "publishedAt": "2027-03-23",
+  "updatedAt": "2027-03-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1065,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Nunca uses paracord 550 ni cuerda de nailon elástico para colgar una hamaca: el nailon se estira entre un 15% y un 25% bajo tu peso durante la noche hasta hacerte tocar el suelo y su carga de trabajo segura (unos 50 kg) es insuficiente para los picos de tensión a 30°. Utiliza correas planas de poliéster estático de 25 mm o cordino trenzado de Dyneema/Amsteel (7/64\").",
+  "products": [
+    {
+      "name": "ENO Atlas Hammock Straps",
+      "badge": "Estándar seguro en poliéster",
+      "bestFor": "Campistas que buscan cero estiramiento nocturno y ajuste rápido sin dañar árboles.",
+      "capacitySpec": "181 kg (par)",
+      "dimensionsSpec": "274 × 2,5 cm (255 g)",
+      "priceRange": "32–40 € / USD",
+      "keySpecs": [
+        "Cinta plana de polifilamento de poliéster con elongación casi nula",
+        "15 bucles de ajuste por correa (30 puntos combinados)",
+        "Anchura de 2,5 cm para proteger la corteza del árbol",
+        "Costuras reflectantes de alta visibilidad"
+      ],
+      "pros": [
+        "No cede ni un centímetro aunque llueva o aumente la humedad",
+        "Elimina por completo el riesgo de rotura por carga dinámica",
+        "Montaje limpio en menos de un minuto"
+      ],
+      "cons": [
+        "Más pesadas que unas cintas lisas con Whoopie Slings de Dyneema",
+        "Requieren mosquetones de aluminio"
+      ],
+      "analysis": "Las ENO Atlas demuestran por qué el poliéster plano reemplazó hace años a las cuerdas redondas de nailon en el mundo de las hamacas. Al ser una fibra hidrofóbica y estática, mantienen exactamente la misma altura desde que te acuestas hasta que amanece, soportando con holgura la tensión lateral que se genera cuando la hamaca forma un ángulo de 30°.",
+      "queryES": "ENO Atlas Hammock Straps",
+      "queryUS": "ENO Atlas Hammock Straps"
+    },
+    {
+      "name": "La Siesta TreeMount",
+      "badge": "Ideal para jardín y hamacas clásicas",
+      "bestFor": "Instalar hamacas de algodón o jardín en árboles sin clavos ni cuerdas finas.",
+      "capacitySpec": "200 kg",
+      "dimensionsSpec": "300 × 4 cm",
+      "priceRange": "20–28 € / USD",
+      "keySpecs": [
+        "Correa plana de poliéster de 40 mm de ancho resistente a UV",
+        "Gancho SmartHook de poliamida reforzada con fibra de vidrio",
+        "3 metros de longitud por cinta para troncos gruesos",
+        "Certificación de seguridad TÜV Rheinland"
+      ],
+      "pros": [
+        "Anchura extra de 4 cm que cuida incluso cortezas finas",
+        "Cero estiramiento y gran resistencia al sol en instalaciones fijas",
+        "Regulación rápida de longitud sin hacer nudos complejos"
+      ],
+      "cons": [
+        "Pensadas para jardín o camping en coche, no para trekking ultraligero",
+        "No incluyen mosquetón si prefieres otro tipo de enganche"
+      ],
+      "analysis": "Para colgar una hamaca clásica de jardín entre dos árboles, el kit La Siesta TreeMount aporta la combinación ideal de poliéster estático y anchura protectora. Su cinta de 4 cm evita estrangular la savia del árbol y su gancho SmartHook permite ajustar la comba de la hamaca en segundos.",
+      "queryES": "La Siesta TreeMount correas",
+      "queryUS": "La Siesta TreeMount straps"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-evitar-paracord-550",
+      "heading": "Por qué el paracord 550 falla al colgar una hamaca",
+      "level": 2,
+      "paragraphs": [
+        "El mito de que el paracord 550 sirve para colgar hamacas parte de una lectura errónea de su ficha técnica. Sus 250 kg (550 libras) corresponden a la carga de rotura estática en laboratorio, no a la carga de trabajo segura. En equipamiento de suspensión humana se aplica un factor de seguridad mínimo de 5:1 (o superior con nudos, que reducen la resistencia de la cuerda hasta un 30–40%), lo que deja al paracord con un límite seguro de apenas 40–50 kg por ramal.",
+        "Además, el paracord está fabricado en nailon, una fibra elástica e higroscópica. Cuando te sientas en la hamaca con el ángulo estándar de 30°, cada cuerda soporta aproximadamente el 100% de tu peso corporal en tensión longitudinal (y aún más si la cuelgas más tensa). El nailon se estira progresivamente durante las horas de sueño, haciendo que tu espalda acabe rozando el suelo de madrugada, y si oscilas bruscamente puede partirse de golpe."
+      ],
+      "bullets": [
+        "El nailon absorbe humedad ambiental y pierde hasta un 10–15% de resistencia cuando está mojado.",
+        "Un cordino fino de 4 mm como el paracord se clava en la corteza de los árboles y daña los tejidos vivos del tronco.",
+        "Los nudos en paracord bajo mucha tensión se azocan con fuerza y cuesta muchísimo desatarlos."
+      ]
+    },
+    {
+      "id": "materiales-recomendados-y-tabla",
+      "heading": "Poliéster trenzado y Dyneema (UHMWPE): las fibras que sí funcionan",
+      "level": 2,
+      "paragraphs": [
+        "Para colgar una hamaca de forma segura necesitas fibras estáticas con elongación inferior al 2% bajo carga. El poliéster trenzado de alta tenacidad (en cuerda de 6–8 mm para interiores/porches o en cinta plana de 25 mm para árboles) es la opción más económica, duradera frente a los rayos UV y estable ante la humedad.",
+        "En acampada ultraligera, el rey indiscutible es el polietileno de ultra alto peso molecular, conocido comercialmente como Dyneema o Spectra (cuerda hueca Amsteel Blue de 7/64\" / 2,5 mm). A pesar de su grosor diminuto, alcanza una resistencia a la rotura superior a 700 kg con un peso de apenas 2 gramos por metro y cero estiramiento. Eso sí, nunca rodees un árbol directamente con cuerda Dyneema fina: úsala solo como tramo de ajuste (Whoopie Sling) unida a una cinta plana de poliéster que abrace el tronco."
+      ],
+      "table": {
+        "caption": "Comparativa técnica de cuerdas y cintas para colgar hamacas",
+        "headers": [
+          "Material y diámetro",
+          "Rotura aprox.",
+          "Estiramiento bajo carga",
+          "¿Apta para hamaca?"
+        ],
+        "rows": [
+          [
+            "Paracord 550 (Nailon 4 mm)",
+            "249 kg",
+            "Muy alto (15–25%)",
+            "No (peligro rotura y suelo)"
+          ],
+          [
+            "Cuerda de polipropileno ferretería (6 mm)",
+            "300–350 kg",
+            "Medio-alto (8–12%)",
+            "No (se degrada con el sol)"
+          ],
+          [
+            "Poliéster trenzado estático (8 mm)",
+            "900–1200 kg",
+            "Muy bajo (< 2%)",
+            "Sí (ideal pared/techo/soporte)"
+          ],
+          [
+            "Cinta plana poliéster (25 mm)",
+            "700–1000 kg",
+            "Casi nulo (< 1,5%)",
+            "Sí (obligatoria en árboles)"
+          ],
+          [
+            "Dyneema / Amsteel (2,5 mm)",
+            "725 kg",
+            "Nulo (< 0,5%)",
+            "Sí (para Whoopie Slings y bucles)"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Recuerda que la tensión en la cuerda aumenta exponencialmente si cuelgas la hamaca demasiado plana: a 30° la fuerza en cada anclaje equivale a tu peso, pero a 15° se duplica hasta casi el 200% de tu peso corporal."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar cuerda de escalada dinámica para colgar mi hamaca?",
+      "answer": "Es segura en cuanto a resistencia (soporta más de 2.000 kg), pero al ser cuerda dinámica está diseñada para estirarse y absorber caídas, por lo que cederá bastante al tumbarte. Si ya tienes cuerda de escalada, úsala solo si es estática o semiestática de espeleología, y siempre protegida con cinta plana si la pasas por árboles."
+    },
+    {
+      "question": "¿Cuántos milímetros de cuerda de poliéster necesito para colgar una hamaca en casa?",
+      "answer": "Para anclajes de pared o vigas en casa con hamacas clásicas individuales o dobles, una cuerda de poliéster trenzado estático de 8 mm de diámetro ofrece un margen de seguridad enorme (rotura > 900 kg), es fácil de anudar con un As de Guía y resulta cómoda de manipular sin dañar las manos."
+    },
+    {
+      "question": "¿El Dyneema pierde resistencia si le hago nudos convencionales?",
+      "answer": "Sí, el Dyneema es extremadamente resbaladizo y los nudos tradicionales reducen su resistencia hasta en un 50% o pueden deslizarse. Por eso se utiliza mediante empalmes huecos (splicing) en bucles continuos y Whoopie Slings, o mediante nudos específicos de alta fricción como el Double Becket Hitch."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-anclajes-ganchos-techo-pared-hamaca",
+    "mejores-correas-arboles-tree-straps-hamacas",
+    "la-siesta-casamount-anclaje-pared-techo-analisis",
+    "eno-atlas-hammock-straps-analisis"
+  ]
+}

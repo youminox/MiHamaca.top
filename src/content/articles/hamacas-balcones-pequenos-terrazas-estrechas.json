@@ -1,0 +1,290 @@
+{
+  "id": 31,
+  "slug": "hamacas-balcones-pequenos-terrazas-estrechas",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "hamacas-interior-hogar-infantil",
+  "title": "Mejores hamacas para balcones pequeños y terrazas estrechas",
+  "metaDescription": "Qué modelos caben en menos de 2,5 metros sin golpear barandillas: sillas colgantes, soportes compactos y hamacas individuales cortas.",
+  "primaryKeyword": "hamacas para balcones pequeños",
+  "secondaryKeywords": [
+    "hamacas para balcones pequeños amazon",
+    "hamacas para balcones pequeños opiniones",
+    "hamacas para balcones pequeños medidas",
+    "hamacas para balcones pequeños precio"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en hamacas para balcones pequeños con modelos reales de Amazon.",
+  "amazonBrandsModels": [
+    "La Siesta Domingo",
+    "Songmics GAC002",
+    "Outsunny Silla Huevo Plegable",
+    "La Siesta Modesta"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "120–150 kg",
+    "totalLengthCm": "100–300 cm según formato",
+    "fabricMaterial": "HamacTex exterior / Algodón GOTS / Ratán PE",
+    "mountType": "1 punto techo, soporte compacto en C o 2 paredes cortas"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "10 min de lectura",
+  "wordCount": 1926,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En balcones pequeños de menos de 2,5 metros de largo o menos de 1,1 metros de ancho, una hamaca tradicional de 3 metros no cabe sin golpear la barandilla. La solución más práctica es instalar una silla colgante de 1 punto como La Siesta Domingo (ocupa ~95 cm de diámetro), una silla huevo plegable con base de 100 cm o, si tienes 2,6 metros entre muros laterales, una hamaca individual corta como La Siesta Modesta.",
+  "comparisonTable": {
+    "caption": "Comparativa de hamacas y sillas colgantes que sí caben en balcones y terrazas estrechas",
+    "headers": [
+      "Modelo",
+      "Formato",
+      "Espacio mínimo requerido",
+      "Capacidad",
+      "Resistencia exterior",
+      "Montaje"
+    ],
+    "rows": [
+      [
+        "La Siesta Domingo",
+        "Silla colgante tela",
+        "95 × 95 cm (altura 200+ cm)",
+        "130 kg",
+        "Alta (HamacTex UV + lluvia)",
+        "1 punto en techo o viga"
+      ],
+      [
+        "Songmics GAC002",
+        "Silla colgante con cojines",
+        "100 × 100 cm (altura 200+ cm)",
+        "150 kg",
+        "Media (guardar bajo lluvia)",
+        "1 punto (trae cadena y mosquetón)"
+      ],
+      [
+        "Outsunny Silla Huevo Plegable",
+        "Silla huevo con soporte C",
+        "102 × 102 cm de suelo",
+        "120 kg",
+        "Alta (acero + ratán sintético)",
+        "Soporte de pie sin taladrar"
+      ],
+      [
+        "La Siesta Modesta",
+        "Hamaca clásica 2 puntos",
+        "265–280 cm entre paredes",
+        "120 kg",
+        "Baja (solo balcón cubierto)",
+        "2 ganchos en muros opuestos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "La Siesta Domingo Silla Colgante Exterior",
+      "badge": "Mejor valorada",
+      "bestFor": "Balcones con techo superior (forjado del vecino de arriba) donde quieres máxima durabilidad a la intemperie.",
+      "capacitySpec": "130 kg",
+      "dimensionsSpec": "140 × 105 cm (barra 90 cm)",
+      "priceRange": "95–125 € / USD",
+      "keySpecs": [
+        "Tejido HamacTex (100 % polipropileno) impermeable y resistente a rayos UV",
+        "Barra separadora de bambú certificado FSC de 90 cm de ancho",
+        "Quitavueltas giratorio integrado de serie para rotar 360° sin enredos",
+        "Capacidad máxima probada de 130 kg",
+        "Altura mínima de techo necesaria: 200 cm",
+        "Bordes reforzados dobles resistentes al desgarro"
+      ],
+      "pros": [
+        "Seca en menos de 20 minutos tras una tormenta de verano y no cría moho",
+        "Ocupa menos de 1 metro cuadrado cuando estás sentado y se recoge en un gancho lateral al plegarla",
+        "Permite estirar la tela hasta 140 cm de largo para apoyar cabeza y espalda"
+      ],
+      "cons": [
+        "No incluye el anclaje metálico para el techo (se compra aparte según el material)",
+        "En balcones de menos de 90 cm de ancho, la barra de bambú puede quedar justa respecto a la barandilla"
+      ],
+      "analysis": "La Siesta Domingo es la reina indiscutible de los balcones urbanos con techo porque resuelve dos problemas de golpe: la falta de longitud y el clima cambiante. Al colgarse de un único punto superior, sustituye la necesidad de tener 3 metros entre paredes por un simple metro cuadrado libre. Su fibra HamacTex imita el tacto suave del algodón pero es polipropileno puro: puedes olvidarla fuera bajo el sol de agosto o una lluvia repentina sin que pierda color ni se pudra. Si tu balcón mide al menos 110 cm de fondo, la barra de 90 cm te permite girar ligeramente hacia el paisaje sin rozar la pared trasera ni la barandilla.",
+      "queryES": "La Siesta Domingo silla colgante exterior",
+      "queryUS": "La Siesta Domingo Hammock Chair"
+    },
+    {
+      "name": "Songmics GAC002 Silla Colgante con Cojines",
+      "badge": "Mejor calidad-precio",
+      "bestFor": "Terrazas cubiertas y balcones acristalados donde buscas comodidad acolchada con presupuesto contenido.",
+      "capacitySpec": "150 kg",
+      "dimensionsSpec": "150 × 120 cm (barra 100 cm)",
+      "priceRange": "45–62 € / USD",
+      "keySpecs": [
+        "Incluye dos cojines grandes rellenos a juego",
+        "Barra separadora de madera maciza de 100 cm con ranuras antideslizantes",
+        "Bolsillo lateral integrado para móvil, gafas o libro",
+        "Tejido mezcla algodón y poliéster de 320 g/m²",
+        "Capacidad máxima de 150 kg",
+        "Incluye cadena metálica de extensión y mosquetón"
+      ],
+      "pros": [
+        "Precio imbatible teniendo en cuenta que trae dos cojines grandes y cadena de ajuste",
+        "Aguanta hasta 150 kg, superando a muchas sillas colgantes de gama superior",
+        "El bolsillo interior lateral resulta muy práctico en balcones estrechos sin mesa auxiliar"
+      ],
+      "cons": [
+        "La barra de 100 cm exige balcones de al menos 120 cm de ancho para balancearse sin chocar",
+        "El algodón-poliéster y los cojines deben meterse dentro si llueve de costado"
+      ],
+      "analysis": "La Songmics GAC002 demuestra que no hace falta gastar más de 100 euros para disfrutar de una silla hamaca cómoda en una terraza estrecha. A diferencia de modelos más simples, incluye dos cojines generosos que mejoran mucho el apoyo lumbar cuando pasas más de media hora leyendo. Su barra de 100 cm abre bien la tela para evitar sensación de claustrofobia en los hombros, aunque conviene medir primero el fondo de tu balcón: si tiene menos de 1,15 metros de profundidad libre, una barra de 80–90 cm como la de La Siesta Domingo maniobrará con más soltura.",
+      "queryES": "Songmics GAC002 silla colgante",
+      "queryUS": "Songmics Hanging Chair with Cushions"
+    },
+    {
+      "name": "Outsunny Silla Huevo Colgante Plegable con Soporte",
+      "badge": "Sin taladrar",
+      "bestFor": "Pisos de alquiler o balcones descubiertos (sin techo arriba) donde está prohibido perforar fachada o forjado.",
+      "capacitySpec": "120 kg",
+      "dimensionsSpec": "102 × 102 × 197 cm (soporte)",
+      "priceRange": "175–230 € / USD",
+      "keySpecs": [
+        "Estructura independiente en forma de C de acero con recubrimiento epoxi",
+        "Cesta plegable de ratán sintético PE resistente a rayos UV y humedad",
+        "Base circular compacta de 102 cm de diámetro",
+        "Incluye cojín envolvente acolchado y reposacabezas atado",
+        "Carga máxima de 120 kg",
+        "Plegado rápido de la cesta para liberar espacio o guardar en invierno"
+      ],
+      "pros": [
+        "Instalación cero invasiva: no taladras techo, pared ni barandilla",
+        "La cesta plegable se abate en segundos si necesitas tender ropa o limpiar el balcón",
+        "Estética de terraza de diseño lista para usar nada más montarla"
+      ],
+      "cons": [
+        "La base de 102 cm no cabe en balcones de menos de 105 cm de profundidad útil",
+        "El cojín grueso tarda en secar si se moja, por lo que conviene guardarlo o usar funda"
+      ],
+      "analysis": "En muchos áticos y balcones sin voladizo superior —o en viviendas de alquiler donde la comunidad prohíbe anclajes—, colgar del techo es imposible. La silla huevo plegable de Outsunny resuelve ese bloqueo con una base circular de poco más de un metro cuadrado. Su gran ventaja frente a los sillones huevo rígidos convencionales es que la cesta se pliega plana cuando no la usas, algo vital en terrazas estrechas donde cada centímetro cuenta para abrir la puerta balconera o sacar la mesa.",
+      "queryES": "Outsunny silla huevo colgante plegable soporte",
+      "queryUS": "Outsunny Foldable Egg Hanging Chair with Stand"
+    },
+    {
+      "name": "La Siesta Modesta Single",
+      "badge": "Formato tumbado",
+      "bestFor": "Balcones largos y estrechos (más de 2,70 m de largo entre paredes laterales) protegidos de la lluvia.",
+      "capacitySpec": "120 kg",
+      "dimensionsSpec": "200 × 140 cm (largo total 300 cm)",
+      "priceRange": "75–95 € / USD",
+      "keySpecs": [
+        "Hamaca clásica individual de 300 cm de longitud total",
+        "Distancia mínima de colgado: 270 cm (fórmula 0,87 × largo = ~261 cm)",
+        "Algodón orgánico certificado GOTS suave y muy transpirable",
+        "Capacidad de carga de 120 kg",
+        "Sin barra separadora: se pliega en un bulto mínimo al descolgar un extremo"
+      ],
+      "pros": [
+        "Permite tumbarse completamente horizontal en balcones largos pero estrechos (90–100 cm de ancho)",
+        "Al no llevar madera rígida, puedes desenganchar un lado y dejarla colgada de un solo muro sin estorbar",
+        "Comodidad muy superior a cualquier silla si tu objetivo es dormir la siesta"
+      ],
+      "cons": [
+        "Exige al menos 265–270 cm libres entre muros enfrentados y capacidad de taladrar ambos lados",
+        "El algodón orgánico no tolera quedarse bajo la lluvia directa"
+      ],
+      "analysis": "Muchos balcones españoles son pasillos largos y estrechos: miden 3 o 4 metros de largo pero apenas 95 cm de ancho. En ese plano geométrico, una silla colgante con barra ancha puede rozar la barandilla, mientras que una hamaca individual corta como La Siesta Modesta encaja como un guante a lo largo del pasillo. Al medir 300 cm totales, necesita unos 265–275 cm entre paredes para colgar con una curva cómoda. Y cuando terminas de usarla, solo tienes que soltar un mosquetón para recuperar todo el paso libre del balcón.",
+      "queryES": "La Siesta Modesta hamaca",
+      "queryUS": "La Siesta Modesta Organic Hammock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-medir-tu-balcon-antes-de-comprar",
+      "heading": "Cómo medir tu balcón en 2 minutos para no equivocarte de formato",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno al comprar hamacas para balcones pequeños es medir solo el largo total y olvidar el radio de giro y la apertura de puertas. Antes de pedir nada, coge un metro y comprueba tres cotas críticas: la anchura útil desde la pared de la vivienda hasta el borde interior de la barandilla, el largo total entre muros laterales y la altura del techo superior (si existe).",
+        "Si tu balcón tiene menos de 260 cm de largo libre entre paredes sólidas, descarta automáticamente cualquier hamaca tumbada de dos puntos: quedarías demasiado tenso o tocarías el suelo. En ese espacio, tu única vía cómoda es una silla colgante de 1 punto (si tienes techo de hormigón arriba) o una silla huevo con soporte compacto en C si la base cabe sin bloquear la puerta de salida."
+      ],
+      "bullets": [
+        "Balcón de menos de 100 cm de ancho: elige sillas colgantes con barra de 80–90 cm (La Siesta Domingo) o hamaca sin barra a lo largo.",
+        "Balcón de 105–130 cm de ancho sin techo arriba: cabe una silla huevo con base de 100–102 cm.",
+        "Balcón pasillo de 270+ cm de largo × 95 cm de ancho: cabe una hamaca individual de 300 cm descolgable."
+      ],
+      "table": {
+        "caption": "Matriz de decisión según las medidas de tu balcón o terraza",
+        "headers": [
+          "Largo × Ancho del balcón",
+          "¿Tiene techo arriba?",
+          "Formato recomendado",
+          "Ejemplo ideal"
+        ],
+        "rows": [
+          [
+            "150 × 100 cm",
+            "Sí (hormigón)",
+            "Silla colgante tela 1 punto",
+            "La Siesta Domingo"
+          ],
+          [
+            "180 × 115 cm",
+            "No (descubierto)",
+            "Silla huevo plegable con pie",
+            "Outsunny Silla Huevo Plegable"
+          ],
+          [
+            "280 × 95 cm",
+            "Sí o No (con muros laterales)",
+            "Hamaca individual 300 cm",
+            "La Siesta Modesta"
+          ],
+          [
+            "220 × 125 cm",
+            "Sí (techo cubierto)",
+            "Silla colgante acolchada",
+            "Songmics GAC002"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "seguridad-barandillas-y-normativa-comunidad",
+      "heading": "Prohibido atar a la barandilla: cómo anclar sin dañar la fachada",
+      "level": 2,
+      "paragraphs": [
+        "Nunca, bajo ninguna circunstancia, ates una hamaca a los barrotes de la barandilla del balcón. Las barandillas están diseñadas para soportar empuje horizontal leve hacia fuera, no la tracción diagonal constante de 80 o 100 kg multiplicada por el ángulo de colgado. Además de poder doblar los anclajes metálicos de la barandilla, supone un riesgo grave de caída en altura.",
+        "Si necesitas anclar en paredes laterales o techo, asegúrate de perforar únicamente sobre ladrillo macizo, viga estructural o forjado de hormigón (nunca en revestimientos aislantes SATE ni en falsos techos de chapa o pladur). En comunidades de vecinos estrictas donde no permiten taladrar elementos comunes exteriores, los soportes metálicos de pie con base en C o en X son la vía más segura y libre de conflictos."
+      ],
+      "callout": {
+        "label": "Truco para balcones con puerta abatible",
+        "text": "Comprueba siempre hacia dónde abre la hoja de la puerta del balcón. Coloca el punto de cuelgue o el soporte en el extremo opuesto al barrido de la puerta para no quedar encerrado al desplegar la silla."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué priorizar al comprar una hamaca para terraza estrecha",
+    "paragraphs": [
+      "En espacios reducidos, la facilidad para recoger la hamaca pesa tanto como su comodidad cuando estás sentado. Una hamaca clásica sin barra o una silla colgante de tela que puedas desenganchar de un mosquetón en tres segundos te devuelve el balcón entero cuando necesitas tender la colada, regar macetas o limpiar el suelo. En cambio, un soporte metálico fijo de 20 kg permanece siempre ahí.",
+      "El segundo factor decisivo es el tejido según la orientación de tu terraza. Si da al sur o queda totalmente expuesta a la lluvia, evita el algodón puro y apuesta por polipropileno técnico (como HamacTex) o ratán sintético PE. Solo en balcones acristalados o porches profundos merece la pena elegir algodón orgánico o telas con cojines gruesos sin funda impermeable."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto espacio mínimo necesito para una hamaca en el balcón?",
+      "answer": "Para una hamaca tradicional tumbada necesitas al menos 260–270 cm libres entre dos puntos de anclaje sólidos. Si tu balcón es más corto, puedes instalar una silla colgante en apenas 95 × 95 cm (si tienes techo arriba) o una silla huevo con soporte compacto de 102 × 102 cm."
+    },
+    {
+      "question": "¿Se puede colgar una hamaca de la barandilla del balcón?",
+      "answer": "No es seguro. Las barandillas metálicas o de cristal no están calculadas para soportar fuerzas de tracción lateral continuas de 100 kg ni cargas dinámicas al sentarse. Debes anclar siempre a paredes maestras, pilares de hormigón, techo estructural o usar un soporte de suelo independiente."
+    },
+    {
+      "question": "¿Qué material aguanta mejor si mi balcón no tiene techo?",
+      "answer": "Las fibras sintéticas diseñadas para intemperie, especialmente el polipropileno HamacTex (usado en La Siesta Domingo), el textileno o el ratán sintético PE. Repelen la humedad, resisten la decoloración solar UV y no generan moho como el algodón natural cuando se mojan."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-interior-dormitorio-salon",
+    "como-colgar-hamaca-larga-habitacion-terraza-corta",
+    "es-bueno-dormir-hamaca-todas-noches-espalda",
+    "como-sustituir-cama-por-hamaca-dormitorio"
+  ]
+}

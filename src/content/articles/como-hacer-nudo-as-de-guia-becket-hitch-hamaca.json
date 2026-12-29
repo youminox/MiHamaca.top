@@ -1,0 +1,187 @@
+{
+  "id": 208,
+  "slug": "como-hacer-nudo-as-de-guia-becket-hitch-hamaca",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "anclajes-correas-accesorios",
+  "title": "Cómo hacer el nudo As de Guía y Becket Hitch para hamacas",
+  "metaDescription": "Tutorial paso a paso para atar correas planas sin mosquetones y desatar el nudo en dos segundos aunque haya soportado 150 kg.",
+  "primaryKeyword": "nudo as de guia becket hitch hamaca",
+  "secondaryKeywords": [
+    "nudo as de guia becket hitch hamaca guia",
+    "nudo as de guia becket hitch hamaca consejos",
+    "nudo as de guia becket hitch hamaca paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica sobre nudo as de guia becket hitch hamaca en español.",
+  "amazonBrandsModels": [
+    "ENO Atlas Hammock Straps",
+    "La Siesta TreeMount"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "200–450 kg según cinta",
+    "totalLengthCm": "Correas 250–300 cm",
+    "fabricMaterial": "Poliéster plano 25 mm / Dyneema UHMWPE",
+    "mountType": "Atado directo sin mosquetón (Becket Hitch)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-20",
+  "publishedAt": "2027-03-20",
+  "updatedAt": "2027-03-20",
+  "readTime": "6 min de lectura",
+  "wordCount": 1224,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Becket Hitch (vuelta de escota rápida aplicada a hamacas) permite unir una correa plana de árbol directamente al bucle continuo de la hamaca sin usar mosquetones ni anillas metálicas. Para hacerlo, pasa la cinta por dentro del bucle de la hamaca, rodéalo por detrás, cruza la cinta por debajo de sí misma y deja un seno deslizable (gaza) para deshacer todo con un solo tirón tras soportar más de 150 kg.",
+  "products": [
+    {
+      "name": "ENO Atlas Hammock Straps",
+      "badge": "Referencia con múltiples bucles",
+      "bestFor": "Quienes prefieren ajuste rápido por ojales con mosquetón sin aprender nudos.",
+      "capacitySpec": "181 kg (400 lbs)",
+      "dimensionsSpec": "274 × 2,5 cm (par 255 g)",
+      "priceRange": "32–40 € / USD",
+      "keySpecs": [
+        "30 puntos de ajuste combinados (15 bucles por correa)",
+        "Cinta plana de polifilamento sin estiramiento de 2,5 cm",
+        "Costuras de seguridad reflectantes para localizar la línea de noche",
+        "Respetuosa con la corteza de los árboles"
+      ],
+      "pros": [
+        "Ajuste repetible en segundos sin hacer nudos",
+        "Cero elongación nocturna al estar fabricada en poliéster",
+        "Costuras dobles muy visibles para comprobar su estado"
+      ],
+      "cons": [
+        "Más pesadas y voluminosas que unas correas lisas de Becket Hitch",
+        "Requieren mosquetones obligatoriamente"
+      ],
+      "analysis": "Si bien el Becket Hitch brilla con correas lisas ultraligeras sin bucles, las ENO Atlas son la alternativa más cómoda para quien busca rapidez absoluta con mosquetones. Sus 15 ojales por lado permiten regular la altura de la hamaca con precisión cada pocos centímetros, y su anchura de 25 mm protege la corteza de los troncos cumpliendo las normativas de parques naturales.",
+      "queryES": "ENO Atlas Hammock Straps",
+      "queryUS": "ENO Atlas Hammock Straps"
+    },
+    {
+      "name": "La Siesta TreeMount",
+      "badge": "Correas lisas para nudo directo",
+      "bestFor": "Hamacas clásicas y de jardín donde se busca ajustar la altura mediante nudos o gancho SmartHook.",
+      "capacitySpec": "200 kg",
+      "dimensionsSpec": "300 × 4 cm (par)",
+      "priceRange": "20–28 € / USD",
+      "keySpecs": [
+        "Ancho extra de 40 mm para máxima protección de la corteza",
+        "Poliéster de alta tenacidad resistente a rayos UV e intemperie",
+        "Longitud de 3 metros por cinta para árboles gruesos",
+        "Incluye ganchos SmartHook de poliamida reforzada"
+      ],
+      "pros": [
+        "Anchura de 4 cm ideal para árboles de corteza delicada",
+        "Longitud generosa para abrazar troncos de gran diámetro",
+        "Compatibles tanto con su gancho propio como con nudo Becket Hitch"
+      ],
+      "cons": [
+        "Demasiado anchas y pesadas para mochileros de trekking ultraligero",
+        "El gancho plástico exige pasar la cinta correctamente para no deslizar"
+      ],
+      "analysis": "La Siesta TreeMount destaca por ofrecer correas de poliéster de 4 cm de ancho, casi el doble que las cintas de montaña convencionales. Esa superficie extra reduce la presión por centímetro cuadrado sobre el árbol y permite usarlas tanto con su sistema SmartHook integrado como mediante un nudo Becket Hitch o As de Guía en instalaciones permanentes de jardín.",
+      "queryES": "La Siesta TreeMount correas",
+      "queryUS": "La Siesta TreeMount straps"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-as-de-guia-y-becket-hitch",
+      "heading": "As de Guía vs Becket Hitch: cuándo usar cada nudo en tu hamaca",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos nudos comparten una geometría parecida y nunca se azocan de forma irreversible, cumplen funciones distintas en la suspensión. El As de Guía (Bowline) sirve para formar una gaza fija no corrediza en el extremo de una cuerda o cinta: es útil para atar la cuerda al anillo de una hamaca clásica o crear un ojal seguro donde enganchar un mosquetón. Su punto fuerte es que, tras soportar cargas elevadas, basta con empujar el cuello del nudo hacia delante ('partirle la espalda') para aflojarlo.",
+        "El Becket Hitch (vuelta de escota rápida con gaza deslizable), en cambio, une directamente dos elementos de distinto grosor: la correa plana de poliéster que rodea el árbol y el bucle continuo de Dyneema (continuous loop) que sale del extremo de la hamaca. Al prescindir por completo de mosquetones metálicos y cadenas de eslabones, ahorras entre 50 y 120 gramos por montaje y ganas hasta 15 cm de distancia útil entre árboles muy juntos."
+      ]
+    },
+    {
+      "id": "paso-a-paso-becket-hitch",
+      "heading": "Tutorial paso a paso para atar el Becket Hitch con gaza de liberación",
+      "level": 2,
+      "paragraphs": [
+        "El secreto para que el Becket Hitch soporte 150 o 200 kg sin deslizarse reside en la fricción que ejerce la cinta plana al quedar mordida por sí misma contra el bucle redondo de la hamaca. Es fundamental que la correa sea de poliéster o polipropileno texturizado; en cintas de Dyneema puro muy resbaladizas conviene dar una segunda vuelta alrededor del bucle (Double Becket Hitch) para evitar microdeslizamientos.",
+        "Sigue esta secuencia exacta en cada extremo de la hamaca:"
+      ],
+      "bullets": [
+        "1. Rodea el tronco con la correa de árbol y pasa el extremo largo por el ojal cosido de la propia correa para abrazar el árbol sin dañarlo.",
+        "2. Introduce el extremo libre de la correa desde abajo hacia arriba a través del bucle continuo de la hamaca.",
+        "3. Rodea por detrás ambos cabos del bucle de la hamaca con la correa plana, volviendo hacia el frente.",
+        "4. Dobla la correa sobre sí misma formando una gaza (un lazo doblado) y pásala por debajo de la parte tensa de la correa que viene del árbol.",
+        "5. Tira firmemente del cuerpo principal de la correa y del bucle de la hamaca para asentar el nudo antes de sentarte. Para desatarlo al día siguiente, solo tira del cabo suelto de la gaza."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-y-comparativa-nudos",
+      "heading": "Errores críticos al atar correas planas y comparativa de sistemas",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común al hacer el Becket Hitch consiste en pasar el extremo suelto de la cinta en lugar de doblarlo en gaza, o en dejar el cabo libre demasiado corto (menos de 10 cm). Si el nudo queda sin gaza, funciona igual de seguro pero costará bastante más deshacerlo bajo lluvia o con las manos frías. Si además dejas un sobrante inferior a 5 cm, la primera oscilación de la hamaca podría escupir la punta de la cinta.",
+        "Por otro lado, nunca ates el Becket Hitch directamente sobre la tela fruncida del extremo de la hamaca: la fricción de la cinta plana bajo carga cortaría o quemaría las fibras del cuerpo de la hamaca. Hazlo siempre sobre un bucle continuo de Dyneema (Amsteel 7/64\") o sobre una anilla metálica."
+      ],
+      "table": {
+        "caption": "Comparativa de sistemas de suspensión para hamaca",
+        "headers": [
+          "Sistema de suspensión",
+          "Peso aprox. (par)",
+          "Requiere mosquetón",
+          "Facilidad para desatar tras 150 kg"
+        ],
+        "rows": [
+          [
+            "Becket Hitch con cinta lisa",
+            "60–110 g",
+            "No",
+            "Inmediata (tirón de gaza en 2 s)"
+          ],
+          [
+            "As de Guía en cuerda trenzada",
+            "120–180 g",
+            "Opcional",
+            "Alta (empujando el collarín)"
+          ],
+          [
+            "Whoopie Slings + Tree Huggers",
+            "90–130 g",
+            "Opcional",
+            "Muy alta (ajuste continuo sin nudos)"
+          ],
+          [
+            "Correas Daisy Chain (bucles)",
+            "240–320 g",
+            "Sí (2 unidades)",
+            "Inmediata (desenganchar mosquetón)"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Si tu correa es de Dyneema ultraligero (como las cintas de 25 g/par), da una vuelta extra completa alrededor del bucle de la hamaca antes de pasar la gaza final: ese 'Double Becket Hitch' elimina cualquier deslizamiento."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El Becket Hitch es seguro si peso más de 100 kg o dormimos dos personas?",
+      "answer": "Sí. Cuanto mayor es la carga aplicada sobre la hamaca, más fuerza ejerce el bucle contra la correa plana atrapada debajo, aumentando la fricción de bloqueo. Mientras uses una cinta de poliéster con carga de rotura mínima de 400–500 kg y dejes al menos 15 cm de cabo sobrante tras la gaza, el nudo no cederá."
+    },
+    {
+      "question": "¿Puedo hacer el nudo As de Guía directamente con una correa plana de 2,5 cm?",
+      "answer": "Puedes hacerlo, pero las correas planas de nailon o poliéster no mantienen la forma circular del As de Guía tan bien como una cuerda redonda y tienden a retorcerse. Para cintas planas, el Becket Hitch es mucho más limpio, plano, rápido de ajustar y fácil de soltar."
+    },
+    {
+      "question": "¿Qué hago si me sobra mucha correa colgando del árbol después de hacer el nudo?",
+      "answer": "Enrolla el exceso de cinta y pásalo por detrás de la vuelta del árbol o átalo con un nudo simple flojo alrededor del cuerpo de la correa cerca del tronco. Nunca dejes el cabo largo tocando el suelo húmedo porque absorberá agua por capilaridad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-anclajes-ganchos-techo-pared-hamaca",
+    "mejores-correas-arboles-tree-straps-hamacas",
+    "la-siesta-casamount-anclaje-pared-techo-analisis",
+    "eno-atlas-hammock-straps-analisis"
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "id": 222,
+  "slug": "hamacas-soporte-metalico-plegable-portatil",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "hamacas-con-soporte",
+  "title": "Mejores hamacas con soporte metálico plegable y bolsa",
+  "metaDescription": "Modelos portátiles con estructura de acero desmontable en minutos para llevar al camping, segunda residencia o guardar en invierno.",
+  "primaryKeyword": "hamacas soporte metalico plegable",
+  "secondaryKeywords": [
+    "hamacas soporte metalico plegable amazon",
+    "hamacas soporte metalico plegable opiniones",
+    "hamacas soporte metalico plegable medidas",
+    "hamacas soporte metalico plegable precio"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en hamacas soporte metalico plegable con modelos reales de Amazon.",
+  "amazonBrandsModels": [
+    "Vivere UHSDO9",
+    "Best Choice Products Double Hammock Stand",
+    "Amazon Basics Hamaca Doble Soporte",
+    "Songmics GDC102"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "150–204 kg",
+    "totalLengthCm": "275–300 cm (base compacta)",
+    "fabricMaterial": "Acero pintado al polvo + Algodón/Poliéster",
+    "mountType": "Tubos desmontables con pasadores sin herramientas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-28",
+  "publishedAt": "2027-03-28",
+  "updatedAt": "2027-03-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1433,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las hamacas con soporte metálico plegable permiten montar un punto de descanso en 5–10 minutos sin herramientas ni árboles, y guardarse luego en una bolsa con asas para el maletero o el trastero. El conjunto Vivere UHSDO9 lidera por estabilidad y capacidad real (204 kg); el Best Choice Products es su equivalente más económico en América; el Amazon Basics ofrece el mejor precio básico con tela de algodón; y el Songmics GDC102 destaca en montaje ultrarrápido tipo tijera.",
+  "comparisonTable": {
+    "caption": "Comparativa de hamacas portátiles con soporte metálico y bolsa",
+    "headers": [
+      "Modelo",
+      "Dimensiones montado",
+      "Carga máx.",
+      "Peso total",
+      "Sistema de montaje"
+    ],
+    "rows": [
+      [
+        "Vivere UHSDO9",
+        "280 × 120 × 110 cm",
+        "204 kg (450 lbs)",
+        "14,5 kg",
+        "5 tubos con pasadores y palomillas"
+      ],
+      [
+        "Best Choice Products Double Hammock",
+        "290 × 120 × 110 cm",
+        "204 kg (450 lbs)",
+        "15 kg",
+        "5 tubos acero con ganchos regulables"
+      ],
+      [
+        "Amazon Basics Hamaca Doble Soporte",
+        "277 × 118 × 106 cm",
+        "181 kg (400 lbs)",
+        "14,2 kg",
+        "Tubos acero encajables sin herramientas"
+      ],
+      [
+        "Songmics GDC102",
+        "300 × 90 × 95 cm",
+        "150 kg",
+        "11,8 kg",
+        "Estructura plegable rápida"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Vivere UHSDO9",
+      "badge": "Mejor valorada",
+      "bestFor": "Terrazas, campings en coche y segunda residencia buscando máxima estabilidad doble",
+      "capacitySpec": "204 kg (450 lbs)",
+      "dimensionsSpec": "280 × 120 × 110 cm",
+      "priceRange": "115–145 € / USD",
+      "keySpecs": [
+        "Estructura de acero tubular con recubrimiento epoxi antioxidante",
+        "Hamaca doble de algodón 100 % (o poliéster según versión) de 240 × 160 cm",
+        "Montaje en menos de 10 minutos con tuercas de mariposa sin llaves",
+        "Incluye bolsa de nailon con cremallera y asas reforzadas"
+      ],
+      "pros": [
+        "Excelente rigidez de las uniones tubulares sin crujidos molestos",
+        "6 orificios por lado para regular la altura según el peso",
+        "Tapones de goma antideslizantes que protegen suelos de tarima o baldosa"
+      ],
+      "cons": [
+        "Sus 14,5 kg exigen transporte en coche, no en mochila",
+        "Si dejas el soporte fuera bajo lluvia, conviene revisar el agua acumulada dentro del tubo"
+      ],
+      "analysis": "La Vivere UHSDO9 es el estándar de referencia mundial en hamacas portátiles con soporte de acero de 9 pies (280 cm). Su secreto está en el ajuste preciso de los cinco tubos de acero calibre grueso y las palomillas de apriete manual, que evitan el juego lateral típico de copias más baratas. La tela doble de 160 cm de ancho permite tumbarse en diagonal con comodidad y recoger todo en su bolsa de transporte en cinco minutos cuando termina el fin de semana.",
+      "queryES": "Vivere UHSDO9 hamaca soporte",
+      "queryUS": "Vivere UHSDO9 double hammock stand"
+    },
+    {
+      "name": "Best Choice Products Double Hammock Stand",
+      "badge": "Alternativa económica",
+      "bestFor": "Presupuestos ajustados que buscan formato 9 pies con bolsa incluida",
+      "capacitySpec": "204 kg (450 lbs)",
+      "dimensionsSpec": "290 × 120 × 110 cm",
+      "priceRange": "85–110 € / USD",
+      "keySpecs": [
+        "Marco de acero recubierto en polvo negro resistente a la intemperie",
+        "Hamaca doble de mezcla algodón-poliéster de secado rápido",
+        "Incluye bolsa de transporte portátil y almohadilla reposacabezas en algunas versiones",
+        "Peso aproximado: 15 kg"
+      ],
+      "pros": [
+        "Precio muy competitivo para incluir soporte, hamaca y funda",
+        "Montaje intuitivo en 5 piezas sin herramientas",
+        "Tejido mixto que seca más rápido que el algodón puro"
+      ],
+      "cons": [
+        "Las costuras de la bolsa de transporte son algo finas para uso muy frecuente",
+        "Pintura ligeramente más sensible a arañazos durante el desmontaje"
+      ],
+      "analysis": "Muy popular en Estados Unidos y disponible en Amazon internacional, el modelo de Best Choice Products replica la geometría probada de 9 pies de Vivere a un coste inferior. Su lona mixta de algodón y poliéster resiste bien la humedad de campings junto a lagos o playas, aunque conviene engrasar ligeramente los pasadores si se monta y desmonta cerca del mar.",
+      "queryES": "Best Choice Products hamaca doble soporte",
+      "queryUS": "Best Choice Products double hammock with stand"
+    },
+    {
+      "name": "Amazon Basics Hamaca Doble Soporte",
+      "badge": "Mejor calidad-precio",
+      "bestFor": "Uso ocasional en jardín, patio o escapadas en coche con garantía Amazon",
+      "capacitySpec": "181 kg (400 lbs)",
+      "dimensionsSpec": "277 × 118 × 106 cm",
+      "priceRange": "75–100 € / USD",
+      "keySpecs": [
+        "Estructura de acero resistente con acabado en polvo",
+        "Hamaca doble de tela de algodón suave de 240 × 150 cm",
+        "Ajuste de altura en 6 posiciones mediante ganchos",
+        "Bolsa de transporte con asas incluida (peso total 14,2 kg)"
+      ],
+      "pros": [
+        "Fácil disponibilidad de stock y precio muy contenido",
+        "Dimensiones compactas aptas incluso para terrazas medianas",
+        "Montaje rápido mediante pasadores de resorte"
+      ],
+      "cons": [
+        "Capacidad ligeramente menor (181 kg frente a 204 kg de Vivere)",
+        "Los tubos presentan algo más de holgura en los encajes"
+      ],
+      "analysis": "La propuesta de Amazon Basics es la puerta de entrada más equilibrada para quienes no quieren complicarse midiendo paredes ni soportes por separado. Aunque su capacidad es de 181 kg (suficiente para una persona holgada o dos personas ligeras) y la tela es algo más fina que la de Vivere, cumple con creces para tardes de lectura en terraza o acampada en furgoneta camper.",
+      "queryES": "Amazon Basics hamaca doble con soporte",
+      "queryUS": "Amazon Basics double hammock with stand"
+    },
+    {
+      "name": "Songmics GDC102",
+      "badge": "Más ligera y compacta",
+      "bestFor": "Quienes priorizan bajo peso (11,8 kg) y despliegue en segundos para una persona",
+      "capacitySpec": "150 kg",
+      "dimensionsSpec": "300 × 90 × 95 cm",
+      "priceRange": "70–95 € / USD",
+      "keySpecs": [
+        "Estructura metálica ligera con sistema de plegado rápido",
+        "Hamaca individual amplia con tela transpirable de algodón-poliéster",
+        "Peso reducido de 11,8 kg frente a los 15 kg de modelos dobles",
+        "Bolsa de transporte compacta incluida"
+      ],
+      "pros": [
+        "Muy fácil de cargar por una sola persona del maletero al césped",
+        "Ocupa menos ancho de suelo (90 cm), ideal para balcones largos",
+        "Precio económico y montaje casi inmediato"
+      ],
+      "cons": [
+        "Capacidad limitada a 150 kg (uso individual)",
+        "Menor anchura de base que requiere centrarse bien al subir"
+      ],
+      "analysis": "El Songmics GDC102 (y sus variantes plegables de la marca) está pensado para quien realmente va a mover la hamaca con frecuencia. Al bajar de los 12 kg y reducir el ancho de patas a 90 cm, cabe en pasillos de terraza estrechos y resulta mucho menos aparatosa de subir a un trastero o maletero que los arcos dobles de 15 kg.",
+      "queryES": "Songmics hamaca soporte plegable",
+      "queryUS": "Songmics folding hammock with stand"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-desmontable-vs-tijera-plegable",
+      "heading": "Tubos encajables vs. plegado tipo tijera: qué conviene más",
+      "level": 2,
+      "paragraphs": [
+        "Bajo la etiqueta de 'soporte metálico plegable' conviven dos diseños mecánicos muy distintos. El más robusto es el soporte desmontable en 5 piezas (como el Vivere UHSDO9 o el Amazon Basics): una barra base horizontal, dos patas transversales y dos brazos inclinados que se unen mediante botones de resorte o pernos de mariposa. Tarda entre 5 y 8 minutos en montarse, pero ofrece la rigidez necesaria para soportar 200 kg sin balanceos laterales peligrosos.",
+        "El segundo diseño es el plegable tipo tijera o acordeón con articulaciones fijas. Se despliega en 30 segundos sin separar piezas, pero sus múltiples bisagras y remaches introducen puntos de holgura que limitan la carga máxima a 110–150 kg y tienden a chirriar tras una temporada de uso. Para uso diario o en pareja, el formato desmontable en 5 tubos gana claramente en durabilidad."
+      ],
+      "bullets": [
+        "Tubos desmontables (5 piezas): soportan 180–204 kg, cero remaches móviles, bolsa de unos 120 × 20 × 15 cm.",
+        "Tijera plegable: montaje en 30 segundos, carga máxima de 110–150 kg, ideal para uso individual ocasional.",
+        "Peso real del conjunto: entre 11,5 y 15,5 kg; pensados para mover en coche o guardar en casa, no para senderismo."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "En los soportes de tubos encajables, aplica un poco de vaselina o spray de silicona en los botones de resorte una vez al año; evitarás que la humedad o la arena bloqueen el botón al desmontar."
+      }
+    },
+    {
+      "id": "cuidado-corrosion-tubos-acero",
+      "heading": "Cómo evitar el óxido interno al usarlos en camping o playa",
+      "level": 2,
+      "paragraphs": [
+        "El punto débil de cualquier estructura tubular económica de acero pintado al polvo no es la superficie exterior, sino el interior hueco de los tubos. Cuando llueve o se condensa el rocío nocturno, el agua puede filtrarse por los orificios de los pasadores y quedar estancada en la barra inferior.",
+        "Antes de guardar el soporte en su bolsa tras un fin de semana húmedo, inclina la barra base para vaciar cualquier gota de agua acumulada y pasa un trapo seco por las uniones macho-hembra. Guardar un soporte húmedo dentro de una bolsa de nailon cerrada acelera la corrosión en cuestión de semanas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu hamaca portátil con soporte metálico",
+    "paragraphs": [
+      "Si buscas la máxima versatilidad para jardín, terraza y escapadas en coche, apuesta por un soporte de 9 pies (280–290 cm) con capacidad de 200 kg como el Vivere UHSDO9. Si tu prioridad es guardarlo en un armario pequeño o moverlo cada día por un balcón estrecho, un modelo ligero individual de unos 12 kg te dará mucha menos pereza de manipular."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cabe un soporte de hamaca desmontable en el maletero de un coche normal?",
+      "answer": "Sí. Desmontado dentro de su bolsa, un soporte de 9 pies como el Vivere UHSDO9 mide aproximadamente 120 × 22 × 16 cm, por lo que cabe a lo ancho o abatiendo un asiento trasero en casi cualquier turismo estándar."
+    },
+    {
+      "question": "¿Cuánto se tarda realmente en montar y desmontar un soporte metálico portátil?",
+      "answer": "Entre 5 y 10 minutos para una sola persona sin herramientas. Los modelos con botones de resorte (snap-buttons) se encajan en menos de 5 minutos, mientras que los de pernos con palomilla llevan un par de minutos más pero quedan más rígidos."
+    },
+    {
+      "question": "¿Se puede poner una hamaca distinta en un soporte Vivere o Amazon Basics?",
+      "answer": "Sí, siempre que la hamaca de repuesto tenga un largo total (de ojal a ojal) cercano a los 260–310 cm. Las hamacas familiares muy largas (de 380–400 cm) tocarían el suelo en un soporte compacto de 280 cm."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-calidad-precio",
+    "mejores-hamacas-con-soporte-jardin-terraza",
+    "mejores-soportes-universales-hamacas",
+    "vivere-uhsdo9-analisis-opiniones"
+  ]
+}

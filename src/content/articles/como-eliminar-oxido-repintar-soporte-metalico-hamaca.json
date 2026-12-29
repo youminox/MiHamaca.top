@@ -1,0 +1,181 @@
+{
+  "id": 191,
+  "slug": "como-eliminar-oxido-repintar-soporte-metalico-hamaca",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hamacas-con-soporte",
+  "title": "Cómo quitar el óxido y repintar un soporte metálico de hamaca",
+  "metaDescription": "Lijado del foco de corrosión, imprimación fosfatante y esmalte forja exterior para alargar 10 años la vida de tu estructura de acero.",
+  "primaryKeyword": "quitar oxido soporte metalico hamaca",
+  "secondaryKeywords": [
+    "quitar oxido soporte metalico hamaca guia",
+    "quitar oxido soporte metalico hamaca consejos",
+    "quitar oxido soporte metalico hamaca paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica sobre quitar oxido soporte metalico hamaca en español.",
+  "amazonBrandsModels": [],
+  "hammockSpecBadge": {
+    "capacityKg": "Acero tubular 1,5–2 mm",
+    "totalLengthCm": "Soportes 280–400 cm",
+    "fabricMaterial": "Imprimación zinc + Esmalte forja",
+    "mountType": "Restauración integral exterior"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-11",
+  "publishedAt": "2027-03-11",
+  "updatedAt": "2027-03-11",
+  "readTime": "6 min de lectura",
+  "wordCount": 1117,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para recuperar un soporte metálico de hamaca oxidado, desmonta los tubos, elimina la corrosión suelta con cepillo de alambre y lija de grano 80–120 hasta llegar al acero limpio, desengrasa con disolvente y aplica un convertidor o imprimación fosfatante anticorrosiva antes de dar dos manos de esmalte sintético o poliuretano para exteriores.",
+  "products": [
+    {
+      "name": "Hammerite Esmalte Directo sobre Óxido Forja / Liso Exterior",
+      "badge": "Acabado protector",
+      "bestFor": "Repintar soportes tubulares de hamaca expuestos a lluvia, sol y humedad de césped",
+      "capacitySpec": "Protección hasta 8–10 años",
+      "dimensionsSpec": "Bote 750 ml (cubre 1 soporte completo)",
+      "priceRange": "18–28 € / USD",
+      "keySpecs": [
+        "Fórmula 3 en 1 con barrera hidrofóbica para exterior",
+        "Acabado forja o liso resistente a golpes de cadenas y ganchos",
+        "Apto para aplicación directa tras cepillado del óxido suelto",
+        "Secado al tacto en 1–2 horas"
+      ],
+      "pros": [
+        "Con un bote de 750 ml sobra para dos capas en un soporte de 3 metros",
+        "El acabado forja disimula pequeñas marcas de lijado previo",
+        "Alta resistencia a la humedad de riego automático"
+      ],
+      "cons": [
+        "Requiere disolvente específico para limpiar brochas o diluir",
+        "En zonas de roce constante de ganchos conviene reforzar con imprimación previa"
+      ],
+      "analysis": "Los soportes de acero pintados al polvo de fábrica suelen fallar primero en las uniones de tubos y en los agujeros de los ganchos, donde el metal roza y entra agua. Aplicar dos capas de esmalte antioxidante para exterior como Hammerite sella la microhumedad residual y crea una película elástica mucho más resistente que los sprays decorativos convencionales.",
+      "queryES": "Hammerite esmalte directo sobre oxido 750ml",
+      "queryUS": "Rust-Oleum Hammered metal paint outdoor"
+    },
+    {
+      "name": "Tapones de goma / Conteras para tubo redondo 38-42 mm (Pack)",
+      "badge": "Prevención clave",
+      "bestFor": "Sellar los extremos abiertos del soporte donde entra agua de lluvia y nace el óxido interno",
+      "capacitySpec": "Caucho / PVC resistente UV",
+      "dimensionsSpec": "Diámetro 38–42 mm (medir tubo)",
+      "priceRange": "7–12 € / USD",
+      "keySpecs": [
+        "Evita que el agua de lluvia penetre en el interior del tubo de acero",
+        "Protege el suelo de terraza contra rayaduras y manchas de óxido",
+        "Instalación a presión sin herramientas",
+        "Pack de 4 a 8 unidades de repuesto"
+      ],
+      "pros": [
+        "Frena la corrosión interna, la más peligrosa en soportes tubulares",
+        "Reduce el ruido metálico al balancearse sobre pavimento duro",
+        "Coste mínimo frente a cambiar el soporte"
+      ],
+      "cons": [
+        "Debes medir el diámetro exterior exacto de tu tubo antes de pedir"
+      ],
+      "analysis": "La mayoría de los soportes económicos pierden sus tapones plásticos tras el primer verano, dejando la boca superior del tubo abierta como un embudo cada vez que llueve. Reponer unas conteras ajustadas después de repintar el soporte impide que el agua quede estancada en la base curva oxidando el acero desde dentro.",
+      "queryES": "tapones goma tubo redondo 40mm exterior",
+      "queryUS": "rubber tube end caps 1.5 inch"
+    }
+  ],
+  "sections": [
+    {
+      "id": "evaluar-si-es-superficial-o-estructural",
+      "heading": "Paso 0: Comprobar que el soporte sigue siendo estructuralmente seguro",
+      "level": 2,
+      "paragraphs": [
+        "Antes de invertir tiempo y pintura, asegúrate de que el óxido es solo superficial y no ha comprometido la pared del tubo. Los soportes de hamaca estándar utilizan acero tubular de entre 1,5 y 2,2 milímetros de espesor. Golpea suavemente las zonas más afectadas —especialmente la curva inferior central y los empalmes de los tornillos— con la punta de un destornillador.",
+        "Si el metal suena sólido y solo se desprende pintura abombada con polvo naranja, el soporte es perfectamente recuperable. Por el contrario, si el destornillador perfora la chapa, notas hojaldre grueso en las soldaduras o el tubo presenta deformación cerca de los pasadores, no lo repintes: la corrosión interna ha debilitado la sección portante y existe riesgo de colapso bajo carga."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Asoma una linterna por los extremos abiertos de los tubos desmontados: el óxido peligroso suele empezar por dentro si se acumula agua de lluvia o condensación."
+      }
+    },
+    {
+      "id": "protocolo-lijado-imprimacion-y-pintura",
+      "heading": "Protocolo paso a paso: saneado, imprimación y esmaltado",
+      "level": 2,
+      "paragraphs": [
+        "Desmonta el soporte por completo para trabajar cómodo y alcanzar las zonas ocultas dentro de los casquillos de unión. Utiliza un cepillo de alambre metálico (manual o acoplado a taladro) para arrancar toda la pintura descascarillada y la cascarilla de óxido. Después, lija con grano 80 las áreas oxidadas hasta ver brillo metálico y repasa el resto de la pintura sana con grano 180–220 para abrir el poro y asegurar adherencia.",
+        "Limpia todo el polvo con un trapo empapado en disolvente universal o alcohol isopropílico. Si había focos profundos de corrosión, aplica primero un convertidor de óxido o una imprimación fosfatante rica en zinc en las zonas desnudas. Una vez seca la imprimación, aplica dos manos finas de esmalte sintético o poliuretano para exteriores respetando el tiempo de repintado del fabricante (normalmente 4 a 6 horas)."
+      ],
+      "table": {
+        "caption": "Fases de restauración y materiales necesarios para un soporte de 3 metros",
+        "headers": [
+          "Fase",
+          "Herramienta o producto",
+          "Función principal",
+          "Tiempo estimado"
+        ],
+        "rows": [
+          [
+            "1. Decapado mecánico",
+            "Cepillo de alambre + lija grano 80/180",
+            "Eliminar óxido suelto y matizar pintura antigua",
+            "30–45 min"
+          ],
+          [
+            "2. Limpieza y desengrase",
+            "Trapo limpio + disolvente o acetona",
+            "Quitar grasa de manos, polvo y restos de óxido",
+            "10 min"
+          ],
+          [
+            "3. Pasivado / Imprimación",
+            "Convertidor de óxido o imprimación epoxi/zinc",
+            "Neutralizar micro-óxido y sellar acero desnudo",
+            "20 min + secado"
+          ],
+          [
+            "4. Acabado exterior",
+            "2 capas de esmalte forja o poliuretano",
+            "Crear barrera impermeable y resistente a golpes",
+            "40 min por capa"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "puntos-criticos-ganchos-y-tornilleria",
+      "heading": "Cómo proteger los ganchos, cadenas y tornillos de unión",
+      "level": 2,
+      "paragraphs": [
+        "El punto donde el gancho en S o la cadena metálica apoya sobre el soporte sufre fricción constante y termina levantando cualquier pintura nueva en pocas semanas. Una solución muy eficaz consiste en enfundar el gancho con un trozo de tubo termorretráctil grueso o goma de silicona, eliminando el contacto directo metal contra metal.",
+        "Aprovecha la restauración para revisar la tornillería de ensamblaje. Si los tornillos pasantes y las palomillas originales están oxidados o pasados de rosca, sustitúyelos por pernos de acero inoxidable A2 (Inox 304) del mismo diámetro y métrica. De este modo evitarás que las roscas queden gripadas el próximo otoño cuando quieras desmontar la estructura."
+      ],
+      "bullets": [
+        "No pintes las roscas de los tornillos ni la parte interna de los casquillos si el ajuste va muy justo.",
+        "Aplica una gota de grasa de litio o vaselina técnica en las uniones de tubos antes de volver a montarlos.",
+        "Coloca el soporte sobre losas o gravilla drenante si es posible; el contacto permanente con césped húmedo acelera la corrosión de las patas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor pintar el soporte de hamaca con spray o con brocha?",
+      "answer": "La brocha o un rodillo pequeño de espuma densa depositan una capa de esmalte mucho más gruesa y protectora que el spray decorativo convencional, además de aprovechar mejor el producto en tubos estrechos. Si usas spray, aplica al menos tres capas finas sobre imprimación."
+    },
+    {
+      "question": "¿Puedo pintar directamente encima del óxido sin lijar?",
+      "answer": "Incluso con pinturas 'directo sobre óxido', siempre es obligatorio cepillar y lijar el óxido suelto y la pintura abombada. Si pintas sobre cascarilla inestable, la nueva capa se despegará en placas enteras en menos de un verano."
+    },
+    {
+      "question": "¿Qué hago si el soporte tiene óxido por dentro del tubo?",
+      "answer": "Introduce un cepillo cilíndrico largo o rasca lo que puedas, vierte un poco de convertidor de óxido líquido moviendo el tubo para impregnar las paredes internas y, una vez seco, sella los extremos con tapones de goma estancos para que no vuelva a entrar agua."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-calidad-precio",
+    "mejores-hamacas-con-soporte-jardin-terraza",
+    "mejores-soportes-universales-hamacas",
+    "vivere-uhsdo9-analisis-opiniones"
+  ]
+}

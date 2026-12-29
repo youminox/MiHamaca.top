@@ -1,0 +1,199 @@
+{
+  "id": 125,
+  "slug": "que-broca-taco-tornillo-anclar-hamaca-250-kg",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "anclajes-correas-accesorios",
+  "title": "Qué broca, taco y tornillo elegir para anclar una hamaca de 250 kg",
+  "metaDescription": "Tabla completa de métricas (M8, M10, M12), tacos químicos vs metálicos de expansión y factores de seguridad frente a balanceo dinámico.",
+  "primaryKeyword": "tacos y tornillos para colgar hamaca",
+  "secondaryKeywords": [
+    "tacos y tornillos para colgar hamaca guia",
+    "tacos y tornillos para colgar hamaca consejos",
+    "tacos y tornillos para colgar hamaca paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica sobre tacos y tornillos para colgar hamaca en español.",
+  "amazonBrandsModels": [
+    "La Siesta CasaMount",
+    "Fischer DuoPower 10x80"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "200–250 kg dinámicos",
+    "totalLengthCm": "Profundidad 70–100 mm",
+    "fabricMaterial": "Acero Inox A2/304 o cincado 8.8",
+    "mountType": "Hormigón macizo / Ladrillo / Viga"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-04",
+  "publishedAt": "2027-02-04",
+  "updatedAt": "2027-02-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 1193,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para anclar una hamaca de hasta 250 kg con margen de seguridad frente al balanceo dinámico necesitas tornillos o pernos de métrica M10 o M12 (broca de 10 a 14 mm según el taco) con una profundidad mínima de empotramiento de 70 mm. En hormigón macizo usa anclajes metálicos de expansión o Fischer DuoPower 10×80; en ladrillo hueco es obligatorio usar taco químico con tamiz.",
+  "products": [
+    {
+      "name": "La Siesta CasaMount",
+      "badge": "Kit certificado interior/exterior",
+      "bestFor": "Instalaciones domésticas en pared, hormigón o viga de madera que buscan un anclaje certificado y fácil de regular.",
+      "capacitySpec": "200 kg",
+      "dimensionsSpec": "Placa 4 tornillos + cuerda 300 cm",
+      "priceRange": "25–35 € / USD",
+      "keySpecs": [
+        "Placa patentada Multishift con 4 puntos de reparto de carga",
+        "Incluye 4 tacos Fischer de nylon de alta resistencia y tornillos",
+        "Cuerda de poliéster resistente a la intemperie de 300 cm",
+        "Gancho SmartHook de poliamida con fibra de vidrio",
+        "Apto para hormigón, piedra maciza y vigas de madera"
+      ],
+      "pros": [
+        "Reparte el esfuerzo de tracción entre 4 tornillos en lugar de concentrarlo en un solo cáncamo",
+        "Permite regular la altura y tensión de la hamaca sin hacer nudos",
+        "Tacos de marca reconocida incluidos en el paquete"
+      ],
+      "cons": [
+        "No es apto por sí solo para ladrillo hueco sin sustituir los tacos por tamiz y resina química",
+        "Cada unidad corresponde a un solo punto de anclaje (necesitas dos para una hamaca clásica)"
+      ],
+      "analysis": "El La Siesta CasaMount destaca frente a las argollas de un solo perno porque distribuye la fuerza de tracción y cizalladura en cuatro puntos separados, reduciendo drásticamente el riesgo de fisurar el revestimiento o el hormigón. Su gancho SmartHook permite ajustar la altura en segundos, algo muy útil cuando la distancia entre paredes no es exactamente simétrica.",
+      "queryES": "La Siesta CasaMount",
+      "queryUS": "La Siesta CasaMount"
+    },
+    {
+      "name": "Kit Anclaje Acero Inoxidable 304 M10 (4 tornillos)",
+      "badge": "Solución para cargas pesadas",
+      "bestFor": "Sillas colgantes de techo o hamacas dobles de hasta 250 kg sobre losa de hormigón o viga maciza.",
+      "capacitySpec": "250–300 kg",
+      "dimensionsSpec": "Placa romboidal 80 × 50 mm",
+      "priceRange": "15–22 € / USD",
+      "keySpecs": [
+        "Acero inoxidable SUS 304 resistente a corrosión exterior",
+        "4 tirafondos o pernos de expansión incluidos",
+        "Argolla soldada de 8–10 mm de grosor",
+        "Incluye mosquetón de acero y eslabón giratorio en algunos packs",
+        "Soporta cargas dinámicas elevadas en techo"
+      ],
+      "pros": [
+        "Acero inoxidable apto para terrazas húmedas o zonas costeras",
+        "Capacidad estructural sobrada si se instala en hormigón macizo",
+        "Precio muy económico para la resistencia que ofrece"
+      ],
+      "cons": [
+        "Los tacos metálicos genéricos incluidos suelen ser básicos; conviene usar Fischer si la pared es antigua",
+        "En techos de bovedilla cerámica no debe usarse taco de expansión"
+      ],
+      "analysis": "Las placas de acero inoxidable 304 con cuatro perforaciones son el estándar más fiable para soportar hamacas dobles y sillones colgantes sometidos a balanceo continuo. Al utilizar cuatro tirafondos de 8 o 10 mm separados entre sí, la placa trabaja con un factor de seguridad muy superior al de un cáncamo roscado simple.",
+      "queryES": "anclaje techo acero inoxidable 304 hamaca 250 kg",
+      "queryUS": "heavy duty ceiling hook 304 stainless steel hammock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-la-carga-dinamica",
+      "heading": "Por qué una hamaca de 250 kg exige anclajes de más de 500 kg",
+      "level": 2,
+      "paragraphs": [
+        "Cuando una persona de 90 kg se deja caer sobre una hamaca o se balancea con fuerza, la carga estática se multiplica por un factor dinámico de entre 1,8 y 2,5. Además, en una hamaca colgada a 30° de ángulo, la tensión horizontal sobre cada pared equivale aproximadamente al peso total suspendido, generando un esfuerzo combinado de extracción (arrancamiento) y cizalladura (corte vertical).",
+        "Por ese motivo, si buscas un conjunto certificado para 250 kg de uso real, cada punto de fijación debe diseñarse con un factor de seguridad mínimo de 2,5:1 a 3:1 en el soporte estructural. Usar un único cáncamo fino M6 con un taco plástico de ferretería básica es la causa número uno de arrancamientos en tabiques y techos domésticos."
+      ],
+      "bullets": [
+        "En pared lateral trabaja principalmente a cizalladura y palanca hacia abajo.",
+        "En techo (silla colgante) el 100 % del esfuerzo es tracción directa hacia abajo (arrancamiento).",
+        "Las placas con 4 tornillos reparten la tensión y evitan que la argolla gire y desenrosque el taco."
+      ]
+    },
+    {
+      "id": "tabla-brocas-tacos-tornillos",
+      "heading": "Tabla de métricas, brocas y tipo de taco según el muro",
+      "level": 2,
+      "paragraphs": [
+        "No existe un taco universal válido para todo. Un perno metálico de expansión funciona de maravilla en hormigón armado porque ejerce presión radial contra una masa compacta, pero revienta un ladrillo hueco por dentro dejándolo sin agarre. Antes de taladrar, identifica el material real de tu pared o techo perforando un agujero piloto pequeño.",
+        "Esta tabla detalla la combinación exacta de broca, diámetro de taco y tornillo recomendada para soportar hamacas y sillas colgantes de hasta 250 kg."
+      ],
+      "table": {
+        "caption": "Guía técnica de broca, taco y tornillo para anclaje de hamacas (hasta 250 kg)",
+        "headers": [
+          "Material del soporte",
+          "Tipo de taco recomendado",
+          "Broca (mm)",
+          "Tornillo / Métrica",
+          "Profundidad mín."
+        ],
+        "rows": [
+          [
+            "Hormigón macizo (placa 4 puntos)",
+            "Fischer DuoPower 10×80 o metálico M8",
+            "10 mm",
+            "Tirafondo 7–8 × 90 mm",
+            "85 mm"
+          ],
+          [
+            "Hormigón macizo (anclaje 1–2 pernos)",
+            "Perno expansión acero M10 / M12",
+            "12–14 mm",
+            "Varilla M10 o M12",
+            "80–100 mm"
+          ],
+          [
+            "Ladrillo hueco / bloque / bovedilla",
+            "Taco químico (resina + tamiz 16×85)",
+            "16 mm",
+            "Varilla roscada M10",
+            "90 mm"
+          ],
+          [
+            "Viga de madera maciza (≥ 10×10 cm)",
+            "Sin taco (pretaladro en madera)",
+            "5–6 mm",
+            "Tirafondo 8 × 100 mm (4 uds)",
+            "80 mm"
+          ],
+          [
+            "Tabique de Pladur / yeso laminado",
+            "NO APTO para carga directa",
+            "—",
+            "Requiere buscar montante o techo",
+            "—"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Limpieza del agujero",
+        "text": "Tanto en tacos de expansión como en taco químico, aspira o sopla el polvo del taladro con una pera de aire. El polvo residual actúa como lubricante y reduce hasta un 40 % la capacidad de carga."
+      }
+    },
+    {
+      "id": "taco-quimico-vs-expansion",
+      "heading": "Taco químico frente a taco metálico de expansión: cuándo elegir cada uno",
+      "level": 2,
+      "paragraphs": [
+        "El taco metálico de expansión (camisa de acero con cono interior) es rápido, limpio y soporta cargas altísimas de forma inmediata tras apretarlo con llave fija. Sin embargo, genera mucha tensión interna en el muro; nunca debe colocarse a menos de 10 cm del borde de una viga o esquina de hormigón para no provocar fisuras.",
+        "El taco químico con resina de poliéster o viniléster sin estireno no ejerce presión expansiva, sino que adhiere químicamente la varilla roscada M10 o M12 al soporte. En ladrillo hueco o piedra antigua es la única solución profesional segura: al inyectar la resina dentro de un tamiz perforado, crea un bloque sólido interior imposible de arrancar sin romper la pared entera."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo colgar una hamaca de 250 kg en una pared de ladrillo hueco con tacos de plástico?",
+      "answer": "No es recomendable con un taco estándar de plástico, porque el balanceo dinámico termina machacando las paredes finas del ladrillo hueco y el taco acaba saliéndose. En ladrillo hueco debes usar taco químico con tamiz de 16×85 mm y varilla roscada M10, o bien una placa ancha de 4 puntos con tacos largos de nudo."
+    },
+    {
+      "question": "¿Qué broca necesito exactamente para un tornillo M10?",
+      "answer": "Depende del taco, no solo del tornillo. Si usas un tirafondo de 8 mm con taco de nailon de 10 mm, usas broca de 10 mm. Si empleas un perno de expansión metálico M10, la camisa suele medir 12 o 14 mm de diámetro exterior, por lo que necesitarás broca de 12 o 14 mm según indique la caja del fabricante."
+    },
+    {
+      "question": "¿Es mejor acero cincado o acero inoxidable 304?",
+      "answer": "En interiores secos el acero cincado de calidad 8.8 es igual de resistente y algo más económico. En terrazas exteriores, balcones abiertos o zonas cercanas al mar debes elegir siempre acero inoxidable A2 (304) o A4 (316) para evitar que la humedad oxide el tornillo desde dentro del muro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-anclajes-ganchos-techo-pared-hamaca",
+    "mejores-correas-arboles-tree-straps-hamacas",
+    "la-siesta-casamount-anclaje-pared-techo-analisis",
+    "eno-atlas-hammock-straps-analisis"
+  ]
+}

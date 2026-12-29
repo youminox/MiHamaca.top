@@ -1,0 +1,193 @@
+{
+  "id": 123,
+  "slug": "sindrome-hombro-comprimido-shoulder-squeeze-hamaca",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hamacas-camping-mosquitera",
+  "title": "Síndrome del hombro comprimido en hamacas: qué ancho necesitas",
+  "metaDescription": "Por qué las hamacas estrechas de 120–140 cm aprietan los hombros al dormir y por qué pasar a 160–190 cm resuelve el problema.",
+  "primaryKeyword": "hombro comprimido hamaca ancha",
+  "secondaryKeywords": [
+    "hombro comprimido hamaca ancha guia",
+    "hombro comprimido hamaca ancha consejos",
+    "hombro comprimido hamaca ancha paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica sobre hombro comprimido hamaca ancha en español.",
+  "amazonBrandsModels": [
+    "ENO DoubleNest",
+    "Ticket to the Moon Original"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "150–200 kg",
+    "totalLengthCm": "300–340 cm",
+    "fabricMaterial": "Nailon 70D / 210T transpirable",
+    "mountType": "2 puntos a 30° con ridgeline"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-03",
+  "publishedAt": "2027-02-03",
+  "updatedAt": "2027-02-03",
+  "readTime": "7 min de lectura",
+  "wordCount": 1323,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El síndrome del hombro comprimido (shoulder squeeze) aparece cuando duermes en una hamaca de 120–140 cm de ancho o demasiado tensa, haciendo que los bordes laterales presionen tus deltoides hacia adentro. La solución definitiva es elegir una tela de 160 a 190 cm de ancho con un largo mínimo de 300 cm, colgarla a 30° mediante una ridgeline al 83 % y tumbarte en diagonal a 15–20°.",
+  "products": [
+    {
+      "name": "ENO DoubleNest",
+      "badge": "Referencia ancha de camping",
+      "bestFor": "Senderistas de complexión media o ancha que buscan eliminar la presión en hombros sin complicarse con el montaje.",
+      "capacitySpec": "181 kg",
+      "dimensionsSpec": "290 × 189 cm",
+      "priceRange": "75–90 € / USD",
+      "keySpecs": [
+        "Nailon tafetán 70D de alta tenacidad y secado rápido",
+        "Anchura útil de 189 cm que libera la cintura escapular",
+        "Mosquetones de aluminio Wiregate incluidos",
+        "Peso de 538 g con bolsa de compresión integrada",
+        "Costuras triples reforzadas en todo el perímetro"
+      ],
+      "pros": [
+        "Los 189 cm de ancho permiten una diagonal cómoda sin roce lateral en los hombros",
+        "Tejido 70D muy suave al tacto y resistente a enganches",
+        "Fácil de encontrar en Amazon con envío rápido"
+      ],
+      "cons": [
+        "Su largo de 290 cm queda justo para personas de más de 1,88 m",
+        "No incluye correas para árboles ni ridgeline estructural de serie"
+      ],
+      "analysis": "La ENO DoubleNest demuestra por qué el ancho de tela cambia por completo la ergonomía nocturna. Con casi 1,90 metros de amplitud transversal, permite que el usuario adopte una postura diagonal real sin que los bordes del nailon se cierren sobre los hombros ni generen puntos fríos en los brazos. Es una opción muy fiable para quienes vienen de hamacas individuales de 140 cm y sufren entumecimiento en la parte alta de la espalda tras la primera hora de sueño.",
+      "queryES": "ENO DoubleNest hamaca",
+      "queryUS": "ENO DoubleNest hammock"
+    },
+    {
+      "name": "Ticket to the Moon Original",
+      "badge": "Mejor longitud-anchura",
+      "bestFor": "Campistas que superan el 1,75 m y necesitan longitud de 320 cm junto con buena anchura para dormir planos.",
+      "capacitySpec": "200 kg",
+      "dimensionsSpec": "320 × 200 cm",
+      "priceRange": "55–70 € / USD",
+      "keySpecs": [
+        "Nailon de paracaídas Oeko-Tex Standard 100",
+        "320 cm de largo por 200 cm de ancho",
+        "Peso de 600 g con ganchos S de acero inoxidable",
+        "Elástico natural que acompaña el movimiento sin oprimir",
+        "Certificación de resistencia hasta 200 kg"
+      ],
+      "pros": [
+        "Combinación excelente de 320 cm de largo y 200 cm de ancho para evitar el hombro comprimido",
+        "Tejido transpirable y hipoalergénico muy agradable en verano",
+        "Excelente relación entre precio, durabilidad y espacio interior"
+      ],
+      "cons": [
+        "No trae mosquitera integrada ni correas de árbol en el paquete base",
+        "Los ganchos metálicos de serie pueden sustituirse por mosquetones más ligeros"
+      ],
+      "analysis": "La Ticket to the Moon Original ofrece un formato de 320 × 200 cm que supera con holgura las medidas críticas para evitar el shoulder squeeze. Gracias a sus 3,20 metros de longitud útil, la curvatura longitudinal es más suave incluso en personas altas, mientras que los dos metros de anchura aseguran que la tela sobre a ambos lados del torso al colocarse en diagonal. Es una base sólida tanto para vivac estival como para añadir un underquilt en entretiempo.",
+      "queryES": "Ticket to the Moon Original hamaca",
+      "queryUS": "Ticket to the Moon Original hammock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "biomecanica-del-hombro-comprimido",
+      "heading": "Por qué ocurre el hombro comprimido y cómo afecta al descanso",
+      "level": 2,
+      "paragraphs": [
+        "Cuando te acuestas en una hamaca estrecha de 120 a 140 cm, el tejido bajo tu peso adopta forma de cilindro cerrado. La gravedad empuja tu torso hacia el punto más bajo mientras los bordes laterales suben y envuelven tus brazos. Esa tensión transversal empuja las cabezas humerales hacia delante y hacia dentro, provocando rotación interna forzada en ambos hombros.",
+        "Durante los primeros quince minutos puede parecer acogedor, pero al cabo de una o dos horas aparecen hormigueos en las manos, sobrecarga en el trapecio superior y rigidez cervical. Además, si duermes en montaña con temperaturas frescas, la compresión lateral aplasta el saco de dormir contra tus brazos y anula su cámara de aire aislante, generando pérdida rápida de calor en los deltoides.",
+        "El problema se agrava cuando se cuelga la hamaca demasiado tensa, con ángulos por debajo de 20 grados respecto a la horizontal. A menor flecha o comba, mayor es la tensión longitudinal de la tela y más fuerte se cierra el borde lateral como una pinza sobre tu cintura escapular."
+      ],
+      "bullets": [
+        "Anchos de 120–140 cm: pensados para siestas cortas o uso ultraligero extremo en personas muy delgadas.",
+        "Anchos de 160–175 cm: umbral funcional para dormir toda la noche en postura diagonal sin opresión.",
+        "Anchos de 185–200 cm: margen amplio para hombros anchos, cambios de postura y uso de aislantes."
+      ]
+    },
+    {
+      "id": "tabla-medidas-ancho-y-largo",
+      "heading": "Qué ancho y largo necesitas según tu altura y complexión",
+      "level": 2,
+      "paragraphs": [
+        "El ancho de la hamaca no funciona aislado: depende directamente de la longitud total del paño. Una hamaca corta de 270 cm aunque tenga 180 cm de ancho te obligará a doblar las rodillas y te impedirá cruzar bien la diagonal. Para conseguir una superficie plana y liberar los hombros necesitas proporción entre ambas medidas.",
+        "La siguiente tabla resume las dimensiones mínimas recomendadas para dormir de lado o boca arriba sin compresión escapular, asumiendo un colgado estándar con ángulo de 30° en las correas de suspensión."
+      ],
+      "table": {
+        "caption": "Relación entre estatura del usuario, ancho mínimo de tela y longitud recomendada",
+        "headers": [
+          "Estatura y complexión",
+          "Ancho mínimo recomendado",
+          "Largo de tela ideal",
+          "Ángulo y ridgeline"
+        ],
+        "rows": [
+          [
+            "Hasta 1,68 m / hombros estrechos",
+            "145–155 cm",
+            "290–300 cm",
+            "30° / 83 % del largo"
+          ],
+          [
+            "1,69 a 1,80 m / complexión media",
+            "160–175 cm",
+            "300–320 cm",
+            "30° / 83 % del largo"
+          ],
+          [
+            "1,81 a 1,92 m / espalda ancha",
+            "180–195 cm",
+            "320–340 cm",
+            "30° / 83 % del largo"
+          ],
+          [
+            "Más de 1,92 m o dormir en pareja",
+            "195–210 cm",
+            "335–350 cm",
+            "30° / 83 % del largo"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Regla del 83 %",
+        "text": "Instalar una cuerda estructural (ridgeline) fijada exactamente al 83 % de la longitud de tu hamaca garantiza siempre un ángulo de 30° y la comba óptima para que los bordes caigan relajados."
+      }
+    },
+    {
+      "id": "tecnica-diagonal-y-ajustes-rapidos",
+      "heading": "Cómo corregir la postura y el colgado en tres pasos",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con una hamaca ancha de 180 cm puedes sufrir presión en los hombros si te tumbas recto siguiendo el eje entre los árboles. La postura correcta es la diagonal: coloca la cabeza unos 25 cm desplazada hacia un lateral y los pies otros 25 cm hacia el lateral opuesto. De ese modo la tela se aplana bajo tu espalda y los bordes dejan de envolverte.",
+        "También conviene revisar la altura de los pies respecto a la cabeza. Elevar el extremo de los pies entre 15 y 20 cm más que el extremo de la cabeza evita que el cuerpo se deslice hacia el centro durante la noche, manteniendo los hombros en la zona más ancha y relajada del tejido."
+      ],
+      "bullets": [
+        "Comprueba la holgura de la tela con el método de la mano: una ridgeline bien ajustada debe ceder ligeramente al pellizcarla, nunca sonar como una cuerda de guitarra.",
+        "Usa un underquilt o esterilla ancha de 60–65 cm: una esterilla rígida estrecha ayuda a abrir la tela en los hombros si tu hamaca actual mide 150 cm.",
+        "Evita almohadas muy altas bajo la nuca; una almohada inflable poco hinchada mantiene la alineación cervical sin empujar los hombros hacia delante."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Una hamaca doble siempre evita el síndrome del hombro comprimido?",
+      "answer": "En la mayoría de los casos sí, porque las hamacas dobles suelen medir entre 180 y 200 cm de ancho. Sin embargo, si mides más de 1,85 m y compras una doble corta de 275 cm, seguirás notando tensión en los bordes. Busca siempre al menos 300 a 320 cm de largo además de los 180 cm de ancho."
+    },
+    {
+      "question": "¿Por qué me duelen los hombros si mi hamaca tiene barra separadora?",
+      "answer": "Las hamacas con barra de madera mantienen la tela abierta arriba, pero reducen la estabilidad lateral y suelen ser más cortas y tensas. Al dormir recto sin posibilidad de diagonal real, la curvatura longitudinal presiona la parte superior de la espalda y carga las cervicales si no se acompañan de un buen soporte."
+    },
+    {
+      "question": "¿Sirve una esterilla de espuma para abrir una hamaca estrecha?",
+      "answer": "Sí, introducir una esterilla semirrígida de espuma o inflable de celda cerrada ayuda a separar las paredes laterales a la altura del torso. Aun así, es un parche temporal: si la hamaca mide menos de 145 cm, la tela seguirá tirando de los extremos de la esterilla y limitando tu movimiento."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-camping-ultraligeras",
+    "mejores-hamacas-camping-mosquitera",
+    "eno-doublenest-analisis-opiniones",
+    "dd-frontline-hammock-analisis-opiniones"
+  ]
+}

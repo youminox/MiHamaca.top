@@ -1,0 +1,204 @@
+{
+  "id": 50,
+  "slug": "sindrome-trasero-frio-cold-butt-syndrome-hamaca",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tarps-aislantes-lluvia",
+  "title": "Síndrome del trasero frío (CBS) en hamacas: por qué pasa y solución",
+  "metaDescription": "Por qué el plumón aplastado debajo de tu cuerpo pierde el aislamiento desde los 18 °C y cómo bloquear la pérdida por convección.",
+  "primaryKeyword": "cold butt syndrome frio hamaca",
+  "secondaryKeywords": [
+    "cold butt syndrome frio hamaca guia",
+    "cold butt syndrome frio hamaca consejos",
+    "cold butt syndrome frio hamaca paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica sobre cold butt syndrome frio hamaca en español.",
+  "amazonBrandsModels": [],
+  "hammockSpecBadge": {
+    "capacityKg": "150–200 kg (según hamaca)",
+    "totalLengthCm": "250–320 cm (underquilt)",
+    "fabricMaterial": "Nailon 20D/40D + Pluma o Fibra",
+    "mountType": "Suspensión externa bajo hamaca"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "8 min de lectura",
+  "wordCount": 1492,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El síndrome del trasero frío (Cold Butt Syndrome o CBS) ocurre porque el peso de tu cuerpo aplasta el relleno del saco de dormir contra la tela de la hamaca, eliminando el aire atrapado que retiene el calor. Al quedar expuesto a la corriente de aire inferior por convección, empiezas a perder calor desde los 18 °C. La solución definitiva es colocar un underquilt suspendido por fuera o una esterilla aislante por dentro.",
+  "products": [
+    {
+      "name": "OneTigris Night Protector Underquilt",
+      "badge": "Solución más económica",
+      "bestFor": "Campistas de 3 estaciones que buscan eliminar el CBS sin gastar en pluma",
+      "capacitySpec": "Rango 5 °C a 20 °C",
+      "dimensionsSpec": "210 × 130 cm (800 g)",
+      "priceRange": "55–70 € / USD",
+      "keySpecs": [
+        "Relleno sintético SEE de poliéster resistente a la humedad nocturna",
+        "Exterior en nailon ripstop 20D con tratamiento repelente al agua (DWR)",
+        "Cuerdas elásticas regulables en extremos y laterales para sellar corrientes",
+        "Longitud completa de 210 cm que cubre desde hombros hasta pies",
+        "Incluye bolsa de compresión compacta"
+      ],
+      "pros": [
+        "Precio muy accesible frente a edredones inferiores de plumón",
+        "Mantiene su capacidad térmica aunque haya condensación o niebla",
+        "Se ajusta con facilidad a casi cualquier hamaca de camping estándar"
+      ],
+      "cons": [
+        "Su peso de 800 g y volumen comprimido son mayores que los de un underquilt de pluma",
+        "Por debajo de 5 °C reales requiere añadir ropa térmica o una esterilla fina"
+      ],
+      "analysis": "El OneTigris Night Protector es una de las respuestas más directas y asequibles contra el síndrome del trasero frío en climas templados y frescos. Al colgar por debajo de la hamaca mediante cordones elásticos, su relleno sintético de 200 g/m² permanece completamente esponjoso porque tu cuerpo no lo aplasta. Sus 210 cm de largo cubren todo el cuerpo en diagonal y los tensores de los extremos permiten ceñirlo al contorno de la hamaca para evitar que el aire frío se cuele por los hombros o los talones.",
+      "queryES": "OneTigris Night Protector underquilt hamaca",
+      "queryUS": "OneTigris Night Protector hammock underquilt"
+    },
+    {
+      "name": "Therm-a-Rest Z Lite Sol",
+      "badge": "Alternativa polivalente",
+      "bestFor": "Quienes alternan hamaca y tienda de campaña y quieren un aislante indestructible",
+      "capacitySpec": "Valor R 2.0",
+      "dimensionsSpec": "183 × 51 × 2 cm (410 g)",
+      "priceRange": "45–55 € / USD",
+      "keySpecs": [
+        "Espuma de celda cerrada con recubrimiento reflectante ThermaCapture",
+        "Valor R de 2.0 apto para noches suaves y frescas (hasta ~10 °C)",
+        "Diseño en acordeón plegable que no se pincha nunca",
+        "Peso ligero de 410 g en talla Regular",
+        "No pierde grosor ni aislamiento por aplastamiento"
+      ],
+      "pros": [
+        "Cero mantenimiento: no absorbe humedad y resiste espinas o chispas",
+        "Sirve también como asiento de descanso o refuerzo en tienda de campaña"
+      ],
+      "cons": [
+        "En hamacas anchas deja los hombros ligeramente descubiertos en los bordes",
+        "Puede desplazarse si te mueves mucho salvo que la hamaca sea de doble capa"
+      ],
+      "analysis": "Si no quieres llevar un underquilt específico, la clásica esterilla de celda cerrada Therm-a-Rest Z Lite Sol resuelve el CBS en salidas de primavera y verano. Al ser espuma rígida de celdas cerradas, el peso de la cadera y la espalda no colapsa su estructura interna. Su lámina plateada refleja parte del calor radiante hacia el cuerpo y, al plegarse en acordeón, se acopla rápido al exterior de la mochila. Para mayor confort en hamaca, basta con introducirla en el bolsillo de una hamaca de doble capa o fijarla con una cinta elástica suave.",
+      "queryES": "Therm-a-Rest Z Lite Sol esterilla",
+      "queryUS": "Therm-a-Rest Z Lite Sol sleeping pad"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-del-frio-en-hamaca",
+      "heading": "La física detrás del trasero frío: compresión y convección",
+      "level": 2,
+      "paragraphs": [
+        "Un saco de dormir no genera calor por sí mismo; funciona atrapando miles de pequeñas bolsas de aire inmóvil entre las fibras de plumón o poliéster para frenar la fuga del calor que produce tu metabolismo. Cuando duermes en una tienda sobre el suelo, la esterilla asume el trabajo de aislar la parte inferior mientras el saco cubre la parte superior.",
+        "En una hamaca sin aislamiento inferior ocurren dos fenómenos simultáneos. Primero, la gravedad comprime el plumón o la fibra bajo tus hombros, espalda y caderas hasta dejar apenas unos milímetros de espesor, reduciendo su valor R casi a cero. Segundo, al estar suspendido en el aire, cada ráfaga de viento barre la cara inferior del nailon y renueva constantemente la capa de aire frío en contacto con tu espalda (pérdida por convección). Incluso con un saco expedicionario de -10 °C, notarás un punto helado en glúteos y lumbares en cuanto el termómetro ronde los 18 °C."
+      ]
+    },
+    {
+      "id": "errores-comunes-que-empeoran-cbs",
+      "heading": "Por qué añadir más mantas dentro no resuelve el problema",
+      "level": 2,
+      "paragraphs": [
+        "Ante el primer escalofrío nocturno, la reacción instintiva suele ser ponerse más capas de abrigo o meter una manta gruesa debajo del cuerpo. Sin embargo, el peso corporal vuelve a aplastar cualquier tejido blando contra la tela de la hamaca, manteniendo intacto el puente térmico hacia el aire exterior.",
+        "Otro fallo habitual consiste en dejar huecos de aire entre el aislante y la hamaca cuando ya se usa un underquilt. Si el edredón inferior cuelga demasiado flojo, el aire frío entra por los extremos como si fuera un túnel de viento. Por el contrario, si se tensa en exceso, aplasta el propio relleno del underquilt contra la hamaca y reproduce exactamente el mismo problema que queríamos evitar."
+      ],
+      "bullets": [
+        "Evita sacos de dormir demasiado apretados que compriman también los laterales",
+        "No uses chaquetas de plumas como almohadilla bajo la cadera: se aplastan igual",
+        "Coloca siempre un tarp bajo para frenar el viento lateral que acelera la convección"
+      ]
+    },
+    {
+      "id": "soluciones-tecnicas-comparativa",
+      "heading": "Las 3 soluciones reales para bloquear la pérdida térmica",
+      "level": 2,
+      "paragraphs": [
+        "Para cortar de raíz el síndrome del trasero frío necesitas un material que conserve su cámara de aire bajo tu cuerpo o que cuelgue por debajo sin sufrir compresión. Hoy existen tres estrategias probadas en montaña según tu presupuesto, peso objetivo y temperatura de acampada.",
+        "El underquilt (edredón inferior colgante) es la opción más ergonómica porque abraza el exterior de la hamaca sin restar espacio interior. La esterilla aislante (espuma o hinchable) funciona muy bien si ya la tienes de acampada en suelo, especialmente en hamacas de doble fondo. Por último, los sacos envolventes tipo pea pod rodean toda la hamaca por fuera, aunque resultan más voluminosos y menos versátiles."
+      ],
+      "table": {
+        "caption": "Comparativa de métodos anti-CBS según mecanismo térmico y uso",
+        "headers": [
+          "Solución",
+          "Mecanismo de aislamiento",
+          "Rango térmico habitual",
+          "Principal ventaja",
+          "Limitación clave"
+        ],
+        "rows": [
+          [
+            "Underquilt de plumón",
+            "Suspensión externa sin compresión",
+            "10 °C hasta -15 °C",
+            "Máxima ligereza y confort ergonómico",
+            "Coste elevado y sensible a humedad"
+          ],
+          [
+            "Underquilt sintético",
+            "Suspensión externa con fibra hueca",
+            "15 °C hasta -5 °C",
+            "Resiste condensación y precio contenido",
+            "Mayor peso y volumen en mochila"
+          ],
+          [
+            "Esterilla hinchable (75%)",
+            "Cámara de aire interna presurizada",
+            "15 °C hasta -10 °C",
+            "Aprovechable si duermes en suelo",
+            "Puede deslizarse y da sensación rígida"
+          ],
+          [
+            "Esterilla espuma cerrada",
+            "Celdas rígidas incompresibles",
+            "18 °C hasta 5 °C",
+            "Indestructible y cero mantenimiento",
+            "Cubre poco los hombros en diagonal"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ajuste-sin-corrientes",
+      "heading": "Ajuste fino para sellar el aire frío en cabecero y pies",
+      "level": 2,
+      "paragraphs": [
+        "Una vez colgado el underquilt, túmbate en diagonal dentro de la hamaca y pide a un compañero (o compruébalo con la mano por debajo) que el aislante abrace suavemente la tela sin dejar bolsas de aire vacías ni aplastar el relleno. Si duermes solo, ajusta primero los cordones elásticos secundarios hasta notar un contacto ligero en hombros y pantorrillas.",
+        "Presta especial atención a los dos extremos del underquilt: los canales de cierre deben quedar fruncidos justo alrededor de los puntos donde se recoge la hamaca, formando una especie de sello térmico. Si la temperatura baja de 5 °C, añade una pequeña bufanda tubular o un calcetín de lana en los pies y baja los faldones del tarp hacia el suelo para detener la brisa nocturna."
+      ],
+      "callout": {
+        "label": "Regla del centímetro de holgura",
+        "text": "Un underquilt bien regulado debe rozar suavemente la parte inferior de la hamaca cuando estás acostado, sin tensar las costuras ni dejar huecos superiores a un dedo por donde pueda circular aire frío."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu barrera contra el CBS en 30 segundos",
+    "paragraphs": [
+      "Si solo vas a dormir en hamaca en noches de verano por encima de 15 °C, una esterilla de espuma o una hinchable desinflada al 75 % será suficiente para proteger la espalda sin gastar de más.",
+      "En cuanto planees salidas de primavera, otoño o alta montaña por debajo de los 12 °C, invertir en un underquilt específico transforma por completo el descanso: eliminas los puntos fríos en los hombros y aprovechas toda la amplitud de la hamaca."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿A partir de qué temperatura aparece el síndrome del trasero frío?",
+      "answer": "La mayoría de los campistas empieza a notar frío en la espalda y los glúteos por debajo de los 18 a 20 °C si duerme sin aislamiento inferior, sobre todo cuando corre brisa nocturna. El cuerpo humano cede calor al aire en movimiento mucho más rápido que al suelo estático."
+    },
+    {
+      "question": "¿Sirve un saco de dormir de -10 °C para evitar el CBS sin underquilt?",
+      "answer": "No. Aunque un saco de -10 °C te mantendrá muy caliente por el pecho y los brazos, tu peso corporal aplastará todo el plumón situado bajo la espalda y la cadera. Al perder el grosor del relleno en la zona de apoyo, seguirás pasando frío por debajo."
+    },
+    {
+      "question": "¿Un underquilt de 3/4 cubre suficiente o necesito uno de cuerpo entero?",
+      "answer": "Un underquilt 3/4 (unos 120–140 cm de largo) protege desde los hombros hasta debajo de las rodillas y ahorra peso y espacio. Es excelente hasta unos 5 °C si colocas una pequeña almohadilla o la mochila vacía bajo los talones; para invierno es más cómodo uno de cuerpo entero."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-toldos-tarp-impermeables-hamacas",
+    "mejores-underquilts-aislantes-termicos-hamaca",
+    "dd-tarp-3x3-impermeable-analisis",
+    "onetigris-night-protector-underquilt-analisis"
+  ]
+}

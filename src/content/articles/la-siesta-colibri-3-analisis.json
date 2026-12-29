@@ -1,0 +1,208 @@
+{
+  "id": 220,
+  "slug": "la-siesta-colibri-3-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "hamacas-camping-mosquitera",
+  "title": "La Siesta Colibri 3.0: análisis hamaca de viaje con correas",
+  "metaDescription": "Evaluamos la La Siesta Colibri 3.0 de seda de paracaídas (180 kg) con sistema de suspensión EasyAdjust incluido y uso como manta de picnic.",
+  "primaryKeyword": "La Siesta Colibri 3.0",
+  "secondaryKeywords": [
+    "La Siesta Colibri 3.0 amazon",
+    "La Siesta Colibri 3.0 opiniones",
+    "La Siesta Colibri 3.0 medidas",
+    "La Siesta Colibri 3.0 precio"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en La Siesta Colibri 3.0 con modelos reales de Amazon.",
+  "amazonBrandsModels": [
+    "La Siesta Colibri 3.0",
+    "Ticket to the Moon Original",
+    "ENO DoubleNest"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "180 kg",
+    "totalLengthCm": "270–300 cm",
+    "fabricMaterial": "Nailon trilobal (seda de paracaídas)",
+    "mountType": "Correas EasyAdjust incluidas (40 mm)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-27",
+  "publishedAt": "2027-03-27",
+  "updatedAt": "2027-03-27",
+  "readTime": "6 min de lectura",
+  "wordCount": 1236,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La La Siesta Colibri 3.0 es una hamaca de viaje todo-en-uno fabricada en seda de paracaídas transpirable que soporta hasta 180 kg e incluye de serie las correas anchas EasyAdjust (40 mm) para árboles y ganchos en aluminio sin piezas extra. Destaca frente a rivales como la Ticket to the Moon Original o la ENO DoubleNest por incorporar el sistema de montaje en la misma bolsa y transformarse en manta de playa o picnic.",
+  "comparisonTable": {
+    "caption": "La Siesta Colibri 3.0 frente a sus dos competidoras directas de viaje",
+    "headers": [
+      "Modelo",
+      "Dimensiones tela",
+      "Carga máx.",
+      "Peso total",
+      "Incluye correas árbol"
+    ],
+    "rows": [
+      [
+        "La Siesta Colibri 3.0 (Single / Double)",
+        "270 × 150 cm / 300 × 210 cm",
+        "180 kg",
+        "780 g / 1.010 g",
+        "Sí (EasyAdjust 40 mm)"
+      ],
+      [
+        "Ticket to the Moon Original",
+        "320 × 200 cm",
+        "200 kg",
+        "600 g (solo hamaca)",
+        "No (se compran aparte)"
+      ],
+      [
+        "ENO DoubleNest",
+        "286 × 189 cm",
+        "181 kg",
+        "538 g (solo hamaca)",
+        "No (requiere Atlas Straps)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "La Siesta Colibri 3.0",
+      "badge": "Protagonista / Kit completo",
+      "bestFor": "Viajeros, parques urbanos y acampadas de fin de semana que quieren todo listo en una bolsa",
+      "capacitySpec": "180 kg",
+      "dimensionsSpec": "270 × 150 cm (Single) / 300 × 210 cm (Double)",
+      "priceRange": "65–90 € / USD",
+      "keySpecs": [
+        "Nailon trilobal transpirable de secado ultrarrápido",
+        "Sistema de suspensión EasyAdjust integrado (2 correas de 320 cm × 40 mm)",
+        "Ganchos de aluminio CrocodileHook para ajuste rápido sin nudos",
+        "Conversión rápida a manta de picnic quitando los mosquetones"
+      ],
+      "pros": [
+        "No necesitas gastar dinero extra en correas ni mosquetones",
+        "Cintas de 40 mm muy respetuosas con la corteza de los árboles",
+        "Versión Double de 210 cm de ancho excepcional para dormir en diagonal"
+      ],
+      "cons": [
+        "El conjunto completo pesa entre 780 g y 1 kg, algo más que opciones ultraligeras puras",
+        "La versión Single (270 cm) queda justa si mides más de 1,85 m"
+      ],
+      "analysis": "La tercera generación de la Colibri corrige uno de los mayores inconvenientes de las hamacas de viaje tradicionales: tener que comprar las correas aparte y aprender nudos complejos. La Siesta incluye dos cintas de poliéster de 40 mm de ancho —el estándar exigido en muchos parques públicos para no dañar troncos— junto con dos ganchos CrocodileHook de aluminio aeronáutico que permiten tensar y regular la altura en menos de un minuto. Además, el tejido de seda de paracaídas tiene un tacto sedoso menos ruidoso que el ripstop rígido y permite soltar los extremos para extenderla sobre la hierba como manta de picnic.",
+      "queryES": "La Siesta Colibri 3.0 hamaca",
+      "queryUS": "La Siesta Colibri 3.0 travel hammock"
+    },
+    {
+      "name": "Ticket to the Moon Original",
+      "badge": "Rival más ligera y larga",
+      "bestFor": "Mochileros de larga distancia que priorizan 320 cm de largo y 10 años de garantía",
+      "capacitySpec": "200 kg",
+      "dimensionsSpec": "320 × 200 cm",
+      "priceRange": "50–65 € / USD (sin correas)",
+      "keySpecs": [
+        "Nailon paracaídas certificado OEKO-TEX Standard 100",
+        "Largo generoso de 320 cm y ancho de 200 cm",
+        "Costuras triples de alta resistencia (200 kg)",
+        "Peso de la hamaca: 600 g"
+      ],
+      "pros": [
+        "320 cm de largo ideales para personas altas que duermen en diagonal",
+        "Garantía de fabricante de 10 años",
+        "Muy transpirable y compacta en su bolsa media luna"
+      ],
+      "cons": [
+        "No incluye correas para árboles en el paquete base",
+        "Los ganchos metálicos de serie son algo pesados frente a mosquetones modernos"
+      ],
+      "analysis": "La Ticket to the Moon Original es la alternativa directa si buscas mayor longitud útil para dormir varias noches seguidas o mides más de 1,85 m. Sus 320 cm de largo ofrecen un ángulo diagonal más plano que la Colibri 3.0 Single. Eso sí, al precio base debes sumarle unos 20–25 € de unas correas Moon Strap para igualar el equipamiento que La Siesta trae de serie.",
+      "queryES": "Ticket to the Moon Original hamaca",
+      "queryUS": "Ticket to the Moon Original hammock"
+    },
+    {
+      "name": "ENO DoubleNest",
+      "badge": "Rival más compacta",
+      "bestFor": "Senderistas que buscan el menor volumen posible en mochila con mosquetones incluidos",
+      "capacitySpec": "181 kg (400 lbs)",
+      "dimensionsSpec": "286 × 189 cm",
+      "priceRange": "65–80 € / USD (sin correas)",
+      "keySpecs": [
+        "Nailon FreeWave 70D taffeta altamente comprimible",
+        "Incluye mosquetones de aluminio Wiregate de serie",
+        "Peso pluma de 538 g",
+        "Bolsa de compresión integrada con bolsillo interior"
+      ],
+      "pros": [
+        "Ocupa un volumen mínimo en cualquier mochila de día",
+        "Tejido muy suave y resistente al desgarro",
+        "Ecosistema enorme de accesorios compatibles (mosquiteras, tarps)"
+      ],
+      "cons": [
+        "No incluye cintas para árboles (las Atlas Straps se venden aparte)",
+        "Precio total elevado al sumar el kit de suspensión"
+      ],
+      "analysis": "La ENO DoubleNest compite directamente con la Colibri 3.0 Double en capacidad (181 kg) y formato compacto. Su punto fuerte es el peso reducido de 538 g y la suavidad de su tejido FreeWave 70D, aunque requiere comprar aparte las correas de suspensión, lo que eleva el presupuesto final por encima del pack completo de La Siesta.",
+      "queryES": "ENO DoubleNest hamaca",
+      "queryUS": "ENO DoubleNest hammock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "analisis-sistema-easyadjust-colibri-3",
+      "heading": "Cómo funciona el sistema EasyAdjust y la conversión a manta",
+      "level": 2,
+      "paragraphs": [
+        "La gran baza de la La Siesta Colibri 3.0 frente a generaciones anteriores y frente a la competencia es su sistema EasyAdjust. En lugar de usar una cinta cosida con bucles fijos cada 10 cm —que a veces te deja demasiado alto o demasiado bajo—, emplea dos cinchas continuas de 320 cm con ganchos CrocodileHook de aluminio que bloquean la cinta por fricción en cualquier punto milimétrico.",
+        "Además, en los extremos de la tela incluye hebillas desmontables que permiten liberar las correas por completo. Esto convierte la hamaca en una manta rectangular de 270 × 150 cm (o 300 × 210 cm en la versión Double) perfecta para extenderla sobre la arena de la playa o el césped cuando no hay árboles cerca."
+      ],
+      "bullets": [
+        "Ancho de cinta de 40 mm: reparte la presión sobre la corteza y cumple normativas de parques urbanos.",
+        "Regulación continua sin nudos: ajustas la comba de 30° en 20 segundos tirando del cabo sobrante.",
+        "Almacenaje integrado: la bolsa cosida en el lateral sirve también de bolsillo para el móvil o las llaves mientras descansas."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Si mides más de 1,80 m o planeas usar la Colibri 3.0 para dormir en acampada, elige directamente la versión Double (300 × 210 cm) en lugar de la Single (270 × 150 cm); esos 30 cm extra de largo marcan la diferencia en ergonomía."
+      }
+    },
+    {
+      "id": "comportamiento-tejido-seda-paracaidas",
+      "heading": "Comportamiento del nailon trilobal en calor, humedad y viento",
+      "level": 2,
+      "paragraphs": [
+        "El tejido empleado en la Colibri 3.0 es nailon trilobal de alta tenacidad, conocido comercialmente como seda de paracaídas. A diferencia del algodón, no absorbe la humedad ambiental ni retiene olor a húmedo si la guardas tras el rocío matinal; basta extenderla diez minutos al sol o al viento para que quede completamente seca.",
+        "En verano resulta fresca y transpirable gracias a la estructura de su fibra, aunque como cualquier hamaca de nailon monocapa, en noches por debajo de 18–20 °C deja escapar el calor por la espalda si no añades una esterilla o un aislante inferior."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Single o Double: qué versión de la Colibri 3.0 comprar",
+    "paragraphs": [
+      "Aunque viajes solo, la versión Colibri 3.0 Double (300 × 210 cm) es casi siempre la compra más inteligente si el peso extra de 230 gramos no es crítico. Su anchura de 210 cm permite abrirte en diagonal de forma mucho más plana y cómoda, mientras que la versión Single queda reservada para mochilas muy ajustadas o niños y adolescentes."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La La Siesta Colibri 3.0 incluye correas y mosquetones para colgarla?",
+      "answer": "Sí. A diferencia de otras marcas de viaje, la Colibri 3.0 trae de serie dos correas de poliéster de 40 mm de ancho (320 cm de largo cada una) y dos ganchos de aluminio CrocodileHook listos para colgar entre árboles o postes."
+    },
+    {
+      "question": "¿Qué distancia mínima entre árboles necesito para colgar la Colibri 3.0?",
+      "answer": "Para la versión Single (270 cm) necesitas unos 250–260 cm mínimos entre troncos; para la Double (300 cm) lo ideal son entre 280 y 450 cm aprovechando la longitud de las correas EasyAdjust."
+    },
+    {
+      "question": "¿Se puede lavar a máquina la La Siesta Colibri 3.0?",
+      "answer": "Sí, puede lavarse en ciclo delicado a 30 °C dentro de una bolsa de lavado tras retirar los ganchos de aluminio. Debe secarse siempre al aire libre y nunca en secadora para no dañar la fibra sintética."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-camping-ultraligeras",
+    "mejores-hamacas-camping-mosquitera",
+    "eno-doublenest-analisis-opiniones",
+    "dd-frontline-hammock-analisis-opiniones"
+  ]
+}

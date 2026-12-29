@@ -1,0 +1,159 @@
+{
+  "id": 275,
+  "slug": "como-secar-correctamente-hamaca-evitar-encoja",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hamacas-colgantes-clasicas",
+  "title": "Cómo secar correctamente una hamaca tras lavarla para que no encoja",
+  "metaDescription": "Por qué la secadora arruina el algodón y las costuras, y cómo colgarla estirada a la sombra para recuperar su forma original.",
+  "primaryKeyword": "como secar una hamaca sin que encoja",
+  "secondaryKeywords": [
+    "como secar una hamaca sin que encoja guia",
+    "como secar una hamaca sin que encoja consejos",
+    "como secar una hamaca sin que encoja paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica sobre como secar una hamaca sin que encoja en español.",
+  "amazonBrandsModels": [
+    "La Siesta Brisa",
+    "Amazonas Barbados"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "120–200 kg",
+    "totalLengthCm": "300–400 cm",
+    "fabricMaterial": "Algodón orgánico / Polipropileno / Nailon",
+    "mountType": "Secado colgado bajo tensión ligera"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-25",
+  "publishedAt": "2027-04-25",
+  "updatedAt": "2027-04-25",
+  "readTime": "5 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para secar una hamaca sin que encoja ni se deforme, jamás uses secadora ni la cuelgues doblada por la mitad en un tendedero corto. El método seguro consiste en escurrirla suavemente sin retorcer, colgarla estirada por sus dos extremos a la sombra en un lugar ventilado y dejar que su propio peso recupere el largo original mientras se evapora la humedad.",
+  "products": [
+    {
+      "name": "La Siesta Brisa",
+      "badge": "Secado ultrarrápido",
+      "bestFor": "Quienes buscan una hamaca exterior resistente que seca en menos de 2 horas tras lluvia o lavado.",
+      "capacitySpec": "160 kg",
+      "dimensionsSpec": "210 × 160 cm (350 cm total)",
+      "priceRange": "95–125 € / USD",
+      "keySpecs": [
+        "Fibra funcional HamacTex (100 % polipropileno) hidrófuga",
+        "No encoge ni absorbe agua en el núcleo del hilo",
+        "Lavable a máquina a 30 °C en programa delicado",
+        "84 cordones de suspensión resistentes a la humedad"
+      ],
+      "pros": [
+        "Prácticamente inmune al encogimiento y al moho",
+        "Seca mucho más rápido que cualquier hamaca de algodón puro",
+        "Mantiene intacto el color frente al sol tras los lavados"
+      ],
+      "cons": [
+        "Tacto algo menos cálido que el algodón brasileño grueso",
+        "Precio superior a modelos básicos de mezcla"
+      ],
+      "analysis": "Si lavar y secar una hamaca de algodón te da reparo por miedo a que pierda centímetros o coja olor a humedad, la La Siesta Brisa fabricada en polipropileno HamacTex elimina ese problema de raíz. Al ser una fibra sintética pensada para intemperie, no absorbe agua en su interior: tras lavarla a máquina o tras un chaparrón de verano, basta con colgarla al aire para que escurra y quede seca en un par de horas sin encoger ni un milímetro.",
+      "queryES": "La Siesta Brisa hamaca exterior",
+      "queryUS": "La Siesta Brisa outdoor hammock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-encoge-algodon-secadora",
+      "heading": "Por qué la secadora y el sol directo arruinan la tela y los cordones",
+      "level": 2,
+      "paragraphs": [
+        "Las hamacas clásicas de algodón (especialmente las brasileñas o colombianas de entre 300 y 450 g/m²) sufren un fenómeno físico inevitable cuando se exponen al calor intenso: las fibras naturales hinchadas por el agua se contraen de golpe al perder humedad rápidamente en el tambor de la secadora. Ese encogimiento puede reducir entre un 5 % y un 10 % el ancho o el largo del lienzo, además de apelmazar el tejido y endurecerlo.",
+        "El segundo daño invisible ocurre en los cordones de los extremos y en las barras separadoras de madera, si las lleva. El volteo mecánico de la secadora enreda decenas de hilos finos creando nudos imposibles de deshacer sin cortar fibras, mientras que el calor reseca los aceites protectores de la madera de bambú o eucalipto, provocando grietas longitudinales semanas después."
+      ],
+      "bullets": [
+        "Temperatura máxima segura durante el lavado: 30 °C en programa delicado.",
+        "Centrifugado recomendado: suave (máximo 400–600 rpm) o nulo en hamacas con flecos.",
+        "Evita el sol directo del mediodía durante el secado para no acelerar la decoloración en algodón."
+      ]
+    },
+    {
+      "id": "paso-a-paso-secado-estirado",
+      "heading": "Paso a paso para secar la hamaca estirada y recuperar su forma",
+      "level": 2,
+      "paragraphs": [
+        "Nada más sacar la hamaca de la lavadora o de la bañera (si la has lavado a mano), sujeta ambos lazos de suspensión manteniendo atadas las cuerdas protectoras que usaste para el lavado. Presiona suavemente el bulto contra las paredes de la pila para expulsar el exceso de agua, sin retorcer nunca la tela como si fuera una bayeta, ya que podrías torcer los hilos de trama.",
+        "El truco profesional para evitar el encogimiento consiste en colgar la hamaca inmediatamente en sus puntos habituales (soporte, árboles o ganchos de porche) a la sombra y con buena corriente de aire. Su propio peso húmedo ejerce una ligera tensión longitudinal que alinea las fibras mientras se secan. Si no tienes donde colgarla abierta, extiéndela en horizontal sobre dos tendederos paralelos o sobre toallas limpias, estirando con las manos los bordes cada par de horas."
+      ],
+      "table": {
+        "caption": "Tiempos y métodos de secado según el material de tu hamaca",
+        "headers": [
+          "Material",
+          "Método ideal",
+          "Tiempo estimado",
+          "Riesgo de encogimiento"
+        ],
+        "rows": [
+          [
+            "Algodón 100 % (350–450 g/m²)",
+            "Colgada estirada a la sombra con brisa",
+            "8 a 16 horas",
+            "Alto si usa calor o secadora; bajo en tensión"
+          ],
+          [
+            "Mezcla Algodón / Poliéster",
+            "Colgada a la sombra o en tendedero ancho",
+            "4 a 8 horas",
+            "Moderado (3–5 % sin tensión)"
+          ],
+          [
+            "Polipropileno (HamacTex / EllTex)",
+            "Colgada al aire libre o en soporte",
+            "1,5 a 3 horas",
+            "Nulo (fibra estable dimensionalmente)"
+          ],
+          [
+            "Nailon Ripstop / 210T (Camping)",
+            "Colgada entre árboles o bajo porche",
+            "30 a 60 minutos",
+            "Nulo (no exponer a fuentes de calor)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "que-hacer-hamacas-con-barra-flecos",
+      "heading": "Cuidados extra si tu hamaca tiene barra de madera o flecos macramé",
+      "level": 2,
+      "paragraphs": [
+        "En hamacas americanas o modelos decorativos con barra separadora, la madera suele ir barnizada o aceitada pero no tolera quedar empapada durante horas. Tras el lavado manual, seca los listones de madera inmediatamente con un paño seco absorbente antes de colgar el tejido al aire. Si la barra es desmontable, retírala antes de mojar la tela.",
+        "Por su parte, los flecos laterales de croché o macramé tienden a enredarse si se secan apelotonados. Cuando cuelgues la hamaca aún húmeda, pasa los dedos suavemente por los flecos como si los peinaras para separarlos y deja que caigan libremente por gravedad. Nunca guardes la hamaca en su bolsa hasta comprobar al tacto que la zona más gruesa —los ojales donde convergen los cordones— está 100 % seca."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Si tu hamaca de algodón ya encogió ligeramente tras un lavado previo, vuelve a humedecerla con agua tibia y cuélgala con 10–15 kg de peso repartido (por ejemplo, dos garrafas de agua sobre una toalla en el centro) durante el secado a la sombra para devolverle su longitud original."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar la secadora en programa de aire frío para mi hamaca?",
+      "answer": "No es recomendable, incluso en aire frío. Aunque evitas el encogimiento térmico, el giro mecánico del tambor provoca enredos graves en los cordones de suspensión, deshilacha los bordes y puede golpear las anillas metálicas contra el interior de la máquina."
+    },
+    {
+      "question": "¿Cuánto tarda en secarse una hamaca de algodón grueso al aire libre?",
+      "answer": "Depende de la humedad ambiental y del gramaje, pero una hamaca brasileña de 400 g/m² colgada estirada a la sombra tarda entre 8 y 16 horas en secarse por completo, especialmente en los gruesos nudos de los extremos."
+    },
+    {
+      "question": "¿Es malo dejar la hamaca secando directamente bajo el sol de verano?",
+      "answer": "Un rato al sol suave de la mañana ayuda a higienizar el tejido, pero dejarla varias horas bajo el sol fuerte de mediodía mientras está húmeda acelera la pérdida de color en tintes naturales de algodón y puede resecar las fibras dejándolas ásperas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-colgantes-clasicas-jardin",
+    "mejores-hamacas-dobles-matrimoniales",
+    "la-siesta-brisa-analisis-opiniones",
+    "amazonas-barbados-analisis-opiniones"
+  ]
+}

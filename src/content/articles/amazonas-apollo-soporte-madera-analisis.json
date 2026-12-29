@@ -1,0 +1,230 @@
+{
+  "id": 155,
+  "slug": "amazonas-apollo-soporte-madera-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "hamacas-con-soporte",
+  "title": "Amazonas Apollo: análisis del soporte de picea laminada",
+  "metaDescription": "Análisis del soporte curvado Amazonas Apollo (357 cm, 160 kg) de madera tratada en autoclave: estabilidad, peso y rivales directos.",
+  "primaryKeyword": "Amazonas Apollo soporte",
+  "secondaryKeywords": [
+    "Amazonas Apollo soporte amazon",
+    "Amazonas Apollo soporte opiniones",
+    "Amazonas Apollo soporte medidas",
+    "Amazonas Apollo soporte precio"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en Amazonas Apollo soporte con modelos reales de Amazon.",
+  "amazonBrandsModels": [
+    "Amazonas Apollo",
+    "La Siesta Canoa",
+    "Outsunny Soporte Madera"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "160 kg",
+    "totalLengthCm": "357 cm (hamacas 250–330 cm)",
+    "fabricMaterial": "Madera de picea laminada FSC tratada",
+    "mountType": "Soporte independiente con cadenas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-20",
+  "publishedAt": "2027-02-20",
+  "updatedAt": "2027-02-20",
+  "readTime": "9 min de lectura",
+  "wordCount": 1754,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Amazonas Apollo es un soporte de madera de picea laminada tratada en autoclave, con 357 cm de largo y 160 kg de carga máxima. Destaca por su arco continuo de alta rigidez, herrajes galvanizados y compatibilidad con hamacas de entre 250 y 330 cm. Frente a alternativas de acero o madera más cortas, ofrece mayor estabilidad lateral y durabilidad en jardín sin deformarse.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica del Amazonas Apollo frente a sus rivales directos",
+    "headers": [
+      "Modelo",
+      "Longitud total",
+      "Carga máx.",
+      "Madera / Tratamiento",
+      "Peso aprox.",
+      "Hamacas compatibles"
+    ],
+    "rows": [
+      [
+        "Amazonas Apollo",
+        "357 × 104 × 131 cm",
+        "160 kg",
+        "Picea laminada FSC en autoclave",
+        "23 kg",
+        "250–330 cm"
+      ],
+      [
+        "La Siesta Canoa (Caramel / Stand)",
+        "378 × 125 × 140 cm",
+        "160–200 kg",
+        "Picea escandinava laminada FSC",
+        "24,5 kg",
+        "300–350 cm"
+      ],
+      [
+        "Outsunny Soporte Madera Arco",
+        "315 × 120 × 120 cm",
+        "120–150 kg",
+        "Alerce / pino barnizado",
+        "21 kg",
+        "220–290 cm"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Amazonas Apollo Soporte de Madera",
+      "badge": "Mejor valorada",
+      "bestFor": "Jardines y terrazas amplias que buscan hamacas individuales o dobles hasta 330 cm",
+      "capacitySpec": "160 kg",
+      "dimensionsSpec": "357 × 104 × 131 cm",
+      "priceRange": "275–340 € / USD",
+      "keySpecs": [
+        "Madera de picea europea certificada FSC",
+        "Encolado por capas impermeable (tratamiento por inmersión)",
+        "Longitud compatible de hamaca: 250 a 330 cm",
+        "Herrajes de acero galvanizado con cadenas ajustables",
+        "Peso neto estructural: 23 kg"
+      ],
+      "pros": [
+        "Rigidez torsional excelente gracias a las láminas encoladas de picea",
+        "Regulación rápida de tensión y altura mediante cadenas y mosquetones incluidos",
+        "Tratamiento hidrófugo que resiste lluvia ligera e intemperie estacional"
+      ],
+      "cons": [
+        "Con 357 cm de largo no cabe en balcones estrechos ni terrazas urbanas pequeñas",
+        "Requiere reapriete de tornillos tras las primeras semanas de dilatación de la madera"
+      ],
+      "analysis": "El Amazonas Apollo ocupa el punto medio exacto entre los soportes compactos de jardín y las estructuras gigantes para hamacas XL familiares. Su arco de 357 cm de longitud total y 131 cm de altura permite colgar sin rozar el suelo hamacas clásicas sin barra de hasta 330 cm, manteniendo una comba cercana al ángulo óptimo de 30° gracias a las cadenas de ajuste en cada extremo. El laminado encolado de picea evita las grietas profundas típicas de los troncos macizos cuando alternan sol directo y humedad nocturna. Sus patas transversales de 104 cm aportan una base ancha que frena el cabeceo al entrar o salir, aunque conviene apoyarlo sobre losas niveladas o césped firme. Con 23 kg puede moverse entre dos personas para cortar el césped, y sus herrajes galvanizados soportan bien el rocío matinal sin oxidación prematura.",
+      "queryES": "Amazonas Apollo soporte madera hamaca",
+      "queryUS": "Amazonas Apollo wooden hammock stand"
+    },
+    {
+      "name": "La Siesta Canoa Soporte de Madera",
+      "badge": "Alternativa premium",
+      "bestFor": "Usuarios con hamacas dobles o familiares largas (320–350 cm) que priorizan estética",
+      "capacitySpec": "160 kg (versión estándar) / 200 kg (XL)",
+      "dimensionsSpec": "378 × 125 × 140 cm",
+      "priceRange": "360–450 € / USD",
+      "keySpecs": [
+        "Picea escandinava laminada de alta densidad (FSC)",
+        "Base extra ancha de 125 cm para máxima estabilidad",
+        "Compatible con hamacas de 300 a 350 cm de largo",
+        "Sistema de sujeción mediante ganchos y cuerda regulable",
+        "Peso aproximado: 24,5 kg"
+      ],
+      "pros": [
+        "Mayor longitud útil para hamacas latinoamericanas auténticas y tumbado diagonal",
+        "Acabado más fino en las uniones y menor flexión central bajo carga alta",
+        "Base de 125 cm prácticamente imposible de volcar lateralmente"
+      ],
+      "cons": [
+        "Precio sensiblemente superior al del Amazonas Apollo",
+        "Ocupa casi 3,8 metros de largo, exigiendo un espacio exterior muy despejado"
+      ],
+      "analysis": "La Siesta Canoa es el competidor directo más serio del Amazonas Apollo cuando buscas madera laminada europea de primer nivel. Su arco crece hasta los 378 cm de largo y 140 cm de alto, lo que marca una diferencia clara si utilizas hamacas dobles colombianas o brasileñas largas donde el Apollo queda justo al límite superior. Esa geometría más generosa permite mantener la hamaca holgada y dormir en diagonal sin que el tejido tense en exceso los extremos. Además, sus patas transversales de 125 cm superan en anchura a las del Apollo, ofreciendo una sensación de aplomo superior cuando se balancean dos adultos. A cambio, exige un presupuesto más alto y un jardín con al menos 4 metros lineales libres para transitar alrededor sin tropiezos.",
+      "queryES": "La Siesta Canoa soporte madera hamaca",
+      "queryUS": "La Siesta Canoa wooden hammock stand"
+    },
+    {
+      "name": "Outsunny Soporte de Madera Curvada para Hamaca",
+      "badge": "Mejor calidad-precio",
+      "bestFor": "Presupuestos ajustados y hamacas con barra separadora o individuales cortas",
+      "capacitySpec": "120 kg",
+      "dimensionsSpec": "315 × 120 × 120 cm",
+      "priceRange": "155–210 € / USD",
+      "keySpecs": [
+        "Estructura curva en madera de alerce o pino tratado",
+        "Incluye cadenas metálicas y mosquetones de enganche",
+        "Compatible con hamacas de 220 a 290 cm",
+        "Peso total de 21 kg",
+        "Acabado barnizado en tono teca o natural"
+      ],
+      "pros": [
+        "Coste muy inferior frente a las marcas alemanas especializadas",
+        "Fácil de encajar en patios medianos gracias a sus 315 cm de longitud",
+        "Montaje rápido con tornillería estándar incluida"
+      ],
+      "cons": [
+        "Límite de 120 kg que descarta el uso cómodo en pareja",
+        "Corto para hamacas clásicas sin barra de más de 300 cm"
+      ],
+      "analysis": "El soporte curvado de Outsunny responde a quienes quieren la estética cálida de la madera en terraza sin superar la barrera de los 200 euros. Frente al Amazonas Apollo, recorta tanto la envergadura (315 cm frente a 357 cm) como la capacidad certificada (120 kg frente a 160 kg). Esto lo convierte en una opción válida para una persona y para hamacas americanas con barra separadora o modelos individuales compactos, pero resulta insuficiente si pretendes colgar una hamaca clásica brasileña de 320 o 340 cm sin que el centro toque el suelo al sentarte. El barniz inicial cumple su función durante la primera temporada, aunque en climas muy soleados o lluviosos conviene aplicar una mano de lasur protector al año para evitar el agrisamiento y la pérdida de elasticidad en las juntas.",
+      "queryES": "Outsunny soporte madera hamaca arco",
+      "queryUS": "Outsunny curved wooden hammock stand"
+    }
+  ],
+  "sections": [
+    {
+      "id": "geometria-y-compatibilidad-hamacas",
+      "heading": "Geometría del Amazonas Apollo y compatibilidad real de hamacas",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente al comprar un soporte de madera es mirar únicamente su longitud total exterior y asumir que cualquier hamaca encajará bien. En el Amazonas Apollo, los 357 cm de extremo a extremo en línea recta se combinan con una altura de 131 cm en las puntas. Esa proporción está calculada para hamacas cuya longitud total (incluidos los lazos o cuerdas de los extremos) oscile entre 250 y 330 cm.",
+        "Si cuelgas una hamaca corta de 260 cm, utilizarás varios eslabones de las cadenas metálicas incluidas para salvar la distancia sin estirar el tejido como una tabla. Por el contrario, si montas una hamaca doble de 330 cm, engancharás los mosquetones prácticamente directos al último eslabón para conservar la caída necesaria. La regla geométrica de 0,87 × largo de hamaca da en el clavo: para una hamaca de 330 cm necesitas unos 287 cm de distancia útil entre ganchos, cifra que el Apollo cubre con solvencia."
+      ],
+      "bullets": [
+        "Hamacas recomendadas: individuales y dobles entre 250 y 330 cm de largo total.",
+        "Altura libre central recomendada: dejar al menos 40–45 cm desde el punto más bajo de la tela vacía hasta el suelo.",
+        "Evitar hamacas familiares XL de 360–400 cm, ya que tocarán el suelo al acostarse."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Nunca tenses la hamaca completamente plana entre los extremos del arco; una comba pronunciada de unos 30° reduce la fuerza de tracción sobre los pernos del soporte y te permite tumbarte en diagonal sin presión en los hombros."
+      }
+    },
+    {
+      "id": "madera-laminada-y-mantenimiento",
+      "heading": "Picea laminada en autoclave: resistencia al exterior y cuidados",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de los soportes económicos fabricados con madera maciza de una sola pieza, el Amazonas Apollo utiliza láminas finas de picea europea encoladas bajo presión. Esta técnica contrarresta las tensiones internas de la madera natural, reduciendo de forma drástica la aparición de fisuras longitudinales cuando el soporte pasa del calor seco del mediodía al rocío nocturno.",
+        "El tratamiento por inmersión en autoclave protege la fibra contra hongos e insectos xilófagos desde el primer día. Aun así, ninguna madera exterior es eterna sin mantenimiento mínimo. Si el soporte permanece todo el verano bajo sol intenso o lluvia frecuente, aplicar un lasur a poro abierto cada 12 o 18 meses mantiene la flexibilidad superficial y evita que la superficie se reseque. En invierno, desmontarlo o cubrirlo con una funda transpirable alarga su vida útil por encima de la década."
+      ],
+      "bullets": [
+        "Revisa el par de apriete de los tornillos pasantes 15 días después del primer montaje.",
+        "Coloca las patas sobre baldosas, tarima o grava drenante para evitar humedad estancada en la base.",
+        "Evita barnices plásticos rígidos que se descascarillan con la flexión natural del arco."
+      ]
+    },
+    {
+      "id": "montaje-seguridad-carga",
+      "heading": "Montaje, nivelación y reparto de los 160 kg de carga",
+      "level": 2,
+      "paragraphs": [
+        "El montaje del Amazonas Apollo se completa en unos 30 a 45 minutos entre dos personas utilizando las llaves incluidas. Conviene presentar primero todas las piezas del arco central sin apretar los pernos al máximo hasta que las patas transversales de 104 cm apoyen por completo sobre una superficie plana. De este modo evitas tensiones asimétricas en los orificios de unión.",
+        "Su capacidad homologada de 160 kg cubre sin problema a un adulto robusto o a dos personas de complexión media en uso estático o balanceo suave. Lo que sí penaliza cualquier soporte de madera curvada son los impactos bruscos: dejarse caer de golpe desde arriba o balancearse de forma violenta multiplica la carga dinámica sobre las uniones inferiores."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir correctamente según tu espacio y carga",
+    "paragraphs": [
+      "Antes de decidirte por el Amazonas Apollo, mide con cinta métrica el área libre real de tu terraza o jardín y suma al menos 50 cm de margen por cada extremo para caminar sin tropezar con las puntas del arco. Necesitarás un rectángulo útil mínimo de 4,5 × 1,8 metros. Si tu espacio es más compacto, un soporte metálico regulable tipo Vivere de 250–280 cm será más manejable, aunque sacrificarás la estética natural de la madera.",
+      "Evalúa también qué hamaca vas a colgar. Si ya tienes una hamaca clásica de algodón de entre 280 y 330 cm o una hamaca con barra de hasta 310 cm, el Apollo encaja a la perfección. Si en cambio planeas comprar una hamaca familiar brasileña de 360 cm o superar con frecuencia los 160 kg entre dos adultos, da el salto a un modelo más largo y robusto como La Siesta Canoa XL o fija la hamaca directamente a postes estructurales."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve el Amazonas Apollo para hamacas dobles sin barra separadora?",
+      "answer": "Sí, siempre que la longitud total de la hamaca no supere los 330 cm. Gracias a sus 357 cm de arco y 131 cm de altura, permite colgar hamacas dobles estándar con la caída adecuada para tumbarse en diagonal sin rozar el suelo."
+    },
+    {
+      "question": "¿Puede quedarse el soporte Amazonas Apollo bajo la lluvia todo el año?",
+      "answer": "La madera de picea laminada viene tratada en autoclave para resistir la intemperie estacional, pero dejarla bajo nieve o lluvia continua todo el invierno acelera su desgaste. Lo recomendable es guardarla bajo techo en temporada fría o protegerla con una funda transpirable."
+    },
+    {
+      "question": "¿Incluye el Amazonas Apollo la hamaca o solo la estructura?",
+      "answer": "El Amazonas Apollo se vende normalmente como soporte independiente junto con sus tornillos, cadenas de ajuste y mosquetones de enganche. Algunas tiendas ofrecen packs combinados, pero en la ficha estándar la hamaca se adquiere por separado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-calidad-precio",
+    "mejores-hamacas-con-soporte-jardin-terraza",
+    "mejores-soportes-universales-hamacas",
+    "vivere-uhsdo9-analisis-opiniones"
+  ]
+}

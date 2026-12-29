@@ -1,0 +1,197 @@
+{
+  "id": 110,
+  "slug": "fuerza-lateral-peso-ejerce-hamaca-sobre-pared",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "anclajes-correas-accesorios",
+  "title": "Qué fuerza lateral ejerce una hamaca sobre la pared según el ángulo",
+  "metaDescription": "Física práctica en kgf y kN: por qué tensar demasiado una hamaca a 10° multiplica casi por 3 la tracción que intenta arrancar los tacos.",
+  "primaryKeyword": "fuerza lateral hamaca pared",
+  "secondaryKeywords": [
+    "fuerza lateral hamaca pared guia",
+    "fuerza lateral hamaca pared consejos",
+    "fuerza lateral hamaca pared paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica sobre fuerza lateral hamaca pared en español.",
+  "amazonBrandsModels": [
+    "La Siesta CasaMount",
+    "BeneLabel Gancho Inox 304"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "Hasta 200–450 kg (según anclaje)",
+    "totalLengthCm": "Ángulo óptimo de suspensión: 30°",
+    "fabricMaterial": "Acero Inox 304 / Poliamida fibra vidrio",
+    "mountType": "Pared hormigón / ladrillo macizo / viga"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-27",
+  "publishedAt": "2027-01-27",
+  "updatedAt": "2027-01-27",
+  "readTime": "7 min de lectura",
+  "wordCount": 1297,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Al colgar una hamaca a 30° respecto a la horizontal, una persona de 100 kg ejerce una fuerza lateral de 86,6 kgf (0,85 kN) intentando arrancar cada pared. Si tensas la hamaca demasiado plana hasta dejarla a 10°, esa tracción horizontal se dispara a 283,6 kgf (2,78 kN) por extremo —casi tres veces tu peso—, pudiendo arrancar tacos en ladrillo hueco o dañar pilares débiles.",
+  "products": [
+    {
+      "name": "La Siesta CasaMount",
+      "badge": "Reparto 4 tornillos",
+      "bestFor": "Paredes de hormigón o ladrillo macizo donde conviene repartir la tracción lateral entre cuatro puntos",
+      "capacitySpec": "200 kg (el par)",
+      "dimensionsSpec": "Placas MultiSpot + 2 cuerdas 300 cm",
+      "priceRange": "28–38 € / USD",
+      "keySpecs": [
+        "Cada placa MultiSpot reparte la fuerza en 4 tornillos con tacos Fischer de 10 mm",
+        "Reduce a una cuarta parte la carga de extracción individual sobre cada taco",
+        "Incluye ganchos SmartHook de poliamida reforzada con fibra de vidrio",
+        "Certificado hasta 200 kg de carga útil"
+      ],
+      "pros": [
+        "Mucho más seguro frente a tirones horizontales que un único cáncamo roscado",
+        "Permite regular la cuerda hasta clavar el ángulo de 30° en segundos",
+        "Estética discreta para salones y terrazas"
+      ],
+      "cons": [
+        "En ladrillo hueco requiere cambiar los tacos de serie por tamiz y taco químico",
+        "No incluye eslabón giratorio para sillas de un punto"
+      ],
+      "analysis": "Cuando una hamaca tira de una pared, el peligro real no es que se parta el gancho metálico, sino que el taco salga deslizado hacia fuera del agujero por la fuerza de extracción horizontal. La Siesta CasaMount mitiga ese riesgo mecánico sustituyendo el típico cáncamo único por una placa MultiSpot con cuatro tornillos separados, dividiendo la fuerza lateral entre cuatro puntos de anclaje independientes.",
+      "queryES": "La Siesta CasaMount",
+      "queryUS": "La Siesta CasaMount"
+    },
+    {
+      "name": "BeneLabel Gancho Inox 304",
+      "badge": "Acero estructural",
+      "bestFor": "Anclajes de alta resistencia en hormigón armado o vigas de madera maciza en exterior",
+      "capacitySpec": "450 kg (unidad)",
+      "dimensionsSpec": "Placa acero inox ~90 × 45 mm",
+      "priceRange": "15–22 € / USD",
+      "keySpecs": [
+        "Acero inoxidable 304 anticorrosión apto para zonas costeras",
+        "Incluye 2 pernos metálicos de expansión para hormigón y 2 tirafondos para madera",
+        "Cabezal giratorio que evita torsiones en el metal",
+        "Carga estática nominal de 450 kg"
+      ],
+      "pros": [
+        "Los pernos metálicos de expansión trabajan por cuña mecánica en hormigón sólido",
+        "Resistencia sobrada frente a picos dinámicos al sentarse de golpe",
+        "Precio muy económico por unidad"
+      ],
+      "cons": [
+        "Solo trae 2 puntos de fijación por placa (menos reparto en muros débiles que 4 tornillos)",
+        "No incluye cuerdas ni reguladores de ángulo"
+      ],
+      "analysis": "Para vigas de madera maciza o muros de hormigón armado sin revestimientos gruesos, el gancho BeneLabel de acero inox 304 aporta un margen de seguridad enorme gracias a sus pernos metálicos de expansión. Eso sí, al tener solo dos tornillos en línea, exige asegurarse de que el muro es totalmente macizo antes de someterlo a ángulos cerrados.",
+      "queryES": "BeneLabel gancho techo acero inoxidable 304",
+      "queryUS": "BeneLabel heavy duty swing hanger 304"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-triangulo-fuerzas-hamaca",
+      "heading": "Por qué tensar una hamaca horizontalmente multiplica la fuerza en la pared",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente piensa intuitivamente que si pesa 80 kg y se tumba en una hamaca colgada entre dos paredes, cada pared soporta simplemente la mitad de su peso, es decir, 40 kg. Esa idea solo sería cierta si las cuerdas colgaran totalmente verticales hacia abajo (90 grados), algo imposible en una hamaca. En cuanto la cuerda forma un ángulo respecto a la pared, aparece una componente horizontal de tracción que crece de forma exponencial conforme intentas tensar más la tela.",
+        "La física detrás de este fenómeno sigue una fórmula trigonométrica directa: la fuerza lateral horizontal (H) en cada extremo equivale a la mitad del peso total (W/2) dividido por la tangente del ángulo (θ) que forma la cuerda con la horizontal. Cuando el ángulo θ es pequeño porque has tensado la hamaca como una cuerda de guitarra, la tangente se acerca a cero y el esfuerzo lateral se dispara hacia el infinito, generando cargas capaces de arrancar tacos o agrietar tabiques."
+      ],
+      "bullets": [
+        "Fuerza vertical en cada anclaje: siempre es exactamente el 50 % del peso total (W / 2).",
+        "Fuerza lateral horizontal (H): W / (2 × tan θ). Es la que intenta sacar el taco de la pared.",
+        "Tensión total en la cuerda o mosquetón (T): W / (2 × sin θ)."
+      ]
+    },
+    {
+      "id": "tabla-fuerzas-kgf-kn-segun-angulo",
+      "heading": "Tabla real de cargas en kgf y kN según el ángulo de colgado",
+      "level": 2,
+      "paragraphs": [
+        "Para visualizar el impacto real sobre los tacos de tu salón o terraza, la siguiente tabla calcula las fuerzas exactas para una carga estándar de 100 kg (por ejemplo, un adulto de 85 kg más el peso de la hamaca y un niño o mochila). Observa cómo pasar del ángulo recomendado de 30 grados a una instalación tensa de 10 grados multiplica por más de tres veces la fuerza que tira hacia fuera de la pared.",
+        "Además, estas cifras corresponden a una carga estática en reposo. Al dejarte caer en la hamaca o balancearte con impulso, se producen picos dinámicos que añaden entre un 30 % y un 50 % extra de esfuerzo instantáneo. Por ese motivo, los fabricantes serios exigen factores de seguridad elevados y recomiendan no bajar nunca de 25–30 grados de caída."
+      ],
+      "table": {
+        "caption": "Fuerza lateral y tensión en cuerda para una carga centrada de 100 kg (50 kg por lado vertical)",
+        "headers": [
+          "Ángulo de cuerda (θ)",
+          "Fuerza lateral H (kgf)",
+          "Fuerza lateral H (kN)",
+          "Tensión cuerda T (kgf)",
+          "Evaluación estructural"
+        ],
+        "rows": [
+          [
+            "45° (muy combada)",
+            "50,0 kgf",
+            "0,49 kN",
+            "70,7 kgf",
+            "Tracción muy baja, pero hamaca demasiado curvada"
+          ],
+          [
+            "30° (óptimo universal)",
+            "86,6 kgf",
+            "0,85 kN",
+            "100,0 kgf",
+            "Equilibrio ideal entre ergonomía y carga segura"
+          ],
+          [
+            "20° (algo tensa)",
+            "137,4 kgf",
+            "1,35 kN",
+            "146,2 kgf",
+            "Exige anclaje sólido (evitar en ladrillo hueco)"
+          ],
+          [
+            "15° (tensa)",
+            "186,6 kgf",
+            "1,83 kN",
+            "193,2 kgf",
+            "Alto riesgo de extracción en tacos simples"
+          ],
+          [
+            "10° (muy plana)",
+            "283,6 kgf",
+            "2,78 kN",
+            "287,9 kgf",
+            "PELIGRO: casi 3× el peso intentando arrancar el muro"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Un truco rápido sin transportador de ángulos para clavar los 30°: haz el gesto de pistola con tu pulgar hacia arriba y el índice horizontal; la línea imaginaria entre las puntas de ambos dedos forma aproximadamente un ángulo de 30 grados."
+      }
+    },
+    {
+      "id": "que-paredes-soportan-fuerza-lateral",
+      "heading": "Qué paredes aguantan la tracción lateral y cuáles debes evitar",
+      "level": 2,
+      "paragraphs": [
+        "Conociendo que dos personas (160 kg totales) colgadas a 30 grados ejercen unos 138 kgf de tracción lateral constante sobre cada pared, queda claro por qué no sirve cualquier tabique interior. Los tabiques divisorios de ladrillo hueco sencillo (de 4 a 7 cm de espesor) o los trasdosados de cartón yeso (pladur) están diseñados para soportar su propio peso vertical, no fuerzas de arrancamiento horizontal perpendiculares al plano.",
+        "Para colgar una hamaca con garantías busca siempre pilares estructurales de hormigón armado, muros de carga de ladrillo macizo de al menos 15 cm o vigas maestras de madera. Si solo dispones de ladrillo hueco doble en fachada, utiliza obligatoriamente placas con cuatro tornillos separados (como MultiSpot), tamices de nailon largos y resina de taco químico para repartir el esfuerzo sobre varios tabiquillos cerámicos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cómo sé si mi hamaca está colgada a 30 grados sin usar herramientas?",
+      "answer": "Además de usar el truco de la mano (ángulo entre pulgar e índice), comprueba la distancia horizontal entre paredes frente al largo total de la hamaca: si la separación recta equivale al 85–87 % del largo de la tela (por ejemplo, 300 cm de separación para una hamaca de 350 cm), los extremos caerán de forma natural cerca de los 30 grados."
+    },
+    {
+      "question": "¿Qué pasa si cuelgo la hamaca de un pilar metálico o viga de hierro?",
+      "answer": "El acero estructural soporta sin problemas la tracción lateral de una hamaca doméstica. La mejor forma de fijarla sin debilitar el perfil con taladros es rodear el pilar con una eslinga textil plana de poliéster de alta tenacidad (protegiendo los cantos vivos con un trozo de goma o fieltro para no cortar la cinta)."
+    },
+    {
+      "question": "¿Por qué no se deben usar tacos de plástico normales en la pared para una hamaca?",
+      "answer": "Porque la fuerza lateral de una hamaca es una carga viva y oscilante (dinámica) que tira directamente hacia fuera del eje del tornillo. Los tacos de plástico estándar de 6 u 8 mm terminan cediendo por fatiga o deslizando del ladrillo; usa siempre placas multipunto con tacos Fischer de 10 mm en hormigón o taco químico en ladrillo hueco."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-anclajes-ganchos-techo-pared-hamaca",
+    "mejores-correas-arboles-tree-straps-hamacas",
+    "la-siesta-casamount-anclaje-pared-techo-analisis",
+    "eno-atlas-hammock-straps-analisis"
+  ]
+}

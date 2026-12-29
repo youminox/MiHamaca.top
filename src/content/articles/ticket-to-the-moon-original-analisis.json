@@ -1,0 +1,246 @@
+{
+  "id": 102,
+  "slug": "ticket-to-the-moon-original-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "hamacas-camping-mosquitera",
+  "title": "Ticket to the Moon Original: análisis hamaca paracaídas",
+  "metaDescription": "Análisis a fondo de la pionera Ticket to the Moon Original fabricada en Bali (320×200 cm, 200 kg, OEKO-TEX): durabilidad y confort diagonal.",
+  "primaryKeyword": "Ticket to the Moon Original",
+  "secondaryKeywords": [
+    "Ticket to the Moon Original amazon",
+    "Ticket to the Moon Original opiniones",
+    "Ticket to the Moon Original medidas",
+    "Ticket to the Moon Original precio"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en Ticket to the Moon Original con modelos reales de Amazon.",
+  "amazonBrandsModels": [
+    "Ticket to the Moon Original",
+    "ENO DoubleNest",
+    "Wise Owl DoubleOwl"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "200 kg",
+    "totalLengthCm": "320 × 200 cm",
+    "fabricMaterial": "Nailon paracaídas 70D (OEKO-TEX Standard 100)",
+    "mountType": "2 puntos (incluye ganchos S acero inoxidable)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-23",
+  "publishedAt": "2027-01-23",
+  "updatedAt": "2027-01-23",
+  "readTime": "9 min de lectura",
+  "wordCount": 1725,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Ticket to the Moon Original es la hamaca de tela de paracaídas pionera del mercado desde 1996 y sigue siendo un referente en ergonomía diagonal. Sus 320 × 200 cm en nailon 70D certificado OEKO-TEX Standard 100 soportan 200 kg en apenas 600 gramos, superando en longitud útil a la ENO DoubleNest (290 cm). Como contrapartida, no incluye correas de árbol en la caja básica y sus ganchos en S pesan algo más que mosquetones de aluminio.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de la Ticket to the Moon Original frente a ENO DoubleNest y Wise Owl",
+    "headers": [
+      "Modelo",
+      "Dimensiones",
+      "Peso real",
+      "Capacidad",
+      "Tejido y certificación",
+      "Incluye correas árbol"
+    ],
+    "rows": [
+      [
+        "Ticket to the Moon Original",
+        "320 × 200 cm",
+        "600 g (con ganchos S)",
+        "200 kg",
+        "Nailon paracaídas 70D OEKO-TEX 100",
+        "No (se compran aparte)"
+      ],
+      [
+        "ENO DoubleNest",
+        "290 × 189 cm",
+        "538 g (con mosquetones)",
+        "181 kg",
+        "Nailon 70D FreeWave transpirable",
+        "No (se compran aparte)"
+      ],
+      [
+        "Wise Owl DoubleOwl",
+        "305 × 198 cm",
+        "737 g (con correas)",
+        "226 kg",
+        "Nailon paracaídas 210T",
+        "Sí (correas 2,7 m incluidas)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ticket to the Moon Original Hamaca Paracaídas",
+      "badge": "Mejor valorada",
+      "bestFor": "Viajeros, mochileros y campistas que priorizan dormir cómodos en diagonal gracias a sus 320 cm de largo y tejido certificado sin tóxicos.",
+      "capacitySpec": "200 kg",
+      "dimensionsSpec": "320 × 200 cm",
+      "priceRange": "55–69 € / USD",
+      "keySpecs": [
+        "Dimensiones amplias de 320 cm de largo × 200 cm de ancho (talla doble real)",
+        "Seda de paracaídas 100 % nailon de alta tenacidad certificada OEKO-TEX Standard 100",
+        "Capacidad máxima probada de 200 kg con triple costura reforzada",
+        "Peso completo de 600 g incluyendo dos ganchos en S de acero inoxidable",
+        "Funda Express Moon Bag integrada en forma de media luna que sirve de almohada o bolsillo",
+        "Garantía de 10 años del fabricante frente a defectos de materiales y confección"
+      ],
+      "pros": [
+        "Los 320 cm de longitud (30 cm más que la ENO DoubleNest) marcan una diferencia enorme para personas de más de 1,80 m al dormir en diagonal",
+        "Tejido OEKO-TEX libre de sustancias nocivas, extremadamente transpirable, elástico en su punto justo y de secado ultrarrápido",
+        "Costuras triples limpias y garantía de 10 años respaldada por fabricación ética en Bali"
+      ],
+      "cons": [
+        "No incluye correas para árboles en la bolsa estándar (requiere comprar Moon Straps o similares aparte)",
+        "Los ganchos en S de acero inoxidable incluidos son indestructibles, pero abultan y pesan más que mosquetones de aluminio 7075"
+      ],
+      "analysis": "Ticket to the Moon inventó literalmente la categoría de hamacas de tela de paracaídas en 1996, y la versión Original sigue demostrando por qué mantiene legiones de usuarios fieles. Su ventaja técnica más infravalorada frente a competidoras populares como ENO es la longitud real de 320 cm combinada con 200 cm de anchura. Cualquier campista experimentado sabe que esos 30 centímetros extra de largo evitan que la tela comprima los hombros o los talones al cruzar el cuerpo en diagonal para dormir plano. El nailon 70D cuenta con certificación OEKO-TEX Standard 100 —agradable al tacto directo sobre la piel incluso en noches húmedas tropicales— y su bolsa lateral integrada en forma de media luna facilita recogerla en 30 segundos sin tener que enrollarla con precisión. La única pega objetiva es que no trae correas protectoras de árbol incluidas y sus ganchos en S de acero añaden unos gramos extra que muchos senderistas reemplazan por mosquetones ligeros.",
+      "queryES": "Ticket to the Moon Original hamaca",
+      "queryUS": "Ticket to the Moon Original Hammock"
+    },
+    {
+      "name": "ENO DoubleNest Hammock",
+      "badge": "Más compacta",
+      "bestFor": "Usuarios de hasta 1,82 m que buscan el paquete más compacto posible y compatibilidad directa con ecosistema ENO.",
+      "capacitySpec": "181 kg",
+      "dimensionsSpec": "290 × 189 cm",
+      "priceRange": "70–85 € / USD",
+      "keySpecs": [
+        "Dimensiones de 290 × 189 cm",
+        "Tejido nailon 70D FreeWave suave y muy compresible",
+        "Peso ligero de 538 g con mosquetones de aluminio Wiregate incluidos",
+        "Capacidad máxima de 181 kg",
+        "Bolsillo de compresión integrado en el lateral"
+      ],
+      "pros": [
+        "Mosquetones Wiregate de aluminio incluidos de serie (más ligeros que los ganchos en S)",
+        "Ocupa algo menos de volumen en la mochila al tener 30 cm menos de tela",
+        "Amplia gama de accesorios compatibles (mosquitera Guardian, toldo ProFly)"
+      ],
+      "cons": [
+        "Con 290 cm de largo resulta algo justa para dormir toda la noche si mides más de 1,85 m",
+        "Precio habitualmente 15–20 euros superior al de Ticket to the Moon Original y tampoco incluye correas"
+      ],
+      "analysis": "La ENO DoubleNest es la rival histórica de la Ticket to the Moon Original. Pesa unos 60 gramos menos gracias a sus mosquetones de aluminio Wiregate y a una superficie ligeramente menor (290 × 189 cm). Para siestas ocasionales, festival o escapadas de día es comodísima y muy rápida de comprimir. Sin embargo, para dormir noches completas en travesía o si superas el 1,83 m de estatura, los 320 cm de la Ticket to the Moon ofrecen una postura diagonal más plana y un precio habitualmente más bajo.",
+      "queryES": "ENO DoubleNest hamaca",
+      "queryUS": "ENO DoubleNest Hammock"
+    },
+    {
+      "name": "Wise Owl Outfitters DoubleOwl",
+      "badge": "Mejor calidad-precio",
+      "bestFor": "Principiantes que quieren hamaca doble y correas de árbol listas en la misma bolsa por menos de 40 euros.",
+      "capacitySpec": "226 kg",
+      "dimensionsSpec": "305 × 198 cm",
+      "priceRange": "30–42 € / USD",
+      "keySpecs": [
+        "Dimensiones de 305 × 198 cm",
+        "Nailon paracaídas 210T de alta resistencia",
+        "Incluye 2 correas de árbol de 2,7 m con bucles y mosquetones",
+        "Capacidad declarada de 226 kg",
+        "Peso total del kit completo: ~737 g"
+      ],
+      "pros": [
+        "Lista para colgar nada más abrir el paquete gracias a las correas incluidas",
+        "Cuesta casi la mitad que la suma de Ticket to the Moon + correas oficiales",
+        "Largo intermedio de 305 cm bastante cómodo para uso general"
+      ],
+      "cons": [
+        "Sin certificación OEKO-TEX ni garantía de 10 años",
+        "Tejido 210T algo menos elástico y transpirable que la seda de paracaídas de Ticket to the Moon"
+      ],
+      "analysis": "Si tu presupuesto máximo es de 40 euros todo incluido, la Wise Owl DoubleOwl resuelve la compra de un plumazo incorporando las correas de poliéster en el mismo paquete. Es más larga que una ENO DoubleNest (305 cm) y aguanta un uso ocasional de fin de semana sin problemas. Ahora bien, si vas a usar la hamaca durante años en viajes, playa y montaña, la calidad de las costuras, la suavidad del nailon certificado OEKO-TEX y los 320 cm reales de Ticket to the Moon Original justifican con creces la inversión.",
+      "queryES": "Wise Owl DoubleOwl hamaca",
+      "queryUS": "Wise Owl Outfitters Double Hammock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importan-320-cm-en-acampada",
+      "heading": "Por qué los 320 cm de largo cambian el descanso nocturno",
+      "level": 2,
+      "paragraphs": [
+        "Muchos compradores eligen una hamaca fijándose únicamente en el peso o el color, sin saber que la longitud total dicta directamente si dormirás recto o doblado como un plátano. En una hamaca corta de 270–290 cm, al tumbarte en diagonal (cabeza a un lado, pies al contrario) el ángulo disponible es estrecho y los bordes laterales tienden a presionar los hombros.",
+        "Con 320 cm de longitud de tela y 200 cm de anchura, la Ticket to the Moon Original permite cruzar el cuerpo unos 20–25 grados respecto al eje central sin que los talones toquen las costuras de los extremos. Así la espalda queda prácticamente horizontal, liberando la zona lumbar y las rodillas durante toda la noche."
+      ],
+      "bullets": [
+        "Para personas de 1,60 a 1,90 m: postura diagonal cómoda sin tensión en pantorrillas.",
+        "Para dos personas sentadas de lado: funciona como sofá colgante para charlar o descansar en ruta.",
+        "Bordes sin costuras rígidas que evitan rozaduras en la parte trasera de los muslos."
+      ],
+      "callout": {
+        "label": "Tip de confort nocturno",
+        "text": "Añade una línea de cumbrera (ridgeline) de Dyneema de unos 265 cm (aprox. 83 % de los 320 cm) entre ambos extremos: garantizará siempre la misma flecha perfecta sin importar lo separados que estén los árboles."
+      }
+    },
+    {
+      "id": "sistema-suspension-ganchos-s-y-correas",
+      "heading": "Ganchos en S de acero vs mosquetones y qué correas añadir",
+      "level": 2,
+      "paragraphs": [
+        "De serie, la Ticket to the Moon Original monta cuerdas náuticas en los extremos rematadas con dos ganchos en S de acero inoxidable. Estos ganchos no tienen piezas móviles ni muelles que puedan congelarse o romperse con la arena de la playa, pero requieren recordar que no incluyen las cintas para rodear los árboles.",
+        "Nunca cuelgues la hamaca pasando cuerdas finas directamente alrededor del tronco: dañarías la corteza. Combínala con unas Ticket to the Moon Moon Straps (cinta ancha de 2 cm con bucles) o con correas estándar de 2,5 cm como ENO Atlas o Wise Owl. Si quieres ahorrar unos 80 gramos en la mochila, puedes sustituir los ganchos en S por dos mosquetones de aluminio de escalada."
+      ],
+      "table": {
+        "caption": "Configuraciones recomendadas según uso para Ticket to the Moon Original",
+        "headers": [
+          "Escenario de uso",
+          "Suspensión recomendada",
+          "Peso total conjunto",
+          "Ventaja principal"
+        ],
+        "rows": [
+          [
+            "Playa / Parque / Viaje",
+            "Ganchos S de serie + Moon Straps",
+            "~860 g",
+            "Inmune a salitre y arena, montaje en 45 s"
+          ],
+          [
+            "Trekking de montaña",
+            "Mosquetones aluminio + correas ligeras",
+            "~740 g",
+            "Ahorro de peso y ajuste fino en pendiente"
+          ],
+          [
+            "Jardín fijo (árboles/postes)",
+            "Ganchos S + Nautical Ropes / árbol",
+            "~800 g",
+            "Resistencia máxima a los rayos UV"
+          ]
+        ]
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre Ticket to the Moon Original, Compact y King Size",
+    "paragraphs": [
+      "Dentro del propio catálogo de Ticket to the Moon conviene no confundir la versión Original con la Compact ni con la King Size. La Compact reduce el ancho de 200 cm a 155 cm (bajando el peso a 500 g), lo que la hace genial para sentarse o para personas menudas, pero limita el ángulo diagonal si quieres dormir toda la noche. La King Size mantiene los 320 cm de largo pero ensancha hasta unos enormes 230 cm, ideal si mides más de 1,92 m o duermes habitualmente en pareja.",
+      "Para el 90 % de los usuarios, la Ticket to the Moon Original de 320 × 200 cm es el punto dulce perfecto: suficientemente amplia para dormir plano con saco o underquilt, ligera para llevar en cualquier mochila de mano y lavable a máquina a 30 °C tras cada aventura. Solo recuerda añadir a la cesta unas correas protectoras de árbol si aún no tienes."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Ticket to the Moon Original viene con cuerdas o correas para colgar en árboles?",
+      "answer": "No. La hamaca incluye únicamente dos ganchos en S de acero inoxidable enganchados a sus extremos. Para colgarla de árboles sin dañar la corteza necesitas comprar aparte unas correas planas tipo Ticket to the Moon Moon Straps, ENO Atlas o similares."
+    },
+    {
+      "question": "¿Pueden dormir dos adultos cómodamente en la Ticket to the Moon Original?",
+      "answer": "Soporta hasta 200 kg sin problema y dos adultos pueden sentarse o echar una siesta corta juntos. Sin embargo, para dormir toda la noche en pareja en hamaca es mucho más cómodo llevar dos hamacas individuales separadas o pasar al modelo King Size de 230 cm de ancho."
+    },
+    {
+      "question": "¿Cómo se lava la hamaca Ticket to the Moon sin estropear el nailon?",
+      "answer": "Retira primero los dos ganchos metálicos en S (o mete los extremos atados dentro de una bolsa de lavado), lávala en lavadora a 30 °C en programa suave sin suavizante ni lejía, y cuélgala extendida a la sombra. Seca en menos de una hora al aire."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-camping-ultraligeras",
+    "mejores-hamacas-camping-mosquitera",
+    "eno-doublenest-analisis-opiniones",
+    "dd-frontline-hammock-analisis-opiniones"
+  ]
+}

@@ -1,0 +1,262 @@
+{
+  "id": 58,
+  "slug": "la-siesta-modesta-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "hamacas-colgantes-clasicas",
+  "title": "La Siesta Modesta: análisis de la hamaca algodón orgánico",
+  "metaDescription": "Análisis completo de la La Siesta Modesta certificada GOTS sin tintes: suavidad en interiores, 74 cordones de suspensión y opiniones reales.",
+  "primaryKeyword": "La Siesta Modesta",
+  "secondaryKeywords": [
+    "La Siesta Modesta amazon",
+    "La Siesta Modesta opiniones",
+    "La Siesta Modesta medidas",
+    "La Siesta Modesta precio"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en La Siesta Modesta con modelos reales de Amazon.",
+  "amazonBrandsModels": [
+    "La Siesta Modesta",
+    "La Siesta Carolina",
+    "Amazonas Barbados"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "120–160 kg (según talla)",
+    "totalLengthCm": "300 cm (Single) / 350 cm (Double)",
+    "fabricMaterial": "100 % algodón orgánico certificado GOTS sin tintar",
+    "mountType": "2 puntos clásicos (pared, árbol o soporte)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "9 min de lectura",
+  "wordCount": 1825,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La La Siesta Modesta es la referencia en hamacas de algodón orgánico 100 % certificado GOTS sin blanqueantes ni tintes químicos, ideal para salones, dormitorios infantiles y pieles sensibles. Gracias a sus hasta 74 cordones de suspensión en talla doble y bordes reforzados anti-desgarro, distribuye el peso de forma uniforme sin puntos de presión, superando en suavidad natural a modelos teñidos como la Amazonas Barbados.",
+  "comparisonTable": {
+    "caption": "Comparativa de hamacas clásicas de algodón: La Siesta Modesta vs La Siesta Carolina vs Amazonas Barbados",
+    "headers": [
+      "Modelo",
+      "Material y certificación",
+      "Ancho de tela",
+      "Largo total",
+      "Carga máx."
+    ],
+    "rows": [
+      [
+        "La Siesta Modesta (Double)",
+        "Algodón orgánico GOTS sin tintar",
+        "160 cm (140 cm en Single)",
+        "350 cm (300 cm en Single)",
+        "160 kg (120 kg Single)"
+      ],
+      [
+        "La Siesta Carolina (Double)",
+        "Algodón orgánico GOTS teñido",
+        "160 cm",
+        "350 cm",
+        "160 kg"
+      ],
+      [
+        "Amazonas Barbados",
+        "85 % algodón reciclado + 15 % poliéster",
+        "150 cm",
+        "340 cm (tela 230 cm)",
+        "150 kg"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "La Siesta Modesta",
+      "badge": "Mejor en interior / GOTS",
+      "bestFor": "Interiores minimalistas, familias con niños pequeños y personas con piel sensible o alergias textiles",
+      "capacitySpec": "160 kg (Double) / 120 kg (Single)",
+      "dimensionsSpec": "350 × 160 cm (Double) / 300 × 140 cm (Single)",
+      "priceRange": "55–80 € / USD",
+      "keySpecs": [
+        "100 % algodón orgánico certificado GOTS sin tintes ni blanqueadores ópticos",
+        "Fabricación artesanal colombiana con bordes tejidos dobles anti-desgarro",
+        "74 cordones de suspensión en la talla Double (54 en Single) para reparto homogéneo",
+        "Lavable a máquina en programa delicado a 30 °C",
+        "Distancia mínima de colgado: 270 cm (Single) / 310 cm (Double)"
+      ],
+      "pros": [
+        "Tacto extremadamente suave y transpirable sin restos de tintes químicos",
+        "El color crudo natural aporta luminosidad y combina con cualquier decoración interior",
+        "Gran número de cordones de suspensión que evitan la sensación de hundimiento central"
+      ],
+      "cons": [
+        "El color blanco crudo muestra antes las manchas de tierra o hierba si se usa en jardín",
+        "No incluye cuerdas ni anclajes de fijación"
+      ],
+      "analysis": "La Siesta Modesta ocupa un lugar especial dentro del catálogo colombiano de la marca: prescinde por completo de procesos de blanqueo y tintado para ofrecer el algodón orgánico GOTS en su estado más puro. A nivel práctico, esa decisión se traduce en dos beneficios inmediatos: una suavidad sobresaliente desde el primer día (sin el apresto algo rígido de algunas telas teñidas) y una estética neutra en tono crudo que encaja en salones nórdicos o dormitorios sin recargar el ambiente. Constructivamente comparte la excelencia de gama alta de La Siesta: en la versión Double reúne 74 cordones de suspensión que reparten tu peso a lo largo de 230 cm de tela útil y 160 cm de ancho, mientras que los orillos reforzados con doble hilo impiden que los bordes cedan con el uso diario. Si la vas a usar principalmente en exterior sobre césped o tierra, ten en cuenta que el tono claro exige lavarla con más frecuencia que una hamaca oscura.",
+      "queryES": "La Siesta Modesta hamaca",
+      "queryUS": "La Siesta Modesta organic cotton hammock"
+    },
+    {
+      "name": "La Siesta Carolina",
+      "badge": "Alternativa con color",
+      "bestFor": "Quienes buscan exactamente la misma calidad GOTS y 74 cordones de la Modesta pero en rayas coloridas para jardín",
+      "capacitySpec": "160 kg",
+      "dimensionsSpec": "350 × 160 cm (Double)",
+      "priceRange": "70–95 € / USD",
+      "keySpecs": [
+        "100 % algodón orgánico certificado GOTS con tintes ecológicos resistentes",
+        "Dimensiones idénticas de tela: 230 × 160 cm (350 cm totales)",
+        "74 cordones de suspensión y bordes reforzados colombianos",
+        "Lavable a máquina a 30 °C",
+        "Disponible en múltiples combinaciones cromáticas"
+      ],
+      "pros": [
+        "Disimula mucho mejor el polvo, polen y manchas habituales del uso en jardín",
+        "Misma ergonomía diagonal y suavidad orgánica que la Modesta",
+        "Alegra visualmente porches y zonas de piscina"
+      ],
+      "cons": [
+        "Precio ligeramente superior por el proceso de tintado ecológico certificado",
+        "Tampoco incluye kit de suspensión en la caja"
+      ],
+      "analysis": "La Siesta Carolina es literalmente la hermana gemela a todo color de la Modesta. Comparte el patrón colombiano de 350 cm de largo por 160 cm de ancho en talla doble, los 74 cordones de suspensión y la certificación GOTS del algodón orgánico. La diferencia está únicamente en el acabado visual y en el mantenimiento: mientras que la Modesta brilla en salones y dormitorios por su pureza cruda sin tintes, la Carolina resulta más sufrida para colgar entre árboles o en terrazas abiertas donde el polen, las hojas y los pies descalzos manchan la tela con facilidad.",
+      "queryES": "La Siesta Carolina hamaca",
+      "queryUS": "La Siesta Carolina double hammock"
+    },
+    {
+      "name": "Amazonas Barbados",
+      "badge": "Alternativa económica",
+      "bestFor": "Presupuestos ajustados que buscan una hamaca doble brasileña gruesa (~400 g/m²) para exterior",
+      "capacitySpec": "150 kg",
+      "dimensionsSpec": "340 × 150 cm (tela 230 × 150 cm)",
+      "priceRange": "45–65 € / USD",
+      "keySpecs": [
+        "Tejido grueso de ~400 g/m² (85 % algodón reciclado + 15 % poliéster)",
+        "Superficie tumbada de 230 × 150 cm (largo total 340 cm)",
+        "Carga máxima: 150 kg",
+        "Amplia gama de colores lisos y rayas estilo brasileño",
+        "Peso aproximado: 1,8 kg"
+      ],
+      "pros": [
+        "Tejido muy denso y robusto de 400 g/m² a un precio contenido",
+        "El 15 % de poliéster aporta resistencia extra frente al estiramiento",
+        "Colores muy vivos que resisten bien el uso estival"
+      ],
+      "cons": [
+        "Tacto algo menos sedoso que el algodón orgánico virgen GOTS de La Siesta",
+        "No cuenta con la misma cantidad de cordones de reparto ni orillos dobles colombianos"
+      ],
+      "analysis": "La Amazonas Barbados compite directamente por debajo en precio apostando por el estilo brasileño de tela pesada (400 g/m²) elaborada con algodón reciclado y un pequeño porcentaje de poliéster. Es una hamaca muy sólida y agradable para el jardín o la piscina, con 150 cm de ancho que permiten tumbarse en diagonal cómodamente. Frente a la La Siesta Modesta, la diferencia se nota al pasar la mano por la tela y al mirar las terminaciones: el algodón reciclado de Amazonas es ligeramente más grueso y rústico al tacto, mientras que la Modesta ofrece una fibra más fina, uniforme, hipoalergénica y con mayor densidad de cordones de suspensión.",
+      "queryES": "Amazonas Barbados hamaca",
+      "queryUS": "Amazonas Barbados double hammock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "algodon-gots-sin-tintes-cordones",
+      "heading": "Qué aporta el algodón orgánico GOTS sin tintar y sus 74 cordones",
+      "level": 2,
+      "paragraphs": [
+        "El sello GOTS (Global Organic Textile Standard) en la La Siesta Modesta no es un simple argumento comercial: garantiza que el algodón se ha cultivado sin pesticidas sintéticos y que en toda la cadena de hilado y tejido no se han empleado blanqueantes clorados, formaldehídos ni tintes alergénicos. En la práctica, esto se percibe nada más abrir la bolsa: no hay olor químico textil y la fibra conserva su suavidad natural incluso si te tumbas con la piel descubierta tras una ducha o si la usan bebés y niños pequeños en el dormitorio.",
+        "El segundo pilar técnico de esta hamaca es su arquitectura colombiana de suspensión. En lugar de concentrar la tela en diez o doce cuerdas gruesas que tiran de puntos aislados, la Modesta Double despliega 74 cordones finos (37 por extremo) repartidos por todo el ancho de 160 cm. Al tumbarte en diagonal, esa multiplicación de puntos de tracción evita que los bordes se claven en las corvas o que la tela haga bolsas irregulares en la zona lumbar."
+      ],
+      "bullets": [
+        "Talla Single (140 × 200 cm tela / 300 cm total): ideal para 1 persona en espacios desde 270 cm.",
+        "Talla Double (160 × 230 cm tela / 350 cm total): recomendada incluso para 1 persona alta si buscas postura diagonal amplia.",
+        "Bordes reforzados: doble densidad de hilos en los extremos laterales donde más sufre la tela."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Si dudas entre la talla Single y la Double para uso individual y tienes al menos 310 cm de distancia libre, elige la Double: sus 20 cm extra de ancho hacen que la postura diagonal quede mucho más plana y cómoda."
+      }
+    },
+    {
+      "id": "guia-tallas-single-vs-double-instalacion",
+      "heading": "Medidas exactas de colgado: distancia entre puntos y altura recomendada",
+      "level": 2,
+      "paragraphs": [
+        "Para que la La Siesta Modesta ofrezca su ergonomía plana en diagonal, es fundamental respetar las distancias mínimas de suspensión según la talla elegida. La versión Single (300 cm de largo total) necesita un mínimo de 270 cm entre paredes, árboles o postes de soporte, con los puntos de fijación a unos 135–140 cm de altura. La versión Double (350 cm totales) exige al menos 310 cm de separación libre y una altura de anclaje de unos 155–160 cm.",
+        "Si la distancia en tu salón o terraza supera esos mínimos —por ejemplo, 380 o 420 cm—, puedes salvar el tramo restante añadiendo cuerdas o correas de extensión, recordando subir los puntos de anclaje unos 25 cm por cada metro adicional para mantener el ángulo de 30 grados en los cordones."
+      ],
+      "table": {
+        "caption": "Especificaciones de instalación por talla de la La Siesta Modesta",
+        "headers": [
+          "Parámetro",
+          "Modesta Single (Ecru)",
+          "Modesta Double (Ecru)",
+          "Uso recomendado"
+        ],
+        "rows": [
+          [
+            "Ancho de tela / Largo total",
+            "140 cm / 300 cm",
+            "160 cm / 350 cm",
+            "Single: pisos pequeños; Double: estándar"
+          ],
+          [
+            "Carga máxima certificada",
+            "120 kg",
+            "160 kg",
+            "1 adulto (Single) / 1–2 adultos (Double)"
+          ],
+          [
+            "Distancia mínima entre puntos",
+            "270 cm",
+            "310 cm",
+            "Medida horizontal libre pared a pared"
+          ],
+          [
+            "Altura mínima de anclajes",
+            "135 cm",
+            "155 cm",
+            "Subir 25 cm por cada metro extra"
+          ],
+          [
+            "Número de cordones",
+            "54 cordones",
+            "74 cordones",
+            "Reparto uniforme sin puntos de presión"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "lavado-cuidado-algodon-crudo",
+      "heading": "Cómo lavar y mantener impecable el algodón crudo sin tintes",
+      "level": 2,
+      "paragraphs": [
+        "El único cuidado extra que exige la Modesta frente a modelos oscuros es mantener limpio su tono crudo natural. Afortunadamente, La Siesta ha diseñado la tela y los cordones de algodón para soportar lavados a máquina en ciclo delicado a 30 °C. El truco imprescindible antes de meterla en el tambor es atar los cordones de cada extremo suavemente con una cinta o meter la hamaca dentro de una funda de almohada grande para impedir que los 74 cordones se enreden durante el centrifugado.",
+        "Evita siempre los detergentes con blanqueadores ópticos agresivos o suavizantes (el suavizante recubre la fibra y reduce la transpirabilidad del algodón) y sécala colgada al aire libre o extendida a la sombra. Nunca utilices secadora, ya que el algodón orgánico sin tratamientos sintéticos podría encoger varios centímetros."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre La Siesta Modesta, La Siesta Carolina y Amazonas Barbados",
+    "paragraphs": [
+      "Si tu prioridad es un espacio interior (salón, dormitorio o habitación infantil), buscas el tacto más puro y suave posible sin tintes químicos y quieres una estética limpia que amplíe visualmente la estancia, la La Siesta Modesta es la ganadora indiscutible.",
+      "Si te encanta esa misma ergonomía colombiana de 74 cordones y algodón orgánico GOTS pero la hamaca va a estar en un jardín con niños, tierra o árboles que sueltan resina, elige la La Siesta Carolina de colores para no sufrir con cada mancha. Y si tu presupuesto es más ajustado y priorizas una lona gruesa de exterior, la Amazonas Barbados cumple con solvencia."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Incluye la La Siesta Modesta las cuerdas o ganchos para colgarla?",
+      "answer": "No. Como es habitual en las hamacas clásicas colombianas de gama media-alta, la caja incluye únicamente la hamaca con sus bucles textiles finales y la bolsa de almacenamiento a juego. Necesitarás adquirir aparte un kit de pared/techo (como La Siesta CasaMount) o correas para árboles."
+    },
+    {
+      "question": "¿Se puede usar la La Siesta Modesta en exteriores?",
+      "answer": "Sí, puedes colgarla en el jardín o terraza sin problema durante los días secos de primavera y verano. Sin embargo, al ser 100 % algodón orgánico sin tratamientos sintéticos ni tintes, no debe quedarse bajo la lluvia ni expuesta a la humedad nocturna continua, ya que absorbería agua y podría desarrollar moho si no se seca bien."
+    },
+    {
+      "question": "¿Encoge la hamaca al lavarla en la lavadora?",
+      "answer": "Si la lavas en agua fría o máximo a 30 °C en programa delicado y la secas al aire libre (preferiblemente colgada para que recupere su caída natural), el encogimiento es mínimo e imperceptible. Lo que debes evitar siempre es lavar en agua caliente o usar secadora de tambor."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-colgantes-clasicas-jardin",
+    "mejores-hamacas-dobles-matrimoniales",
+    "la-siesta-brisa-analisis-opiniones",
+    "amazonas-barbados-analisis-opiniones"
+  ]
+}

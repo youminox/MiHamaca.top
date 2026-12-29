@@ -1,0 +1,250 @@
+{
+  "id": 16,
+  "slug": "la-siesta-brisa-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "hamacas-colgantes-clasicas",
+  "title": "La Siesta Brisa: análisis del tejido exterior HamacTex",
+  "metaDescription": "Análisis técnico de la hamaca impermeable La Siesta Brisa (individual, doble y Kingsize): resistencia UV, secado tras lluvia y comparativa.",
+  "primaryKeyword": "La Siesta Brisa",
+  "secondaryKeywords": [
+    "La Siesta Brisa amazon",
+    "La Siesta Brisa opiniones",
+    "La Siesta Brisa medidas",
+    "La Siesta Brisa precio"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en La Siesta Brisa con modelos reales de Amazon.",
+  "amazonBrandsModels": [
+    "La Siesta Brisa",
+    "La Siesta Modesta",
+    "Amazonas Salsa"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "120 / 160 / 200 kg",
+    "totalLengthCm": "300 / 350 / 400 cm",
+    "fabricMaterial": "HamacTex® (100 % polipropileno UV)",
+    "mountType": "Exterior todo el año / Jardín y piscina"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "8 min de lectura",
+  "wordCount": 1612,
+  "requiresImage": true,
+  "image": "/images/articles/la-siesta-brisa-analisis-opiniones.webp",
+  "imageAlt": "Hamaca azul marino de tejido exterior resistente al agua colgada junto a una piscina en terraza soleada",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "La La Siesta Brisa es la hamaca de jardín más práctica si quieres dejarla colgada al sol y a la lluvia sin preocuparte por el moho. Su fibra HamacTex (100 % polipropileno) imita sorprendentemente bien la suavidad del algodón, pero no absorbe agua y se seca en menos de 30 minutos tras un chaparrón. Está disponible en talla Individual (120 kg), Doble (160 kg) y Kingsize (200 kg).",
+  "comparisonTable": {
+    "caption": "La Siesta Brisa frente a alternativas de algodón puro y mezcla exterior",
+    "headers": [
+      "Modelo",
+      "Tejido",
+      "Resistencia lluvia / UV",
+      "Tallas / Carga máx.",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "La Siesta Brisa",
+        "HamacTex® (polipropileno)",
+        "Muy alta (hidrófuga)",
+        "300–400 cm / 120–200 kg",
+        "75–130 € / USD"
+      ],
+      [
+        "La Siesta Modesta",
+        "Algodón orgánico GOTS",
+        "Baja (uso interior/cubierto)",
+        "300–350 cm / 120–160 kg",
+        "75–115 € / USD"
+      ],
+      [
+        "Amazonas Salsa",
+        "EllTex® (55 % algodón / 45 % poliéster)",
+        "Media-alta (proteger en lluvias)",
+        "310 cm / 150 kg",
+        "55–70 € / USD"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "La Siesta Brisa",
+      "badge": "Mejor valorada",
+      "bestFor": "Jardines, bordes de piscina y terrazas descubiertas todo el verano",
+      "capacitySpec": "120 kg (Single) / 160 kg (Doble) / 200 kg (Kingsize)",
+      "dimensionsSpec": "Tela 200×140 cm (Single) | 230×160 cm (Doble) | 260×180 cm (King)",
+      "priceRange": "75–130 € / USD",
+      "keySpecs": [
+        "Tejido técnico HamacTex® 100 % polipropileno teñido en masa",
+        "Secado ultrarrápido e inmunidad natural frente a hongos y moho",
+        "Bordes reforzados con doble hilado anti-desgarro",
+        "Entre 56 y 92 cuerdas de suspensión según la talla elegida",
+        "Lavable a máquina a 30 °C en ciclo suave"
+      ],
+      "pros": [
+        "Puedes dejarla instalada junto a la piscina o bajo lluvia sin que se pudra",
+        "Tacto textil mate mucho más agradable que el nailon de paracaídas o la lona plástica",
+        "Mantiene la intensidad del color bajo sol directo durante varias temporadas"
+      ],
+      "cons": [
+        "Aunque imita bien al algodón, sigue siendo ligeramente menos transpirable en olas de calor seco",
+        "No incluye cuerdas ni ganchos de fijación en la caja"
+      ],
+      "analysis": "Quien ha tenido una hamaca de algodón en el jardín conoce la rutina: olvidarla fuera una noche de tormenta significa esperar dos días a que seque y arriesgarse a que salgan manchas negras de moho. La La Siesta Brisa elimina ese problema de raíz mediante HamacTex, una fibra de polipropileno hilada con aspecto textil mate. Al no absorber agua en el interior de la fibra, tras una lluvia de verano basta con sacudirla y esperar veinte minutos de brisa para volver a tumbarse. Además, conserva toda la ingeniería colombiana de La Siesta: bordes reforzados que no se abren y decenas de cuerdas de suspensión que reparten el peso sin clavar costuras en la espalda. La talla Doble (350 cm, 160 kg) es la más equilibrada para la mayoría de jardines.",
+      "queryES": "La Siesta Brisa hamaca exterior",
+      "queryUS": "La Siesta Brisa weather-resistant hammock"
+    },
+    {
+      "name": "La Siesta Modesta",
+      "badge": "Alternativa algodón puro",
+      "bestFor": "Porches cubiertos, interiores y usuarios que priorizan frescor natural",
+      "capacitySpec": "120 kg (Single) / 160 kg (Doble)",
+      "dimensionsSpec": "Largo total 300 cm (Single) / 350 cm (Doble)",
+      "priceRange": "75–115 € / USD",
+      "keySpecs": [
+        "100 % algodón orgánico certificado GOTS sin blanquear",
+        "Misma geometría de cuerdas y bordes reforzados que la Brisa",
+        "Tejido natural altamente transpirable para climas muy calurosos",
+        "Lavable a máquina a 30 °C",
+        "Fabricación artesanal en Colombia"
+      ],
+      "pros": [
+        "Sensación térmica más fresca y natural sobre la piel desnuda",
+        "Estética orgánica cruda libre de tintes sintéticos",
+        "Cero electricidad estática al rozar con ropa de algodón"
+      ],
+      "cons": [
+        "Absorbe humedad rápidamente si llueve o cae rocío nocturno",
+        "Puede aparecer moho si se guarda húmeda en su bolsa"
+      ],
+      "analysis": "Comparar la La Siesta Brisa con la Modesta es la mejor forma de entender qué tejido necesitas realmente. Ambas comparten exactamente el mismo diseño estructural, la misma calidad de hilado colombiano y las mismas tallas. La diferencia está únicamente en el material: si tu hamaca va a estar bajo un porche techado, en un salón o solo la sacas al jardín los días soleados, el algodón orgánico GOTS de la Modesta es un punto más fresco y suave al contacto directo con la piel. En cambio, si quieres olvidarte de recogerla cada tarde o la cuelgas cerca de aspersores y piscina, la Brisa gana por goleada en tranquilidad.",
+      "queryES": "La Siesta Modesta hamaca",
+      "queryUS": "La Siesta Modesta hammock"
+    },
+    {
+      "name": "Amazonas Salsa",
+      "badge": "Mejor precio en tejido mixto",
+      "bestFor": "Quienes buscan resistencia exterior parcial con presupuesto más contenido",
+      "capacitySpec": "150 kg",
+      "dimensionsSpec": "Largo total 310 cm | Superficie tela 210 × 140 cm",
+      "priceRange": "55–70 € / USD",
+      "keySpecs": [
+        "Tejido EllTex® patentado (55 % algodón reciclado y 45 % poliéster)",
+        "Resistencia mejorada a rayos UV y humedad frente al algodón puro",
+        "Largo compacto de 310 cm apto para distancias desde 270 cm",
+        "Capacidad de carga de 150 kg para 1 persona o uso ocasional doble",
+        "Peso ligero de aproximadamente 1,4 kg"
+      ],
+      "pros": [
+        "Precio notablemente más bajo que la La Siesta Brisa Doble",
+        "Tacto muy cercano al algodón tradicional gracias al 55 % de fibra natural",
+        "Ocupa menos espacio entre árboles o postes (desde 270 cm)"
+      ],
+      "cons": [
+        "Al contener 55 % de algodón, tarda bastante más en secarse tras una lluvia fuerte",
+        "Ancho de 140 cm más justo que los 160 cm de la Brisa Doble"
+      ],
+      "analysis": "La Amazonas Salsa se sitúa a medio camino entre el algodón puro y el polipropileno 100 % de la Brisa. Su tejido EllTex mezcla algodón reciclado con poliéster para ofrecer un tacto muy suave mientras mejora la resistencia al sol y a la decoloración. Es una opción estupenda si buscas gastar entre 55 y 70 euros y tienes un espacio algo justo donde una hamaca de 350 cm no cabe. Eso sí, no es tan hidrófuga como la La Siesta Brisa: si se empapa bajo un aguacero de verano, el algodón interior retiene humedad y necesitará varias horas de sol para secarse por completo.",
+      "queryES": "Amazonas Salsa hamaca exterior",
+      "queryUS": "Amazonas Salsa weatherproof hammock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-hamactex-y-como-funciona",
+      "heading": "Qué es exactamente el tejido HamacTex y en qué se diferencia del nailon",
+      "level": 2,
+      "paragraphs": [
+        "Muchas personas confunden las hamacas impermeables con las hamacas finas de nailon de paracaídas (210T) que se usan para ir de acampada. Aunque ambas resisten el agua, la experiencia de uso es opuesta: el nailon es fino, brillante, resbaladizo y cruje al moverse, mientras que el HamacTex de La Siesta es una fibra de polipropileno tejida en telar tradicional.",
+        "El resultado es una tela con cuerpo, mate, silenciosa y flexible que se adapta a tu espalda igual que una hamaca clásica de algodón colombiano, pero con las ventajas químicas del polipropileno: absorción de humedad prácticamente nula (inferior al 0,1 %) y gran estabilidad frente a la radiación ultravioleta."
+      ],
+      "callout": {
+        "label": "Dato técnico de durabilidad",
+        "text": "En HamacTex el pigmento se añade antes de extruir el hilo (teñido en masa), por lo que el sol tarda muchísimo más en apagar los colores frente a telas teñidas solo en superficie."
+      }
+    },
+    {
+      "id": "guia-tallas-brisa-single-doble-king",
+      "heading": "Cómo elegir entre La Siesta Brisa Single, Doble y Kingsize",
+      "level": 2,
+      "paragraphs": [
+        "Acertar con la talla de la La Siesta Brisa es casi tan importante como elegir el tejido. Aunque la versión Single (140 cm de ancho) aguanta 120 kg, la mayoría de usuarios adultos encuentran mucha mayor comodidad en la versión Doble (160 cm de ancho), incluso cuando la usan solos.",
+        "El motivo es ergonómico: en una hamaca clásica sin barra separadora te tumbas en diagonal. Cuanto más ancha es la tela, más plano queda tu cuerpo y menos te envuelven los bordes laterales."
+      ],
+      "table": {
+        "caption": "Comparativa de medidas y espacio necesario por talla de La Siesta Brisa",
+        "headers": [
+          "Talla Brisa",
+          "Largo total / Tela",
+          "Distancia mín. anclajes",
+          "Carga máx."
+        ],
+        "rows": [
+          [
+            "Brisa Classic (Single)",
+            "300 cm / 200 × 140 cm",
+            "270 cm",
+            "120 kg"
+          ],
+          [
+            "Brisa Comfort (Doble)",
+            "350 cm / 230 × 160 cm",
+            "310 cm",
+            "160 kg"
+          ],
+          [
+            "Brisa Kingsize",
+            "400 cm / 260 × 180 cm",
+            "360 cm",
+            "200 kg"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "limpieza-y-almacenaje-invierno",
+      "heading": "Limpieza y conservación de la La Siesta Brisa tras el verano",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el tejido HamacTex resiste sin problemas la lluvia de primavera y verano, el polvo atmosférico, el polen y las hojas secas pueden ensuciar la tela con los meses. Para dejarla impecable, ata las cuerdas de los extremos con una cinta para que no se enreden y lávala en la lavadora a 30 °C en programa delicado.",
+        "Cuando llegue el otoño y dejes de usar el jardín, conviene descolgarla, dejarla secar al aire una tarde y guardarla en un trastero o armario. Así evitarás que la suciedad invernal se incruste y alargarás su vida útil durante muchos años."
+      ],
+      "bullets": [
+        "No uses suavizante al lavar HamacTex, ya que deja una película sobre la fibra.",
+        "Evita acercar braseros o barbacoas: el polipropileno puede fundirse con chispas directas.",
+        "Para uso junto a piscina, aclara el cloro con manguera de vez en cuando para cuidar el color."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra: cuándo elegir La Siesta Brisa",
+    "paragraphs": [
+      "La La Siesta Brisa es la compra más inteligente si quieres una hamaca de aspecto y comodidad tradicionales para dejarla instalada en el exterior sin estar pendiente del parte meteorológico. Su capacidad de secado rápido y su resistencia al moho ahorran muchísimo mantenimiento frente a cualquier modelo de algodón puro.",
+      "Si tu presupuesto y tu espacio te lo permiten (al menos 310 cm entre árboles, paredes o en un soporte grande), elige sin dudar la talla Doble (Comfort) en lugar de la Single: esos 20 cm extra de ancho y 30 cm de largo marcan una diferencia enorme en postura diagonal. Solo si la hamaca va a estar siempre bajo techo o en un dormitorio interior te compensará más optar por la La Siesta Modesta de algodón orgánico."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La La Siesta Brisa da mucho calor en verano al ser sintética?",
+      "answer": "Al estar tejida con hilado abierto de tipo textil y no ser una lona plástica impermeable cerrada, deja circular el aire con bastante soltura. Es ligeramente menos fresca que el algodón orgánico puro en días secos de 38 °C, pero resulta mucho más cómoda y transpirable que las hamacas de lona recubierta o nailon."
+    },
+    {
+      "question": "¿Cuánto tarda en secarse la La Siesta Brisa después de llover?",
+      "answer": "Como las fibras de polipropileno HamacTex no absorben agua en su interior, la humedad queda solo en la superficie. Tras sacudir las gotas, suele secarse por completo en unos 20 a 30 minutos con sol o brisa suave."
+    },
+    {
+      "question": "¿Qué soporte metálico o de madera es compatible con la La Siesta Brisa?",
+      "answer": "Depende de la talla: la Brisa Single (300 cm) encaja en soportes estándar de 290–310 cm; la Brisa Doble (350 cm) necesita un soporte largo de al menos 330–350 cm (como el La Siesta Nautico o Canoa); y la Kingsize (400 cm) requiere soportes de 380–400 cm."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-colgantes-clasicas-jardin",
+    "mejores-hamacas-dobles-matrimoniales",
+    "amazonas-barbados-analisis-opiniones",
+    "como-tumbarse-hamaca-postura-diagonal-espalda-plana"
+  ]
+}

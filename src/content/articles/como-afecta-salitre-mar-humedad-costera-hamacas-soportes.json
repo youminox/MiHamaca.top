@@ -1,0 +1,188 @@
+{
+  "id": 148,
+  "slug": "como-afecta-salitre-mar-humedad-costera-hamacas-soportes",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hamacas-con-soporte",
+  "title": "Cómo afecta el salitre del mar a hamacas, soportes y herrajes",
+  "metaDescription": "Protocolo costero: acero inoxidable 316/304, enjuague dulce periódico y tejidos sintéticos que no retienen salinidad.",
+  "primaryKeyword": "salitre del mar hamacas y soportes",
+  "secondaryKeywords": [
+    "salitre del mar hamacas y soportes guia",
+    "salitre del mar hamacas y soportes consejos",
+    "salitre del mar hamacas y soportes paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica sobre salitre del mar hamacas y soportes en español.",
+  "amazonBrandsModels": [
+    "La Siesta Brisa",
+    "Amazonas Kronos"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "120–200 kg",
+    "totalLengthCm": "300–400 cm",
+    "fabricMaterial": "HamacTex / Polipropileno / Acero Inox 316",
+    "mountType": "Herrajes marinos o soporte tratado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-16",
+  "publishedAt": "2027-02-16",
+  "updatedAt": "2027-02-16",
+  "readTime": "6 min de lectura",
+  "wordCount": 1145,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El salitre marino acelera la oxidación por picadura en soportes de acero pintado, agarrota mosquetones galvanizados y cristaliza dentro de las fibras de algodón, volviéndolas rígidas y quebradizas. Para zonas costeras a menos de 2 km del mar, combina tejidos sintéticos hidrofóbicos como el polipropileno (HamacTex), herrajes de acero inoxidable AISI 316 o 304 y un enjuague mensual con agua dulce sin presión.",
+  "products": [
+    {
+      "name": "La Siesta Brisa",
+      "badge": "Mejor tejido para ambiente costero",
+      "bestFor": "Terrazas frente al mar y jardines con humedad nocturna donde el algodón coge moho o salinidad.",
+      "capacitySpec": "160 kg (versión doble)",
+      "dimensionsSpec": "350 × 160 cm (superficie 230 × 160 cm)",
+      "priceRange": "85–115 € / USD",
+      "keySpecs": [
+        "Fibra HamacTex 100 % polipropileno resistente a rayos UV y humedad salina",
+        "Secado ultrarrápido tras rocío marino o lluvia costera",
+        "Bordes reforzados resistentes al desgarro y 76 cuerdas de suspensión",
+        "Tacto suave similar al algodón sin absorber salinidad en el núcleo de la fibra",
+        "Lavable a máquina a 30 °C en programa delicado"
+      ],
+      "pros": [
+        "No retiene cristales de sal ni desarrolla manchas negras de moho costero",
+        "Mantiene la solidez del color frente a la radiación solar intensa",
+        "Ligera para recogerla con rapidez ante temporales de viento"
+      ],
+      "cons": [
+        "No incluye cuerdas ni anclajes en la caja base",
+        "Transpira algo menos que el algodón orgánico en días sin brisa"
+      ],
+      "analysis": "La La Siesta Brisa está fabricada en HamacTex, una fibra de polipropileno desarrollada específicamente para permanecer a la intemperie. A diferencia del algodón convencional, cuyas fibras celulósicas absorben la bruma salina y se debilitan por abrasión interna cuando la sal cristaliza, el polipropileno es hidrofóbico: la humedad resbala y un simple manguerazo con agua dulce elimina cualquier depósito superficial de salitre. Su peso contenido y sus bordes reforzados la convierten en una opción fiable para balcones atlánticos o porches mediterráneos.",
+      "queryES": "La Siesta Brisa hamaca exterior",
+      "queryUS": "La Siesta Brisa outdoor hammock"
+    },
+    {
+      "name": "Anclaje de acero inoxidable AISI 316 marino",
+      "badge": "Imprescindible en primera línea de costa",
+      "bestFor": "Fijaciones en pared, pérgola o techo situadas a menos de 1 km del mar.",
+      "capacitySpec": "200–250 kg por punto",
+      "dimensionsSpec": "Placa 80 × 50 mm con anilla soldada de 8–10 mm",
+      "priceRange": "18–32 € / USD",
+      "keySpecs": [
+        "Aleación AISI 316 con molibdeno resistente a cloruros y niebla salina",
+        "Soldadura TIG continua sin poros donde se acumule sal",
+        "Incluye tornillería inoxidable compatible para evitar par galvánico",
+        "Apto para hormigón, piedra o vigas de madera tratada"
+      ],
+      "pros": [
+        "Evita el óxido superficial y el bloqueo de roscas en mosquetones",
+        "Mantiene la resistencia estructural tras años de brisa marina"
+      ],
+      "cons": [
+        "Precio superior al acero galvanizado o zincado estándar",
+        "Si se mezcla con tornillos de acero al carbono aparece corrosión galvánica"
+      ],
+      "analysis": "En primera línea de playa, el acero zincado y hasta el acero inoxidable 304 acaban mostrando puntos de óxido marrón en pocos meses. Elegir placas y mosquetones en acero inoxidable AISI 316 (grado marino) con tornillería del mismo material evita la corrosión por picaduras provocada por los cloruros del aire y protege la pared de chorreones de óxido.",
+      "queryES": "anclaje pared acero inoxidable 316 hamaca",
+      "queryUS": "stainless steel 316 hammock wall hook"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mecanismo-dano-salitre-tejidos-metales",
+      "heading": "Qué hace exactamente el salitre a las fibras textiles y a los soportes",
+      "level": 2,
+      "paragraphs": [
+        "La brisa marina transporta microgotas cargadas de cloruro sódico que se depositan sobre cualquier superficie expuesta, incluso bajo porches cubiertos. Cuando el sol evapora el agua, la sal cristaliza formando microcristales duros con aristas afiladas. En hamacas de algodón o macramé, estos cristales penetran entre las fibras y actúan como lija interna cada vez que el tejido se flexiona bajo tu peso, reduciendo la resistencia a la tracción antes de que notes un deterioro visual evidente.",
+        "En los soportes metálicos y herrajes, el cloruro rompe la capa pasiva protectora del acero. Los soportes tubulares de acero al carbono con pintura en polvo resisten bien mientras el recubrimiento está intacto, pero basta un pequeño golpe al mover el soporte o un roce en la unión de los tubos para que la humedad salina penetre bajo la pintura, genere ampollas y oxide la pared interior del tubo sin que sea visible desde fuera."
+      ],
+      "table": {
+        "caption": "Comportamiento de materiales de hamacas y soportes frente al ambiente marino",
+        "headers": [
+          "Material",
+          "Resistencia al salitre",
+          "Degradación principal",
+          "Mantenimiento recomendado"
+        ],
+        "rows": [
+          [
+            "Acero al carbono pintado",
+            "Baja-Media",
+            "Óxido en uniones, soldaduras y roscas",
+            "Sellar rayones con esmalte epoxi y engrasar tornillos"
+          ],
+          [
+            "Acero inoxidable AISI 304",
+            "Media-Alta",
+            "Picaduras leves en primera línea de mar",
+            "Limpiar con agua dulce y paño suave cada mes"
+          ],
+          [
+            "Acero inoxidable AISI 316",
+            "Muy Alta",
+            "Mínima incluso con rocío salino directo",
+            "Enjuague ocasional con agua dulce"
+          ],
+          [
+            "Madera de alerce / eucalipto",
+            "Alta (tratada)",
+            "Agrisamiento UV y grietas por sequedad",
+            "Aceite protector o lasur a poro abierto 1 vez al año"
+          ],
+          [
+            "Algodón 100 % natural",
+            "Baja",
+            "Rigidez, abrasión por cristales y moho",
+            "Guardar en interior y lavar con agua dulce frecuente"
+          ],
+          [
+            "Polipropileno (HamacTex) / Olefin",
+            "Muy Alta",
+            "Ninguna por salinidad; solo desgaste mecánico",
+            "Manguerazo suave con agua dulce cada 3–4 semanas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "protocolo-mantenimiento-costero",
+      "heading": "Protocolo paso a paso para alargar la vida útil en zonas costeras",
+      "level": 2,
+      "paragraphs": [
+        "Mantener una hamaca junto al mar no requiere productos químicos caros, sino constancia en la retirada de la sal acumulada. Cada tres o cuatro semanas durante la temporada de uso, descuelga la tela y aclárala con agua dulce fría en la ducha o con una manguera sin boquilla a presión. Nunca centrifugues ni retuerzas una tela saturada de arena o sal, porque la fricción acelera el desgaste de los hilos de suspensión.",
+        "En el soporte metálico, presta especial atención a los pasadores, pomos de apriete y casquillos de unión entre tramos. Aplica una película fina de vaselina neutra o lubricante seco de PTFE en las roscas al inicio del verano para impedir que el salitre suelde el tornillo con la tuerca. Si vives en primera línea y no vas a usar la hamaca durante semanas, desmonta la tela y guárdala seca en una bolsa transpirable dentro de casa."
+      ],
+      "bullets": [
+        "Evita mezclar mosquetones de aluminio o acero galvanizado con placas de acero inoxidable para prevenir la corrosión galvánica.",
+        "Sustituye las cadenas zincadas económicas por eslabones de acero inoxidable 316 o cinchas de poliéster de alta tenacidad.",
+        "En soportes de madera laminada, verifica que las patas no reposen sobre charcos tras el riego del jardín para evitar pudrición basal."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Si notas un tacto áspero o polvoriento blanco en las cuerdas de tu hamaca tras varios días de viento de levante o poniente, no la uses hasta aclararla con agua dulce: los cristales de sal cortan los filamentos desde el interior al tensionarse."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve el acero inoxidable 304 para una terraza frente al mar?",
+      "answer": "El acero inoxidable 304 aguanta bien en zonas costeras si está a resguardo o a más de 1–2 km de la orilla, pero en primera línea directa puede desarrollar puntos de óxido superficial. Para terrazas expuestas al rocío marino directo conviene elegir AISI 316."
+    },
+    {
+      "question": "¿Qué tejido resiste mejor la humedad nocturna y el salitre?",
+      "answer": "El polipropileno (como el HamacTex de La Siesta) y las fibras acrílicas o de olefina teñidas en masa son los más resistentes porque no absorben agua ni retienen sal en su interior, además de secarse en menos de una hora al sol."
+    },
+    {
+      "question": "¿Cómo quitar el óxido incipiente de un soporte metálico de hamaca?",
+      "answer": "Lija suavemente la zona afectada con estropajo metálico fino o lija de grano 240 hasta dejar el metal limpio, desengrasa con alcohol, aplica una imprimación antioxidante y remata con esmalte sintético o pintura en spray para exteriores."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-calidad-precio",
+    "mejores-hamacas-con-soporte-jardin-terraza",
+    "mejores-soportes-universales-hamacas",
+    "vivere-uhsdo9-analisis-opiniones"
+  ]
+}

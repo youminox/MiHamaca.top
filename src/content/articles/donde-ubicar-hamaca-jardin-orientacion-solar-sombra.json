@@ -1,0 +1,159 @@
+{
+  "id": 278,
+  "slug": "donde-ubicar-hamaca-jardin-orientacion-solar-sombra",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hamacas-colgantes-clasicas",
+  "title": "Dónde ubicar la hamaca en el jardín según el sol y la brisa",
+  "metaDescription": "Orientación norte/este para sombra de tarde, distancia segura respecto a aspersores y aprovechamiento de árboles de hoja caduca.",
+  "primaryKeyword": "donde poner hamaca en el jardin",
+  "secondaryKeywords": [
+    "donde poner hamaca en el jardin guia",
+    "donde poner hamaca en el jardin consejos",
+    "donde poner hamaca en el jardin paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica sobre donde poner hamaca en el jardin en español.",
+  "amazonBrandsModels": [
+    "La Siesta TreeMount",
+    "Amazonas Apollo"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "160–200 kg",
+    "totalLengthCm": "300–400 cm",
+    "fabricMaterial": "Soporte móvil / Árboles caducos / Pérgola",
+    "mountType": "Orientación N-E / Sombra vespertina"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-27",
+  "publishedAt": "2027-04-27",
+  "updatedAt": "2027-04-27",
+  "readTime": "5 min de lectura",
+  "wordCount": 1016,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El mejor lugar para ubicar una hamaca en el jardín es una zona con orientación norte o este —que recibe sol suave por la mañana y sombra fresca durante la tarde— alejada al menos 2 metros del alcance de los aspersores de riego. Si la cuelgas entre árboles, prioriza ejemplares sanos de hoja caduca con troncos de al menos 25–30 cm de diámetro.",
+  "products": [
+    {
+      "name": "La Siesta TreeMount",
+      "badge": "Fijación segura árboles",
+      "bestFor": "Colgar hamacas entre árboles sanos de jardín sin dañar la corteza y ajustando la altura en segundos.",
+      "capacitySpec": "200 kg",
+      "dimensionsSpec": "Correas de 300 cm × 4 cm",
+      "priceRange": "24–32 € / USD",
+      "keySpecs": [
+        "Cintas planas extra anchas de 40 mm para proteger la corteza del árbol",
+        "Gancho SmartHook de poliamida con fibra de vidrio regulable sin nudos",
+        "Capacidad certificada hasta 200 kg resistente a la intemperie",
+        "Permite reubicar la hamaca fácilmente si cambia la sombra estacional"
+      ],
+      "pros": [
+        "Ajusta la tensión y altura en 10 segundos sin deshacer nudos",
+        "Anchura de 4 cm que evita estrangular el floema del tronco",
+        "Compatible con prácticamente cualquier hamaca clásica o doble"
+      ],
+      "cons": [
+        "La longitud de 3 m limita la distancia máxima si los árboles están muy separados",
+        "No incluye mosquetones si prefieres enganche cerrado"
+      ],
+      "analysis": "Cuando decides ubicar la hamaca entre dos árboles del jardín, usar cuerdas finas termina marcando la corteza y dificulta nivelar la caída cuando la tela cede. El kit La Siesta TreeMount resuelve ambos puntos con cintas anchas de 40 mm respetuosas con el árbol y hebillas SmartHook que permiten subir o bajar cada extremo en segundos.",
+      "queryES": "La Siesta TreeMount correas árboles hamaca",
+      "queryUS": "La Siesta TreeMount tree straps hammock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "orientacion-solar-brisa-tarde",
+      "heading": "Orientación solar: por qué el norte y el este ganan en verano",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al instalar postes o elegir soporte fijo en el jardín es colocar la hamaca pensando en el sol de las diez de la mañana, cuando la temperatura todavía es agradable. Entre junio y septiembre, la franja crítica de uso suele ser de 15:00 a 20:00 horas, justo cuando el sol cae desde el suroeste y el oeste con su máxima carga térmica.",
+        "Ubicar la hamaca en la cara norte o noreste de la vivienda, de un muro vegetal o bajo la copa de un árbol grande garantiza sombra natural durante toda la tarde. Si además orientas el eje longitudinal de la hamaca perpendicular o ligeramente oblicuo a la brisa dominante de tu parcela (habitualmente brisa del mar o del valle al atardecer), el aire circulará bajo tu espalda refrescando el tejido."
+      ],
+      "table": {
+        "caption": "Evaluación de ubicaciones habituales en jardín según sol, humedad y viento",
+        "headers": [
+          "Ubicación en jardín",
+          "Sol de tarde (15–20 h)",
+          "Ventilación y brisa",
+          "Idoneidad general"
+        ],
+        "rows": [
+          [
+            "Cara Norte / Noreste de casa o seto",
+            "Sombra fresca continua",
+            "Media-alta si hay paso lateral",
+            "Óptima para siesta de verano"
+          ],
+          [
+            "Bajo árbol caduco (roble, morera, fresno)",
+            "Sombra filtrada móvil",
+            "Alta (microclima fresco)",
+            "Excelente (evita coníferas por resina)"
+          ],
+          [
+            "Cara Oeste / Suroeste sin toldo",
+            "Sol directo muy intenso",
+            "Baja sensación térmica fresca",
+            "Deficiente salvo uso nocturno o con vela"
+          ],
+          [
+            "Junto a césped con riego automático",
+            "Variable",
+            "Humedad alta tras cada riego",
+            "Evitar salvo soporte portátil movible"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "distancia-aspersores-suelo-paso",
+      "heading": "Distancia a aspersores, tipo de suelo y zonas de paso",
+      "level": 2,
+      "paragraphs": [
+        "Antes de fijar postes o colocar un soporte pesado, observa el radio real de tus aspersores y difusores de riego. Aunque programes el riego de madrugada, las gotas de agua pulverizada empapan los flecos inferiores y salpican la tela de algodón con agua dura cargada de cal o fertilizantes líquidos del césped. Deja al menos 2 metros libres respecto al alcance máximo del chorro con viento.",
+        "También conviene revisar qué hay bajo la hamaca: el césped natural es blando pero retiene humedad y atrae hormigas; la grava fina o una tarima de madera exterior drenan rápido tras la lluvia y mantienen limpios los zapatos al subir y bajar. Deja siempre un pasillo libre de al menos 80 cm alrededor para no tropezar con los extremos ni golpear macetas al balancearte."
+      ],
+      "bullets": [
+        "Altura libre recomendada bajo la hamaca cargada: entre 40 y 50 cm para no rozar el suelo.",
+        "Evita colocarla justo debajo de canalones, cables aéreos o ramas secas quebradizas.",
+        "En árboles, exige troncos sanos de mínimo 25–30 cm de diámetro y usa siempre correas anchas."
+      ]
+    },
+    {
+      "id": "arboles-caducos-frente-perennes",
+      "heading": "Árboles de hoja caduca frente a perennes y uso de velas de sombra",
+      "level": 2,
+      "paragraphs": [
+        "Los árboles de hoja caduca sin frutos carnosos —como moreras sin fruto (Morus alba 'Fruitless'), arces, catalpas o fresnos— son los mejores aliados de una hamaca de jardín. En verano ofrecen una bóveda verde que baja la temperatura ambiente varios grados, y en otoño pierden la hoja dejando pasar la luz si tienes una terraza acristalada cerca.",
+        "Si tu jardín es joven y aún no tienes árboles con porte suficiente, la alternativa más versátil es usar un soporte móvil de acero o madera junto a una vela de sombra triangular microperforada (HDPE) anclada con cierta inclinación. Al poder mover el soporte según avance la estación, aprovechas el sol en abril y te refugias en la sombra en agosto."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Si instalas postes de madera tratados en autoclave para colgar la hamaca en medio del césped, entiérralos al menos 70–80 cm en zapata de hormigón con una ligera inclinación de 5 grados hacia afuera para compensar la tensión horizontal."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué distancia mínima debe haber entre dos árboles para colgar una hamaca?",
+      "answer": "Para una hamaca clásica de 320–350 cm de largo total, la distancia ideal entre troncos está entre 3 y 4 metros. Si los árboles están a 4,5 o 5 metros, puedes salvar el espacio usando correas largas de extensión, pero tendrás que subir más el punto de anclaje en el tronco."
+    },
+    {
+      "question": "¿Puedo poner la hamaca directamente sobre grava o pavimento duro?",
+      "answer": "Sí, es muy práctico y limpio porque evita el barro y la humedad del césped. Solo asegúrate de ajustar bien la altura de los ganchos para que el punto más bajo de la hamaca quede a unos 45–50 cm del suelo cuando te sientes encima."
+    },
+    {
+      "question": "¿Es buena idea colgar la hamaca orientada mirando al sol del atardecer?",
+      "answer": "No resulta cómodo para leer o descansar entre las 17:00 y las 20:00 h porque el sol bajo entra de lleno en los ojos incluso bajo un árbol. Es mejor orientarla de norte a sur o protegida por una pérgola lateral que bloquee los rayos horizontales del oeste."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-colgantes-clasicas-jardin",
+    "mejores-hamacas-dobles-matrimoniales",
+    "la-siesta-brisa-analisis-opiniones",
+    "amazonas-barbados-analisis-opiniones"
+  ]
+}

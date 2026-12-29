@@ -1,0 +1,258 @@
+{
+  "id": 22,
+  "slug": "la-siesta-habana-lounger-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "sillas-colgantes",
+  "title": "La Siesta Habana Lounger: análisis silla colgante XL",
+  "metaDescription": "Probamos la silla hamaca XL La Siesta Habana (algodón orgánico GOTS, 160 kg, 210 cm de tela) para tumbarse estirado en salón o porche.",
+  "primaryKeyword": "La Siesta Habana Lounger",
+  "secondaryKeywords": [
+    "La Siesta Habana Lounger amazon",
+    "La Siesta Habana Lounger opiniones",
+    "La Siesta Habana Lounger medidas",
+    "La Siesta Habana Lounger precio"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en La Siesta Habana Lounger con modelos reales de Amazon.",
+  "amazonBrandsModels": [
+    "La Siesta Habana",
+    "La Siesta Domingo",
+    "Amazonas Brasil"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "160 kg",
+    "totalLengthCm": "210 × 130 cm (altura mín. 220 cm)",
+    "fabricMaterial": "Algodón orgánico GOTS",
+    "mountType": "1 punto techo/viga o soporte XL"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "10 min de lectura",
+  "wordCount": 1924,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La La Siesta Habana Lounger (talla Kingsize/XL) es la mejor silla colgante si quieres tumbar el cuerpo casi por completo gracias a sus 210 cm de tela en algodón orgánico GOTS y su capacidad de 160 kg. A diferencia de sillas compactas donde solo te sientas erguido, permite apoyar cabeza y pantorrillas dentro del tejido, aunque exige un techo mínimo de 220 cm y resguardo frente a lluvia intensa.",
+  "comparisonTable": {
+    "caption": "Comparativa de la La Siesta Habana Lounger XL frente a alternativas de 1 punto",
+    "headers": [
+      "Modelo",
+      "Superficie tela",
+      "Tejido",
+      "Carga máx.",
+      "Altura mín. techo",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "La Siesta Habana Lounger (Kingsize)",
+        "210 × 130 cm",
+        "Algodón orgánico GOTS",
+        "160 kg",
+        "220 cm",
+        "135–165 € / USD"
+      ],
+      [
+        "La Siesta Domingo Kingsize",
+        "210 × 130 cm",
+        "HamacTex (polipropileno)",
+        "160 kg",
+        "220 cm",
+        "125–155 € / USD"
+      ],
+      [
+        "Amazonas Brasil",
+        "160 × 130 cm",
+        "85 % algodón / 15 % poliéster",
+        "120 kg",
+        "195 cm",
+        "50–70 € / USD"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "La Siesta Habana",
+      "badge": "Mejor valorada",
+      "bestFor": "Salones, dormitorios de lectura y porches techados donde se busque una postura semitumbada en algodón orgánico suave.",
+      "capacitySpec": "160 kg",
+      "dimensionsSpec": "210 × 130 cm (barra 140 cm / altura silla ~185 cm)",
+      "priceRange": "135–165 € / USD",
+      "keySpecs": [
+        "100 % algodón orgánico certificado GOTS de fibra larga sin tintes agresivos",
+        "Formato Lounger / Kingsize de 210 × 130 cm que envuelve de cabeza a talones",
+        "Barra separadora de bambú FSC caramelizado de alta resistencia (140 cm)",
+        "Eslabón giratorio integrado de 360° y orillos dobles reforzados antidesgarro",
+        "Lavable a máquina a 30 °C en ciclo delicado desmontando la barra"
+      ],
+      "pros": [
+        "Sus 210 cm de largo de tela permiten pasar de sentado a casi tumbado en segundos",
+        "Tacto textil extraordinariamente suave, cálido y transpirable en contacto con la piel",
+        "Soporta 160 kg reales con gran estabilidad lateral gracias a sus abundantes cordones"
+      ],
+      "cons": [
+        "Requiere altura libre de al menos 220 cm y más radio de giro en el salón",
+        "El algodón orgánico tarda en secar y pierde color si se deja bajo lluvia y sol directo"
+      ],
+      "analysis": "La La Siesta Habana Lounger ocupa un punto intermedio único entre una silla colgante convencional y una hamaca clásica de dos puntos. Mientras que las sillas de 160–180 cm de tela obligan a dejar las piernas colgando fuera del borde, los 210 cm de longitud de la Habana Lounger permiten recoger los pies dentro del tejido y apoyar la nuca cómodamente en diagonal, logrando una postura semitumbada ideal para siestas o lectura prolongada. Su algodón orgánico colombiano con certificación GOTS resulta mucho más acogedor en interiores que cualquier fibra sintética, y los orillos dobles junto al eslabón giratorio superior garantizan que la tela se abra sin estrangular los hombros. Eso sí, su barra ancha y sus 185 cm de caída exigen planificar bien el espacio: en un balcón estrecho o bajo un techo de 205 cm no funcionará igual de bien que la talla Comfort.",
+      "queryES": "La Siesta Habana Lounger silla colgante",
+      "queryUS": "La Siesta Habana Lounger hanging chair"
+    },
+    {
+      "name": "La Siesta Domingo",
+      "badge": "Alternativa premium",
+      "bestFor": "Terrazas descubiertas y jardines sin techo donde se necesite el mismo tamaño XL pero resistente a la lluvia.",
+      "capacitySpec": "160 kg",
+      "dimensionsSpec": "210 × 130 cm (Kingsize)",
+      "priceRange": "125–155 € / USD",
+      "keySpecs": [
+        "Tejido técnico HamacTex (100 % polipropileno impermeable a la humedad interna)",
+        "Mismas medidas XL de 210 × 130 cm y 160 kg de carga que la Habana Lounger",
+        "Barra de bambú FSC y eslabón giratorio integrado de 360°",
+        "Secado rápido en exterior y alta resistencia a radiación ultravioleta"
+      ],
+      "pros": [
+        "Puede quedar colgada bajo chaparrones de verano sin desarrollar moho",
+        "Mantiene la misma ergonomía XL para estirar las piernas que la Habana",
+        "Los colores resisten mucho mejor la decoloración solar prolongada"
+      ],
+      "cons": [
+        "Tacto menos cálido y ligeramente más sintético que el algodón GOTS",
+        "Exige exactamente la misma altura mínima de 220 cm"
+      ],
+      "analysis": "La La Siesta Domingo en su versión Kingsize replica al milímetro las dimensiones, el eslabón giratorio y la barra de bambú de la Habana Lounger, sustituyendo únicamente el algodón orgánico por fibra HamacTex de polipropileno. Esta equivalencia facilita mucho la elección: si tu silla va a colgar en una pérgola sin cubierta o junto a la piscina, la Domingo Kingsize es claramente la compra más inteligente porque seca en media hora tras una tormenta. Si en cambio la vas a disfrutar en el salón, una habitación juvenil o un porche bien techado, el tacto natural de la Habana Lounger ofrece una experiencia superior al contacto directo con brazos y piernas.",
+      "queryES": "La Siesta Domingo Kingsize silla colgante",
+      "queryUS": "La Siesta Domingo Kingsize hanging chair"
+    },
+    {
+      "name": "Amazonas Brasil",
+      "badge": "Mejor calidad-precio",
+      "bestFor": "Usuarios con presupuesto ajustado o techos bajos (195–210 cm) que solo buscan sentarse erguidos.",
+      "capacitySpec": "120 kg",
+      "dimensionsSpec": "160 × 130 cm (barra 110 cm)",
+      "priceRange": "50–70 € / USD",
+      "keySpecs": [
+        "Tejido brasileño de 400 g/m² (85 % algodón reciclado y 15 % poliéster)",
+        "Superficie de 160 × 130 cm con barra de madera dura de 110 cm",
+        "Capacidad máxima de 120 kg",
+        "Altura mínima de montaje desde 195 cm"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad que la Habana Lounger",
+        "Cabe en techos más bajos y balcones reducidos donde la XL no entra",
+        "Lona muy gruesa y firme en la zona lumbar"
+      ],
+      "cons": [
+        "Con 160 cm de largo es imposible tumbarse estirado con cabeza y pies dentro",
+        "No incluye eslabón giratorio integrado ni certificación GOTS"
+      ],
+      "analysis": "La Amazonas Brasil demuestra por qué la Habana Lounger cuesta el doble y para quién merece la pena pagar la diferencia. Aunque ambas comparten 130 cm de ancho, la Amazonas Brasil tiene 50 cm menos de longitud de tela (160 cm frente a 210 cm). En la práctica, eso convierte a la Brasil en una silla colgante pura donde las rodillas quedan dobladas por fuera del borde, ideal para leer sentado en espacios pequeños. La Habana Lounger, en cambio, actúa como un verdadero sillón cama suspendido donde puedes recoger todo el cuerpo dentro de la tela sin forzar el cuello.",
+      "queryES": "Amazonas Brasil silla colgante",
+      "queryUS": "Amazonas Brasil hanging chair"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-talla-lounger-vs-comfort",
+      "heading": "Qué cambia realmente entre la Habana Comfort y la Habana Lounger XL",
+      "level": 2,
+      "paragraphs": [
+        "Dentro del catálogo de La Siesta, la palabra Lounger (o Kingsize en etiquetas recientes) marca el salto de silla convencional a silla hamaca de cuerpo entero. La Habana Comfort mide 115 × 180 cm con una barra de 110 cm y soporta 130 kg; la Habana Lounger crece hasta 130 × 210 cm con barra de 140 cm y 160 kg de capacidad máxima. Esos 30 cm extra de longitud de tela y 30 cm de barra transforman por completo la postura.",
+        "Cuando te sientas en la Comfort, tus pantorrillas quedan fuera del tejido como en una butaca. En la Habana Lounger, si te colocas ligeramente en diagonal o recoges las piernas, la tela te cubre desde la coronilla hasta los tobillos sin dejar los pies colgando en el aire. Por eso es el formato preferido para personas de más de 1,78 m o para quienes quieren echar una siesta real en una habitación sin espacio para colgar una hamaca de dos puntos."
+      ],
+      "bullets": [
+        "Postura de lectura: te sientas centrado con la espalda totalmente apoyada hasta la cabeza.",
+        "Postura tumbada: cruzas el cuerpo ligeramente en diagonal aprovechando los 210 cm.",
+        "Mayor anchura de hombros: la barra de 140 cm evita que la tela comprima los brazos."
+      ],
+      "callout": {
+        "label": "Verificación previa obligatoria",
+        "text": "Antes de comprar la Habana Lounger mide la altura del techo y el ancho libre: necesitas al menos 220 cm de altura y un diámetro despejado de 160 cm para no golpear paredes o muebles con la barra de 140 cm."
+      }
+    },
+    {
+      "id": "algodon-gots-bambu-y-eslabon",
+      "heading": "Algodón orgánico GOTS, barra de bambú y eslabón giratorio",
+      "level": 2,
+      "paragraphs": [
+        "La calidad textil de la La Siesta Habana Lounger se apoya en algodón orgánico de fibra larga certificado bajo el estándar GOTS (Global Organic Textile Standard), cultivado sin pesticidas sintéticos y tejido con orillos dobles reforzados. Los bordes laterales tienen doble densidad de hilo precisamente en la zona donde más rozan los muslos al sentarse y levantarse, evitando que la tela se deshilache tras años de uso.",
+        "En la parte superior, todos los cordones de suspensión confluyen en un eslabón giratorio metálico integrado de serie. Este detalle es mucho más importante de lo que parece en una silla XL: como la tela es amplia y pesada, resulta muy fácil girar sobre uno mismo al buscar la luz de la ventana; sin giratorio, las cuerdas se retorcerían como un muelle generando desgaste desigual y tirones bruscos."
+      ],
+      "table": {
+        "caption": "Requisitos de espacio y soporte para la La Siesta Habana Lounger",
+        "headers": [
+          "Tipo de instalación",
+          "Requisito técnico mínimo",
+          "Distancia libre recomendada",
+          "Observaciones"
+        ],
+        "rows": [
+          [
+            "Techo de hormigón armado",
+            "Altura ≥ 220 cm + taco expansión M10",
+            "Radio ≥ 85 cm desde el centro",
+            "Usar muelle amortiguador opcional para mayor suavidad"
+          ],
+          [
+            "Viga de madera vista",
+            "Sección ≥ 10 × 10 cm + cinta o cáncamo pasante",
+            "Radio ≥ 85 cm desde el centro",
+            "Evitar tornillos cortos en madera blanda"
+          ],
+          [
+            "Soporte de pie metálico",
+            "Soporte XL altura ≥ 225 cm y carga ≥ 160 kg",
+            "Base de 135–150 cm de diámetro",
+            "Los soportes básicos de 205 cm quedan bajos"
+          ],
+          [
+            "Techo falso de pladur",
+            "No apto directamente",
+            "—",
+            "Requiere fijar al forjado superior atravesando el pladur"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "mantenimiento-y-soportes-compatibles",
+      "heading": "Cuidados del algodón orgánico y elección de soporte compatible",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a colgar la Habana Lounger con un soporte de pie porque no quieres taladrar el techo, presta mucha atención a la altura del arco. Muchos soportes económicos miden 200 o 205 cm y están pensados para sillas pequeñas de 150 cm de caída; si cuelgas ahí la Habana Lounger (que mide unos 185 cm en vacío), acabarás rozando el suelo en cuanto te sientes. Necesitas un soporte específico talla Kingsize/XL de al menos 225–235 cm de altura como el La Siesta Vela o Romano.",
+        "Para el mantenimiento en interior basta sacudirla de vez en cuando y lavarla una vez al año a 30 °C en programa suave tras liberar los cordones de la barra de bambú. Al igual que en cualquier hamaca de algodón puro, nunca uses secadora ni la dejes guardada húmeda en un trastero."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo compensa pagar el extra de la La Siesta Habana Lounger",
+    "paragraphs": [
+      "La La Siesta Habana Lounger compensa plenamente si buscas una pieza de descanso principal para el salón, un rincón de lectura o un porche cubierto y quieres la sensación de tumbarte casi estirado sin ocupar los 3,5 metros que exige una hamaca clásica de dos puntos. Su algodón GOTS, sus 160 kg de carga y su eslabón giratorio justifican la inversión frente a sillas básicas que se quedan cortas de respaldo.",
+      "Solo deberías descartarla en favor de otras opciones si tu espacio tiene menos de 215 cm de altura o menos de 150 cm de ancho libre (donde encaja mejor la talla Comfort o la Amazonas Brasil), o si la silla va a pasar meses bajo la lluvia sin techo, escenario en el que la La Siesta Domingo Kingsize ofrece la misma comodidad XL sin problemas de humedad."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cabe una persona de 1,85 m o 1,90 m tumbada en la La Siesta Habana Lounger?",
+      "answer": "Sí, con sus 210 cm de largo de tela y 130 cm de ancho es una de las pocas sillas colgantes donde una persona de 1,85–1,90 m puede apoyar la cabeza y recoger los pies dentro del tejido en postura semitumbada. No quedas horizontal al 100 % como en una hamaca doble de 340 cm, pero sí mucho más estirado que en una silla estándar."
+    },
+    {
+      "question": "¿Pueden sentarse dos personas a la vez en la Habana Lounger?",
+      "answer": "Por capacidad de carga (160 kg) sí soporta a un adulto con un niño pequeño o a dos personas muy ligeras sentadas juntas para leer. Sin embargo, para dos adultos de complexión media resulta estrecha a la altura de los hombros (130 cm de tela); para dos adultos es mejor una hamaca doble clásica."
+    },
+    {
+      "question": "¿Incluye el kit de anclaje al techo o el soporte de pie?",
+      "answer": "No. La caja incluye la silla colgante completa con su barra de bambú FSC y el eslabón giratorio superior ya montados, pero no trae tacos para techo, cuerda de extensión ni soporte metálico. Debes adquirir el kit de fijación adecuado según tu techo sea de hormigón, viga de madera o necesites soporte de suelo XL."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sillas-colgantes-terraza-salon",
+    "mejores-sillas-huevo-colgantes-soporte",
+    "la-siesta-domingo-analisis-opiniones",
+    "como-colgar-silla-colgante-viga-madera"
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "id": 107,
+  "slug": "por-que-se-comba-demasiado-hamaca-reajustar-tension",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hamacas-colgantes-clasicas",
+  "title": "Por qué se comba demasiado una hamaca y cómo reajustarla",
+  "metaDescription": "Cómo compensar el estiramiento natural del algodón o las correas elevando los puntos de anclaje sin sobrecargar las costuras.",
+  "primaryKeyword": "hamaca se comba demasiado solucion",
+  "secondaryKeywords": [
+    "hamaca se comba demasiado solucion guia",
+    "hamaca se comba demasiado solucion consejos",
+    "hamaca se comba demasiado solucion paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica sobre hamaca se comba demasiado solucion en español.",
+  "amazonBrandsModels": [
+    "La Siesta TreeMount",
+    "ENO Atlas Hammock Straps"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "180–200 kg",
+    "totalLengthCm": "Ajuste óptimo al 87 % (ángulo 30°)",
+    "fabricMaterial": "Poliéster baja elongación / Poliamida",
+    "mountType": "Correas regulables o SmartHook"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-25",
+  "publishedAt": "2027-01-25",
+  "updatedAt": "2027-01-25",
+  "readTime": "8 min de lectura",
+  "wordCount": 1642,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una hamaca se comba demasiado por cuatro causas: estiramiento natural del algodón nuevo (entre un 5 % y un 10 %), uso de cuerdas de nailon elástico en lugar de poliéster o Dyneema, puntos de anclaje colocados demasiado juntos o demasiado bajos. Para solucionarlo sin dañar las costuras, nunca la tenses en horizontal; en su lugar, eleva la altura de los anclajes entre 15 y 25 cm o acorta las correas manteniendo siempre el ángulo de 30°.",
+  "products": [
+    {
+      "name": "La Siesta TreeMount",
+      "badge": "Mejor ajuste continuo sin nudos",
+      "bestFor": "Hamacas clásicas de algodón que ceden las primeras semanas y necesitan reajustes milimétricos",
+      "capacitySpec": "200 kg",
+      "dimensionsSpec": "2 × correas 300 cm × 40 mm",
+      "priceRange": "20–28 € / USD",
+      "keySpecs": [
+        "Cinta de poliéster de baja elongación de 40 mm de ancho",
+        "Gancho SmartHook en poliamida reforzada con fibra de vidrio",
+        "Regulación continua milimétrica sin necesidad de deshacer nudos",
+        "Capacidad de carga certificada de 200 kg (TÜV Rheinland)"
+      ],
+      "pros": [
+        "Permite recuperar 10 o 15 cm de altura en 5 segundos cuando el algodón se estira",
+        "El poliéster prácticamente no cede con el peso ni con la humedad",
+        "Protege la corteza de árboles y la pintura de postes metálicos"
+      ],
+      "cons": [
+        "No es el sistema más ligero para mochileros de trekking ultraligero",
+        "El SmartHook requiere que el lazo de la hamaca encaje en el gancho (compatible con casi todas)"
+      ],
+      "analysis": "Cuando una hamaca nueva de algodón empieza a rozar el suelo tras los primeros días de uso, el problema rara vez está en la tela, sino en la imposibilidad de reajustar rápidamente unas cuerdas atadas con nudo fijo. La Siesta TreeMount resuelve esta situación mediante su hebilla SmartHook: basta con levantar ligeramente el extremo de la hamaca y deslizar el gancho por la correa de poliéster para acortar la longitud útil con precisión milimétrica. Además, al estar fabricada en poliéster de alta tenacidad en lugar de nailon elástico, elimina por completo el efecto 'cama elástica' que hunde la cadera cada vez que te sientas.",
+      "queryES": "La Siesta TreeMount correas hamaca",
+      "queryUS": "La Siesta TreeMount tree straps"
+    },
+    {
+      "name": "ENO Atlas Hammock Straps",
+      "badge": "Mejor ajuste por bucles (camping)",
+      "bestFor": "Hamacas de acampada o jardín que requieren variar la tensión rápido entre árboles separados",
+      "capacitySpec": "181 kg",
+      "dimensionsSpec": "2 × correas de 274 cm (15 bucles por correa)",
+      "priceRange": "30–38 € / USD",
+      "keySpecs": [
+        "Cinta Polyfilament de poliéster sin estiramiento (no-stretch)",
+        "30 puntos de anclaje combinados (15 bucles cosidos por cada correa)",
+        "Capacidad máxima de 181 kg (400 lb) con costuras cónicas reforzadas",
+        "Peso ligero de 255 g el par con bolsa incluida"
+      ],
+      "pros": [
+        "Cero elongación bajo carga: la altura a la que la cuelgas es exactamente a la que te quedas",
+        "Cambiar de bucle con el mosquetón lleva literalmente dos segundos",
+        "Muy compactas para llevar de viaje o dejar instaladas en terraza"
+      ],
+      "cons": [
+        "El ajuste va en saltos fijos de unos 12–15 cm entre bucles (no es continuo)",
+        "Ancho de 25 mm en la zona de carga (38 mm en el bucle de árbol)"
+      ],
+      "analysis": "Muchos kits baratos de correas para hamaca utilizan nailon tubular de baja densidad que llega a estirarse hasta un 12 % en cuanto te subes, haciendo que una hamaca perfectamente colgada en vacío termine tocando el suelo al instante. Las ENO Atlas Hammock Straps están confeccionadas en cinta Polyfilament de poliéster de nula elasticidad. Sus 15 bucles cosidos por extremo permiten regular la altura y compensar la comba excesiva cambiando simplemente el mosquetón de un ojal al siguiente. Si tu hamaca se hunde demasiado por culpa de unas cuerdas elásticas antiguas, sustituirlas por un juego de correas tipo daisy-chain sin estiramiento corrige el problema de raíz.",
+      "queryES": "ENO Atlas Hammock Straps correas",
+      "queryUS": "ENO Atlas Hammock Straps"
+    }
+  ],
+  "sections": [
+    {
+      "id": "causas-reales-comba-excesiva",
+      "heading": "Las 4 causas por las que tu hamaca toca el suelo al tumbarte",
+      "level": 2,
+      "paragraphs": [
+        "Es una escena clásica: cuelgas tu hamaca nueva a una altura que parece cómoda, te sientas con cuidado y, en cuestión de segundos, tus glúteos rozan el césped o el suelo del salón. Antes de culpar al fabricante, conviene entender la física detrás de ese hundimiento. La primera causa es el estiramiento natural de las fibras nuevas: el algodón puro (brasileño o colombiano) cede entre un 5 % y un 10 % durante las primeras 10 a 15 horas de uso conforme las torsiones del hilo se asientan bajo carga.",
+        "La segunda causa —muy frecuente en hamacas de camping o kits económicos— es usar cuerdas de nailon o polipropileno elástico en los extremos. El nailon es excelente para absorber impactos de escalada precisamente porque se estira, pero en una hamaca provoca que el centro baje entre 15 y 25 cm extra en cuanto cargas tu peso. La tercera y cuarta causa son puramente geométricas: colgar los dos extremos demasiado cerca entre sí (menos del 80 % del largo total de la hamaca) o anclarlos demasiado bajos (por debajo de 130 cm de altura)."
+      ],
+      "callout": {
+        "label": "Peligro de tensar en plano",
+        "text": "Nunca intentes corregir una comba excesiva tirando de la hamaca hasta dejarla recta y horizontal. A 5° de inclinación, la fuerza en cada anclaje supera el quíntuple de tu peso corporal y puedes desgarrar las costuras."
+      }
+    },
+    {
+      "id": "diagnostico-y-solucion-segun-caso",
+      "heading": "Cómo diagnosticar el problema y reajustar la tensión sin dañar la tela",
+      "level": 2,
+      "paragraphs": [
+        "Para saber exactamente qué debes corregir, mide dos parámetros con la hamaca vacía: el ángulo que forman las cuerdas respecto al suelo (idealmente 30°) y la distancia entre el punto más bajo de la tela y el suelo (idealmente 50–60 cm en vacío para quedar a 40–45 cm con tu peso). Si el ángulo es mucho mayor de 35° (cuerdas muy verticales) y los anclajes están cerca, la tela se hunde como un saco.",
+        "La regla de oro para reajustar una hamaca que se comba demasiado es mantener intacto el ángulo de 30° y subir ambos puntos de anclaje por igual (por ejemplo, subiendo las correas 20 cm más arriba en los árboles) o acortando las cuerdas de extensión si la distancia entre apoyos es amplia. En soportes metálicos de longitud fija, si la hamaca de algodón se ha estirado con los años, utiliza el siguiente eslabón más corto de la cadena del soporte o haz un nudo de acortamiento en los brazos de cuerda, sin tocar nunca la tela."
+      ],
+      "table": {
+        "caption": "Diagnóstico rápido y solución técnica según el síntoma de comba",
+        "headers": [
+          "Síntoma observado",
+          "Causa probable",
+          "Solución correcta",
+          "Qué evitar"
+        ],
+        "rows": [
+          [
+            "Cuelga bien vacía, pero baja >25 cm al sentarse",
+            "Cuerdas de nailon elástico o algodón nuevo cediendo",
+            "Cambiar cuerdas por poliéster/Dyneema y reajustar tras 1 semana",
+            "Tensar la hamaca en línea recta"
+          ],
+          [
+            "La tela forma una 'U' muy profunda (>40° en extremos)",
+            "Puntos de anclaje demasiado juntos (<80 % del largo)",
+            "Separar los puntos o subir ambos anclajes 30–40 cm",
+            "Forzar una barra separadora casera"
+          ],
+          [
+            "Ángulo correcto (30°), pero el centro roza el suelo",
+            "Anclajes instalados demasiado bajos en pared o árbol",
+            "Elevar ambos puntos de fijación entre 20 y 30 cm",
+            "Acortar tanto que el ángulo baje de 20°"
+          ],
+          [
+            "En soporte metálico, la hamaca toca la barra inferior",
+            "Hamaca demasiado larga para ese soporte o algodón cedido",
+            "Subir ganchos al último agujero o acortar cadenas laterales",
+            "Doblar los tubos del soporte"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "truco-ridgeline-estructural",
+      "heading": "El truco de la línea estructural (ridgeline) para fijar la comba para siempre",
+      "level": 2,
+      "paragraphs": [
+        "Si utilizas hamaca de acampada o una hamaca clásica donde cambias a menudo de árboles, existe una solución definitiva heredada del senderismo técnico: instalar una línea estructural o ridgeline fija. Consiste en una cuerda fina de baja elongación (como Dyneema de 2,5 mm o paracord de poliéster) atada de un extremo a otro de la hamaca —justo en los bucles donde empiezan las cuerdas— con una longitud exacta equivalente al 83 % de la longitud de la hamaca.",
+        "¿Qué consigue la ridgeline? Bloquea la distancia máxima entre los dos extremos de la tela. De este modo, aunque cuelgues la hamaca entre dos árboles muy separados y tenses bastante las correas exteriores para ganar altura sobre el suelo, la tela interior conservará automáticamente su comba perfecta de 30° sin quedar jamás demasiado plana ni sobrecargar las costuras laterales."
+      ],
+      "bullets": [
+        "Longitud de ridgeline recomendada: 83 % del largo de la tela útil (ej. para una hamaca de 335 cm, cuerda de 278 cm).",
+        "Resistencia mínima de la cuerda estructural: 200–300 kg de rotura en Dyneema o poliéster trenzado.",
+        "Comprobación visual: cuando estás tumbado dentro, la ridgeline debe quedar ligeramente tensa como la cuerda de una guitarra, pero no como un cable de acero."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo evitar que una hamaca nueva vuelva a combarse en exceso",
+    "paragraphs": [
+      "Cuando estrenes una hamaca de algodón brasileño o colombiano, cuélgala inicialmente unos 15 cm más alta de lo normal durante los primeros tres días. El propio peso corporal irá asentando los nudos de las cuerdas y estirando las fibras hasta su longitud estable definitiva; a partir de la primera semana apenas volverá a ceder.",
+      "Por último, revisa el estado de las cuerdas y correas antes de cada temporada: las cintas de poliéster expuestas al sol continuo pueden perder elasticidad y volverse quebradizas tras tres o cuatro veranos, mientras que las fibras húmedas guardadas sin secar pueden encoger o ceder de forma irregular."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto se estira una hamaca de algodón nueva?",
+      "answer": "Una hamaca de algodón puro suele estirarse entre un 5 % y un 10 % de su longitud total durante las primeras 10 a 15 horas de uso, lo que equivale a unos 15–30 cm adicionales de caída en el centro. Tras ese asentamiento inicial, el tejido se estabiliza y solo requiere pequeños reajustes estacionales o tras lavarla."
+    },
+    {
+      "question": "¿Puedo tensar la hamaca al máximo para que no toque el suelo?",
+      "answer": "No es seguro ni cómodo. Si tensas una hamaca casi en horizontal (por debajo de 15°), la fuerza de tracción sobre los anclajes, las cuerdas y las costuras de los extremos se multiplica hasta 3 o 5 veces tu peso corporal, pudiendo arrancar tacos de la pared o rasgar la tela. Además, los bordes laterales se cerrarán apretándote los hombros."
+    },
+    {
+      "question": "¿Qué hago si mi hamaca toca el tubo inferior de mi soporte metálico?",
+      "answer": "Comprueba primero si puedes subir los ganchos a los orificios superiores del soporte o eliminar eslabones de las cadenas laterales. Si ya está en el punto más alto y sigue tocando la barra central al tumbarte, significa que la hamaca es demasiado larga para ese soporte (necesitas un soporte de mayor luz entre ganchos o una hamaca de largo total más corto)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-colgantes-clasicas-jardin",
+    "mejores-hamacas-dobles-matrimoniales",
+    "la-siesta-brisa-analisis-opiniones",
+    "amazonas-barbados-analisis-opiniones"
+  ]
+}

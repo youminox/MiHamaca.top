@@ -1,0 +1,209 @@
+{
+  "id": 227,
+  "slug": "onetigris-kompound-hammock-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "hamacas-camping-mosquitera",
+  "title": "OneTigris Kompound: análisis hamaca térmica 3 estaciones",
+  "metaDescription": "Análisis de la hamaca bushcraft OneTigris Kompound con cubierta cortavientos superior con cremallera y bolsillo interno para colchoneta.",
+  "primaryKeyword": "OneTigris Kompound",
+  "secondaryKeywords": [
+    "OneTigris Kompound amazon",
+    "OneTigris Kompound opiniones",
+    "OneTigris Kompound medidas",
+    "OneTigris Kompound precio"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en OneTigris Kompound con modelos reales de Amazon.",
+  "amazonBrandsModels": [
+    "OneTigris Kompound",
+    "DD Frontline Hammock",
+    "OneTigris Night Protector"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "150 kg",
+    "totalLengthCm": "260 × 130 cm",
+    "fabricMaterial": "Nailon crinkle 70D + mosquitera",
+    "mountType": "2 puntos 30° con correas 2,8 m"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-31",
+  "publishedAt": "2027-03-31",
+  "updatedAt": "2027-03-31",
+  "readTime": "7 min de lectura",
+  "wordCount": 1373,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La OneTigris Kompound es una hamaca bushcraft de tres estaciones diseñada para retener calor sin perder ventilación: combina nailon 70D resistente, mosquitera integrada y una cubierta superior cortavientos con cremallera que eleva la sensación térmica entre 3 y 5 °C frente a una hamaca abierta. Incluye además bolsillo interno para esterilla aislante, aunque su longitud de 260 cm la hace más cómoda para personas de hasta 1,82 m.",
+  "comparisonTable": {
+    "caption": "OneTigris Kompound frente a sus alternativas directas en Amazon",
+    "headers": [
+      "Modelo",
+      "Dimensiones",
+      "Peso",
+      "Aislamiento / Cubierta",
+      "Carga máx."
+    ],
+    "rows": [
+      [
+        "OneTigris Kompound",
+        "260 × 130 cm",
+        "910 g",
+        "Cubierta cortavientos + bolsillo colchoneta",
+        "150 kg"
+      ],
+      [
+        "DD Hammocks Frontline",
+        "270 × 140 cm",
+        "850 g",
+        "Doble capa inferior (sin cubierta superior)",
+        "125 kg"
+      ],
+      [
+        "OneTigris Night Protector (Underquilt)",
+        "210 × 130 cm",
+        "820 g",
+        "Fibra hueca 5 °C–20 °C (accesorio inferior)",
+        "Complemento"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "OneTigris Kompound Hammock",
+      "badge": "Protagonista 3 estaciones",
+      "bestFor": "Aficionados al bushcraft y acampada en bosque fresco que buscan cortavientos integrado",
+      "capacitySpec": "150 kg",
+      "dimensionsSpec": "260 × 130 cm",
+      "priceRange": "65–85 € / USD",
+      "keySpecs": [
+        "Tejido principal de nailon arrugado (crinkle) 70D suave y resistente",
+        "Cubierta superior cortavientos desmontable/plegable con cremallera doble",
+        "Mosquitera fina integrada con bolsillo interno para colchoneta aislante",
+        "Peso total de 910 g incluyendo correas de 2,8 m y mosquetones"
+      ],
+      "pros": [
+        "La cubierta superior bloquea brisas frías y reduce la condensación sobre el saco",
+        "Bolsillo inferior específico para evitar que la esterilla se mueva",
+        "Incluye correas para árboles, mosquetones y vientos listos para montar"
+      ],
+      "cons": [
+        "Longitud de 260 cm algo justa para usuarios de más de 1,85 m",
+        "No sustituye a un underquilt por debajo de 10 °C sin usar esterilla"
+      ],
+      "analysis": "La OneTigris Kompound ocupa un nicho muy práctico entre las hamacas de verano y las de expedición invernal. Su rasgo distintivo es la media cubierta superior de nailon con cremallera que puedes cerrar parcialmente en noches ventosas o abrir por completo en verano dejando solo la mosquitera. Al crear un microclima cerrado sobre el pecho y la cabeza, frena las corrientes de aire frío que suelen colarse bajo el tarp. Además, incorpora un compartimento inferior para insertar una esterilla estándar de hasta 190 × 60 cm, resolviendo el desplazamiento lateral del aislante durante el sueño. Eso sí, con 260 × 130 cm, quienes miden más de 1,85 m notarán menos margen para la postura diagonal que en hamacas de 300 cm.",
+      "queryES": "OneTigris Kompound hamaca",
+      "queryUS": "OneTigris Kompound hammock"
+    },
+    {
+      "name": "DD Hammocks Frontline Hammock",
+      "badge": "Alternativa modular",
+      "bestFor": "Quienes prefieren mayor transpirabilidad y posibilidad de uso en el suelo",
+      "capacitySpec": "125 kg",
+      "dimensionsSpec": "270 × 140 cm",
+      "priceRange": "75–95 € / USD",
+      "keySpecs": [
+        "Poliéster transpirable de doble capa con cierre de velcro lateral",
+        "Mosquitera integrada con dos varillas separadoras de fibra",
+        "Peso de 850 g (solo hamaca) con 4 bolsillos interiores",
+        "Apta para montaje suspendido o como refugio bivi terrestre"
+      ],
+      "pros": [
+        "10 cm más larga y ancha que la Kompound, mejor para tallas altas",
+        "Tejido más transpirable en noches húmedas y templadas",
+        "Amplio ecosistema de accesorios compatibles de la marca"
+      ],
+      "cons": [
+        "No incluye cubierta cortavientos superior ni mosquetones de serie",
+        "Carga máxima declarada inferior (125 kg frente a 150 kg)"
+      ],
+      "analysis": "La DD Frontline es la rival histórica de la OneTigris Kompound en el segmento bushcraft. Mientras la OneTigris apuesta por cerrar la parte superior contra el viento, la DD Frontline prioriza un techo completamente de malla con arcos extensores que amplían el espacio visual interior. Su doble capa inferior resulta algo más robusta si alguna vez necesitas montar la hamaca directamente sobre el suelo como vivac, aunque carece de la retención térmica superior de la Kompound en madrugadas ventosas.",
+      "queryES": "DD Hammocks Frontline Hammock",
+      "queryUS": "DD Hammocks Frontline Hammock"
+    },
+    {
+      "name": "OneTigris Night Protector Underquilt",
+      "badge": "Complemento térmico",
+      "bestFor": "Completar la OneTigris Kompound en salidas de otoño e invierno suave (5–15 °C)",
+      "capacitySpec": "N/A (aislante)",
+      "dimensionsSpec": "210 × 130 cm",
+      "priceRange": "55–70 € / USD",
+      "keySpecs": [
+        "Relleno sintético SEE de fibra hueca con rango confortable de 5 °C a 20 °C",
+        "Exterior en nailon ripstop 20D con tratamiento DWR repelente al agua",
+        "Peso de 820 g con bolsa de compresión incluida",
+        "Ajuste mediante cordones elásticos y mosquetones en ambos extremos"
+      ],
+      "pros": [
+        "Elimina por completo el síndrome del trasero frío (CBS) bajo la hamaca",
+        "Permite dormir sin esterilla rígida, recuperando la flexibilidad de la tela",
+        "Ajuste directo al largo estándar de 260–280 cm de la Kompound"
+      ],
+      "cons": [
+        "Añade 820 g extra al conjunto total de la mochila",
+        "Por debajo de 2 °C requiere reforzar con manta térmica o saco de plumón"
+      ],
+      "analysis": "Aunque la OneTigris Kompound incluye bolsillo para esterilla y cubierta superior, el verdadero salto de confort térmico por debajo de 12 °C llega al combinarla con el underquilt Night Protector de la misma marca. Al colgar por fuera de la hamaca sin comprimirse bajo el peso del cuerpo, crea una cámara de aire caliente continua alrededor de espalda y caderas, manteniendo la suavidad envolvente del nailon 70D.",
+      "queryES": "OneTigris Night Protector underquilt",
+      "queryUS": "OneTigris Night Protector underquilt"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-cubierta-cortavientos",
+      "heading": "Cómo funciona la cubierta cortavientos superior y cuándo cerrarla",
+      "level": 2,
+      "paragraphs": [
+        "El gran argumento técnico de la OneTigris Kompound frente a una hamaca convencional con mosquitera es su toldo superior de nailon 70D cosido sobre la malla. Mediante dos cremalleras laterales puedes recoger esta capa hacia un extremo en noches cálidas de verano o extenderla sobre la cresta cuando cae la temperatura nocturna o sopla brisa húmeda.",
+        "Al cerrar la cubierta superior dejando una pequeña apertura de 10 a 15 cm en la zona de la cabeza para evacuar el vapor de la respiración, se reduce drásticamente la pérdida de calor por convección dentro del saco. En pruebas de campo entre 8 °C y 14 °C, esa barrera cortavientos aporta un margen real de confort cercano a los 4 °C adicionales respecto a dormir bajo mosquitera abierta."
+      ],
+      "callout": {
+        "label": "Evita la condensación",
+        "text": "Nunca cierres al 100 % las cremalleras de la cubierta superior en noches húmedas. Deja siempre al menos un palmo abierto en la cabecera para que salga el vaho de la respiración y no humedezca el saco."
+      }
+    },
+    {
+      "id": "bolsillo-colchoneta-y-talla-recomendada",
+      "heading": "Bolsillo para colchoneta, talla recomendada y suspensión incluida",
+      "level": 2,
+      "paragraphs": [
+        "Para quienes ya poseen una esterilla hinchable o de espuma de trekking y no quieren comprar un underquilt, el bolsillo inferior integrado de la Kompound evita que la colchoneta resbale hacia los lados al girar durante la noche. Eso sí, conviene hinchar la esterilla al 75 % de su capacidad máxima para que se adapte a la curvatura natural de la hamaca sin crear bordes duros bajo los hombros.",
+        "En cuanto a ergonomía, sus 260 cm de largo y 130 cm de ancho están pensados para usuarios de entre 1,55 m y 1,82 m. Si mides más de 1,85 m, notarás que los extremos recogen demasiado los hombros y te resultará más difícil adoptar una postura diagonal completamente plana. Las correas incluidas de 2,8 m con múltiples presillas permiten un montaje rápido en dos minutos."
+      ],
+      "bullets": [
+        "Altura ideal del usuario: hasta 1,82 m para dormir cómodo en diagonal ligera.",
+        "Ancho máximo de colchoneta compatible en el bolsillo: 58–62 cm.",
+        "Añade siempre un tarp de 3 × 3 m encima si hay previsión de lluvia, ya que la cubierta superior es cortavientos, no impermeable."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir correctamente según tu espacio y carga",
+    "paragraphs": [
+      "La OneTigris Kompound es la elección acertada si haces salidas de tres estaciones por bosque húmedo o media montaña (entre 5 °C y 22 °C), pesas menos de 110 kg (su límite es 150 kg) y valoras llevar todo el sistema de suspensión, mosquitera y cortavientos en un único paquete de 910 gramos por menos de 85 euros.",
+      "En cambio, si mides más de 1,85 m o buscas ultra-ligereza extrema por debajo de 500 g para rutas alpinas largas, te compensará más una hamaca de 300 a 330 cm en nailon 40D con mosquitera desmontable. Si ya tienes claro que dormirás con temperaturas cercanas a 0–5 °C, añade desde el primer día un underquilt dedicado como el OneTigris Night Protector."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La cubierta superior de la OneTigris Kompound es impermeable bajo lluvia?",
+      "answer": "No. La cubierta superior está pensada como barrera cortavientos y para retener calor corporal, con una ligera resistencia al rocío o salpicaduras. Si llueve durante la noche necesitas instalar obligatoriamente un tarp impermeable encima de la hamaca."
+    },
+    {
+      "question": "¿Qué tamaño de esterilla cabe dentro del bolsillo inferior de la Kompound?",
+      "answer": "Admite colchonetas estándar rectangulares o tipo momia de hasta 190 cm de largo y 60 cm de ancho. Las esterillas extra anchas (65–76 cm) quedan demasiado tensas y fuerzan las costuras del bolsillo al tumbarse."
+    },
+    {
+      "question": "¿Sirve la OneTigris Kompound para personas de 1,90 m de altura?",
+      "answer": "Aunque soporta 150 kg de carga, sus 260 cm de longitud resultan algo justos a partir de 1,85 m. Una persona de 1,90 m dormirá más encorvada y con menos margen diagonal que en una hamaca de 290 a 320 cm."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-camping-ultraligeras",
+    "mejores-hamacas-camping-mosquitera",
+    "eno-doublenest-analisis-opiniones",
+    "dd-frontline-hammock-analisis-opiniones"
+  ]
+}

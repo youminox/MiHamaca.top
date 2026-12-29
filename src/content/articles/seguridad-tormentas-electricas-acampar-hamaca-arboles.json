@@ -1,0 +1,156 @@
+{
+  "id": 180,
+  "slug": "seguridad-tormentas-electricas-acampar-hamaca-arboles",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tarps-aislantes-lluvia",
+  "title": "Tormentas eléctricas en hamaca entre árboles: protocolo de seguridad",
+  "metaDescription": "Cuándo desmontar de inmediato, qué árboles atraen más rayos y cómo reducir riesgos si te sorprende aparato eléctrico en montaña.",
+  "primaryKeyword": "tormenta electrica camping hamaca",
+  "secondaryKeywords": [
+    "tormenta electrica camping hamaca guia",
+    "tormenta electrica camping hamaca consejos",
+    "tormenta electrica camping hamaca paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica sobre tormenta electrica camping hamaca en español.",
+  "amazonBrandsModels": [],
+  "hammockSpecBadge": {
+    "capacityKg": "Seguridad en ruta",
+    "totalLengthCm": "Tarp 300×300 cm + cordino",
+    "fabricMaterial": "Nailon silnylon / Poliéster PU 3000 mm",
+    "mountType": "Protocolo ante aparato eléctrico"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-05",
+  "publishedAt": "2027-03-05",
+  "updatedAt": "2027-03-05",
+  "readTime": "6 min de lectura",
+  "wordCount": 1081,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si la regla 30/30 indica menos de 30 segundos entre el relámpago y el trueno, debes salir de la hamaca y alejarte de los árboles altos o aislados. El peligro no es solo el impacto directo del rayo, sino las corrientes de paso por el suelo húmedo y la caída de ramas muertas por rachas convectivas. Busca un bosque denso de árboles bajos uniformes y adopta la postura de seguridad sobre tu esterilla aislante.",
+  "products": [
+    {
+      "name": "Therm-a-Rest Z Lite Sol Esterilla Plegable R-Value 2.0",
+      "badge": "Aislante de emergencia en suelo",
+      "bestFor": "Aislamiento rápido del suelo húmedo y uso combinado en hamaca",
+      "capacitySpec": "183 × 51 × 2 cm",
+      "dimensionsSpec": "51 × 13 × 14 cm plegada (410 g)",
+      "priceRange": "50–65 € / USD",
+      "keySpecs": [
+        "Espuma de célula cerrada indestructible frente a pinchazos",
+        "Valor R 2.0 apto como aislante de respaldo bajo la hamaca",
+        "Superficie aluminizada ThermaCapture reflectante",
+        "Despliegue en 3 segundos para sentarse en cuclillas ante tormenta"
+      ],
+      "pros": [
+        "No pierde aislamiento aunque el suelo esté empapado",
+        "Sirve tanto dentro de la hamaca como en postura de seguridad en tierra",
+        "Peso ligero de 410 g fácil de sujetar fuera de la mochila"
+      ],
+      "cons": [
+        "Más voluminosa por fuera de la mochila que una colchoneta hinchable",
+        "Insuficiente por sí sola para dormir en suelo bajo 0 °C"
+      ],
+      "analysis": "En acampada con hamaca, llevar una esterilla ligera de espuma cerrada como la Therm-a-Rest Z Lite Sol cumple una doble función táctica. En condiciones normales refuerza el aislamiento dorsal frente al viento; en caso de tormenta eléctrica que te obligue a abandonar la hamaca de madrugada, te proporciona en tres segundos una base seca y dieléctrica para mantener los pies juntos y aislados del suelo mojado sin depender de inflados.",
+      "queryES": "Therm-a-Rest Z Lite Sol esterilla",
+      "queryUS": "Therm-a-Rest Z Lite Sol sleeping pad"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-30-30-riesgo-real",
+      "heading": "La regla 30/30 y los tres peligros reales de dormir colgado con rayos",
+      "level": 2,
+      "paragraphs": [
+        "Cada segundo que transcurre entre el destello del relámpago y el sonido del trueno equivale a unos 340 metros de distancia. Cuando ese intervalo baja de 30 segundos, la tormenta eléctrica está a menos de 10 kilómetros de tu campamento y ya te encuentras dentro de la zona de impacto probable. A partir de ese umbral, permanecer suspendido entre dos troncos húmedos bajo un tarp tensado multiplica el riesgo de lesiones graves.",
+        "El peligro no se limita a que un rayo impacte directamente en tu árbol. Cuando una descarga alcanza un tronco cercano, la corriente viaja por la corteza mojada, se propaga por las raíces en forma de gradiente de voltaje (tensión de paso) y puede saltar a través de correas empapadas o generar arcos laterales. A esto se suma el viento de frente de racha típico de las tormentas convectivas de verano, capaz de desgajar ramas verdes o derribar árboles secos sobre el campamento."
+      ],
+      "bullets": [
+        "Cuenta los segundos entre relámpago y trueno desde el primer destello en el horizonte.",
+        "Si el tiempo es inferior a 30 segundos, sal de la hamaca y ponte calzado seco y chubasquero.",
+        "No vuelvas a subirte ni a recoger el equipo hasta pasados 30 minutos desde el último trueno."
+      ],
+      "callout": {
+        "label": "Mito de los mosquetones",
+        "text": "Los mosquetones de aluminio o acero no atraen los rayos por sí solos debido a su tamaño diminuto, pero las correas de poliéster empapadas en agua de lluvia sí conducen electricidad superficial y permiten el salto de corriente desde el tronco."
+      },
+      "table": {
+        "caption": "Evaluación de riesgo según ubicación y distancia de la tormenta",
+        "headers": [
+          "Escenario de acampada",
+          "Nivel de riesgo",
+          "Acción recomendada",
+          "Factor crítico"
+        ],
+        "rows": [
+          [
+            "Árboles aislados en cresta o pradera",
+            "Extremo",
+            "Desmontar y descender cota de inmediato",
+            "Actúan como pararrayos naturales"
+          ],
+          [
+            "Borde de bosque o claro amplio",
+            "Alto",
+            "Abandonar la hamaca si el trueno < 30 s",
+            "Descargas laterales y rachas de viento"
+          ],
+          [
+            "Robles, pinos altos o árboles con savia densa",
+            "Alto",
+            "Evitar colgarse; revisar copas secas",
+            "Mayor conductividad y explosión de corteza"
+          ],
+          [
+            "Bosque denso de altura uniforme en vaguada media",
+            "Moderado-bajo",
+            "Bajar a tierra en postura de seguridad sobre aislante",
+            "Las copas vecinas dispersan la probabilidad"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "eleccion-arboles-prevencion",
+      "heading": "Qué árboles evitar y cómo elegir un refugio seguro antes de anochecer",
+      "level": 2,
+      "paragraphs": [
+        "La prevención empieza a las seis de la tarde al seleccionar los dos puntos de anclaje. Nunca cuelgues tu hamaca entre los árboles más altos del entorno, en árboles solitarios en mitad de un claro ni junto a cursos de agua o lagos encajonados en barrancos inundables. Especies como el roble, el pino albar o el chopo de gran porte registran estadísticamente más impactos que bosques jóvenes de hayas o abedules de altura homogénea.",
+        "Antes de fijar las correas a 1,5 metros del suelo, aplica la inspección de copa ('widowmakers'): mira verticalmente hacia arriba para descartar ramas muertas atrapadas en las horquillas, troncos inclinados o árboles con heridas longitudinales de rayos anteriores. Si el parte meteorológico anuncia tormentas nocturnas, instala el tarp en modo bajo ('porch' cerrado o 'A-frame' pegado a la línea de cumbrera) y ten a mano frontal, chubasquero y calzado en el organizador superior."
+      ]
+    },
+    {
+      "id": "postura-seguridad-tierra",
+      "heading": "Qué hacer en tierra si te sorprende la tormenta eléctrica",
+      "level": 2,
+      "paragraphs": [
+        "Si el aparato eléctrico estalla encima de ti, no te tumbes plano sobre el suelo mojado: aumentar la superficie de contacto con la tierra eleva la corriente que puede atravesar tu torso ante una tensión de paso cercana. Tampoco te abraces a un tronco ni te refugies dentro de cuevas poco profundas o bajo salientes rocosos húmedos, donde los arcos eléctricos saltan con facilidad.",
+        "Aléjate al menos 5 metros de los troncos más gruesos hacia una zona de sotobosque bajo y uniforme, coloca tu esterilla de espuma o la mochila seca bajo los pies y agáchate en cuclillas sobre las puntas de los pies, con los talones juntos y tocándose entre sí. Mantén la cabeza baja, los brazos rodeando las rodillas y los oídos tapados para proteger los tímpanos de la onda de choque si cae un rayo cerca."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es más seguro dormir en una tienda de campaña que en una hamaca durante una tormenta?",
+      "answer": "En una tormenta eléctrica intensa, ni la tienda con varillas de aluminio ni la hamaca ofrecen protección tipo jaula de Faraday. La ventaja de la hamaca es que suele montarse en bosque denso y uniforme; su desventaja es estar literalmente atado a dos árboles altos que conducen descargas."
+    },
+    {
+      "question": "¿Debo desatar la hamaca y el tarp antes de buscar refugio?",
+      "answer": "No pierdas tiempo desmontando piquetas ni enrollando el tarp si los truenos ya están a menos de 15 segundos. Sal con tu frontal, calzado, impermeable y esterilla aislante; el equipo material se recupera cuando pase el frente."
+    },
+    {
+      "question": "¿Las cuerdas de Dyneema (UHMWPE) aíslan de un rayo?",
+      "answer": "El Dyneema seco es aislante eléctrico, pero bajo lluvia intensa la película de agua sucia y sales minerales que lo recubre forma un camino conductor continuo. Ninguna cuerda de acampada te aísla frente a millones de voltios."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-toldos-tarp-impermeables-hamacas",
+    "mejores-underquilts-aislantes-termicos-hamaca",
+    "dd-tarp-3x3-impermeable-analisis",
+    "onetigris-night-protector-underquilt-analisis"
+  ]
+}

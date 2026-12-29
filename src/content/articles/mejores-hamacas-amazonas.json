@@ -1,0 +1,276 @@
+{
+  "id": 218,
+  "slug": "mejores-hamacas-amazonas",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "hamacas-colgantes-clasicas",
+  "title": "Mejores hamacas y accesorios Amazonas: comparativa de gamas",
+  "metaDescription": "Analizamos toda la gama alemana Amazonas: Barbados, Palacio, Salsa EllTex, Brasil, Globo, Mosquito-Traveller, Apollo, Sumo y Koala.",
+  "primaryKeyword": "hamacas Amazonas",
+  "secondaryKeywords": [
+    "hamacas Amazonas amazon",
+    "hamacas Amazonas opiniones",
+    "hamacas Amazonas medidas",
+    "hamacas Amazonas precio"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) centrada en hamacas Amazonas con modelos reales de Amazon.",
+  "amazonBrandsModels": [
+    "Amazonas Barbados",
+    "Amazonas Palacio",
+    "Amazonas Brasil",
+    "Amazonas Mosquito-Traveller",
+    "Amazonas Apollo"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "120–200 kg",
+    "totalLengthCm": "295–360 cm",
+    "fabricMaterial": "Algodón 400 g/m² / EllTex / Nailon ripstop",
+    "mountType": "Clásica 2 puntos / Silla colgante / Soporte"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-26",
+  "publishedAt": "2027-03-26",
+  "updatedAt": "2027-03-26",
+  "readTime": "8 min de lectura",
+  "wordCount": 1658,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La marca alemana Amazonas destaca por su fabricación en tejido EllTex resistente al sol y a la lluvia ligera y sus algodones de 400 g/m² tejidos en Brasil. Para jardín clásico doble, la Amazonas Barbados ofrece la mejor relación calidad-precio (200 kg); la Palacio sube el nivel en acabado artesanal con barra; la Brasil lidera en sillas colgantes; la Mosquito-Traveller cubre acampada con mosquitera; y el soporte Apollo es su arco de madera de referencia.",
+  "comparisonTable": {
+    "caption": "Comparativa de las principales gamas de hamacas y soportes Amazonas",
+    "headers": [
+      "Modelo Amazonas",
+      "Categoría",
+      "Material principal",
+      "Dimensiones / Largo",
+      "Carga máx."
+    ],
+    "rows": [
+      [
+        "Amazonas Barbados",
+        "Hamaca doble clásica",
+        "Algodón reciclado 400 g/m²",
+        "230 × 150 cm (340 cm total)",
+        "200 kg"
+      ],
+      [
+        "Amazonas Palacio",
+        "Hamaca doble con barra",
+        "Algodón brasileño 400 g/m²",
+        "240 × 160 cm (360 cm total)",
+        "200 kg"
+      ],
+      [
+        "Amazonas Brasil",
+        "Silla colgante XL",
+        "Algodón 400 g/m² + barra madera",
+        "160 × 130 cm (barra 110 cm)",
+        "150 kg"
+      ],
+      [
+        "Amazonas Mosquito-Traveller",
+        "Acampada con mosquitera",
+        "Nailon ripstop 210T",
+        "275 × 140 cm (295 cm total)",
+        "200 kg"
+      ],
+      [
+        "Amazonas Apollo",
+        "Soporte madera curvada",
+        "Picea FSC impregnada",
+        "357 × 131 × 104 cm",
+        "160 kg"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Amazonas Barbados",
+      "badge": "Mejor calidad-precio",
+      "bestFor": "Jardín y terraza para 1 o 2 personas que buscan algodón grueso sin barra",
+      "capacitySpec": "200 kg",
+      "dimensionsSpec": "230 × 150 cm (largo total 340 cm)",
+      "priceRange": "65–85 € / USD",
+      "keySpecs": [
+        "Tejido de algodón de 400 g/m² de origen brasileño",
+        "Ancho de tela de 150 cm para postura diagonal cómoda",
+        "Resistencia certificada hasta 200 kg",
+        "Peso propio: 1,8 kg con bolsa de tela a juego"
+      ],
+      "pros": [
+        "Tela muy densa que no se deforma tras varias temporadas",
+        "Capacidad real para dos adultos sin tocar el suelo",
+        "Amplia variedad de colores con tintes resistentes"
+      ],
+      "cons": [
+        "Sin barra separadora, la tela envuelve ligeramente si te tumbas recto",
+        "El algodón natural requiere recogerse bajo lluvias prolongadas"
+      ],
+      "analysis": "La Amazonas Barbados es el buque insignia de la firma bávara para quienes quieren una hamaca sudamericana auténtica a precio contenido. Sus 400 g/m² de gramaje se notan desde el primer uso: ofrece un soporte firme que evita el efecto saco excesivo y distribuye el peso de forma homogénea a lo largo de sus 150 cm de anchura. Con un largo total de 340 cm encaja sin problemas entre árboles separados unos 3 metros o en soportes metálicos estándar como el Amazonas Sumo o el Madera Apollo.",
+      "queryES": "Amazonas Barbados hamaca doble",
+      "queryUS": "Amazonas Barbados double hammock"
+    },
+    {
+      "name": "Amazonas Palacio",
+      "badge": "Alternativa premium",
+      "bestFor": "Quienes prefieren hamaca abierta con barra separadora y acabado macramé",
+      "capacitySpec": "200 kg",
+      "dimensionsSpec": "240 × 160 cm (largo total 360 cm)",
+      "priceRange": "135–175 € / USD",
+      "keySpecs": [
+        "Algodón brasileño jacquard de 400 g/m²",
+        "Barras separadoras de madera dura de 140 cm",
+        "Verandas tejidas a mano y detalles en macramé",
+        "Capacidad de carga de 200 kg"
+      ],
+      "pros": [
+        "Superficie plana y abierta ideal para tomar el sol",
+        "Anchura generosa de 160 cm que reduce el riesgo de vuelco",
+        "Acabado artesanal muy superior al de modelos comerciales básicos"
+      ],
+      "cons": [
+        "Exige al menos 330–350 cm entre puntos de anclaje",
+        "Precio elevado y peso cercano a los 4,6 kg"
+      ],
+      "analysis": "La Palacio representa la gama alta tradicional de Amazonas. A diferencia de la Barbados, incorpora barras separadoras de madera de 140 cm que mantienen la lona extendida en todo momento, facilitando leer o tomar el sol sin quedar cubierto por los laterales. El remate de macramé trenzado a mano entre la tela y las varillas no es solo estético: actúa como amortiguador de tensión y prolonga la vida de los cordones.",
+      "queryES": "Amazonas Palacio hamaca",
+      "queryUS": "Amazonas Palacio hammock"
+    },
+    {
+      "name": "Amazonas Brasil",
+      "badge": "Mejor silla colgante",
+      "bestFor": "Balcones, porches pequeños e interiores con un único punto de techo",
+      "capacitySpec": "150 kg",
+      "dimensionsSpec": "160 × 130 cm (barra de 110 cm)",
+      "priceRange": "65–90 € / USD",
+      "keySpecs": [
+        "Tela de algodón de 400 g/m² con costuras cuádruples en los bordes",
+        "Barra separadora de madera de haya de 110 cm (40 mm diámetro)",
+        "Altura mínima recomendada de techo: 210 cm",
+        "Peso: 2,7 kg"
+      ],
+      "pros": [
+        "Longitud de 160 cm que permite reclinar espalda y pantorrillas",
+        "Cabe en balcones estrechos donde no entra una hamaca de 3 metros",
+        "Disponible también en versión Gigante (200 × 140 cm)"
+      ],
+      "cons": [
+        "No incluye eslabón giratorio ni soporte de techo",
+        "La barra de 110 cm necesita algo de margen lateral para no rozar paredes"
+      ],
+      "analysis": "Dentro del catálogo de sillas colgantes, la Amazonas Brasil ocupa el punto dulce entre las sillas compactas de lectura y las hamacas completas. Sus 160 cm de largo textil permiten estirarse casi en diagonal si se instala a la altura adecuada, mientras que la barra de haya de 40 mm soporta torsiones sin combarse. Combinada con un soporte de pie como el Luna o el Globo Stand, funciona igual de bien en un salón que en una terraza.",
+      "queryES": "Amazonas Brasil silla colgante",
+      "queryUS": "Amazonas Brasil hanging chair"
+    },
+    {
+      "name": "Amazonas Mosquito-Traveller",
+      "badge": "Mejor para camping",
+      "bestFor": "Senderismo y vivac en zonas con insectos sin cargar peso excesivo",
+      "capacitySpec": "200 kg",
+      "dimensionsSpec": "275 × 140 cm (largo total 295 cm)",
+      "priceRange": "55–75 € / USD",
+      "keySpecs": [
+        "Nailon ripstop 210T transpirable y ultraligero (500–600 g)",
+        "Mosquitera integrada con cremallera lateral",
+        "Reversible: puede usarse con la red hacia abajo si no hay insectos",
+        "Carga máxima de 200 kg pese al bajo peso"
+      ],
+      "pros": [
+        "Excelente relación resistencia-peso (500 g para 200 kg)",
+        "Se guarda en su propia bolsa lateral del tamaño de una botella",
+        "Incluye cuerda estructural para mantener la malla elevada"
+      ],
+      "cons": [
+        "No incluye correas para árboles ni mosquetones en la versión base",
+        "Al ser monocapa, requiere aislante debajo para evitar picaduras por la espalda"
+      ],
+      "analysis": "La línea Ultra-Light de Amazonas tiene en la Mosquito-Traveller (y su variante Pro impregnada con Tanatex) una de las opciones más prácticas para viajar ligero. Pesa alrededor de medio kilo, soporta hasta 200 kg gracias al nailon 210T y permite girar la hamaca 180 grados cuando no hace falta la mosquitera. Conviene añadir unas correas de árbol Amazonas Microrope o Adventure Rope para completar el conjunto de acampada.",
+      "queryES": "Amazonas Mosquito Traveller hamaca",
+      "queryUS": "Amazonas Mosquito Traveller hammock"
+    },
+    {
+      "name": "Amazonas Apollo",
+      "badge": "Mejor soporte madera",
+      "bestFor": "Jardines sin árboles que buscan un arco estético para hamacas de 250–340 cm",
+      "capacitySpec": "160 kg",
+      "dimensionsSpec": "357 × 131 × 104 cm",
+      "priceRange": "260–340 € / USD",
+      "keySpecs": [
+        "Madera de picea europea certificada FSC laminada y encolada",
+        "Impregnación en autoclave resistente a intemperie y hongos",
+        "Herrajes galvanizados y cadenas de ajuste rápido",
+        "Peso de la estructura: 22 kg"
+      ],
+      "pros": [
+        "Estética cálida de jardín muy superior al tubo de acero pintado",
+        "Longitud compatible con la mayoría de hamacas individuales y dobles",
+        "Acabado laminado que reduce grietas por cambios de humedad"
+      ],
+      "cons": [
+        "Capacidad limitada a 160 kg (menor que la hamaca Barbados de 200 kg)",
+        "Conviene aplicar aceite para madera una vez al año bajo sol intenso"
+      ],
+      "analysis": "El Amazonas Apollo es el soporte de madera curvada más equilibrado de la marca para patios medianos. Sus 357 cm de longitud total permiten colgar hamacas clásicas como la Barbados o la Salsa EllTex sin que toquen el suelo, ajustando la altura mediante las cadenas incorporadas. Aunque el fabricante ofrece también el Sumo en acero regulable y el Troja para hamacas XL, el Apollo destaca por su estabilidad lateral y su tratamiento en autoclave.",
+      "queryES": "Amazonas Apollo soporte madera hamaca",
+      "queryUS": "Amazonas Apollo wooden hammock stand"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-algodon-brasileno-y-elltex",
+      "heading": "Algodón brasileño vs. tejido EllTex: qué línea Amazonas elegir",
+      "level": 2,
+      "paragraphs": [
+        "Gran parte del catálogo clásico de Amazonas se divide en dos familias textiles muy claras: algodón brasileño puro (o mezcla reciclada de alta densidad de 400 g/m²) y tejido EllTex (Extra Long Lasting Textile), una mezcla patentada de 55 % algodón y 45 % poliéster diseñada para resistir la intemperie. Modelos como la Salsa EllTex o la Paradiso EllTex conservan un tacto muy parecido al algodón natural, pero toleran la lluvia ocasional y la radiación UV mucho mejor que las fibras vegetales puras.",
+        "Si la hamaca va a estar bajo un porche cubierto o la recoges cada tarde, el algodón tradicional de la Barbados o la Palacio ofrece mayor transpirabilidad y suavidad sobre la piel. En cambio, si buscas dejarla instalada en el jardín durante semanas sin preocuparte por un chaparrón veraniego, la gama EllTex evita la aparición prematura de moho y la pérdida de color."
+      ],
+      "bullets": [
+        "Algodón 400 g/m² (Barbados, Palacio, Brasil): máximo confort térmico y tacto natural.",
+        "EllTex (Salsa,Paradiso): secado rápido y alta resistencia a los rayos UV.",
+        "Nailon 210T (Mosquito-Traveller, Silk Traveller): peso de 350–600 g para mochila y viajes."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Si combinas una hamaca Amazonas Barbados (200 kg) con el soporte Apollo (160 kg), la carga máxima segura del conjunto pasa a ser la del componente más bajo: 160 kg."
+      }
+    },
+    {
+      "id": "accesorios-y-soportes-amazonas",
+      "heading": "Cómo encajan sus soportes y accesorios (Sumo, Globo, Koala)",
+      "level": 2,
+      "paragraphs": [
+        "Amazonas diseña sus soportes en paralelo a sus hamacas para evitar incompatibilidades de longitud. En acero tubular, el soporte Sumo es telescópico y regulable entre 270 y 320 cm, pensado para hamacas individuales o dobles compactas hasta 120 kg, mientras que el Madera Apollo (357 cm) y el Olymp (395 cm) cubren hamacas familiares grandes. Para sillas colgantes como la Brasil o la icónica esfera de madera Globo, disponen de pies curvos específicos (Luna y Globo Stand) que no requieren perforar techos.",
+        "En el ámbito infantil, la firma también fabrica la hamaca-cuna Koala con soporte plegable integrado para bebés de 0 a 9 meses, manteniendo los mismos estándares de algodón libre de sustancias nocivas. Si buscas anclajes sin soporte, sus correas Smartrope y T-Strap permiten colgar cualquier modelo entre árboles o columnas sin dañar la corteza."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar con tu modelo Amazonas según espacio y peso",
+    "paragraphs": [
+      "Mide primero la distancia disponible entre puntos de anclaje: las hamacas clásicas sin barra necesitan aproximadamente un 87–90 % de su largo total en distancia horizontal (unos 300 cm para la Barbados). Si vas a usarla entre dos personas de forma habitual, prioriza hamacas de al menos 150 cm de ancho y 200 kg de carga, y verifica si el soporte elegido iguala esa capacidad."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la mejor hamaca Amazonas para dejar fuera todo el verano?",
+      "answer": "La gama con tejido EllTex, como la Amazonas Salsa EllTex o la Paradiso EllTex, es la más recomendable para exterior continuo. Su mezcla de 55 % algodón y 45 % poliéster soporta lluvia ocasional y sol directo sin debilitarse ni enmohecerse tan rápido como el algodón puro."
+    },
+    {
+      "question": "¿Qué diferencia hay entre la Amazonas Barbados y la Palacio?",
+      "answer": "La Barbados es una hamaca clásica sin barra separadora (150 cm de ancho, 340 cm total) que abraza el cuerpo y resulta más económica y fácil de guardar. La Palacio añade barras de madera de 140 cm, tejido jacquard de 160 cm de ancho y remates de macramé para tumbarse en superficie plana."
+    },
+    {
+      "question": "¿Las hamacas Amazonas incluyen cuerdas o soportes para colgarlas?",
+      "answer": "La mayoría de hamacas textiles Amazonas (Barbados, Palacio, Brasil) se venden solo con su bolsa de transporte y sin cuerdas ni mosquetones. Los soportes como el Apollo o el Sumo sí incluyen las cadenas y ganchos necesarios para fijar la hamaca."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-colgantes-clasicas-jardin",
+    "mejores-hamacas-dobles-matrimoniales",
+    "la-siesta-brisa-analisis-opiniones",
+    "amazonas-barbados-analisis-opiniones"
+  ]
+}

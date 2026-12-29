@@ -1,0 +1,256 @@
+{
+  "id": 114,
+  "slug": "amazonas-gigante-familiar-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "hamacas-colgantes-clasicas",
+  "title": "Amazonas Gigante: análisis de la hamaca familiar 3 personas",
+  "metaDescription": "Analizamos la enorme Amazonas Gigante (6 m² de tela, 200 kg): qué espacio mínimo exige en el jardín y si resulta cómoda para toda la familia.",
+  "primaryKeyword": "Amazonas Gigante hamaca",
+  "secondaryKeywords": [
+    "Amazonas Gigante hamaca amazon",
+    "Amazonas Gigante hamaca opiniones",
+    "Amazonas Gigante hamaca medidas",
+    "Amazonas Gigante hamaca precio"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en Amazonas Gigante hamaca con modelos reales de Amazon.",
+  "amazonBrandsModels": [
+    "Amazonas Gigante",
+    "Amazonas Barbados",
+    "La Siesta Brisa Kingsize"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "200 kg",
+    "totalLengthCm": "400 cm totales (tela 280 × 200 cm)",
+    "fabricMaterial": "400 g/m² (85 % algodón reciclado + 15 % poliéster)",
+    "mountType": "2 puntos clásicos (distancia mín. 360 cm)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-29",
+  "publishedAt": "2027-01-29",
+  "updatedAt": "2027-01-29",
+  "readTime": "9 min de lectura",
+  "wordCount": 1728,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Amazonas Gigante hace honor a su nombre con una superficie textil de 280 × 200 cm (400 cm de largo total) y 200 kg de carga máxima, pensada para tumbarse dos adultos con un niño o descansar atravesado como en una cama flotante. Su lona gruesa de 400 g/m² resulta muy acogedora, pero exige al menos 360 cm de separación entre árboles o soportes Kingsize para no arrastrar por el suelo.",
+  "comparisonTable": {
+    "caption": "Comparativa de hamacas familiares y XL: Amazonas Gigante vs Amazonas Barbados vs La Siesta Brisa Kingsize",
+    "headers": [
+      "Modelo",
+      "Dimensiones tela / total",
+      "Tejido",
+      "Carga máx.",
+      "Distancia mínima"
+    ],
+    "rows": [
+      [
+        "Amazonas Gigante",
+        "280 × 200 cm / 400 cm",
+        "85 % algodón reciclado + 15 % poliéster (400 g/m²)",
+        "200 kg",
+        "360 cm"
+      ],
+      [
+        "Amazonas Barbados",
+        "230 × 150 cm / 340 cm",
+        "85 % algodón reciclado + 15 % poliéster (400 g/m²)",
+        "150 kg",
+        "310 cm"
+      ],
+      [
+        "La Siesta Brisa Kingsize",
+        "260 × 180 cm / 400 cm",
+        "100 % polipropileno HamacTex impermeable",
+        "200 kg",
+        "360 cm"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Amazonas Gigante",
+      "badge": "Máxima amplitud",
+      "bestFor": "Familias con niños, parejas altas y jardines amplios que buscan una cama colgante de 2 metros de ancho",
+      "capacitySpec": "200 kg",
+      "dimensionsSpec": "400 cm total (tela 280 × 200 cm)",
+      "priceRange": "75–105 € / USD",
+      "keySpecs": [
+        "Superficie textil descomunal de 280 × 200 cm (~5,6 m² de tela útil)",
+        "Longitud total de extremo a extremo: 400 cm",
+        "Lona pesada de 400 g/m² (85 % algodón reciclado, 15 % poliéster)",
+        "Capacidad máxima certificada: 200 kg (2–3 personas)",
+        "Peso propio: ~2,8 kg con bolsa de tela a juego"
+      ],
+      "pros": [
+        "Sus 200 cm de ancho permiten tumbarse completamente atravesado en perpendicular",
+        "El tejido grueso de 400 g/m² ofrece sensación de firmeza y abrigo sin transparentar",
+        "Excelente relación superficie-precio frente a otras hamacas Kingsize europeas"
+      ],
+      "cons": [
+        "Exige al menos 360 cm libres entre puntos (no cabe en terrazas pequeñas ni soportes estándar)",
+        "Tarda en secar si se moja bajo lluvia por el grosor del algodón"
+      ],
+      "analysis": "La Amazonas Gigante cambia por completo la experiencia habitual de una hamaca doméstica gracias a una cifra clave: sus 200 cm de ancho de tela. En una hamaca doble estándar de 150–160 cm, dos adultos quedan apretados hombro con hombro si intentan tumbarse juntos mucho rato; en la Gigante sobra tela por ambos costados, hasta el punto de poder tumbarse dos adultos cómodamente o sentarse en perpendicular con los pies estirados como en un sofá profundo. Su lona brasileña de 400 g/m² mezcla un 85 % de algodón reciclado suave con un 15 % de poliéster para contener el estiramiento bajo cargas cercanas a los 200 kg. Eso sí, antes de comprarla mide tu jardín: con 400 cm de longitud total necesitas un mínimo de 360 cm entre árboles o un soporte Kingsize largo (como el La Siesta Nautico Kingsize o el Amazonas Apollo), además de altura suficiente en los puntos de anclaje.",
+      "queryES": "Amazonas Gigante hamaca familiar",
+      "queryUS": "Amazonas Gigante family hammock"
+    },
+    {
+      "name": "Amazonas Barbados",
+      "badge": "Alternativa compacta",
+      "bestFor": "Terrazas medianas o parejas que comparten el mismo tejido brasileño de 400 g/m² pero con menor espacio libre",
+      "capacitySpec": "150 kg",
+      "dimensionsSpec": "340 cm total (tela 230 × 150 cm)",
+      "priceRange": "45–65 € / USD",
+      "keySpecs": [
+        "Mismo tejido brasileño de 400 g/m² (85 % algodón reciclado + 15 % poliéster)",
+        "Superficie de 230 × 150 cm (largo total 340 cm)",
+        "Carga máxima: 150 kg",
+        "Distancia mínima de colgado: 310 cm",
+        "Peso: ~1,8 kg"
+      ],
+      "pros": [
+        "Cabe en balcones grandes o soportes dobles estándar desde 310 cm",
+        "Más ligera y manejable para colgar y recoger cada tarde",
+        "Precio notablemente más económico"
+      ],
+      "cons": [
+        "150 kg de carga máxima y 150 cm de ancho resultan justos para dos adultos grandes",
+        "No permite tumbarse atravesado en perpendicular"
+      ],
+      "analysis": "La Amazonas Barbados es la hermana mediana de la Gigante: comparte exactamente la misma lona gruesa de 400 g/m² y la paleta de colores brasileños, pero recorta 50 cm de ancho y 60 cm de largo total. Para una persona sola que busca espacio amplio o una pareja ligera en una terraza de 3,20 metros, la Barbados resulta mucho más práctica y fácil de ubicar. Sin embargo, si tienes hijos que suben contigo a leer cuentos o quieres la sensación de auténtica cama colgante sin apreturas, el salto a la Gigante merece cada euro.",
+      "queryES": "Amazonas Barbados hamaca",
+      "queryUS": "Amazonas Barbados double hammock"
+    },
+    {
+      "name": "La Siesta Brisa Kingsize",
+      "badge": "Alternativa exterior lluvia",
+      "bestFor": "Jardines donde la hamaca familiar se queda colgada todo el verano bajo sol y chaparrones sin recogerla",
+      "capacitySpec": "200 kg",
+      "dimensionsSpec": "400 cm total (tela 260 × 180 cm)",
+      "priceRange": "115–145 € / USD",
+      "keySpecs": [
+        "Fibra técnica HamacTex (100 % polipropileno) impermeable y resistente a rayos UV",
+        "Superficie de 260 × 180 cm (largo total 400 cm)",
+        "Carga máxima certificada: 200 kg",
+        "92 cordones de suspensión colombianos con bordes reforzados",
+        "Secado ultrarrápido tras la lluvia"
+      ],
+      "pros": [
+        "Puede quedarse a la intemperie todo el verano sin pudrirse ni decolorarse",
+        "92 cordones de suspensión que reparten el peso con suavidad superior",
+        "Misma carga de 200 kg y distancia mínima de 360 cm"
+      ],
+      "cons": [
+        "Tacto sintético ligeramente menos cálido que el algodón grueso de Amazonas",
+        "Precio entre un 40 % y 50 % superior al de la Amazonas Gigante"
+      ],
+      "analysis": "La La Siesta Brisa Kingsize es la rival directa en tamaño y capacidad (400 cm de largo, 200 kg), pero diseñada con un enfoque opuesto en material. Mientras que la Amazonas Gigante apuesta por la calidez acogedora del algodón reciclado grueso de 400 g/m² (ideal para porches cubiertos o recogerla si llueve), la Brisa utiliza polipropileno HamacTex pensado para olvidarse de ella en el jardín desde mayo hasta septiembre. Si buscas suavidad textil para tardes secas, gana Amazonas Gigante en precio y amplitud (200 cm frente a 180 cm); si tu jardín tiene riego frecuente o clima lluvioso, la Brisa te ahorrará preocupaciones.",
+      "queryES": "La Siesta Brisa Kingsize",
+      "queryUS": "La Siesta Brisa Kingsize hammock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ergonomia-familiar-posturas-amazonas-gigante",
+      "heading": "Cómo se duerme en una hamaca de 200 cm de ancho: posturas reales",
+      "level": 2,
+      "paragraphs": [
+        "Con 280 cm de largo útil de tela y 200 cm de ancho, la Amazonas Gigante rompe las limitaciones de las hamacas convencionales donde solo puedes colocarte a lo largo. Su enorme anchura permite adoptar tres posturas distintas con total comodidad: en diagonal profunda para una persona alta (quedando prácticamente horizontal como en un colchón firme), en paralelo o en V para dos adultos leyendo juntos, o completamente atravesado en perpendicular para balancearse mirando al jardín con las piernas estiradas.",
+        "En uso familiar con niños pequeños, el ancho extra cumple además una función de seguridad práctica: los bordes altos de la tela envuelven los laterales creando una cuna profunda que dificulta que un niño ruede hacia fuera al moverse, siempre respetando la carga máxima conjunta de 200 kg."
+      ],
+      "bullets": [
+        "Uso individual XL: postura diagonal perfecta para personas de hasta 2,05 m de estatura.",
+        "Uso en pareja: dos adultos descansando lado a lado sin sensación de claustrofobia.",
+        "Uso familiar: espacio amplio para un adulto y uno o dos niños leyendo cuentos."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Al ser tan ancha (200 cm), evita colgar la Amazonas Gigante demasiado baja: el centro de la tela desciende más que en una hamaca individual. Deja los ganchos de fijación al menos a 180 cm del suelo para que al tumbarte dos personas no roce el césped."
+      }
+    },
+    {
+      "id": "espacio-minimo-soportes-compatibles",
+      "heading": "Qué espacio y qué soporte necesitas para sus 400 cm de largo",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente con la Amazonas Gigante es comprarla sin comprobar la distancia entre árboles o intentar montarla en un soporte estándar de 300 cm. Al medir 400 cm de anilla a anilla, la distancia horizontal mínima recomendada entre puntos de fijación es de 360 cm, con una altura de anclaje de al menos 180 cm. Si los árboles están separados 4,5 o 5 metros, necesitarás añadir correas o cuerdas de extensión y subir la altura de amarre en el tronco a unos 210–230 cm.",
+        "Si no tienes árboles y vas a usar un soporte independiente, descarta los chasis compactos de 275–320 cm. Necesitas un soporte de talla Kingsize de entre 390 y 420 cm de largo y 200 kg de capacidad, como el La Siesta Nautico Kingsize o el La Siesta Canoa Kingsize."
+      ],
+      "table": {
+        "caption": "Requisitos de instalación de la Amazonas Gigante según distancia entre puntos",
+        "headers": [
+          "Separación entre árboles / muros",
+          "Altura de anclaje recomendada",
+          "Extensión necesaria por lado",
+          "Compatibilidad"
+        ],
+        "rows": [
+          [
+            "Menos de 350 cm",
+            "—",
+            "—",
+            "Incompatible (elige Barbados de 340 cm)"
+          ],
+          [
+            "360 cm (mínimo exacto)",
+            "180 cm",
+            "Enganche casi directo (10–20 cm)",
+            "Óptimo en jardines medianos"
+          ],
+          [
+            "420 cm",
+            "200 cm",
+            "30–40 cm de correa/cuerda por lado",
+            "Muy cómodo, caída amplia"
+          ],
+          [
+            "500 cm",
+            "225–230 cm",
+            "70–80 cm de correa por lado",
+            "Ideal entre árboles grandes"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuidado-algodon-reciclado-400g",
+      "heading": "Mantenimiento de la lona de 400 g/m² y peso real",
+      "level": 2,
+      "paragraphs": [
+        "Con casi 2,8 kg de peso propio, la Amazonas Gigante no es una hamaca para llevar en la mochila de senderismo, sino una pieza textil pensada para quedarse instalada en el jardín, porche o terraza amplia. La densidad de 400 g/m² aporta una resistencia al desgarro sobresaliente y el 15 % de poliéster integrado ayuda a que no ceda tanto como el algodón puro con el paso de los veranos.",
+        "Para limpiarla tras la temporada, lávala a mano en una bañera grande o en lavadora industrial con agua fría y jabón neutro (en lavadoras domésticas de 6–7 kg entra muy justa por su volumen). Sécala completamente extendida a la sombra antes de guardarla en su funda para evitar manchas de humedad."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre Amazonas Gigante, Amazonas Barbados y La Siesta Brisa Kingsize",
+    "paragraphs": [
+      "Si cuentas con al menos 3,60 metros libres entre árboles o postes y quieres la mayor amplitud posible para compartir con tu pareja o hijos a un precio razonable, la Amazonas Gigante ofrece 200 cm de ancho difíciles de igualar por menos de 100 €.",
+      "Elige la Amazonas Barbados si tu espacio libre está entre 3,10 y 3,50 metros o si la vas a usar principalmente una persona. Por otro lado, si la hamaca va a quedar expuesta a lluvias frecuentes sin recogerla nunca, invierte en la La Siesta Brisa Kingsize de polipropileno HamacTex."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Caben realmente tres personas en la Amazonas Gigante?",
+      "answer": "Sí, siempre que la suma de pesos no supere los 200 kg. Es habitual usarla con dos adultos y un niño sentados o recostados, o con tres niños jugando. Para dormir toda la noche profundamente, resulta ideal para dos adultos."
+    },
+    {
+      "question": "¿Cabe la Amazonas Gigante en un soporte universal Vivere de 277 cm?",
+      "answer": "No. La Amazonas Gigante mide 400 cm de largo total y necesita una distancia mínima de 360 cm entre los ganchos. En un soporte corto de 277 cm la tela arrastraría por el suelo. Necesitas un soporte Kingsize de 395–400 cm."
+    },
+    {
+      "question": "¿Se destiñen los colores de la Amazonas Gigante con el sol?",
+      "answer": "Como en cualquier tejido con un 85 % de algodón teñido, la exposición continua al sol directo durante todo el verano acaba suavizando ligeramente los tonos tras varias temporadas. Colgarla bajo sombra parcial de árboles o recogerla cuando no se usa durante semanas conserva los colores vivos mucho más tiempo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-colgantes-clasicas-jardin",
+    "mejores-hamacas-dobles-matrimoniales",
+    "la-siesta-brisa-analisis-opiniones",
+    "amazonas-barbados-analisis-opiniones"
+  ]
+}

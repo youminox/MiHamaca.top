@@ -1,0 +1,193 @@
+{
+  "id": 236,
+  "slug": "anatomia-hamaca-escalas-brazos-cuerpo-guardacabos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hamacas-colgantes-clasicas",
+  "title": "Partes de una hamaca: cuerpo, brazos, cadejos, escalas y ojo",
+  "metaDescription": "Glosario ilustrado en texto de cada pieza estructural de una hamaca clásica y de camping para diagnosticar desgastes o medidas.",
+  "primaryKeyword": "partes de una hamaca anatomia",
+  "secondaryKeywords": [
+    "partes de una hamaca anatomia guia",
+    "partes de una hamaca anatomia consejos",
+    "partes de una hamaca anatomia paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica sobre partes de una hamaca anatomia en español.",
+  "amazonBrandsModels": [
+    "La Siesta Carolina",
+    "Amazonas Barbados"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "150–200 kg",
+    "totalLengthCm": "280–400 cm",
+    "fabricMaterial": "Algodón / Ripstop 210T",
+    "mountType": "Anatomía estructural completa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-04",
+  "publishedAt": "2027-04-04",
+  "updatedAt": "2027-04-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 1120,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una hamaca clásica se divide en cinco partes estructurales esenciales: el cuerpo (la lona o tejido donde descansa la espalda), las escalas o cabuyeras (las zonas de transición con ojales o nudos), los brazos o cadejos (los cordones que salen hacia los extremos), el ojo o gaza (el bucle final de sujeción) y el guardacabos metálico que evita la fricción directa contra ganchos y mosquetones.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "La Siesta Carolina Hamaca Doble",
+      "badge": "Referencia anatómica",
+      "bestFor": "Ver en directo unos cadejos colombianos bien repartidos y bordes reforzados",
+      "capacitySpec": "160 kg",
+      "dimensionsSpec": "230 × 160 cm (350 cm total)",
+      "priceRange": "85–105 € / USD",
+      "keySpecs": [
+        "76 cordones de suspensión (brazos) por lado",
+        "Ojo cerrado reforzado en cada extremo",
+        "Bordes del cuerpo con doble hilo resistente al desgarro",
+        "Algodón orgánico de fibra larga"
+      ],
+      "pros": [
+        "Reparto uniforme de tensión gracias a la alta densidad de cadejos",
+        "Ojos textiles gruesos que resisten años sin deshilacharse",
+        "Bordes dobles que evitan que la tela ceda en los extremos"
+      ],
+      "cons": [
+        "No incluye guardacabos metálico de serie",
+        "Requiere un espacio mínimo de 310 cm para colgarse"
+      ],
+      "analysis": "La Siesta Carolina es un ejemplo didáctico perfecto de buena anatomía textil. Al incorporar 76 cordones de suspensión en cada extremo, la tensión generada por el peso del cuerpo se distribuye en decenas de puntos diminutos a lo largo del ancho de la tela, evitando que el borde se deforme o se raje. Su ojo cerrado está rematado con un trenzado compacto que soporta el roce continuo sobre ganchos de acero o mosquetones de aluminio.",
+      "queryES": "La Siesta Carolina hamaca doble",
+      "queryUS": "La Siesta Carolina double hammock"
+    },
+    {
+      "name": "La Siesta TreeMount Kit de Fijación Universal",
+      "badge": "Accesorio estructural",
+      "bestFor": "Proteger el ojo de la hamaca y regular la altura sin dañar árboles",
+      "capacitySpec": "200 kg",
+      "dimensionsSpec": "Correas 300 × 4 cm",
+      "priceRange": "22–28 € / USD",
+      "keySpecs": [
+        "2 correas anchas de poliéster de 300 cm",
+        "2 ganchos SmartHook de poliamida reforzada",
+        "Ajuste rápido sin nudos complejos",
+        "Compatible con cualquier ojo o guardacabos"
+      ],
+      "pros": [
+        "Evita el desgaste por abrasión en el ojo de la hamaca",
+        "Cinta de 40 mm que protege la corteza de los árboles",
+        "Permite regular la tensión en segundos"
+      ],
+      "cons": [
+        "Algo más voluminoso que unas correas ultraligeras de camping",
+        "Precio superior a las cintas genéricas de 25 mm"
+      ],
+      "analysis": "Para que los brazos y el ojo de una hamaca clásica duren años, el punto de contacto con el árbol o poste es determinante. El sistema TreeMount de La Siesta sustituye la cuerda abrasiva por una cinta plana de 40 mm y un gancho redondeado SmartHook de poliamida con fibra de vidrio que no muerde ni corta las fibras de algodón del ojo.",
+      "queryES": "La Siesta TreeMount fijacion hamaca",
+      "queryUS": "La Siesta TreeMount hammock strap"
+    }
+  ],
+  "sections": [
+    {
+      "id": "piezas-estructurales-hamaca",
+      "heading": "Desglose técnico de las 5 partes de una hamaca clásica",
+      "level": 2,
+      "paragraphs": [
+        "Conocer la nomenclatura exacta de cada componente permite comparar calidades reales más allá de los colores o del precio. Desde los modelos artesanales sudamericanos hasta las hamacas de acampada en nailon 210T, todas trabajan bajo el mismo principio físico de suspensión catenaria, pero resuelven las uniones de forma distinta.",
+        "En la siguiente tabla resumimos la función mecánica de cada pieza, su nombre habitual en español y qué debes inspeccionar periódicamente para evitar roturas."
+      ],
+      "table": {
+        "caption": "Anatomía estructural de una hamaca y puntos de inspección de desgaste",
+        "headers": [
+          "Parte",
+          "Función mecánica",
+          "Variante clásica vs. camping",
+          "Qué revisar cada temporada"
+        ],
+        "rows": [
+          [
+            "Cuerpo",
+            "Superficie principal que soporta torso y piernas",
+            "Tela de algodón 380–450 g/m² vs. nailon ripstop 210T/70D",
+            "Microcortes, deshilachado en bordes y pérdida de elasticidad"
+          ],
+          [
+            "Escalas / Cabuyera",
+            "Zona de transición entre el ancho del cuerpo y los cordones",
+            "Dobladillo con ojales o malla tejida vs. canal fruncido (gathered-end)",
+            "Costuras sueltas o desgarros en los orificios de entrada"
+          ],
+          [
+            "Brazos / Cadejos",
+            "Conjunto de hilos que transmiten la carga hacia los extremos",
+            "40–80 cordones de algodón vs. bucle continuo (continuous loop) de Dyneema/poliéster",
+            "Hilos rotos por separado, nudos deshechos o tensión desigual"
+          ],
+          [
+            "Ojo / Gaza",
+            "Bucle final donde se engancha el mosquetón o la cuerda de amarre",
+            "Gaza trenzada gruesa vs. lazo de cinta o amsteel",
+            "Abrasión por roce metal-textil y pelusa excesiva en la curva"
+          ],
+          [
+            "Guardacabos",
+            "Pieza metálica o plástica en forma de lágrima dentro del ojo",
+            "Acero inoxidable o latón en modelos náuticos/artesanales; ausente en camping ligero",
+            "Deformación, rebabas cortantes o corrosión en contacto con la fibra"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diferencia-cadejos-bucle-continuo",
+      "heading": "Cadejos tradicionales frente a extremos fruncidos de camping",
+      "level": 2,
+      "paragraphs": [
+        "En las hamacas colombianas y brasileñas, las escalas y los brazos (llamados cadejos en Colombia y Venezuela) forman una red abierta en abanico. Cuantos más cordones individuales salgan de la escala —lo ideal en una hamaca doble son más de 60 por extremo—, mejor se adapta la tela a la curvatura de los hombros y las pantorrillas sin generar pliegues duros.",
+        "En las hamacas de senderismo como las de nailon 210T o 70D no existen cadejos múltiples: el extremo de la tela se dobla formando un canal cosido (gathered-end) por donde pasa un único bucle continuo de poliéster o Dyneema. Es un sistema mucho más ligero y compacto, aunque concentra toda la fricción en ese túnel de tela."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Si notas que un lado de tu hamaca clásica se inclina más que el otro, revisa si algún brazo o cadejo se ha enganchado o acortado con un nudo accidental tras guardarla."
+      }
+    },
+    {
+      "id": "importancia-ojo-guardacabos",
+      "heading": "Por qué el ojo y el guardacabos determinan la vida útil",
+      "level": 2,
+      "paragraphs": [
+        "El ojo soporta el 100 % del peso multiplicado por el ángulo de colgado: si te tumbas con 90 kg en un ángulo muy plano de 15°, cada ojo recibe más de 170 kg de tracción constante. Cuando el ojo de algodón roza directamente contra un gancho de hierro rugoso o un mosquetón con rebabas, las fibras exteriores se cortan poco a poco con el balanceo.",
+        "Añadir un guardacabos liso o interponer un mosquetón de perfil redondeado elimina ese rozamiento destructivo. Si tu hamaca no trae guardacabos metálico, evita colgar el ojo directamente de clavos, tornillos roscados o cadenas sin anilla intermedia."
+      ],
+      "bullets": [
+        "Nunca cuelgues una hamaca de algodón sobre ganchos oxidados o con aristas vivas.",
+        "Mantén los cadejos ordenados y sin giros antes de tensar el ojo.",
+        "En hamacas de camping, revisa que el canal cosido de los extremos no tenga costuras abiertas."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Qué diferencia hay entre los brazos y los cadejos de una hamaca?",
+      "answer": "En la práctica cumplen la misma función de conectar la tela con el ojo final, pero 'brazos' es el término general en español mientras que 'cadejos' se usa específicamente en la tradición colombiana y venezolana para referirse a cada grupo de cordones tejidos a mano."
+    },
+    {
+      "question": "¿Puedo reparar un brazo o cordón roto en una hamaca clásica?",
+      "answer": "Si se rompe uno o dos hilos aislados entre 60 o 70 cordones, puedes anudarlos provisionalmente con un nudo llano o de pescador manteniendo la misma tensión que el resto. Si hay más de tres o cuatro cordones rotos en el mismo lado, conviene retirar la hamaca por seguridad."
+    },
+    {
+      "question": "¿Es obligatorio usar guardacabos en el ojo de la hamaca?",
+      "answer": "No es obligatorio si utilizas mosquetones redondeados lisos o ganchos de poliamida, pero sí es muy recomendable en instalaciones fijas con cadenas metálicas o grilletes para evitar que el metal desgaste el trenzado textil."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-colgantes-clasicas-jardin",
+    "mejores-hamacas-dobles-matrimoniales",
+    "la-siesta-brisa-analisis-opiniones",
+    "amazonas-barbados-analisis-opiniones"
+  ]
+}

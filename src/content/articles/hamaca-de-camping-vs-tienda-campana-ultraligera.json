@@ -1,0 +1,187 @@
+{
+  "id": 224,
+  "slug": "hamaca-de-camping-vs-tienda-campana-ultraligera",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hamacas-camping-mosquitera",
+  "title": "Hamaca de camping vs tienda de campaña: peso, terreno y confort",
+  "metaDescription": "Cuándo gana la hamaca (terreno inclinado, pedregoso o húmedo) y cuándo la tienda sigue siendo insustituible (alta montaña sin árboles).",
+  "primaryKeyword": "hamaca de camping vs tienda de campaña",
+  "secondaryKeywords": [
+    "hamaca de camping vs tienda de campaña guia",
+    "hamaca de camping vs tienda de campaña consejos",
+    "hamaca de camping vs tienda de campaña paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica sobre hamaca de camping vs tienda de campaña en español.",
+  "amazonBrandsModels": [],
+  "hammockSpecBadge": {
+    "capacityKg": "150–200 kg",
+    "totalLengthCm": "290–335 cm",
+    "fabricMaterial": "Nailon ripstop 40D–70D / 210T",
+    "mountType": "2 puntos 30° con correas planas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-29",
+  "publishedAt": "2027-03-29",
+  "updatedAt": "2027-03-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1261,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La hamaca de camping supera a la tienda ultraligera en bosques húmedos, pendientes pronunciadas y suelos pedregosos o encharcados, ofreciendo descanso sin puntos de presión y montaje en menos de cuatro minutos. Sin embargo, la tienda de campaña sigue siendo insustituible por encima de la línea de árboles, en desiertos abiertos o bajo vientos alpinos sostenidos superiores a 60 km/h.",
+  "products": [
+    {
+      "name": "DD Hammocks Frontline Hammock",
+      "badge": "Referencia bushcraft",
+      "bestFor": "Rutas por bosque húmedo que requieren mosquitera integrada y doble capa inferior",
+      "capacitySpec": "125 kg",
+      "dimensionsSpec": "270 × 140 cm",
+      "priceRange": "75–95 € / USD",
+      "keySpecs": [
+        "Tejido poliéster transpirable de doble capa para insertar aislante",
+        "Mosquitera ultradina integrada con arcos extensores",
+        "Peso base de 850 g sin contar el tarp",
+        "Incluye cinchas de suspensión de 10 m en total"
+      ],
+      "pros": [
+        "Permite dormir en suelo o suspendido como refugio bivi si no hay árboles",
+        "Doble fondo que evita que la esterilla se desplace durante la noche",
+        "Muy transpirable frente a la condensación nocturna"
+      ],
+      "cons": [
+        "Más pesada y voluminosa que una hamaca de nailon 40D ultraligera",
+        "Longitud de 270 cm algo justa para personas de más de 1,88 m"
+      ],
+      "analysis": "La DD Frontline Hammock representa el punto de equilibrio clásico para quien pasa de tienda a hamaca sin renunciar a la protección contra insectos. Su doble capa inferior resuelve uno de los problemas habituales del principiante: mantener la esterilla aislante centrada bajo la espalda sin que resbale al girar. Aunque sus 850 g no compiten en ligereza extrema con el nailon 40D, su resistencia mecánica permite usarla incluso sobre lona en el suelo si el campamento queda sin arbolado.",
+      "queryES": "DD Hammocks Frontline Hammock",
+      "queryUS": "DD Hammocks Frontline Hammock"
+    },
+    {
+      "name": "ENO DoubleNest Hammock",
+      "badge": "Ligera y compacta",
+      "bestFor": "Senderismo estival de tres estaciones con tarp independiente",
+      "capacitySpec": "181 kg",
+      "dimensionsSpec": "290 × 192 cm",
+      "priceRange": "70–85 € / USD",
+      "keySpecs": [
+        "Nailon tafetán FreeWave 70D de alta transpirabilidad",
+        "Peso de la tela de 538 g con bolsa de compresión integrada",
+        "Mosquetones de aluminio Wiregate incluidos",
+        "Anchura generosa de 192 cm para postura diagonal cómoda"
+      ],
+      "pros": [
+        "Ocupa el tamaño de un pomelo en la mochila",
+        "Anchura sobresaliente para dormir en diagonal casi en plano",
+        "Secado muy rápido tras lluvia ligera o rocío"
+      ],
+      "cons": [
+        "No incluye correas para árboles ni mosquitera de serie",
+        "Requiere añadir underquilt por debajo de 15 °C"
+      ],
+      "analysis": "La ENO DoubleNest es un estándar entre mochileros que priorizan volumen reducido y montaje rápido con correas Atlas. Sus 192 cm de ancho facilitan la postura diagonal a 20–30 grados respecto al eje central, reduciendo la curvatura lumbar frente a modelos estrechos de 140 cm. Al no incluir mosquitera ni tarp, permite modular el peso exacto según la estación: en verano basta la hamaca y correas (unos 820 g en total), y en primavera se añade un tarp hexagonal silnylon.",
+      "queryES": "ENO DoubleNest Hammock",
+      "queryUS": "ENO DoubleNest Hammock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "peso-real-sistema-completo",
+      "heading": "Peso real y volumen en la mochila: sistema completo vs tienda ultraligera",
+      "level": 2,
+      "paragraphs": [
+        "Comparar únicamente el peso de una hamaca desnuda (500 g) frente a una tienda de campaña (1,1 kg) induce a error. Un sistema de hamaca funcional para tres estaciones exige sumar suspensión, mosquitera, tarp impermeable y aislamiento inferior. En una configuración equilibrada con nailon 70D, tarp hexagonal de 3000 mm y correas de poliéster de 25 mm, el conjunto estructural ronda los 1.150–1.350 g, una cifra prácticamente idéntica a la de una tienda ultraligera de una plaza con varillas de aluminio DAC.",
+        "La diferencia real aparece en el aislamiento térmico cuando las temperaturas caen por debajo de 12 °C. En tienda basta una esterilla hinchable con valor R de 3,5 (unos 450 g), mientras que en hamaca el aire circulante por debajo comprime el saco de dormir y exige un underquilt de plumón o fibra (550–750 g) o una esterilla ancha bien sujeta. Por volumen, la hamaca se divide mejor en bolsas estancas independientes, facilitando el reparto de carga en mochilas de 35 a 45 litros."
+      ],
+      "table": {
+        "caption": "Comparativa técnica: sistema de hamaca 3 estaciones vs tienda ultraligera 1P",
+        "headers": [
+          "Criterio técnico",
+          "Sistema Hamaca 3 estaciones",
+          "Tienda Ultraligera 1P"
+        ],
+        "rows": [
+          [
+            "Peso completo (sin saco)",
+            "1.150 – 1.450 g",
+            "950 – 1.300 g"
+          ],
+          [
+            "Superficie de terreno necesaria",
+            "2 árboles separados 3,5–5 m",
+            "Rectángulo llano de 230 × 120 cm"
+          ],
+          [
+            "Tiempo de montaje con lluvia",
+            "3–4 minutos (tarp primero)",
+            "5–8 minutos"
+          ],
+          [
+            "Resistencia al viento alpino",
+            "Limitada (>55 km/h incómodo)",
+            "Alta (perfil bajo y vientos)"
+          ],
+          [
+            "Aislamiento inferior exigido",
+            "Underquilt o esterilla R>=3",
+            "Esterilla estándar R>=2,5"
+          ],
+          [
+            "Condensación interior",
+            "Mínima (ventilación 360°)",
+            "Moderada a alta en noches frías"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "terreno-inclinado-humedo-pedregoso",
+      "heading": "Ventaja decisiva del terreno: pendientes, raíces y suelo encharcado",
+      "level": 2,
+      "paragraphs": [
+        "En bosque cerrado de media montaña, selva tropical o ribera de río, encontrar un rectángulo de dos metros completamente llano, libre de piedras y sin escorrentías de agua suele consumir más tiempo que la propia instalación del campamento. La hamaca elimina por completo la variable del suelo: puedes dormir suspendido sobre un desnivel del 30 %, encima de maleza húmeda, raíces o barro sin que afecte a la horizontalidad del cuerpo.",
+        "Al quedar elevado entre 45 y 60 cm del suelo, también evitas el contacto directo con garrapatas, hormigas y la humedad ascendente que empapa el suelo de las tiendas durante tormentas intensas. Además, si montas primero el tarp sobre una línea de cresta (ridgeline) tensada entre ambos árboles, dispones de un techo seco inmediato donde colgar la hamaca y el equipo sin mojar ni la tela ni el saco."
+      ],
+      "callout": {
+        "label": "Regla de oro en suspensión",
+        "text": "Mantén las correas formando un ángulo de 30° respecto a la horizontal y una distancia entre árboles de 3,6 a 4,8 m (fórmula aproximada: distancia = 0,87 × largo de hamaca más cinchas). Así evitas sobrecargar los puntos de anclaje."
+      }
+    },
+    {
+      "id": "confort-ergonomia-y-limites-climaticos",
+      "heading": "Ergonomía nocturna y límites donde la tienda es insustituible",
+      "level": 2,
+      "paragraphs": [
+        "El confort de una hamaca depende de su longitud y anchura: un modelo de al menos 300 cm de largo permite tumbarse en diagonal unos 25° respecto al eje, logrando una postura casi plana sin hiperextender las rodillas ni comprimir los hombros. Quienes sufren lumbalgia leve suelen descansar mejor suspendidos al desaparecer los puntos de presión en cadera y hombros que genera cualquier colchoneta fina de trekking.",
+        "No obstante, la tienda recupera la hegemonía absoluta en alta montaña por encima de los 2.000 metros sin arbolado, en estepas abiertas o en playas sin puntos de anclaje sólidos. En condiciones de viento lateral fuerte, un tarp abierto sufre flameo constante y pérdida térmica por convección, mientras que una tienda geodésica o de túnel mantiene una bolsa de aire estanco varios grados más cálida que el exterior."
+      ],
+      "bullets": [
+        "Elige hamaca si tu ruta transcurre por hayedos, pinares, zonas húmedas o terrenos con fuerte pendiente.",
+        "Elige tienda si cruzas puertos alpinos sin árboles, glaciares, desiertos o costas muy expuestas al viento.",
+        "En rutas mixtas de transición, lleva una hamaca de doble capa (como la DD Frontline) capaz de montarse en modo bivi en el suelo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se pasa más frío durmiendo en hamaca que en tienda de campaña?",
+      "answer": "Sí, si no utilizas aislamiento inferior específico. El peso del cuerpo aplasta el plumón o la fibra del saco de dormir contra la tela, anulando su capacidad aislante mientras el aire circula por debajo. Por debajo de 15 °C es imprescindible usar un underquilt exterior o una esterilla aislante dentro de la hamaca."
+    },
+    {
+      "question": "¿Qué longitud mínima debe tener una hamaca para dormir toda la noche?",
+      "answer": "Para uso nocturno continuado conviene elegir hamacas de al menos 290 a 330 cm de largo y 150 cm de ancho. Los modelos cortos de 250 cm obligan a adoptar una curvatura tipo plátano que sobrecarga la zona lumbar y las rodillas tras pocas horas de sueño."
+    },
+    {
+      "question": "¿Puedo acampar con hamaca si llueve fuerte toda la noche?",
+      "answer": "Sí, siempre que combines la hamaca con un tarp rectangular o hexagonal con columna de agua mínima de PU 3000 mm que sobresalga al menos 30 cm por cada extremo. Además, debes añadir anillos o nudos cortagotas (drip lines) en las correas para impedir que el agua resbale hasta la tela."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-camping-ultraligeras",
+    "mejores-hamacas-camping-mosquitera",
+    "eno-doublenest-analisis-opiniones",
+    "dd-frontline-hammock-analisis-opiniones"
+  ]
+}

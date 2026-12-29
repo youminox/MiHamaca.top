@@ -1,0 +1,203 @@
+{
+  "id": 163,
+  "slug": "como-doblar-guardar-hamaca-otono-invierno",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hamacas-con-soporte",
+  "title": "Cómo doblar y guardar tu hamaca en invierno sin moho ni polillas",
+  "metaDescription": "Regla del secado 100% previo, bolsas transpirables de algodón frente al plástico hermético y almacenamiento de soportes exteriores.",
+  "primaryKeyword": "como guardar hamaca en invierno",
+  "secondaryKeywords": [
+    "como guardar hamaca en invierno guia",
+    "como guardar hamaca en invierno consejos",
+    "como guardar hamaca en invierno paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica sobre como guardar hamaca en invierno en español.",
+  "amazonBrandsModels": [
+    "LA SIESTA Brisa Doble",
+    "Vivere UHSDO9"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "120–200 kg",
+    "totalLengthCm": "300–400 cm",
+    "fabricMaterial": "Algodón / HamacTex / Nailon",
+    "mountType": "Desmontaje estacional"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-24",
+  "publishedAt": "2027-02-24",
+  "updatedAt": "2027-02-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1386,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para guardar una hamaca en invierno sin moho ni polillas debes esperar un día seco, comprobar que la tela y los cabos están al 100 % secos tras el lavado, enrollar los cordones por separado para evitar nudos y guardarla en una bolsa de algodón transpirable en un armario interior seco. Nunca uses bolsas de plástico cerradas herméticamente ni la dejes colgada a la intemperie.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "LA SIESTA Brisa Classic Doble (HamacTex)",
+      "badge": "Fácil conservación",
+      "bestFor": "Quienes buscan una hamaca resistente a la humedad que seca rápido antes de guardarla",
+      "capacitySpec": "160 kg",
+      "dimensionsSpec": "350 × 160 cm",
+      "priceRange": "85–105 € / USD",
+      "keySpecs": [
+        "Fibra HamacTex (polipropileno 100 %) hidrófuga",
+        "Secado completo al aire en menos de 45 minutos",
+        "Lavable a máquina en programa delicado a 30 °C",
+        "Incluye bolsa de almacenamiento a juego",
+        "76 cordones de suspensión de alta tenacidad"
+      ],
+      "pros": [
+        "No absorbe humedad ambiental ni atrae polillas",
+        "Mantiene el color intacto tras varias temporadas",
+        "Muy ligera y fácil de plegar sin arrugas permanentes"
+      ],
+      "cons": [
+        "Tacto menos orgánico que el algodón peinado",
+        "No debe exponerse cerca de estufas o radiadores al secar"
+      ],
+      "analysis": "La fibra HamacTex de polipropileno empleada en la LA SIESTA Brisa simplifica enormemente el almacenamiento invernal. A diferencia del algodón grueso, que puede retener humedad residual en los ojales trenzados durante días, el polipropileno apenas retiene agua y resulta inhóspito para hongos y polillas de la ropa. Basta un lavado rápido a 30 °C a finales de septiembre, un secado a la sombra con brisa suave y plegarla en su funda original para encontrarla impecable en primavera.",
+      "queryES": "LA SIESTA Brisa hamaca doble",
+      "queryUS": "LA SIESTA Brisa double hammock"
+    },
+    {
+      "name": "Vivere UHSDO9 Hamaca Doble con Soporte",
+      "badge": "Pack más popular",
+      "bestFor": "Usuarios de jardín y terraza que también necesitan proteger el soporte metálico en invierno",
+      "capacitySpec": "204 kg",
+      "dimensionsSpec": "280 × 160 cm (soporte 274 cm)",
+      "priceRange": "115–145 € / USD",
+      "keySpecs": [
+        "Lona de algodón brasileño transpirable",
+        "Soporte de acero tubular con recubrimiento en polvo",
+        "Bolsa de transporte con cremallera y asas reforzadas",
+        "Montaje en 5 piezas sin herramientas con pasadores",
+        "Tapones protectores de goma en los extremos"
+      ],
+      "pros": [
+        "El soporte se desmonta en 5 minutos para guardarlo",
+        "La bolsa incluida permite almacenar todo el conjunto",
+        "Algodón denso muy cómodo en climas cálidos"
+      ],
+      "cons": [
+        "El algodón tarda hasta 24 horas en secar por completo",
+        "El acero puede oxidarse en las juntas si queda agua dentro"
+      ],
+      "analysis": "El conjunto Vivere UHSDO9 ejemplifica los dos frentes del invernaje: por un lado, su lona de algodón requiere un secado exhaustivo en los extremos trenzados antes de guardarse en la bolsa de nailon; por otro, el bastidor de acero tubular necesita desmontarse, vaciar cualquier condensación interna de los tubos y aplicar una fina película de cera o spray anticorrosivo en los tornillos y orificios de los pasadores antes de almacenarlo en un garaje o trastero.",
+      "queryES": "Vivere UHSDO9 hamaca con soporte",
+      "queryUS": "Vivere double cotton hammock with steel stand"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-secado-previo",
+      "heading": "La regla del secado al 100 % antes del plegado",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al retirar la hamaca al final del verano es doblarla cuando la tela parece seca al tacto pero los cordones trenzados de los extremos aún conservan humedad capilar. Las trenzas de algodón de 8 a 12 mm de grosor funcionan como una esponja: si se guardan con un 5 % de humedad residual, en menos de dos semanas aparecerán manchas negras de moho imposibles de eliminar sin dañar la fibra.",
+        "Antes de guardar la pieza, lávala con agua tibia y jabón neutro para eliminar restos de crema solar, sudor, polen y excrementos de aves, que contienen ácidos orgánicos que atraen insectos y degradan el tejido. Tiéndela extendida a la sombra durante un día entero de viento seco. Comprueba apretando con los dedos la zona del ojal metálico o guarda-cabos; debe sentirse fría pero completamente seca y crujiente."
+      ],
+      "bullets": [
+        "Lava siempre antes de almacenar: los restos de sudor y comida atraen polillas y pececillos de plata.",
+        "Evita el secado a pleno sol intenso durante horas para no resecar ni decolorar fibras naturales.",
+        "Desmonta las barras separadoras de madera si el modelo las incluye y límpialas con un paño seco."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Si vives en una zona costera con humedad relativa superior al 75 %, termina el secado dentro de casa durante 12 horas en una habitación ventilada antes de meter la hamaca en su funda."
+      }
+    },
+    {
+      "id": "tecnica-plegado-sin-enredos",
+      "heading": "Cómo doblar la tela y recoger los cabos sin enredos",
+      "level": 2,
+      "paragraphs": [
+        "Una hamaca clásica sudamericana tiene entre 40 y 80 cordones en cada extremo que se enredan con facilidad si se lanzan sueltos dentro de una bolsa. Para evitar pasar media hora desenredando hilos en primavera, extiende la hamaca en el suelo o sobre una mesa limpia y alisa los brazos de suspensión por separado.",
+        "Toma ambos extremos y átalos suavemente con una cinta de algodón o un trozo de cuerda blanda justo por debajo de los ojales, sin apretar en exceso para no marcar los hilos. Luego dobla el cuerpo de la tela en tercios a lo largo, coloca los extremos doblados hacia el centro sobre la lona y enrolla todo el paquete formando un cilindro compacto. Este sistema evita dobleces agresivos que debilitan el tramado longitudinal."
+      ]
+    },
+    {
+      "id": "bolsas-transpirables-vs-plastico",
+      "heading": "Bolsas transpirables de algodón frente al plástico hermético",
+      "level": 2,
+      "paragraphs": [
+        "Guardar una hamaca de algodón o lona dentro de una bolsa de basura cerrada o una caja de plástico hermética es contraproducente. Los cambios térmicos entre el día y la noche en un trastero o garaje generan microcondensación en el interior del plástico; al no poder evaporarse, esa humedad queda atrapada contra las fibras textiles y dispara la proliferación de hongos y olor a cerrado.",
+        "La opción correcta es utilizar una funda de algodón, lino o tela no tejida transpirable, acompañada si lo deseas de una bolsita de madera de cedro o lavanda seca para repeler polillas de forma natural. Las hamacas sintéticas de nailon 210T o polipropileno toleran mejor sus fundas originales de nailon, siempre que no queden comprimidas bajo objetos pesados durante seis meses."
+      ],
+      "table": {
+        "caption": "Protocolo de almacenamiento invernal según el material de la hamaca y soporte",
+        "headers": [
+          "Material",
+          "Lavado previo",
+          "Contenedor ideal",
+          "Cuidado adicional"
+        ],
+        "rows": [
+          [
+            "Algodón orgánico / lona",
+            "30 °C programa delicado sin suavizante",
+            "Funda de algodón transpirable",
+            "Bolsa de cedro o lavanda antipolillas"
+          ],
+          [
+            "Polipropileno (HamacTex)",
+            "30 °C agua tibia y jabón neutro",
+            "Funda textil o caja ventilada",
+            "Secado rápido en 45 min a la sombra"
+          ],
+          [
+            "Nailon 210T / 70D camping",
+            "A mano en bañera con detergente técnico",
+            "Bolsa de compresión holgada (sin comprimir)",
+            "Revisar costuras triples y mosquetones"
+          ],
+          [
+            "Madera (barras / arcos)",
+            "Paño húmedo y secado inmediato",
+            "Interior seco lejos de radiadores",
+            "Aceite de teca o linaza antes de guardar"
+          ],
+          [
+            "Acero con recubrimiento",
+            "Agua y jabón si hay barro o salitre",
+            "Desmontado en trastero seco",
+            "Retocar arañazos con pintura antioxidante"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "almacenamiento-soportes-exteriores",
+      "heading": "Qué hacer con los soportes de acero y madera en exterior",
+      "level": 2,
+      "paragraphs": [
+        "Si utilizas un soporte metálico universal y no dispones de espacio interior para desmontarlo entero, no basta con cubrirlo con una lona cualquiera. Las fundas impermeables mal ventiladas retienen la condensación del suelo y aceleran la oxidación en las soldaduras inferiores. Si debes dejar el armazón en el jardín, retira al menos los ganchos, cadenas y tornillería de fijación, o rocía las juntas con lubricante seco PTFE.",
+        "En el caso de los arcos de madera laminada de alerce o eucalipto, el invierno húmedo y las heladas nocturnas son su mayor enemigo. La dilatación del agua congelada en las microfisuras puede abrir las láminas encoladas. Siempre que sea posible, desmóntalo, límpialo, aplica una capa fina de aceite protector y guárdalo elevado del suelo sobre dos listones."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar bolas de naftalina para proteger mi hamaca de algodón?",
+      "answer": "No es recomendable porque la naftalina impregna las fibras de algodón con un olor químico muy persistente que resulta difícil de eliminar incluso tras varios lavados en primavera. Es preferible lavar la hamaca antes de guardarla y colocar saquitos de madera de cedro rojo o flores secas de lavanda dentro de la funda transpirable."
+    },
+    {
+      "question": "¿Se estropean las hamacas de nailon si pasan todo el invierno comprimidas en su saquito?",
+      "answer": "Las hamacas de nailon 210T de camping resisten bien el almacenamiento en su bolsa integrada, pero mantener los mosquetones metálicos presionando el mismo pliegue durante cinco meses puede marcar la tela o fatigar las costuras de la cinta. Si la guardas en casa, déjala doblada sin apretar dentro de una funda holgada."
+    },
+    {
+      "question": "¿Cómo quito una pequeña mancha de moho si guardé la hamaca algo húmeda?",
+      "answer": "Saca la hamaca al aire libre, cepilla en seco el polvo superficial y prepara una pasta con bicarbonato sódico y agua tibia o una solución suave de percarbonato de sodio. Aplica sobre la zona afectada, deja actuar 30 minutos a la sombra, aclara con abundante agua limpia y seca por completo antes de volver a guardarla."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-calidad-precio",
+    "mejores-hamacas-con-soporte-jardin-terraza",
+    "mejores-soportes-universales-hamacas",
+    "vivere-uhsdo9-analisis-opiniones"
+  ]
+}

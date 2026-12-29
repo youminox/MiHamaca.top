@@ -1,0 +1,197 @@
+{
+  "id": 33,
+  "slug": "altura-distancia-colgar-hamaca-formula-30-grados",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "anclajes-correas-accesorios",
+  "title": "A qué altura y distancia colgar una hamaca: fórmula de 30°",
+  "metaDescription": "Calcula la separación mínima (largo × 0,87) y altura exacta de los anclajes para lograr la curva en sonrisa de 30° a 45 cm del suelo.",
+  "primaryKeyword": "altura y distancia para colgar una hamaca",
+  "secondaryKeywords": [
+    "altura y distancia para colgar una hamaca guia",
+    "altura y distancia para colgar una hamaca consejos",
+    "altura y distancia para colgar una hamaca paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica sobre altura y distancia para colgar una hamaca en español.",
+  "amazonBrandsModels": [],
+  "hammockSpecBadge": {
+    "capacityKg": "160–200 kg (según anclaje)",
+    "totalLengthCm": "280–400 cm",
+    "fabricMaterial": "Algodón / HamacTex / Nailon",
+    "mountType": "2 puntos a 30° (h ≈ d / 2)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1437,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para colgar una hamaca con ergonomía perfecta, la separación mínima entre puntos de anclaje debe ser el largo total de la hamaca multiplicado por 0,87, y la altura de fijación equivale aproximadamente a la mitad de esa distancia (entre 140 y 175 cm). Así lograrás un ángulo de suspensión de 30 grados y el punto más bajo quedará a unos 45 cm del suelo al sentarte.",
+  "products": [
+    {
+      "name": "La Siesta CasaMount",
+      "badge": "Anclaje pared/techo",
+      "bestFor": "Fijaciones permanentes en hormigón, ladrillo macizo o vigas de madera",
+      "capacitySpec": "200 kg",
+      "dimensionsSpec": "Correa 300 cm + 2 placas SmartHook",
+      "priceRange": "24–32 € / USD",
+      "keySpecs": [
+        "Soporta hasta 200 kg con certificado de seguridad TÜV Rheinland",
+        "Incluye dos placas de anclaje de poliamida reforzada con fibra de vidrio",
+        "Ocho tornillos Fischer y tacos universales UX incluidos",
+        "Regulador patentado SmartHook para ajustar el largo sin hacer nudos",
+        "Válido para pared, techo o viga de madera"
+      ],
+      "pros": [
+        "Permite corregir la altura en segundos cuando cede el algodón nuevo",
+        "Reparte la carga en 4 puntos por placa minimizando el riesgo de holguras"
+      ],
+      "cons": [
+        "No es apto para pladur ni ladrillo hueco sin taco químico específico",
+        "Las correas miden 3 metros cada una; si sobra mucha cinta conviene recogerla"
+      ],
+      "analysis": "Cuando instalas una hamaca entre paredes o bajo un porche, el mayor problema suele ser calcular el punto exacto del taladro y ajustar luego la caída si la tela cede. El kit La Siesta CasaMount resuelve ambos frentes con dos placas multipunto certificadas hasta 200 kg y dos correas regulables mediante su sistema SmartHook. En lugar de deshacer nudos duros bajo tensión, basta deslizar el gancho por la cinta para ganar o soltar centímetros hasta clavar el ángulo de 30 grados.",
+      "queryES": "La Siesta CasaMount kit fijacion hamaca",
+      "queryUS": "La Siesta CasaMount hammock mounting kit"
+    },
+    {
+      "name": "ENO Atlas Hammock Straps",
+      "badge": "Correas para árboles",
+      "bestFor": "Colgar entre árboles separados con ajuste rápido sin nudos",
+      "capacitySpec": "181 kg",
+      "dimensionsSpec": "2 × 274 cm (ancho 25 mm)",
+      "priceRange": "32–40 € / USD",
+      "keySpecs": [
+        "Cinta de poliéster de 25 mm que protege la corteza de los árboles",
+        "30 puntos de anclaje combinados (15 bucles por correa)",
+        "Resistencia conjunta de hasta 181 kg",
+        "Peso ligero de 255 g en bolsa de transporte",
+        "Cero estiramiento bajo carga húmeda"
+      ],
+      "pros": [
+        "Ajuste milimétrico del ángulo de 30° en menos de 30 segundos",
+        "No daña la corteza ni estrangula el tronco como las cuerdas finas"
+      ],
+      "cons": [
+        "Para árboles separados más de 5,5 metros requiere la versión Atlas XL",
+        "No incluye mosquetones (se usan los de la propia hamaca)"
+      ],
+      "analysis": "Si vas a colgar la hamaca entre dos árboles que no están exactamente a la distancia teórica, las ENO Atlas Straps eliminan cualquier cálculo complejo sobre el terreno. Sus 15 bucles cosidos por cada correa permiten compensar troncos situados a 3,5 o 5 metros simplemente enganchando el mosquetón en un ojal más adelantado o atrasado, manteniendo siempre la altura de asiento a 45 cm y la cinta plana contra la corteza.",
+      "queryES": "ENO Atlas Hammock Straps correas arboles",
+      "queryUS": "ENO Atlas Hammock Straps"
+    }
+  ],
+  "sections": [
+    {
+      "id": "formula-087-y-angulo-30-grados",
+      "heading": "La fórmula exacta: largo × 0,87 y regla de la altura mitad",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente al colgar una hamaca es tensarla demasiado entre dos apoyos, buscando que quede casi horizontal como una cama rígida. En física de catenarias, cuanto más plano es el ángulo de suspensión, mayor es la fuerza lateral que tiran las cuerdas hacia dentro: con un ángulo de 15 grados la tensión sobre cada tornillo casi duplica el peso del usuario; con 5 grados se multiplica por más de cinco, arrancando tacos débiles o forzando las costuras.",
+        "El punto dulce ergonómico y mecánico está en los 30 grados respecto a la horizontal. Por trigonometría básica (coseno de 30° ≈ 0,866), la distancia mínima recomendada entre dos puntos de anclaje equivale al largo total de tu hamaca multiplicado por 0,87. Una vez definida esa separación (d), coloca los ganchos a una altura aproximada equivalente a la mitad de esa distancia (h ≈ d / 2) si las cuerdas van directas al anclaje, o ajusta la cuerda extensora si los puntos están más separados."
+      ],
+      "bullets": [
+        "Distancia mínima (d) = Largo total de la hamaca × 0,87.",
+        "Altura de anclaje (h) ≈ Distancia entre apoyos ÷ 2 (mínimo 135–140 cm).",
+        "Altura libre al suelo (con peso encima) = 40 a 50 cm, equivalente a la altura de una silla."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Puedes comprobar el ángulo de 30° sin transportador haciendo el gesto de una pistola con tu mano (pulgar hacia arriba, índice apuntando a la cuerda): el ángulo entre el pulgar y el índice suele rondar los 30–35 grados."
+      }
+    },
+    {
+      "id": "tabla-medidas-hamacas-segun-largo",
+      "heading": "Tabla rápida de distancia y altura según el tamaño de tu hamaca",
+      "level": 2,
+      "paragraphs": [
+        "Para no hacer cuentas cada vez que cambies de ubicación, la siguiente tabla recoge las medidas exactas aplicando la regla de 0,87 y la altura recomendada para las cuatro tallas comerciales más habituales en España y Latinoamérica, desde hamacas de acampada de 280 cm hasta hamacas familiares XL de 400 cm."
+      ],
+      "table": {
+        "caption": "Separación mínima y altura de anclaje recomendada para ángulo de 30°",
+        "headers": [
+          "Tipo y largo total",
+          "Distancia mínima (× 0,87)",
+          "Altura recomendada (d / 2)",
+          "Separación máxima cómoda (con correas)"
+        ],
+        "rows": [
+          [
+            "Individual / Camping (280 cm)",
+            "244 cm",
+            "125–135 cm",
+            "Hasta 450 cm"
+          ],
+          [
+            "Individual clásica (300 cm)",
+            "261 cm",
+            "130–140 cm",
+            "Hasta 480 cm"
+          ],
+          [
+            "Doble estándar (340–350 cm)",
+            "296–305 cm",
+            "150–155 cm",
+            "Hasta 520 cm"
+          ],
+          [
+            "Familiar / King XL (400 cm)",
+            "348 cm",
+            "175–180 cm",
+            "Hasta 580 cm"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "que-hacer-si-los-apoyos-estan-muy-lejos",
+      "heading": "Qué hacer cuando los árboles o paredes están más separados",
+      "level": 2,
+      "paragraphs": [
+        "Rara vez dos árboles en un jardín o dos pilares en una terraza están justo a 300 cm exactos. Si la distancia es mayor (por ejemplo 450 o 500 cm), nunca estires la hamaca para llegar: añade correas extensoras o cuerdas de poliéster de baja elongación en ambos extremos y mantén el ángulo de 30 grados en la prolongación de la línea.",
+        "Al aumentar la distancia manteniendo ese ángulo de 30°, el punto de fijación en la pared o el tronco deberá subir proporcionalmente. Como regla práctica rápida, por cada 100 cm adicionales de separación que cubras con correas respecto al mínimo teórico, sube ambos anclajes unos 30 cm más arriba. De este modo, el vértice inferior de la hamaca seguirá flotando a 45 cm del suelo."
+      ]
+    },
+    {
+      "id": "errores-habituales-y-como-corregirlos",
+      "heading": "Tres errores habituales al colgar una hamaca y cómo evitarlos",
+      "level": 2,
+      "paragraphs": [
+        "El primer error es medir la altura con la hamaca vacía. El algodón nuevo cede entre 10 y 20 cm durante las primeras diez horas de uso, y cualquier tela se hunde otros 15–20 cm cuando te sientas. Deja siempre el centro vacío a unos 65–70 cm del suelo para que al tumbarte baje a los 45 cm ideales.",
+        "El segundo error afecta a las hamacas con barra separadora de madera: al llevar varillas rígidas, deben colgarse algo más tensas (ángulo de 15 a 20 grados, distancia ≈ 0,94 × largo total) porque no requieren tanta holgura diagonal. El tercer fallo es usar cuerda elástica o cordino fino de ferretería en árboles: corta la corteza y se estira con el peso. Utiliza siempre correas planas de poliéster de al menos 25 mm."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist rápido antes de taladrar o atar las correas",
+    "paragraphs": [
+      "Mide siempre la distancia real de muro a muro o de tronco a tronco antes de comprar la hamaca. Si tienes menos de 260 cm libres, descarta las hamacas dobles de 350 cm y busca una hamaca compacta de 280–300 cm o una silla colgante de techo. Si superas los 350 cm, incluye desde el primer día unas correas regulables como las ENO Atlas o un kit con SmartHook como La Siesta CasaMount para no depender de nudos improvisados.",
+      "Antes de perforar una pared, comprueba el material constructivo: hormigón armado y vigas de madera maciza aceptan tirafondos o placas multipunto directamente, mientras que el ladrillo hueco exige tamiz con taco químico. Verifica que los dos puntos queden al mismo nivel usando un nivel láser o de burbuja para evitar deslizarte hacia un extremo mientras descansas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿A qué altura exacta del suelo debe quedar el centro de la hamaca?",
+      "answer": "Cuando estás sentado o tumbado dentro, el punto más bajo de la tela debe quedar entre 40 y 50 cm del suelo (aproximadamente la altura de una silla estándar). Con la hamaca vacía conviene dejarla a unos 65–70 cm para absorber el hundimiento natural de la tela y la ligera elongación de las cuerdas."
+    },
+    {
+      "question": "¿Qué pasa si cuelgo una hamaca de 350 cm en solo 250 cm de espacio?",
+      "answer": "Al faltarle casi 55 cm respecto a su mínimo de 305 cm (350 × 0,87), la hamaca formará una U muy cerrada. Tendrás que subir muchísimo los anclajes para no tocar el suelo y tu espalda quedará excesivamente curvada, impidiendo adoptar la postura diagonal cómoda."
+    },
+    {
+      "question": "¿La fórmula de 0,87 sirve también para hamacas con barra separadora?",
+      "answer": "No exactamente. Las hamacas sin barra (brasileñas y de camping) necesitan esa holgura del 0,87 para tumbarse en diagonal a 30 grados. Las hamacas con barra separadora se cuelgan más planas (entre 15° y 20°), por lo que requieren una distancia aproximada del 0,93 al 0,95 de su largo total."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-anclajes-ganchos-techo-pared-hamaca",
+    "mejores-correas-arboles-tree-straps-hamacas",
+    "la-siesta-casamount-anclaje-pared-techo-analisis",
+    "eno-atlas-hammock-straps-analisis"
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "id": 38,
+  "slug": "como-colgar-hamaca-larga-habitacion-terraza-corta",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hamacas-interior-hogar-infantil",
+  "title": "Cómo colgar una hamaca de 3 o 4 metros en una terraza corta",
+  "metaDescription": "Trucos físicos seguros para elevar los anclajes en ángulo más pronunciado y cuándo conviene cambiar a soporte o silla colgante.",
+  "primaryKeyword": "colgar hamaca larga espacio pequeño",
+  "secondaryKeywords": [
+    "colgar hamaca larga espacio pequeño guia",
+    "colgar hamaca larga espacio pequeño consejos",
+    "colgar hamaca larga espacio pequeño paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica sobre colgar hamaca larga espacio pequeño en español.",
+  "amazonBrandsModels": [
+    "LA SIESTA CasaMount",
+    "LA SIESTA Domingo Silla Colgante"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "130–200 kg",
+    "totalLengthCm": "Adaptar 300–400 cm en 240–290 cm",
+    "fabricMaterial": "Algodón orgánico / HamacTex / Poliéster",
+    "mountType": "Anclaje elevado o silla colgante"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1254,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para colgar una hamaca de 3 o 4 metros en una terraza o habitación corta, debes aprovechar el teorema de Pitágoras: elevando los puntos de anclaje en la pared o anclando al techo, la distancia en línea recta (hipotenusa) aumenta y la hamaca mantiene su comba sin tensarse en exceso. Si dispones de menos de 240 cm entre paredes, conviene cambiar a una silla colgante de un solo punto.",
+  "products": [
+    {
+      "name": "LA SIESTA CasaMount Kit de Fijación Pared/Techo",
+      "badge": "Ajuste rápido sin cuerda extra",
+      "bestFor": "Colgar hamacas largas casi pegadas al anclaje en terrazas cortas",
+      "capacitySpec": "200 kg",
+      "dimensionsSpec": "Gancho SmartHook + cuerda regulable",
+      "priceRange": "28–36 € / USD",
+      "keySpecs": [
+        "Permite enganchar el lazo de la hamaca directamente al gancho",
+        "Placa multipunto apta para pared alta o techo",
+        "Cuerda de 3 m recortable o acortable al mínimo",
+        "Poliamida reforzada con fibra de vidrio",
+        "Certificado de seguridad TÜV"
+      ],
+      "pros": [
+        "Ahorra hasta 40 cm de longitud frente a mosquetones y cadenas largas",
+        "Permite colgar de techo si las paredes laterales no dan",
+        "Desmontaje instantáneo para despejar el balcón"
+      ],
+      "cons": [
+        "En ladrillo hueco hay que cambiar los tacos de plástico por taco químico",
+        "El gancho sobresale unos 5 cm de la pared"
+      ],
+      "analysis": "En una terraza corta o dormitorio estrecho, cada centímetro cuenta. Muchos kits tradicionales añaden un cáncamo largo, un mosquetón y una cadena que roban 25–30 cm por cada lado, dejando sin espacio útil a la hamaca. Con el LA SIESTA CasaMount puedes enganchar directamente el ojo de la hamaca al gancho SmartHook o usar solo unos pocos centímetros de cuerda para salvar el ángulo. Además, como su placa está homologada tanto para pared como para techo, te permite subir los puntos de sujeción todo lo que necesites e incluso pasar de una instalación pared-pared a una pared-techo en diagonal.",
+      "queryES": "LA SIESTA CasaMount kit fijacion",
+      "queryUS": "LA SIESTA CasaMount hammock mount"
+    },
+    {
+      "name": "LA SIESTA Domingo Silla Colgante Outdoor",
+      "badge": "Alternativa para < 240 cm",
+      "bestFor": "Balcones estrechos y terrazas donde no cabe hamaca horizontal",
+      "capacitySpec": "130 kg",
+      "dimensionsSpec": "Tela 130 × 210 cm (1 solo punto de cuelgue)",
+      "priceRange": "95–125 € / USD",
+      "keySpecs": [
+        "Tejido HamacTex de polipropileno resistente a sol y lluvia",
+        "Barra separadora de bambú certificado FSC de 110 cm",
+        "Requiere un único punto de anclaje en techo a ≥ 200 cm de altura",
+        "Quitavueltas giratorio integrado de fábrica",
+        "Lavable a máquina en ciclo delicado"
+      ],
+      "pros": [
+        "Ocupa apenas 1 m² en planta, ideal para balcones pequeños",
+        "El tejido HamacTex seca en minutos tras la lluvia",
+        "Permite estirar las piernas gracias a sus 210 cm de largo de tela"
+      ],
+      "cons": [
+        "No permite dormir completamente tumbado en horizontal",
+        "Requiere techo firme o soporte de pie específico"
+      ],
+      "analysis": "Cuando mides tu terraza y compruebas que tienes menos de 240 cm libres, forzar una hamaca de 3,5 metros acaba en una postura incómoda tipo plátano o en un tirón peligroso sobre las paredes. La alternativa más inteligente es la silla colgante LA SIESTA Domingo. Con un único punto de fijación en el techo del balcón superior, ofrece una tela de 210 cm de largo que permite recostar la espalda y subir las piernas en un espacio mínimo. Su tejido HamacTex aguanta la intemperie todo el verano sin perder color ni acumular moho, resolviendo el problema del espacio corto sin renunciar al balanceo.",
+      "queryES": "LA SIESTA Domingo silla colgante",
+      "queryUS": "LA SIESTA Domingo hammock chair"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-pitagoras-para-ganar-espacio",
+      "heading": "Cómo ganar centímetros usando altura y ángulo diagonal",
+      "level": 2,
+      "paragraphs": [
+        "Según la regla estándar, una hamaca de 320 cm necesita unos 280 cm de distancia horizontal (0,87 × 320 cm) y anclajes a 140 cm del suelo. Si tu terraza o habitación solo mide 250 cm de pared a pared, no puedes simplemente tensar más la hamaca porque multiplicarías la fuerza de arrancamiento y dormirías encorvado.",
+        "La solución física consiste en subir los anclajes por la pared hasta 180–210 cm (o fijarlos directamente en el techo). Al aumentar el cateto vertical del triángulo, la distancia real en diagonal entre los dos ganchos crece, permitiendo que la hamaca caiga con una curva cómoda de 35° a 40° sin tocar el suelo."
+      ],
+      "callout": {
+        "label": "Truco de la diagonal en habitaciones cuadradas",
+        "text": "Si una habitación mide 2,5 × 2,5 metros, sus paredes paralelas son demasiado cortas, pero su diagonal mide 3,53 metros. Colgar la hamaca de esquina a esquina (aprovechando además los pilares estructurales) te regala más de un metro extra."
+      }
+    },
+    {
+      "id": "tabla-alturas-segun-distancia",
+      "heading": "Tabla de alturas recomendadas según la distancia disponible",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a instalar una hamaca clásica sin barra separadora (de 300 a 350 cm de largo total) en un espacio reducido, utiliza esta tabla orientativa para calcular a qué altura debes taladrar los anclajes respecto al suelo."
+      ],
+      "table": {
+        "caption": "Altura de anclaje necesaria según distancia libre entre paredes",
+        "headers": [
+          "Distancia entre paredes",
+          "Largo máx. de hamaca",
+          "Altura de anclaje recomendada",
+          "Viabilidad y consejo"
+        ],
+        "rows": [
+          [
+            "300–320 cm",
+            "350 cm",
+            "150–160 cm",
+            "Óptima (ángulo estándar 30°)"
+          ],
+          [
+            "260–290 cm",
+            "320–340 cm",
+            "175–195 cm",
+            "Buena (subir anclajes para mantener comba)"
+          ],
+          [
+            "240–255 cm",
+            "300 cm",
+            "200–220 cm (o techo)",
+            "Justa; elimina cadenas y engancha directo"
+          ],
+          [
+            "< 235 cm",
+            "No recomendada",
+            "Un solo punto en techo",
+            "Cambia a silla colgante o hamaca en diagonal"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "trucos-para-acortar-hamaca-sin-danarla",
+      "heading": "Cómo acortar los brazos de cuerda de forma segura",
+      "level": 2,
+      "paragraphs": [
+        "Muchas hamacas brasileñas o colombianas traen brazos de cuerda largos que añaden 60 cm por cada extremo a la longitud de la tela. En un espacio corto, puedes ganar entre 20 y 30 cm acortando ligeramente los extremos, pero sin llegar a anudar directamente la tela de algodón.",
+        "La técnica más limpia es hacer un nudo de alondra doble sobre el propio lazo o usar un anclaje cercano al ojo de la hamaca, evitando siempre que la zona ancha de la tela quede demasiado vertical y te cierre como un capullo."
+      ],
+      "bullets": [
+        "Descarta las hamacas con barra separadora de madera en espacios cortos: exigen mucha tensión horizontal y son inestables si se cuelgan en ángulo pronunciado.",
+        "Prescinde de cadenas metálicas extensores; conecta el ojo de la hamaca directo al gancho o mosquetón.",
+        "Si la hamaca tiene cuerdas largas, recoge parte del lazo con un nudo simple de acortamiento (nudo margarita o vuelta mordida) justo antes del gancho.",
+        "Comprueba que al sentarte en el centro de la hamaca la tela quede a 40–45 cm del suelo para no golpear las losetas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo rendirse y elegir una silla colgante o soporte corto",
+    "paragraphs": [
+      "Si tu balcón mide menos de 240 cm de largo y tampoco puedes cruzarlo en diagonal porque es muy estrecho (por ejemplo 220 × 110 cm), intentar meter una hamaca de 3 metros acabará en frustración: tendrás que colgarla tan alta que costará subirse o quedarás demasiado hundido.",
+      "En balcones estrechos, una silla colgante de un solo punto al techo (como la LA SIESTA Domingo) o una silla con soporte compacto ocupa menos de un metro cuadrado de suelo y te da el mismo descanso al aire libre. Otra opción en interiores es usar un solo anclaje de pared y otro en el techo opuesto para aprovechar la máxima diagonal posible."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo colgar una hamaca de 4 metros en una habitación de 3 metros?",
+      "answer": "En línea recta entre dos paredes de 3 metros irás muy justo y tendrás que subir los anclajes por encima de 200 cm. La mejor solución en una habitación de 3 × 3 metros es colgarla en diagonal de esquina a esquina (4,24 metros de luz), donde una hamaca de 4 metros encaja con holgura."
+    },
+    {
+      "question": "¿Por qué no se recomienda acortar una hamaca con barra separadora?",
+      "answer": "Las hamacas con barra separadora están diseñadas para trabajar casi planas y tensas. Si las cuelgas en un espacio corto con los anclajes muy altos y mucho ángulo de caída, el centro de gravedad se vuelve inestable y la barra tiende a volcar al entrar o salir."
+    },
+    {
+      "question": "¿Puedo colgar un extremo de la hamaca en la pared y el otro en el techo?",
+      "answer": "Sí, es una técnica habitual y totalmente segura en espacios cortos o asimétricos, siempre que el anclaje del techo esté en hormigón armado o viga estructural y uses un kit certificado para techo como el CasaMount."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-interior-dormitorio-salon",
+    "la-siesta-joki-nido-colgante-infantil-analisis",
+    "songmics-gdc18w-boho-macrame-analisis",
+    "hamacas-balcones-pequenos-terrazas-estrechas"
+  ]
+}

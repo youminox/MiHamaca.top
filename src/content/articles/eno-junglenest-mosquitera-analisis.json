@@ -1,0 +1,244 @@
+{
+  "id": 74,
+  "slug": "eno-junglenest-mosquitera-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "hamacas-camping-mosquitera",
+  "title": "ENO JungleNest: análisis con mosquitera y ridgeline",
+  "metaDescription": "Análisis técnico de la ENO JungleNest con cuerda estructural integrada, barra separadora de malla y nailon 40D para acampada en bosque.",
+  "primaryKeyword": "ENO JungleNest",
+  "secondaryKeywords": [
+    "ENO JungleNest amazon",
+    "ENO JungleNest opiniones",
+    "ENO JungleNest medidas",
+    "ENO JungleNest precio"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en ENO JungleNest con modelos reales de Amazon.",
+  "amazonBrandsModels": [
+    "ENO JungleNest",
+    "DD Frontline Hammock",
+    "Hennessy Expedition Asym Zip"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "136 kg",
+    "totalLengthCm": "305 × 150 cm",
+    "fabricMaterial": "Nailon 40D NewWave + malla SkyWeave",
+    "mountType": "2 puntos con ridgeline integrada"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-08",
+  "publishedAt": "2027-01-08",
+  "updatedAt": "2027-01-08",
+  "readTime": "8 min de lectura",
+  "wordCount": 1483,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La ENO JungleNest es una de las hamacas de acampada con mosquitera más equilibradas de Amazon gracias a su ridgeline estructural integrada, su barra separadora superior que aleja la malla de la cara y su nailon 40D ligero (567 g). Frente a la DD Frontline resulta más liviana y fácil de tensar sin experiencia previa, aunque soporta 136 kg frente a los 125 kg de DD o los 113 kg de Hennessy Expedition.",
+  "comparisonTable": {
+    "caption": "Comparativa de la ENO JungleNest frente a sus dos rivales directos con mosquitera",
+    "headers": [
+      "Modelo",
+      "Peso total",
+      "Tejido",
+      "Carga máx.",
+      "Dimensiones",
+      "Ridgeline incluida"
+    ],
+    "rows": [
+      [
+        "ENO JungleNest",
+        "567 g",
+        "Nailon 40D ripstop + malla SkyWeave",
+        "136 kg",
+        "305 × 150 cm",
+        "Sí (integrada)"
+      ],
+      [
+        "DD Frontline Hammock",
+        "860 g (solo hamaca)",
+        "Poliéster transpirable doble capa",
+        "125 kg",
+        "270 × 140 cm",
+        "No (requiere montaje)"
+      ],
+      [
+        "Hennessy Expedition Asym Zip",
+        "1.160 g (con tarp y correas)",
+        "Nailon 70D tafetán",
+        "113 kg",
+        "290 × 140 cm",
+        "Sí (integrada)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ENO JungleNest",
+      "badge": "Producto analizado",
+      "bestFor": "Senderistas y campistas que buscan mosquitera retráctil y tensión automática en 305 cm",
+      "capacitySpec": "136 kg",
+      "dimensionsSpec": "305 × 150 cm (peso 567 g)",
+      "priceRange": "110–135 € / USD",
+      "keySpecs": [
+        "Nailon 40D NewWave transpirable con malla anti-insectos SkyWeave desmontable",
+        "Cuerda estructural integrada (ridgeline) que fija la curvatura ergonómica",
+        "Barra separadora superior plegable en el techo de la mosquitera",
+        "Largo de 305 cm por 150 cm de ancho para postura diagonal cómoda",
+        "Bolsillo interior integrado y lazos para colgar equipo o linterna"
+      ],
+      "pros": [
+        "La ridgeline integrada mantiene siempre la misma comba aunque varíe la distancia entre árboles",
+        "La malla se enrolla por completo en un lateral con cremallera curva cuando no hay mosquitos",
+        "Peso contenido de 567 g con mosquetones de aluminio incluidos"
+      ],
+      "cons": [
+        "Correas para árboles (ENO Helios o Atlas) y toldo tarp se compran aparte",
+        "El nailon 40D requiere algo más de cuidado con cremalleras o ramas cortantes que el 70D"
+      ],
+      "analysis": "La gran evolución de la ENO JungleNest frente a las hamacas básicas de viaje está en su ridgeline estructural fija. Quien duerme en hamaca en el bosque sabe que ajustar a ojo la tensión entre dos árboles separados de forma desigual suele acabar en una tela demasiado tensa o en una U incómoda. Al incorporar una cuerda maestra interna de extremo a extremo, la JungleNest garantiza siempre la caída exacta de 30 grados independientemente de si los árboles están a 3,5 o a 4,8 metros. A esto se suma una varilla ligera superior que abre la mosquitera SkyWeave formando un techo amplio: jamás sientes la malla pegada a la frente ni a las rodillas. Si acampas en zonas sin insectos o solo la usas de día, la cremallera perimetral permite guardar toda la red en un lateral. Sus 305 cm de largo superan claramente los 270 cm de la DD Frontline, dando un plus muy agradecido a personas de hasta 1,90 m.",
+      "queryES": "ENO JungleNest hamaca con mosquitera",
+      "queryUS": "ENO JungleNest hammock with bug net"
+    },
+    {
+      "name": "DD Frontline Hammock",
+      "badge": "Rival doble capa",
+      "bestFor": "Buscadores de bushcraft que insertan esterilla aislante entre capas",
+      "capacitySpec": "125 kg",
+      "dimensionsSpec": "270 × 140 cm (peso 860 g)",
+      "priceRange": "75–95 € / USD",
+      "keySpecs": [
+        "Doble capa transpirable con velcro para alojar esterilla aislante",
+        "Mosquitera ultrafina integrada con dos varillas separadoras",
+        "Incluye 10 metros de cinta webbing para colgar de árboles",
+        "Cuatro bolsillos internos de almacenamiento",
+        "Capacidad máxima de 125 kg"
+      ],
+      "pros": [
+        "La doble capa sujeta la esterilla sin que se mueva durante la noche",
+        "Tejido muy robusto y transpirable con excelente relación calidad-precio"
+      ],
+      "cons": [
+        "Largo justo de 270 cm para personas de más de 1,82 m",
+        "Pesa casi 300 g más que la ENO JungleNest y abulta bastante más"
+      ],
+      "analysis": "La DD Frontline Hammock es un clásico del bushcraft europeo gracias a su doble fondo con cierre de velcro pensado para deslizar una esterilla de espuma o hinchable sin que resbale al girar de lado. Frente a la ENO JungleNest resulta más económica y ya trae cintas de suspensión de serie, pero sus 270 cm de longitud quedan más cortos para dormir en diagonal amplia y su peso de 860 g penaliza en rutas de mochila de varios días.",
+      "queryES": "DD Frontline Hammock hamaca mosquitera",
+      "queryUS": "DD Frontline Hammock with mosquito net"
+    },
+    {
+      "name": "Hennessy Expedition Asym Zip",
+      "badge": "Pack completo",
+      "bestFor": "Quienes prefieren comprar hamaca, tarp hexagonal básico y correas en un kit",
+      "capacitySpec": "113 kg",
+      "dimensionsSpec": "290 × 140 cm (peso 1.160 g)",
+      "priceRange": "155–185 € / USD",
+      "keySpecs": [
+        "Diseño asimétrico patentado que facilita tumbarse en diagonal plana",
+        "Incluye toldo rainfly de poliéster 70D y correas protectoras",
+        "Ridgeline estructural con organizador deslizante",
+        "Cremallera lateral YKK de alta resistencia",
+        "Capacidad límite de 113 kg"
+      ],
+      "pros": [
+        "Llega lista para dormir bajo lluvia moderada sin comprar accesorios extra",
+        "Corte asimétrico muy cómodo para quienes duermen de lado"
+      ],
+      "cons": [
+        "Límite de peso justo (113 kg) y mosquitera no desmontable",
+        "El toldo incluido es algo justo ante viento lateral fuerte"
+      ],
+      "analysis": "La Hennessy Expedition Asym Zip juega la baza del todo en uno: en la misma bolsa recibes hamaca, ridgeline, correas y un toldo de lluvia básico. Es una alternativa sólida para iniciarse sin complicaciones, aunque su límite de 113 kg, la imposibilidad de retirar la mosquitera y el peso conjunto de 1.160 g la hacen menos modular que combinar la ENO JungleNest con un tarp 3×3 y correas ultraligeras.",
+      "queryES": "Hennessy Expedition Asym Zip hamaca",
+      "queryUS": "Hennessy Expedition Asym Zip hammock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-la-ridgeline-integrada",
+      "heading": "Por qué la ridgeline integrada cambia la ergonomía nocturna",
+      "level": 2,
+      "paragraphs": [
+        "En una hamaca convencional sin cuerda maestra superior, la forma de la cama depende por completo de la separación entre los árboles y de cuánto aprietes las correas. Si tensas demasiado, la tela se vuelve estrecha y aplasta los hombros; si dejas demasiada holgura, el cuerpo cae en una curva pronunciada que hiperextiende las rodillas tras pocas horas de sueño.",
+        "La ENO JungleNest resuelve esa variable mediante una ridgeline estructural que fija la distancia exacta entre los extremos de la tela en torno al 83 % de su longitud total. Aunque cuelgues las correas más tensas para salvar troncos separados cinco metros, la carga se reparte por la cuerda superior y el paño de nailon 40D conserva siempre la misma profundidad relajada para dormir en diagonal."
+      ],
+      "bullets": [
+        "Permite colgar la mochila ligera o frontal del cordón superior sin forzar la tela.",
+        "Mantiene la altura constante de la barra separadora sobre la cara.",
+        "Reduce drásticamente el tiempo de ajuste al llegar al campamento al anochecer."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Si usas underquilt en noches frescas de primavera u otoño, la ridgeline fija de la JungleNest evita que la hamaca se estire de más y comprima el plumón inferior."
+      }
+    },
+    {
+      "id": "nailon-40d-y-malla-skyweave",
+      "heading": "Nailon 40D NewWave y mosquitera SkyWeave: ligereza frente a durabilidad",
+      "level": 2,
+      "paragraphs": [
+        "Para rebajar el peso hasta los 567 gramos manteniendo 305 cm de longitud, ENO sustituye el clásico tafetán 70D de la DoubleNest por nailon ripstop 40D NewWave. Al tacto es más fino, suave y compresible en la mochila, sin perder resistencia estructural gracias al entramado antidesgarro y a los 136 kg de capacidad certificada.",
+        "La malla SkyWeave ofrece una densidad suficiente para bloquear mosquitos, jejenes y garrapatas sin ahogar la ventilación en noches húmedas de verano. Como detalle práctico, su cremallera bidireccional corre con fluidez incluso desde dentro con una sola mano, y la varilla plegable integrada evita que necesites atar cordones adicionales hacia el toldo para levantar el techo."
+      ],
+      "table": {
+        "caption": "Especificaciones reales de la ENO JungleNest en ruta",
+        "headers": [
+          "Parámetro técnico",
+          "Dato medido / oficial",
+          "Impacto práctico en acampada"
+        ],
+        "rows": [
+          [
+            "Largo útil × Ancho",
+            "305 × 150 cm",
+            "Diagonal plana cómoda hasta 1,90 m de estatura"
+          ],
+          [
+            "Peso en bolsa",
+            "567 g (con mosquetones)",
+            "Ahorra ~300 g frente a hamacas de doble capa"
+          ],
+          [
+            "Tejido principal",
+            "Nailon 40D NewWave ripstop",
+            "Secado rápido y alta transpirabilidad"
+          ],
+          [
+            "Capacidad máxima",
+            "136 kg",
+            "Uso individual amplio con saco y ropa de abrigo"
+          ]
+        ]
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué necesitas añadir para completar tu equipo con la ENO JungleNest",
+    "paragraphs": [
+      "Recuerda que la ENO JungleNest se vende como cuerpo de hamaca con mosquitera y mosquetones, pero no incluye correas de árbol ni toldo impermeable. Para mantener el conjunto ligero, combínala con unas correas ENO Helios (122 g) o unas Wise Owl / ENO Atlas si prefieres ajuste por bucles rápidos sin nudos.",
+      "Si vas a pernoctar con previsión de lluvia o viento en montaña, añade un tarp de al menos 300 × 300 cm (o un toldo hexagonal de 330 cm de largo de cumbrera) para cubrir por completo los 305 cm de la hamaca sin que entre agua por las cabezas. Por debajo de 15 °C nocturnos, el nailon 40D deja pasar el aire frío por la espalda, por lo que una esterilla aislante o un underquilt específico serán imprescindibles."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La ENO JungleNest incluye correas para colgarla de los árboles?",
+      "answer": "No. La ENO JungleNest incluye los mosquetones de aluminio en los extremos, la ridgeline y la varilla de la mosquitera, pero debes comprar aparte unas correas protectoras de corteza como las ENO Atlas Straps, ENO Helios o Wise Owl Tree Straps."
+    },
+    {
+      "question": "¿Pueden dormir dos personas en la ENO JungleNest?",
+      "answer": "No está pensada para dormir dos adultos. Aunque mide 150 cm de ancho, su capacidad máxima es de 136 kg y la ridgeline con mosquitera cerrada está diseñada para el descanso individual ergonómico. Para uso ocasional sentado en pareja sin cerrar la red sí aguanta si no se supera el límite."
+    },
+    {
+      "question": "¿Se puede desmontar por completo la mosquitera de la JungleNest?",
+      "answer": "La malla permanece cosida a un lateral mediante la cremallera curva, pero se abre por completo y se recoge dentro de su funda o enrollada a un lado en segundos, dejándote la hamaca totalmente despejada para usarla durante el día."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-camping-ultraligeras",
+    "mejores-hamacas-camping-mosquitera",
+    "eno-doublenest-analisis-opiniones",
+    "dd-frontline-hammock-analisis-opiniones"
+  ]
+}

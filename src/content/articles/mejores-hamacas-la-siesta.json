@@ -1,0 +1,272 @@
+{
+  "id": 209,
+  "slug": "mejores-hamacas-la-siesta",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "hamacas-colgantes-clasicas",
+  "title": "Mejores hamacas, sillas y soportes La Siesta: qué gama elegir",
+  "metaDescription": "Guía completa del catálogo La Siesta en Amazon: diferencias entre Modesta, Carolina, Brisa, Alabama, Domingo, Habana, Colibri, Joki y Nautico.",
+  "primaryKeyword": "hamacas La Siesta",
+  "secondaryKeywords": [
+    "hamacas La Siesta amazon",
+    "hamacas La Siesta opiniones",
+    "hamacas La Siesta medidas",
+    "hamacas La Siesta precio"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) centrada en hamacas La Siesta con modelos reales de Amazon.",
+  "amazonBrandsModels": [
+    "La Siesta Modesta",
+    "La Siesta Brisa",
+    "La Siesta Domingo",
+    "La Siesta Colibri 3.0",
+    "La Siesta Nautico"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "120–200 kg según modelo",
+    "totalLengthCm": "300–350 cm (soportes hasta 400 cm)",
+    "fabricMaterial": "Algodón orgánico GOTS / HamacTex / Nailon paracaídas",
+    "mountType": "Árboles / Soporte Nautico / Anclaje techo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-21",
+  "publishedAt": "2027-03-21",
+  "updatedAt": "2027-03-21",
+  "readTime": "9 min de lectura",
+  "wordCount": 1814,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El catálogo de La Siesta destaca por dividir sus hamacas según el tejido y el uso: si buscas suavidad interior o porche protegido, la gama de algodón orgánico GOTS (Modesta y Habana) es imbatible; si la hamaca va a estar fija en jardín bajo sol y lluvia, elige fibra sintética HamacTex (Brisa y silla Domingo); para viajar ultraligero opta por la Colibri 3.0 y como soporte universal regulable el Nautico.",
+  "comparisonTable": {
+    "caption": "Comparativa de las principales gamas La Siesta en Amazon",
+    "headers": [
+      "Modelo La Siesta",
+      "Categoría",
+      "Material principal",
+      "Carga máx.",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "La Siesta Modesta",
+        "Hamaca clásica doble",
+        "Algodón orgánico GOTS",
+        "160 kg",
+        "Interior y porche cubierto"
+      ],
+      [
+        "La Siesta Brisa",
+        "Hamaca clásica doble/king",
+        "HamacTex (polipropileno)",
+        "160–200 kg",
+        "Exterior permanente (lluvia y sol)"
+      ],
+      [
+        "La Siesta Domingo",
+        "Silla colgante Comfort",
+        "HamacTex impermeable",
+        "130 kg",
+        "Balcón, terraza y jardín"
+      ],
+      [
+        "La Siesta Colibri 3.0",
+        "Hamaca de viaje",
+        "Nailon trilobal transpirable",
+        "180 kg",
+        "Camping, trekking y playa"
+      ],
+      [
+        "La Siesta Nautico",
+        "Soporte universal acero",
+        "Acero con recubrimiento polvo",
+        "160 kg",
+        "Jardín sin árboles (hasta 360 cm)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "La Siesta Modesta",
+      "badge": "Mejor en algodón orgánico",
+      "bestFor": "Quienes buscan máxima suavidad natural en interiores, porches cubiertos o dormitorios.",
+      "capacitySpec": "160 kg",
+      "dimensionsSpec": "230 × 160 cm (largo total 350 cm)",
+      "priceRange": "85–115 € / USD",
+      "keySpecs": [
+        "100% algodón orgánico certificado GOTS sin blanquear ni teñir químicamente",
+        "Tejido colombiano tradicional con orillo doble antidesgarro",
+        "76 cordones de suspensión por lado para reparto uniforme del peso",
+        "Lavable a máquina a 30 °C en programa delicado"
+      ],
+      "pros": [
+        "Tacto extremadamente suave y transpirable sobre la piel",
+        "Los 76 cabos eliminan puntos de presión en espalda y hombros",
+        "Ancho real de 160 cm ideal para acostarse en diagonal o en pareja"
+      ],
+      "cons": [
+        "No tolera quedarse mojada a la intemperie durante semanas",
+        "Solo disponible en tonos crudos naturales sin estampados"
+      ],
+      "analysis": "La Siesta Modesta representa la esencia de la hamaca colombiana tradicional fabricada bajo estándares ecológicos GOTS. Al no estar teñida ni blanqueada, conserva las fibras largas del algodón orgánico intactas, lo que se traduce en un tejido de 278 g/m² muy resistente al uso diario. Su gran diferencia frente a modelos económicos radica en el número de cordones de suspensión (76 en la versión doble) y en los bordes reforzados: la tela se adapta al contorno del cuerpo sin crear bolsas incómodas. Es la elección perfecta para salones o terrazas techadas, pero conviene guardarla si amenaza tormenta.",
+      "queryES": "La Siesta Modesta hamaca",
+      "queryUS": "La Siesta Modesta organic cotton hammock"
+    },
+    {
+      "name": "La Siesta Brisa",
+      "badge": "Mejor para exterior permanente",
+      "bestFor": "Jardines expuestos al sol directo, piscinas o zonas húmedas donde la hamaca se queda montada.",
+      "capacitySpec": "160 kg (Doble) / 200 kg (Kingsize)",
+      "dimensionsSpec": "230 × 160 cm (Doble) / 260 × 180 cm (King)",
+      "priceRange": "80–120 € / USD",
+      "keySpecs": [
+        "Fibra HamacTex (100% polipropileno) de secado ultrarrápido",
+        "Alta resistencia a radiación UV sin decoloración prematura",
+        "Orillo reforzado con doble trama en los bordes longitudinales",
+        "Tacto similar al algodón pese a ser fibra sintética"
+      ],
+      "pros": [
+        "Puede mojarse junto a la piscina o bajo lluvia sin pudrirse ni coger moho",
+        "Seca en menos de 30 minutos al sol tras un chaparrón",
+        "Disponible en tamaño Kingsize de 180 cm de ancho para dos adultos altos"
+      ],
+      "cons": [
+        "Algo menos suave que el algodón puro al contacto directo sin camiseta",
+        "Genera algo más de electricidad estática en ambientes muy secos"
+      ],
+      "analysis": "Si quieres instalar la hamaca en mayo y no recogerla hasta octubre, la La Siesta Brisa es la apuesta segura del catálogo. Su tejido HamacTex ha sido desarrollado específicamente para imitar la textura agradable del algodón manteniendo las propiedades hidrofóbicas del polipropileno. El agua no penetra en el núcleo de la fibra, por lo que no se vuelve pesada ni desarrolla manchas negras de humedad. Mientras que la gama Carolina ofrece diseños coloridos en algodón clásico y la Alabama añade acolchado con barra americana, la Brisa gana por durabilidad real a la intemperie.",
+      "queryES": "La Siesta Brisa hamaca",
+      "queryUS": "La Siesta Brisa outdoor hammock"
+    },
+    {
+      "name": "La Siesta Domingo",
+      "badge": "Mejor silla colgante exterior",
+      "bestFor": "Balcones urbanos, porches o jardines que buscan una silla colgante cómoda todo el año.",
+      "capacitySpec": "130 kg",
+      "dimensionsSpec": "Tela 155 × 115 cm (barra bambú 110 cm)",
+      "priceRange": "95–130 € / USD",
+      "keySpecs": [
+        "Tejido HamacTex resistente al agua, rayos UV y suciedad",
+        "Barra separadora de bambú certificado FSC de 110 cm con pivote giratorio integrado",
+        "Eslabón giratorio de acero inoxidable que evita que las cuerdas se retuerzan",
+        "Altura mínima de suspensión recomendada: 200 cm"
+      ],
+      "pros": [
+        "El pivote giratorio superior permite rotar 360° sin enredar la cuerda",
+        "Tamaño Comfort suficientemente largo para apoyar también la cabeza",
+        "Apta para exteriores húmedos o balcones sin cubrir"
+      ],
+      "cons": [
+        "No incluye cojines ni gancho de fijación al techo",
+        "Precio superior frente a sillas genéricas de algodón"
+      ],
+      "analysis": "Dentro de las sillas colgantes de La Siesta, la Domingo equivale a la Brisa en resistencia exterior, mientras que la Habana es su hermana en algodón orgánico para interiores y la Joki está diseñada como nido infantil. La Domingo destaca por incorporar un eslabón giratorio integrado de serie bajo la anilla superior: puedes girar sobre ti mismo sin que los cordones se retuerzan ni sufran desgaste por torsión. Con 155 cm de fondo de tela, permite estirar la espalda mucho mejor que las sillas estándar de 100 cm.",
+      "queryES": "La Siesta Domingo silla colgante",
+      "queryUS": "La Siesta Domingo hanging chair"
+    },
+    {
+      "name": "La Siesta Colibri 3.0",
+      "badge": "Mejor hamaca de viaje",
+      "bestFor": "Excursionistas, viajeros en furgoneta camper o escapadas a la playa con peso mínimo.",
+      "capacitySpec": "180 kg",
+      "dimensionsSpec": "300 × 170 cm (700 g con correas)",
+      "priceRange": "65–85 € / USD",
+      "keySpecs": [
+        "Nailon paracaídas trilobal fino, fresco y transpirable",
+        "Sistema EasyAdjust integrado con dos correas de poliéster de 3,2 m",
+        "Ganchos ultraligeros CrocodileHook de aluminio aeronáutico",
+        "Bolsa lateral cosida que sirve de funda de transporte y bolsillo"
+      ],
+      "pros": [
+        "Incluye sistema completo de suspensión respetuoso con los árboles (4 cm de ancho)",
+        "Los 170 cm de ancho en versión doble permiten postura diagonal cómoda",
+        "Se monta y regula en altura en menos de un minuto sin hacer nudos"
+      ],
+      "cons": [
+        "No incluye mosquitera integrada para pernoctar en zonas de insectos",
+        "Con 700 g totales es algo más pesada que modelos minimalistas de 300 g sin correas"
+      ],
+      "analysis": "La tercera generación de la La Siesta Colibri resuelve el principal inconveniente de muchas hamacas de viaje baratas: la suspensión. En lugar de cuerdas finas que dañan los árboles, trae de serie correas planas anchas y ganchos de aluminio CrocodileHook muy fáciles de ajustar con una mano. Su nailon trilobal ofrece una transpiración excelente en climas cálidos y se pliega hasta ocupar el tamaño de un neceser pequeño. Es una hamaca pensada para viajar ligero sin renunciar al ancho generoso de 170 cm.",
+      "queryES": "La Siesta Colibri 3.0",
+      "queryUS": "La Siesta Colibri 3.0 travel hammock"
+    },
+    {
+      "name": "La Siesta Nautico",
+      "badge": "Mejor soporte metálico regulable",
+      "bestFor": "Terrazas o césped sin árboles donde se necesita colgar hamacas individuales o dobles de 300 a 360 cm.",
+      "capacitySpec": "160 kg",
+      "dimensionsSpec": "320–365 × 115 × 110–130 cm",
+      "priceRange": "140–175 € / USD",
+      "keySpecs": [
+        "Acero tubular con recubrimiento en polvo resistente a intemperie",
+        "Longitud y altura ajustables mediante sistema Plug & Tube",
+        "Compatible con hamacas clásicas La Siesta individuales y dobles",
+        "Peso estructural de 22 kg que aporta gran estabilidad lateral"
+      ],
+      "pros": [
+        "El peso de 22 kg evita que el soporte vuelque o baile con viento fuerte",
+        "Permite regular la altura y la tensión para distintas longitudes de hamaca",
+        "Montaje sin tornillería compleja mediante pasadores de bloqueo"
+      ],
+      "cons": [
+        "No admite hamacas Kingsize de 400 cm (para esas existe el modelo Canoa o Madera)",
+        "Su peso exige moverlo entre dos personas si está montado"
+      ],
+      "analysis": "El soporte La Siesta Nautico es el complemento de acero más equilibrado de la marca para hamacas como la Modesta o la Brisa Doble. A diferencia de soportes ligeros de 10 kg que flexan cuando te tumbas con fuerza, sus tubos gruesos y 22 kg de masa ofrecen una base sólida y silenciosa. Permite ajustar la distancia entre ganchos hasta 365 cm, logrando el ángulo de caída de 30° necesario para descansar sin tensar en exceso las vértebras lumbares.",
+      "queryES": "La Siesta Nautico soporte hamaca",
+      "queryUS": "La Siesta Nautico hammock stand"
+    }
+  ],
+  "sections": [
+    {
+      "id": "guia-rapida-familias-la-siesta",
+      "heading": "Cómo entender los nombres del catálogo La Siesta (Carolina, Alabama, Habana, Joki)",
+      "level": 2,
+      "paragraphs": [
+        "La nomenclatura de La Siesta puede resultar confusa al principio, pero sigue una lógica muy clara según formato y tejido. En hamacas clásicas sin barra, la Modesta usa algodón orgánico sin teñir, la Carolina emplea algodón colombiano tradicional en colores vivos y la Brisa utiliza fibra sintética HamacTex para exterior. Si prefieres hamacas con barra separadora y cuerpo acolchado tipo americano, esa línea corresponde al modelo Alabama.",
+        "En sillas colgantes se repite exactamente el mismo patrón: la Habana es la versión en algodón orgánico pensada para interiores, la Domingo es su equivalente impermeable en HamacTex, y la gama Joki corresponde a sillas nido cerradas para niños con cojín grande inferior. Para colgarlas sin dañar paredes ni troncos, La Siesta comercializa también sus kits dedicados CasaMount (techo/pared) y TreeMount (árboles)."
+      ]
+    },
+    {
+      "id": "tallas-single-double-kingsize",
+      "heading": "Tallas Single, Double y Kingsize: no compres por peso sino por estatura",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más frecuentes al elegir una hamaca La Siesta es comprar la talla Single (140 cm de ancho) pensando que basta para una sola persona. En hamacas colombianas sin barra, la comodidad real depende de poder recostarse en diagonal respecto al eje central; para lograr una espalda plana, los 160 cm de ancho de la talla Double son mucho más recomendables incluso si siempre la usas solo.",
+        "La talla Kingsize (180 cm de ancho y 400 cm de largo total) está pensada tanto para parejas como para personas de más de 1,85 m de estatura, pero exige una separación mínima de 360 cm entre anclajes o un soporte de gran tamaño como el Canoa de madera. Antes de decidir talla, mide siempre la distancia disponible en tu terraza."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Todas las hamacas La Siesta de algodón o HamacTex tienen un margen de elasticidad inicial del 5% al 8% durante las primeras semanas de uso; deja margen de regulación en la cuerda para subirla unos centímetros tras el primer mes."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar con tu La Siesta según dónde la vayas a colgar",
+    "paragraphs": [
+      "El primer filtro es la exposición climática: si la hamaca va bajo techo, en un porche cerrado o dentro de casa, el algodón orgánico GOTS de la Modesta o la silla Habana ofrece un tacto insuperable. En cambio, si va a recibir sol intenso, rocío matinal o lluvia de verano junto a la piscina, la fibra HamacTex de la Brisa o la silla Domingo amortiza cada euro al no pudrirse ni perder color.",
+      "El segundo filtro es el espacio y el sistema de anclaje. Con dos árboles a 3,5 metros tienes libertad total; si careces de ellos en el jardín, el soporte Nautico de acero cubre hamacas hasta talla Double con total seguridad. Y si tu espacio es un balcón urbano de apenas un metro cuadrado, la silla colgante Domingo con su pivote giratorio aprovecha cada centímetro sin renunciar al confort."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia real entre La Siesta Carolina y La Siesta Brisa?",
+      "answer": "Ambas comparten diseño colombiano, dimensiones y capacidad de carga, pero cambian en el material. La Carolina está tejida en algodón puro para ofrecer máxima suavidad en porches cubiertos o interiores, mientras que la Brisa usa fibra sintética HamacTex resistente a la lluvia, el moho y los rayos UV para exterior permanente."
+    },
+    {
+      "question": "¿Qué distancia necesito para colgar una La Siesta Double de 350 cm?",
+      "answer": "Siguiendo la regla ergonómica de suspensión a 30°, una hamaca de 350 cm de longitud total necesita aproximadamente 310 cm de distancia horizontal entre puntos de anclaje y una altura de fijación de unos 145–155 cm para que el punto más bajo quede a 40–50 cm del suelo al sentarte."
+    },
+    {
+      "question": "¿Las hamacas La Siesta incluyen cuerdas o ganchos de fijación?",
+      "answer": "Solo la gama de viaje Colibri 3.0 incluye correas y ganchos de serie. Las hamacas clásicas (Modesta, Brisa, Carolina) y sillas colgantes (Domingo, Habana) se venden únicamente con sus bucles textiles integrados; deberás añadir el kit TreeMount para árboles o CasaMount para pared/techo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-colgantes-clasicas-jardin",
+    "mejores-hamacas-dobles-matrimoniales",
+    "la-siesta-brisa-analisis-opiniones",
+    "amazonas-barbados-analisis-opiniones"
+  ]
+}

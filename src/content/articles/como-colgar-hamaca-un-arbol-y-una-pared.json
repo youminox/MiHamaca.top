@@ -1,0 +1,189 @@
+{
+  "id": 82,
+  "slug": "como-colgar-hamaca-un-arbol-y-una-pared",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "anclajes-correas-accesorios",
+  "title": "Cómo colgar una hamaca con un solo árbol y una pared o poste",
+  "metaDescription": "Cómo nivelar alturas asimétricas, compensar distancias largas con correas extensoras y repartir la carga lateral con seguridad.",
+  "primaryKeyword": "colgar hamaca un arbol y una pared",
+  "secondaryKeywords": [
+    "colgar hamaca un arbol y una pared guia",
+    "colgar hamaca un arbol y una pared consejos",
+    "colgar hamaca un arbol y una pared paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica sobre colgar hamaca un arbol y una pared en español.",
+  "amazonBrandsModels": [],
+  "hammockSpecBadge": {
+    "capacityKg": "160–200 kg",
+    "totalLengthCm": "300–550 cm (con extensor)",
+    "fabricMaterial": "Correa poliéster + Acero Inox 304",
+    "mountType": "Mixto: Tree Strap + Placa pared"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-12",
+  "publishedAt": "2027-01-12",
+  "updatedAt": "2027-01-12",
+  "readTime": "7 min de lectura",
+  "wordCount": 1416,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí puedes colgar una hamaca combinando un árbol y una pared o poste, siempre que ambos puntos queden al mismo nivel horizontal, uses una correa ancha protectora en el tronco y un anclaje multipunto o taco químico en el muro para soportar la tracción lateral. Si el árbol supera los 3,5 metros de distancia, añade una cuerda o correa extensora manteniendo el ángulo de 30°.",
+  "products": [
+    {
+      "name": "La Siesta TreeMount",
+      "badge": "Fijación árbol sin daños",
+      "bestFor": "Anclar el extremo del árbol con regulación continua y cero daño a la corteza",
+      "capacitySpec": "200 kg",
+      "dimensionsSpec": "Correa 300 cm × 40 mm",
+      "priceRange": "20–28 € / USD",
+      "keySpecs": [
+        "Cinta extra ancha de 40 mm en poliéster de alta tenacidad",
+        "Capacidad de carga certificada de 200 kg (TÜV Rheinland)",
+        "Incluye gancho SmartHook de poliamida reforzada con fibra de vidrio",
+        "Longitud útil de 300 cm por correa para rodear troncos gruesos",
+        "Resistente a radiación UV y lluvia"
+      ],
+      "pros": [
+        "Los 40 mm de ancho reparten la presión en troncos jóvenes o corteza blanda",
+        "El SmartHook permite subir o bajar el extremo del árbol en segundos para nivelar con la pared"
+      ],
+      "cons": [
+        "En este montaje mixto te sobrará la segunda correa de árbol del pack como repuesto",
+        "No incluye placa metálica para el lado de la pared"
+      ],
+      "analysis": "Al montar una hamaca entre un árbol y una fachada, el lado del árbol suele tener variaciones de diámetro y posibles desniveles respecto al suelo del porche. La correa La Siesta TreeMount destaca por su anchura de 40 mm —muy superior a las cintas finas de 20 mm— y por el regulador SmartHook integrado, que permite compensar centímetros de altura al instante hasta dejar el extremo vegetal exactamente a la misma cota que el gancho de la pared.",
+      "queryES": "La Siesta TreeMount correa arbol hamaca",
+      "queryUS": "La Siesta TreeMount tree strap hammock"
+    },
+    {
+      "name": "ENO Atlas XL Straps",
+      "badge": "Distancias largas",
+      "bestFor": "Jardines donde el único árbol está a 4,5–6 metros de la pared",
+      "capacitySpec": "181 kg",
+      "dimensionsSpec": "2 × 410 cm (ancho 25 mm)",
+      "priceRange": "38–46 € / USD",
+      "keySpecs": [
+        "Longitud extendida de 4,10 metros por correa (8,20 m combinados)",
+        "40 puntos de ajuste en cadena por el par de correas",
+        "Capacidad máxima de 181 kg",
+        "Poliéster no elástico de 25 mm de ancho",
+        "Peso total de 370 g"
+      ],
+      "pros": [
+        "Resuelve separaciones de hasta 6 metros entre pared y árbol sin empalmes",
+        "Fácil de quitar y poner en el árbol si no quieres dejar cintas fijas fuera"
+      ],
+      "cons": [
+        "Requiere un cáncamo o placa en la pared donde enganchar el mosquetón",
+        "Precio ligeramente superior al de una cuerda estática básica"
+      ],
+      "analysis": "En muchos chalets el árbol más cercano está a cinco metros del muro de la terraza, demasiado lejos para una hamaca estándar de 3,5 metros. Con las ENO Atlas XL dispones de 4,1 metros por correa para rodear troncos gruesos y tender un puente seguro hasta el cáncamo de la pared, eligiendo el bucle exacto para conservar la curvatura de 30 grados.",
+      "queryES": "ENO Atlas XL correas largas hamaca",
+      "queryUS": "ENO Atlas XL hammock straps"
+    }
+  ],
+  "sections": [
+    {
+      "id": "requisitos-del-arbol-y-del-muro",
+      "heading": "Requisitos estructurales: qué árbol y qué pared aguantan la carga",
+      "level": 2,
+      "paragraphs": [
+        "Antes de perforar la fachada o rodear un tronco, evalúa la resistencia de ambos extremos por separado. En el lado vegetal, busca un árbol sano de madera dura (encina, olivo maduro, roble, pino robusto) cuyo tronco tenga al menos 20–25 cm de diámetro a la altura de fijación. Evita árboles frutales jóvenes, ramas secas o troncos con grietas visibles: aunque tu peso sea de 75 kg, la tracción diagonal puede superar los 110 kg de fuerza horizontal.",
+        "En el lado constructivo, una hamaca ejerce fuerza lateral (a cizalla y extracción simultánea), mucho más exigente que colgar un cuadro vertical. El hormigón armado, la piedra maciza y los pilares estructurales son ideales. El ladrillo hueco doble exige taco químico con tamiz de malla, y el pladur o tabiques finos de 7 cm quedan totalmente descartados salvo que ancles directamente en un perfil estructural de acero o viga de madera maciza."
+      ],
+      "bullets": [
+        "Diámetro mínimo del tronco: 20 cm (perímetro aproximado de 63 cm).",
+        "Pared recomendada: hormigón, ladrillo macizo o viga de madera de al menos 10 × 10 cm.",
+        "Distancia mínima al suelo de los anclajes: igual o superior a la mitad de la separación total."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Nunca atornilles un cáncamo simple de un solo perno en ladrillo hueco para una hamaca; utiliza una placa de acero inoxidable 304 con 4 puntos de fijación o taco químico M8/M10."
+      }
+    },
+    {
+      "id": "como-nivelar-alturas-asimetricas",
+      "heading": "Cómo nivelar alturas cuando el jardín tiene pendiente",
+      "level": 2,
+      "paragraphs": [
+        "Es muy común que la pared de la terraza esté sobre una solera elevada 30 o 40 cm respecto al césped donde crece el árbol. Si mides 150 cm desde el suelo en cada lado, el anclaje de la pared quedará más alto que el del árbol y acabarás resbalando hacia los pies o la cabeza cada vez que te tumbes.",
+        "La solución pasa por nivelar ambos puntos respecto a una única referencia horizontal, nunca respecto al suelo local de cada extremo. Puedes usar un nivel láser económico o el método clásico de la cuerda tensa con un nivel de burbuja colgado en el centro. Una vez marcada la cota exacta en la pared y en el tronco, instala primero la placa fija en la pared (que no se puede mover después) y deja el ajuste fino para la correa del árbol."
+      ],
+      "table": {
+        "caption": "Configuración recomendada según la distancia entre pared y árbol",
+        "headers": [
+          "Distancia pared-árbol",
+          "Altura de ambos puntos (sobre cota más baja)",
+          "Accesorio necesario en pared",
+          "Accesorio necesario en árbol"
+        ],
+        "rows": [
+          [
+            "300–350 cm",
+            "150–170 cm",
+            "Placa Inox 304 + 4 tacos químicos",
+            "Correa ancha corta (25–40 mm)"
+          ],
+          [
+            "350–450 cm",
+            "175–205 cm",
+            "Placa Inox 304 + mosquetón + extensor",
+            "Correa TreeMount o Atlas (2,7–3 m)"
+          ],
+          [
+            "450–550 cm",
+            "205–235 cm",
+            "Placa multipunto + cuerda poliéster",
+            "Correa larga tipo Atlas XL (4,1 m)"
+          ],
+          [
+            "Más de 600 cm",
+            "Más de 250 cm (poco práctico)",
+            "Considerar poste auxiliar de madera/acero",
+            "O pasar a hamaca con soporte propio"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "instalacion-paso-a-paso-segura",
+      "heading": "Instalación paso a paso: de la pared al tronco",
+      "level": 2,
+      "paragraphs": [
+        "Empieza siempre por el muro o poste de madera. Marca los cuatro orificios de la placa de acero inoxidable 304 (o de poliamida reforzada tipo CasaMount) en una zona firme alejada al menos 15 cm de la esquina del muro para evitar que el ladrillo se desconche. Taladra con broca de widia, sopla bien el polvo del interior e inserta los tacos de expansión o la resina química dejando curar el tiempo indicado por el fabricante.",
+        "A continuación, rodea el árbol con la correa plana a la altura nivelada. Evita dar vueltas con cuerda fina o cadena metálica pelada directamente sobre el tronco: al balancearte, el metal sierra la corteza viva y puede enfermar el árbol en una sola temporada. Engancha ambos extremos de la hamaca con mosquetones de acero o aluminio y realiza una prueba de carga progresiva sentándote suavemente antes de tumbar todo tu peso."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Alternativa cuando la pared o el árbol no sirven",
+    "paragraphs": [
+      "Si al comprobar el muro descubres que es un tabique hueco débil o fachada ventilada con aislante exterior (SATE) donde no puedes taladrar sin romper el puente térmico, no fuerces la instalación. En ese caso es mucho más seguro hincar un poste de madera tratada en autoclave (mínimo 12 × 12 cm enterrado 70 cm en zapata de hormigón) o usar una hamaca con soporte independiente.",
+      "Para instalaciones temporales de fin de semana en casas rurales o campings donde sí tienes un árbol sano y un pilar sólido de hormigón, lleva siempre en la mochila un par de correas planas largas tipo ENO Atlas XL: sirven tanto para rodear columnas cuadradas de porche sin hacer agujeros como para abrazar el árbol con total seguridad."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo colgar una hamaca de una pérgola o poste de madera en lugar de la pared?",
+      "answer": "Sí, siempre que el poste sea estructural, tenga una sección mínima de 10 × 10 cm (ideal 12 × 12 cm) y esté firmemente anclado al suelo con zapata metálica o cemento. En postes de madera puedes rodearlos con una correa ancha sin taladrar o atornillar una placa con tirafondos pasantes de acero inoxidable."
+    },
+    {
+      "question": "¿Se puede compensar una diferencia de altura si el árbol es más bajo que la pared?",
+      "answer": "Sí, usando una cuerda o correa más larga en el lado más alto para que el punto donde engancha la hamaca quede a la misma altura efectiva, aunque el ángulo de las dos cuerdas respecto a la tela no será idéntico. Siempre que la diferencia sea moderada (20–30 cm), funciona bien ajustando la longitud hasta sentir la hamaca nivelada."
+    },
+    {
+      "question": "¿Qué diámetro mínimo debe tener un árbol para colgar una hamaca sin dañarlo?",
+      "answer": "Lo recomendable es un tronco sano de al menos 20 a 25 cm de diámetro (unos 65–80 cm de circunferencia) y madera firme. Usa siempre correas planas de poliéster de 25 a 40 mm de ancho para repartir la presión sobre la corteza y retíralas al final de la temporada para no estrangular el crecimiento del tronco."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-anclajes-ganchos-techo-pared-hamaca",
+    "mejores-correas-arboles-tree-straps-hamacas",
+    "la-siesta-casamount-anclaje-pared-techo-analisis",
+    "eno-atlas-hammock-straps-analisis"
+  ]
+}

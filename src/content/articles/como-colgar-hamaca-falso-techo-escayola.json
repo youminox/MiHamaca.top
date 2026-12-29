@@ -1,0 +1,185 @@
+{
+  "id": 65,
+  "slug": "como-colgar-hamaca-falso-techo-escayola",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sillas-colgantes",
+  "title": "Cómo colgar una silla colgante en falso techo llegando al forjado",
+  "metaDescription": "Uso de varilla roscada, taco químico en vigueta de hormigón y embellecedor para atravesar un falso techo de pladur o escayola con seguridad.",
+  "primaryKeyword": "colgar silla colgante falso techo escayola",
+  "secondaryKeywords": [
+    "colgar silla colgante falso techo escayola guia",
+    "colgar silla colgante falso techo escayola consejos",
+    "colgar silla colgante falso techo escayola paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica sobre colgar silla colgante falso techo escayola en español.",
+  "amazonBrandsModels": [
+    "Amazonas Power Hook",
+    "BeneLabel Gancho Inox 304"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "150–250 kg en forjado real",
+    "totalLengthCm": "Varilla roscada M10/M12 + taco químico",
+    "fabricMaterial": "Acero cincado / Inox A2 o 304",
+    "mountType": "Anclaje pasante a vigueta o losa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-03",
+  "publishedAt": "2027-01-03",
+  "updatedAt": "2027-01-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1247,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Nunca atornilles una silla colgante ni una hamaca directamente sobre placas de pladur o escayola, aunque uses tacos de paraguas o Molly. La única forma segura en un falso techo es perforar la cámara de aire, localizar el forjado estructural superior (losa o vigueta de hormigón), fijar un taco químico con varilla roscada M10/M12 o un prolongador tubular macizo, y colgar en su extremo un gancho giratorio de 360°.",
+  "products": [
+    {
+      "name": "Amazonas Power Hook",
+      "badge": "Gancho giratorio recomendado",
+      "bestFor": "Sillas colgantes de 1 punto que necesitan giro fluido de 360° y cadena reguladora",
+      "capacitySpec": "200 kg",
+      "dimensionsSpec": "Placa Ø 9 cm + cadena de 78 cm",
+      "priceRange": "25–32 € / USD",
+      "keySpecs": [
+        "Rodamiento de bolas integrado de giro continuo 360°",
+        "Carga de trabajo de 200 kg en forjados sólidos",
+        "Cadena ajustable incluida para adaptar la altura al salón",
+        "Acero galvanizado resistente al desgaste"
+      ],
+      "pros": [
+        "Evita que las cuerdas de la silla colgante se retuerzan al girar",
+        "La cadena permite compensar techos altos sin comprar extensores"
+      ],
+      "cons": [
+        "Su placa de 4 tornillos requiere madera o hormigón a ras; en falso techo hay que usar base pasante o roscar una argolla hembra M10 al esparrago",
+        "Uso pensado para interior o porches secos"
+      ],
+      "analysis": "Cuando atraviesas un falso techo con una varilla roscada M10/M12 o instalas un taco macizo sobre el forjado, el último eslabón sigue necesitando un mecanismo giratorio para que la silla colgante no enrolle su cuerda. El Amazonas Power Hook resuelve esa rotación con un rodamiento silencioso y añade 78 cm de cadena para bajar el asiento a la altura ergonómica correcta. Si optas por bajar una única varilla roscada desde el forjado, puedes roscar en su punta una tuerca cáncamo hembra M10 y colgar de ahí el mosquetón giratorio.",
+      "queryES": "Amazonas Power Hook gancho silla colgante",
+      "queryUS": "Amazonas Power Hook swivel ceiling mount"
+    },
+    {
+      "name": "BeneLabel Gancho Inox 304",
+      "badge": "Alternativa acero inoxidable",
+      "bestFor": "Vigas vistas ocultas tras pladur o porches exteriores con falso techo",
+      "capacitySpec": "450 kg",
+      "dimensionsSpec": "Base 10 × 4 cm con eje giratorio 360°",
+      "priceRange": "16–22 € / USD",
+      "keySpecs": [
+        "Acero inoxidable SUS304 anticorrosión",
+        "Balanceo frontal 180° + giro 360°",
+        "Casquillo silencioso de nailon en el eje",
+        "Compatible con varilla roscada M10 o tirafondos largos"
+      ],
+      "pros": [
+        "No se oxida en porches cubiertos o salones con alta humedad",
+        "Muy compacto si abres un pequeño registro en el pladur para llegar a una viga"
+      ],
+      "cons": [
+        "No incluye cadena de extensión",
+        "Requiere ajustar bien las tuercas de seguridad si se monta sobre varillas pasantes"
+      ],
+      "analysis": "En reformas modernas es frecuente encontrar vigas de madera o hierro ocultas a apenas 10 o 15 cm por encima del pladur. Si abres un pequeño registro cuadrado en el falso techo y refuerzas con un taco de madera maciza a ras, el BeneLabel Gancho Inox 304 ofrece un punto de anclaje ultracompacto, silencioso y prácticamente indestructible.",
+      "queryES": "BeneLabel gancho techo inox 304",
+      "queryUS": "BeneLabel stainless steel ceiling hook 304"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-pladur-no-aguanta",
+      "heading": "Por qué el pladur y la escayola colapsan bajo carga suspendida",
+      "level": 2,
+      "paragraphs": [
+        "Una placa estándar de cartón-yeso (pladur) de 12,5 mm o un falso techo de escayola de cañizo está diseñada para sostener su propio peso y luminarias ligeras de 2 a 5 kg. Aunque existen tacos metálicos de vuelco o balancín que prometen 30 o 40 kg en vertical, esos datos son estáticos sobre una placa intacta y jamás contemplan el tirón dinámico de una persona sentándose o balanceándose.",
+        "Cuando cuelgas una silla colgante de 80 o 100 kg sobre la placa falsa, el taco arranca un círculo entero de yeso en cuestión de segundos o tras varios balanceos, provocando una caída directa al suelo y un boquete aparatoso en el techo."
+      ],
+      "callout": {
+        "label": "Advertencia estructural",
+        "text": "Tampoco fijes la silla colgante a los perfiles metálicos finos (maestras de chapa de 0,6 mm) que sujetan el pladur: se doblan y se arrancan de los cuelgues superiores."
+      }
+    },
+    {
+      "id": "paso-a-paso-varilla-taco-quimico",
+      "heading": "Método profesional paso a paso: llegar al forjado con varilla roscada",
+      "level": 2,
+      "paragraphs": [
+        "La solución definitiva consiste en usar el falso techo únicamente como paso estético y transferir el 100 % de la carga al forjado estructural real del edificio (losa de hormigón armado, vigueta pretensada de hormigón o viga de madera/acero). Primero, realiza un taladro exploratorio de 6 mm en el punto elegido y introduce una varilla fina o un endoscopio económico para medir la distancia exacta hasta el techo real y comprobar si hay bovedilla cerámica o hormigón macizo.",
+        "Si encima hay bovedilla hueca de cerámica, localiza la vigueta de hormigón contigua (suelen ir cada 60–70 cm) o usa un tamiz largo con resina epoxi. Si hay losa maciza de hormigón, perfora al menos 100 mm de profundidad con broca de Ø 12 mm para varilla M10, aspira el polvo del fondo con una cánula —paso clave para que la resina agarre—, inyecta taco químico bicomponente e introduce la varilla roscada M10 cortada a medida."
+      ],
+      "table": {
+        "caption": "Componentes necesarios según la altura de la cámara del falso techo",
+        "headers": [
+          "Cámara de aire (pladur a forjado)",
+          "Sistema de anclaje recomendado",
+          "Acabado estético en pladur"
+        ],
+        "rows": [
+          [
+            "3 a 8 cm",
+            "Taco químico + varilla M10 + tuerca cáncamo hembra",
+            "Embellecedor metálico Ø 60–80 mm"
+          ],
+          [
+            "8 a 20 cm",
+            "Varilla M10/M12 + tubo distanciador acero contra palanca",
+            "Florón de acero o madera pintado"
+          ],
+          [
+            "20 a 40 cm",
+            "Registro pequeño + cadena corta desde cáncamo en forjado",
+            "Tapa pasacables o florón ancho"
+          ],
+          [
+            "Viga madera oculta",
+            "Registro con taco madera maciza a ras + tirafondos Ø 8 mm",
+            "Placa gancho atornillada a ras"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "evitar-efecto-palanca-en-varilla",
+      "heading": "Cómo evitar el efecto palanca si la cámara es muy alta",
+      "level": 2,
+      "paragraphs": [
+        "Si la varilla roscada sobresale 15 o 20 cm por debajo del forjado sin apoyo lateral, el balanceo de la silla colgante la hará flexar ligeramente hacia los lados. Con el tiempo, esa fatiga lateral puede aflojar el yeso alrededor del agujero o fatigar la rosca.",
+        "Para anular ese movimiento lateral en cámaras de más de 8 cm, puedes deslizar un tubo metálico grueso (distanciador) sobre la varilla entre el forjado y una arandela ancha bajo el pladur, o bien dejar la argolla anclada arriba en el forjado y bajar únicamente una cadena de acero por un orificio limpio rematado con un embellecedor."
+      ],
+      "bullets": [
+        "Respeta siempre el tiempo de curado del taco químico (45–120 minutos según temperatura) antes de colgar peso.",
+        "Asegura la tuerca cáncamo inferior con contratuerca o fijador de roscas líquido para que el giro no la desenrosque.",
+        "Deja al menos 80–90 cm libres alrededor del punto de colgado respecto a paredes o muebles."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen práctico: qué hacer si vives de alquiler y tienes falso techo",
+    "paragraphs": [
+      "Perforar un falso techo hasta el forjado y fijar una varilla química es una obra menor limpia y totalmente segura si eres propietario, pero requiere permisos y deja una fijación permanente. Si vives de alquiler y no quieres taladrar ni arriesgarte con bovedillas desconocidas, la alternativa más práctica es un soporte metálico de arco independiente para silla colgante.",
+      "Un soporte en C o en arco ocupa alrededor de 1 metro cuadrado de suelo, soporta entre 120 y 150 kg sin tocar el techo y te lo llevas contigo el día que cambies de piso."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo colgar una silla colgante de un gancho si encuentro una vigueta detrás del pladur?",
+      "answer": "Sí, pero sin apoyar el peso en la placa de pladur. Debes atravesar el pladur y anclar el tirafondo largo o la varilla roscada con taco químico directamente en la vigueta estructural, dejando un tubo separador o bajando una cadena hasta debajo del falso techo."
+    },
+    {
+      "question": "¿Sirven los tacos metálicos de vuelco o balancín para colgar una hamaca en escayola?",
+      "answer": "No. Aunque algunos tacos de balancín aguantan lámparas pesadas o estanterías ligeras repartidas, no están homologados para cargas humanas dinámicas ni tracción puntual de 80–150 kg. El yeso acabará fracturándose."
+    },
+    {
+      "question": "¿Qué grosor de varilla roscada es el mínimo recomendable?",
+      "answer": "Para una silla colgante de hasta 150 kg de carga dinámica, utiliza varilla roscada de acero clase 8.8 o acero inoxidable A2/A4 de diámetro M10 como mínimo, o M12 si la cámara entre el falso techo y el forjado supera los 10 cm."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sillas-colgantes-terraza-salon",
+    "mejores-sillas-huevo-colgantes-soporte",
+    "la-siesta-domingo-analisis-opiniones",
+    "la-siesta-habana-lounger-analisis"
+  ]
+}

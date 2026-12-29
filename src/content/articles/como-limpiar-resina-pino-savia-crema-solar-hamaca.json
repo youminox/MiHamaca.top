@@ -1,0 +1,161 @@
+{
+  "id": 179,
+  "slug": "como-limpiar-resina-pino-savia-crema-solar-hamaca",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hamacas-camping-mosquitera",
+  "title": "Cómo quitar resina de pino, savia y crema solar de tu hamaca",
+  "metaDescription": "Alcohol isopropílico en nailon y frío + jabón enzimático en algodón para eliminar manchas difíciles sin decolorar el tejido.",
+  "primaryKeyword": "quitar resina de pino de hamaca",
+  "secondaryKeywords": [
+    "quitar resina de pino de hamaca guia",
+    "quitar resina de pino de hamaca consejos",
+    "quitar resina de pino de hamaca paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica sobre quitar resina de pino de hamaca en español.",
+  "amazonBrandsModels": [],
+  "hammockSpecBadge": {
+    "capacityKg": "150–200 kg",
+    "totalLengthCm": "280–400 cm",
+    "fabricMaterial": "Nailon 210T / Ripstop 70D / Algodón GOTS",
+    "mountType": "Mantenimiento y lavado de tejidos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-05",
+  "publishedAt": "2027-03-05",
+  "updatedAt": "2027-03-05",
+  "readTime": "6 min de lectura",
+  "wordCount": 1171,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para quitar resina de pino de una hamaca de nailon 210T o poliéster ripstop, aplica alcohol isopropílico al 70 % con un paño de microfibra dando toques sin frotar, y aclara con agua tibia y jabón neutro. En hamacas de algodón orgánico o HamacTex, congela la gota con hielo para quebrarla con una espátula roma y trata el cerco graso con jabón enzimático o aceite mineral antes de lavar en frío.",
+  "products": [
+    {
+      "name": "Nikwax Tech Wash Limpiador Técnico 300 ml",
+      "badge": "Recomendado para nailon y ripstop",
+      "bestFor": "Hamacas de acampada en nailon 210T, 70D y toldos con revestimiento DWR",
+      "capacitySpec": "300 ml (hasta 6 lavados)",
+      "dimensionsSpec": "Botella dosificadora",
+      "priceRange": "12–16 € / USD",
+      "keySpecs": [
+        "Fórmula sin detergentes agresivos ni blanqueadores ópticos",
+        "Respeta la repelencia al agua (DWR) y sellados de poliuretano",
+        "Apto para lavado a mano en agua fría (30 °C máx.)",
+        "Biodegradable y libre de fluorocarbonos (PFC)"
+      ],
+      "pros": [
+        "No debilita las costuras triples ni el nailon ultraligero",
+        "Elimina restos de crema solar y sudor sin dejar película",
+        "Sirve también para mosquiteras y tarps impermeables"
+      ],
+      "cons": [
+        "No disuelve por sí solo resina de pino endurecida sin alcohol previo",
+        "Envase pequeño si lavas hamacas familiares de algodón"
+      ],
+      "analysis": "Cuando lavas una hamaca de acampada tras quitar una mancha puntual de savia con alcohol isopropílico, el error más habitual es meterla en la lavadora con detergente doméstico convencional. Esos detergentes dejan tensioactivos que atraen humedad y degradan el tratamiento hidrofóbico del ripstop. Nikwax Tech Wash limpia el sudor, el polvo y los restos de protector solar sin dañar las fibras sintéticas ni la malla ultrafina de la mosquitera.",
+      "queryES": "Nikwax Tech Wash limpiador tecnico 300ml",
+      "queryUS": "Nikwax Tech Wash technical cleaner"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-tejidos-disolventes",
+      "heading": "Por qué no puedes usar el mismo disolvente en nailon y en algodón",
+      "level": 2,
+      "paragraphs": [
+        "La resina de pino y la savia de coníferas están compuestas por ácidos resínicos y terpenos insolubles en agua. Si intentas lavarlas directamente con agua caliente, el calor ablanda la gota, la extiende entre los hilos de la trama y fija la mancha de forma permanente. Sin embargo, el disolvente que funciona a la perfección en nailon paracaídas 210T puede dejar un cerco decolorado o rígido en una hamaca brasileña de algodón de 320 g/m².",
+        "En fibras sintéticas como el nailon 70D, el ripstop 40D o el polipropileno HamacTex, el alcohol isopropílico al 70 % o el gel hidroalcohólico sin glicerina disuelven los terpenos de la resina en menos de 60 segundos sin atacar el polímero. Por el contrario, el quitaesmaltes con acetona está terminantemente prohibido en tejidos sintéticos: disuelve revestimientos de poliuretano (PU), debilita la resistencia a la tracción y puede perforar una mosquitera fina en segundos."
+      ],
+      "bullets": [
+        "Haz siempre una prueba de solidez de color en una esquina oculta del borde o en la bolsa de transporte integrada.",
+        "Evita la acetona, el aguarrás y el disolvente universal en hamacas sintéticas o con tratamiento ignífugo.",
+        "No uses agua por encima de 30 °C hasta haber retirado el 100 % de la masa pegajosa."
+      ],
+      "callout": {
+        "label": "Regla de oro en ruta",
+        "text": "Si te cae resina en el bosque y no llevas alcohol, cubre la gota pegajosa con arena fina seca o ceniza fría de fogata: así evitas que se transfiera a la funda o al underquilt al recoger hasta llegar a casa."
+      },
+      "table": {
+        "caption": "Protocolo recomendado según tipo de mancha y tejido de hamaca",
+        "headers": [
+          "Tipo de mancha",
+          "Nailon 210T / Ripstop 70D",
+          "Algodón orgánico / Lona",
+          "Qué evitar siempre"
+        ],
+        "rows": [
+          [
+            "Resina de pino fresca",
+            "Alcohol isopropílico 70 % con microfibra a toques",
+            "Hielo + espátula roma + jabón enzimático",
+            "Agua caliente o plancha"
+          ],
+          [
+            "Resina seca endurecida",
+            "Desinfectante de manos en gel (10 min) y raspado suave",
+            "Aceite mineral o mantequilla (15 min) + lavavajillas",
+            "Acetona o estropajo metálico"
+          ],
+          [
+            "Savia fluida (hoja/pulgón)",
+            "Agua fría + jabón neutro técnico tipo Tech Wash",
+            "Remojo en agua fría + percarbonato sin cloro",
+            "Lejía o secadora"
+          ],
+          [
+            "Crema solar y aceites",
+            "Lavavajillas desengrasante diluido en agua tibia (30 °C)",
+            "Bicarbonato + lavavajillas en pasta suave (20 min)",
+            "Suavizantes textiles"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-resina-nailon-algodon",
+      "heading": "Método paso a paso para eliminar resina y savia sin dejar cerco",
+      "level": 2,
+      "paragraphs": [
+        "Antes de aplicar cualquier líquido, endurece la gota superficial. Coloca un cubito de hielo envuelto en una bolsa de plástico sobre la resina durante 3 a 5 minutos hasta que pierda elasticidad y quede quebradiza. Con el dorso de una cuchara o una tarjeta de plástico vieja, levanta la costra sólida desde el borde hacia el centro. Solo este paso elimina hasta el 80 % del volumen de resina sin ensuciar las fibras colindantes.",
+        "Para el residuo pegajoso incrustado en el tejido, coloca un papel absorbente doblado debajo de la zona manchada para que actúe como secante y no traspase al otro lado de la tela. Humedece un bastoncillo o paño limpio con alcohol isopropílico en nailon, o con unas gotas de aceite de oliva o aceite mineral en algodón crudo. Presiona durante 30 segundos y retira la resina disuelta hacia el centro de la mancha, cambiando de zona limpia del paño en cada pasada."
+      ],
+      "bullets": [
+        "En algodón teñido, tras disolver la resina con aceite mineral, aplica lavavajillas concentrado directamente sobre la mancha aceitosa para emulsionar la grasa.",
+        "Aclara la zona tratada bajo el grifo con agua fría antes de sumergir toda la hamaca.",
+        "Si la mancha llevaba semanas curada al sol, repite el ciclo alcohol + jabón neutro dos veces antes de dar por perdido el tejido."
+      ]
+    },
+    {
+      "id": "crema-solar-moho-secado",
+      "heading": "Cómo quitar manchas amarillas de crema solar y evitar el moho posterior",
+      "level": 2,
+      "paragraphs": [
+        "Los protectores solares con avobenzona o filtros minerales de óxido de zinc dejan cercos amarillentos y grasos muy visibles en hamacas claras de algodón o poliéster. El truco técnico consiste en atacar primero la fase grasa con una pasta de bicarbonato sódico y lavavajillas neutro (proporción 2:1), dejándola actuar 20 minutos a la sombra. Nunca uses lejía con hipoclorito sódico: reacciona químicamente con la avobenzona y convierte la mancha amarilla en un tono óxido permanente.",
+        "Una vez eliminado el residuo, lava la hamaca en agua fría (máximo 30 °C) en una bañera o en lavadora dentro de una funda de almohada cerrada tras retirar mosquetones, cuerdas sueltas y palos separadores de madera. El secado debe hacerse siempre extendido a la sombra o con brisa suave, nunca en secadora ni a pleno sol de mediodía durante horas, ya que la radiación UV degrada el nailon 210T y reseca las fibras naturales."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo meter una hamaca de algodón o nailon en la lavadora después de quitar la resina?",
+      "answer": "Sí, pero retira antes todos los mosquetones, correas y barras separadoras de madera. Usa una bolsa de lavado o funda de almohada, programa agua fría a 30 °C máximo, centrifugado suave de 400–600 rpm y detergente neutro sin suavizante ni blanqueadores."
+    },
+    {
+      "question": "¿El alcohol isopropílico decolora una hamaca de colores vivos?",
+      "answer": "En nailon 210T y poliéster teñido en masa el riesgo es mínimo, pero en algodón artesanal teñido a mano puede arrastrar tinte. Haz siempre una prueba previa en una zona oculta y aclara inmediatamente con agua fría tras disolver la savia."
+    },
+    {
+      "question": "¿Qué hago si la resina cayó directamente sobre la mosquitera ultrafina?",
+      "answer": "No frotes ni raspes la malla, porque los filamentos de poliéster de 15D–20D se enganchan y desgarran con facilidad. Congela la gota con hielo, presiónala suavemente entre dos paños empapados en alcohol isopropílico y deja que la savia migre al paño sin fricción."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-camping-ultraligeras",
+    "mejores-hamacas-camping-mosquitera",
+    "eno-doublenest-analisis-opiniones",
+    "dd-frontline-hammock-analisis-opiniones"
+  ]
+}

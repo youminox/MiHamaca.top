@@ -1,0 +1,185 @@
+{
+  "id": 122,
+  "slug": "mareo-vertigo-mecerse-hamaca-como-reducir-oscilacion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sillas-colgantes",
+  "title": "Mareo al mecerse en hamaca: cómo reducir la oscilación",
+  "metaDescription": "Ajustes de longitud de cuerda, puntos de anclaje más cortos y postura para personas sensibles al movimiento pendular.",
+  "primaryKeyword": "mareo en hamaca como evitarlo",
+  "secondaryKeywords": [
+    "mareo en hamaca como evitarlo guia",
+    "mareo en hamaca como evitarlo consejos",
+    "mareo en hamaca como evitarlo paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica sobre mareo en hamaca como evitarlo en español.",
+  "amazonBrandsModels": [
+    "La Siesta Domingo Silla Colgante",
+    "Amazonas Swivel / Anclaje giratorio estable"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "130–160 kg",
+    "totalLengthCm": "Cuerda corta (< 40 cm extensión)",
+    "fabricMaterial": "Algodón / HamacTex / Soporte rígido",
+    "mountType": "Doble anclaje o suspensión amortiguada"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-02",
+  "publishedAt": "2027-02-02",
+  "updatedAt": "2027-02-02",
+  "readTime": "6 min de lectura",
+  "wordCount": 1082,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El mareo en hamaca o silla colgante se produce por un conflicto sensorial entre el oído interno (sistema vestibular) que detecta un balanceo lento de péndulo largo y la vista fija en un libro o pantalla. Para reducirlo al mínimo, acorta la cuerda de suspensión por encima del mosquetón, usa una hamaca con barra separadora o soporte rígido, apoya un pie en el suelo al leer y evita los giros continuos de 360 grados.",
+  "products": [
+    {
+      "name": "La Siesta Domingo Silla Colgante",
+      "badge": "Estable para lectura",
+      "bestFor": "Personas sensibles al balanceo que buscan una silla colgante con barra de bambú estable",
+      "capacitySpec": "130 kg",
+      "dimensionsSpec": "105 × 140 cm asiento",
+      "priceRange": "75–95 € / USD",
+      "keySpecs": [
+        "Barra separadora de bambú que estabiliza la apertura lateral",
+        "Eslabón giratorio integrado de movimiento suave controlado",
+        "Tejido HamacTex transpirable y lavable"
+      ],
+      "pros": [
+        "Mantiene una postura sentada con pies cerca del suelo para frenar la oscilación",
+        "Oscilación más predecible que una hamaca larga sin barra"
+      ],
+      "cons": [
+        "Sigue necesitando freno de suelo o cuerda corta si sufres vértigo severo"
+      ],
+      "analysis": "La La Siesta Domingo permite regular la altura para que los talones rocen suavemente el suelo o descansen sobre un puf bajo. Ese contacto ligero con el suelo actúa como amortiguador natural del péndulo, eliminando el vaivén involuntario que provoca náuseas al leer.",
+      "queryES": "La Siesta Domingo silla colgante",
+      "queryUS": "La Siesta Domingo hanging chair"
+    },
+    {
+      "name": "Muelle amortiguador de acero para silla colgante",
+      "badge": "Control de vibración",
+      "bestFor": "Absorber tirones secos y microoscilaciones en instalaciones de techo",
+      "capacitySpec": "150–250 kg",
+      "dimensionsSpec": "15 × 4 cm",
+      "priceRange": "12–18 € / USD",
+      "keySpecs": [
+        "Acero galvanizado o inoxidable de alta resistencia",
+        "Amortiguación vertical progresiva",
+        "Compatible con ganchos de techo estándar"
+      ],
+      "pros": [
+        "Suaviza el cambio de peso al sentarse sin rebotes bruscos",
+        "Muy fácil de intercalar con un mosquetón"
+      ],
+      "cons": [
+        "Añade unos 15 cm de longitud vertical si el techo es bajo"
+      ],
+      "analysis": "Aunque un muelle añade rebote vertical si se impulsa con fuerza, en uso tranquilo absorbe los microimpulsos musculares que desencadenan el péndulo lateral en sillas colgadas de vigas altas.",
+      "queryES": "muelle silla colgante hamaca techo",
+      "queryUS": "heavy duty hammock chair spring"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-aparece-cinetosis-hamaca",
+      "heading": "Por qué aparece el mareo (cinetosis) al mecerse en hamaca o silla colgante",
+      "level": 2,
+      "paragraphs": [
+        "La cinetosis en una hamaca tiene exactamente el mismo origen fisiológico que el mareo en barco o leyendo en el coche: el sistema vestibular del oído interno registra aceleraciones suaves de baja frecuencia (entre 0,2 y 0,5 Hz, típicas de un péndulo largo), mientras tus ojos están fijos en un punto inmóvil como la página de un libro o el móvil.",
+        "Curiosamente, las hamacas colgadas con cuerdas muy largas desde techos altos o ramas elevadas generan oscilaciones lentas y amplias que resultan mucho más propensas a desencadenar vértigo que las suspensiones cortas de frecuencia más rápida o los asientos con apoyo parcial en el suelo."
+      ],
+      "table": {
+        "caption": "Factores físicos que aumentan o reducen la oscilación pendular en hamacas",
+        "headers": [
+          "Parámetro técnico",
+          "Aumenta el mareo",
+          "Reduce el mareo",
+          "Efecto práctico"
+        ],
+        "rows": [
+          [
+            "Longitud de cuerda vertical",
+            "Cuerdas largas (> 80 cm)",
+            "Cuerda corta (20–40 cm)",
+            "Menor amplitud de arco lateral"
+          ],
+          [
+            "Puntos de anclaje",
+            "1 punto sin freno rotacional",
+            "2 puntos separados o soporte fijo",
+            "Elimina giros de torsión 360°"
+          ],
+          [
+            "Contacto con el suelo",
+            "Pies completamente suspendidos",
+            "Pies rozando suelo o reposapiés fijo",
+            "Frena el péndulo al instante"
+          ],
+          [
+            "Actividad visual",
+            "Leer letra pequeña o usar móvil",
+            "Mirar al horizonte o cerrar ojos",
+            "Reduce conflicto oído-vista"
+          ]
+        ]
+      },
+      "bullets": [
+        "Acorta al máximo la distancia entre el gancho y la barra o los extremos de la hamaca.",
+        "Evita colgar sillas de un único punto si eres propenso al vértigo rotacional; añade una segunda cuerda trasera de tope o usa un soporte de dos brazos.",
+        "Si vas a leer en hamaca, coloca un puf rígido o banqueta fija debajo de los talones para anclar tu referencia espacial."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "La frecuencia de un péndulo depende inversamente de la raíz cuadrada de su longitud: reducir la cuerda de suspensión de 120 cm a 30 cm reduce drásticamente la amplitud del desplazamiento lateral involuntario al respirar o mover un brazo."
+      }
+    },
+    {
+      "id": "ajustes-mecanicos-frenar-vaiven",
+      "heading": "Ajustes mecánicos paso a paso para estabilizar tu hamaca o silla",
+      "level": 2,
+      "paragraphs": [
+        "Si ya tienes una hamaca o silla colgante instalada y te marea tras diez minutos, no necesitas desmontarla ni renunciar a ella. El primer ajuste consiste en eliminar el giro libre sobre el eje vertical: en sillas de un punto, sustituye la cadena simple por dos tirantes cortos separados unos 30 cm en la viga superior para impedir la rotación involuntaria.",
+        "En hamacas clásicas de dos puntos, tensa ligeramente los anclajes respetando el límite ergonómico de 30 grados (sin dejarlas planas del todo) y evita el exceso de cuerda suelta entre el mosquetón y el árbol. Cuanto más corto sea el tramo de cuerda libre en ambos extremos, menor será el balanceo lateral."
+      ]
+    },
+    {
+      "id": "postura-habitos-adaptacion",
+      "heading": "Postura, respiración y adaptación progresiva para personas sensibles",
+      "level": 2,
+      "paragraphs": [
+        "Al entrar en la hamaca, siéntate despacio apoyando primero las manos en los bordes para evitar lanzar el cuerpo como un péndulo. Durante los primeros días, limita las sesiones a 10 o 15 minutos con la vista relajada hacia el jardín o con los ojos cerrados, evitando pantallas iluminadas.",
+        "Mantener un pie en contacto ligero con el suelo o apoyar un cojín firme contra una pared lateral en balcones estrechos ofrece al cerebro una referencia táctil fija que suele cortar de raíz la sensación de flotación inestable."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué formato elegir si sufres vértigo o cinetosis frecuente",
+    "paragraphs": [
+      "Si sabes de antemano que te mareas en barcos o columpios, descarta las sillas huevo con cadena larga de techo alto y opta por dos alternativas mucho más estables: una silla colgante de barra regulable colocada a baja altura para apoyar los pies en un reposapiés fijo, o una hamaca clásica sobre soporte rígido de acero/madera con poca cuerda libre en los extremos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué me mareo solo al leer el móvil en la hamaca pero no al cerrar los ojos?",
+      "answer": "Al cerrar los ojos desaparece el conflicto visual: tu cerebro deja de recibir la señal contradictoria de una pantalla quieta frente al movimiento detectado por el oído interno. Si quieres leer sin marearte, apoya un pie en el suelo o en un taburete fijo para detener el vaivén."
+    },
+    {
+      "question": "¿Mareán menos las hamacas con barra separadora que las hamacas sin barra?",
+      "answer": "En cuanto a sensación de encierro visual, la hamaca con barra mantiene el campo abierto hacia el entorno, lo que ayuda a orientar la vista en el horizonte. Sin embargo, las hamacas con barra tienen el centro de gravedad más alto y pueden inclinarse lateralmente si te mueves rápido, por lo que conviene colgarlas bajas."
+    },
+    {
+      "question": "¿Sirve un soporte de suelo para reducir el mareo frente a colgar del techo?",
+      "answer": "Sí. En un soporte de suelo la distancia entre los ganchos y los extremos de la hamaca suele ser muy corta (apenas unos eslabones de cadena), lo que limita mucho la amplitud del balanceo pendular frente a una cuerda larga colgada de una viga alta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sillas-colgantes-terraza-salon",
+    "mejores-sillas-huevo-colgantes-soporte",
+    "la-siesta-domingo-analisis-opiniones",
+    "la-siesta-habana-lounger-analisis"
+  ]
+}

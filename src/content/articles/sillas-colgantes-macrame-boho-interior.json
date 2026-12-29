@@ -1,0 +1,250 @@
+{
+  "id": 172,
+  "slug": "sillas-colgantes-macrame-boho-interior",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "sillas-colgantes",
+  "title": "Mejores sillas colgantes de macramé boho para salón y porche",
+  "metaDescription": "Comparamos los columpios de macramé trenzado con aro metálico y cojín redondo: carga real, altura de techo y mejores opciones en Amazon.",
+  "primaryKeyword": "sillas colgantes macrame",
+  "secondaryKeywords": [
+    "sillas colgantes macrame amazon",
+    "sillas colgantes macrame opiniones",
+    "sillas colgantes macrame medidas",
+    "sillas colgantes macrame precio"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en sillas colgantes macrame con modelos reales de Amazon.",
+  "amazonBrandsModels": [
+    "TecTake Silla Macramé",
+    "Songmics GAC002",
+    "Chihee Silla XL"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "120–150 kg",
+    "totalLengthCm": "Diámetro 80–82 cm × Alto 120 cm",
+    "fabricMaterial": "Cuerda algodón trenzado + aro acero galvanizado",
+    "mountType": "1 o 2 puntos techo / soporte tipo C"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-01",
+  "publishedAt": "2027-03-01",
+  "updatedAt": "2027-03-01",
+  "readTime": "9 min de lectura",
+  "wordCount": 1887,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las mejores sillas colgantes de macramé combinan una estructura interna de tubos de acero galvanizado (18–22 mm) con cuerda de algodón trenzado de 4 a 6 mm y dos anillas superiores para colgar en un solo punto o en modo columpio. Para salón o porche cubierto, modelos como la Songmics GAC002 o la TecTake ofrecen 120–150 kg de carga, aunque conviene añadir un cojín redondo de al menos 8 cm de grosor.",
+  "comparisonTable": {
+    "caption": "Comparativa de sillas colgantes de macramé mejor valoradas en Amazon",
+    "headers": [
+      "Modelo",
+      "Diámetro asiento / respaldo (cm)",
+      "Carga máx. (kg)",
+      "Cojín incluido",
+      "Anillas de cuelgue",
+      "Uso principal"
+    ],
+    "rows": [
+      [
+        "Songmics GAC002",
+        "60 / 80",
+        "120",
+        "No (admite 60 cm)",
+        "2 anillas acero (1 o 2 puntos)",
+        "Salón y dormitorio"
+      ],
+      [
+        "TecTake Silla Colgante Macramé",
+        "60 / 80",
+        "150",
+        "Sí (cojín grueso)",
+        "2 anillas acero",
+        "Salón y porche cubierto"
+      ],
+      [
+        "Chihee Silla Colgante XL",
+        "65 / 85",
+        "150",
+        "Sí (cojín + bolsillo)",
+        "2 anillas acero + kit",
+        "Lectura y terrazas"
+      ],
+      [
+        "Y-Stop Silla Macramé con Cojín",
+        "60 / 82",
+        "150",
+        "Sí (cojín redondo)",
+        "2 anillas + cadena",
+        "Porche e interior"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Songmics GAC002",
+      "badge": "Mejor calidad-precio",
+      "bestFor": "Interiores minimalistas donde quieres elegir tu propio cojín decorativo a juego",
+      "capacitySpec": "120 kg",
+      "dimensionsSpec": "80 × 60 × 120 cm",
+      "priceRange": "45–60 € / USD",
+      "keySpecs": [
+        "Estructura de dos aros metálicos recubiertos de cuerda de algodón y poliéster",
+        "Diámetro de asiento de 60 cm y respaldo superior de 80 cm",
+        "Altura total de cuelgue de 120 cm desde las anillas hasta los flecos",
+        "Carga estática verificada de 120 kg",
+        "Doble anilla superior para instalación en punto único (giro) o doble punto (vaivén)"
+      ],
+      "pros": [
+        "Trenzado uniforme y muy compacto que mantiene la tensión sin ceder en los primeros meses",
+        "Peso ligero de unos 3,2 kg, fácil de descolgar o cambiar de habitación",
+        "Precio muy ajustado para personalizarla con cojines textiles de mayor calidad"
+      ],
+      "cons": [
+        "No incluye cojín de serie ni herrajes de fijación al techo",
+        "Respaldo algo bajo si mides más de 1,80 m y buscas apoyar la cabeza"
+      ],
+      "analysis": "La Songmics GAC002 es uno de los modelos más vendidos para dormitorios juveniles, salones nórdicos y porches acristalados por una razón práctica: su trenzado de algodón-poliéster de alta densidad no cede de forma irregular tras las primeras semanas de uso. Al combinar un aro inferior de 60 cm con un arco de respaldo de 80 cm, ofrece una postura recogida que funciona bien tanto para leer como para balancearse suavemente.\n\nSu principal limitación es que se entrega sin cojín ni tacos de techo. Esto obliga a comprar aparte un cojín redondo de 60 cm de diámetro y unos 8–10 cm de espesor si quieres evitar notar la malla trenzada en sesiones largas de lectura. Sin embargo, para quienes cuidan la paleta cromática del salón, poder elegir un cojín de lino o terciopelo independiente termina siendo una ventaja frente a los cojines blancos básicos que suelen incluir otros kits.",
+      "queryES": "Songmics GAC002 silla colgante macrame",
+      "queryUS": "Songmics macrame hanging chair"
+    },
+    {
+      "name": "TecTake Silla Colgante Macramé",
+      "badge": "Mejor valorada",
+      "bestFor": "Quienes buscan una silla lista para usar con cojín incluido y 150 kg de resistencia",
+      "capacitySpec": "150 kg",
+      "dimensionsSpec": "80 × 60 × 120 cm",
+      "priceRange": "55–75 € / USD",
+      "keySpecs": [
+        "Capacidad de carga superior de hasta 150 kg con aros de acero reforzado",
+        "Incluye cojín redondo acolchado adaptado al contorno del asiento y respaldo",
+        "Cuerda de algodón trenzado con acabado en flecos inferiores decorativos",
+        "Peso aproximado de 4,5 kg con el cojín instalado",
+        "Dos anillas superiores metálicas compatibles con soportes en C o ganchos de techo"
+      ],
+      "pros": [
+        "Mayor capacidad nominal (150 kg) gracias al grosor del aro metálico interno",
+        "Incluye un cojín mullido que cubre tanto la base como la zona lumbar baja",
+        "Fácil montaje en soportes de pie tipo C estándar de 200–215 cm de altura"
+      ],
+      "cons": [
+        "El cojín blanco o beige incluido no es desenfundable para lavadora en todas las versiones",
+        "Tampoco incluye el kit de anclaje al techo ni mosquetones"
+      ],
+      "analysis": "La propuesta de TecTake mejora el estándar habitual de las sillas tipo nido de macramé al elevar la capacidad máxima hasta los 150 kg e incorporar un cojín anatómico de serie. En la práctica, ese margen adicional de 30 kg respecto a modelos de 120 kg se nota en una menor flexión del aro de la base al sentarse con impulso.\n\nEl cojín que acompaña al conjunto envuelve ligeramente la zona lumbar, mitigando el punto débil de casi todos los columpios de aro rígido: el borde delantero del tubo metálico presionando bajo los muslos. Es una elección equilibrada para terrazas cubiertas o salones donde se vaya a utilizar a diario.",
+      "queryES": "TecTake silla colgante macrame con cojin",
+      "queryUS": "TecTake macrame hanging chair cushion"
+    },
+    {
+      "name": "Chihee Silla Colgante XL",
+      "badge": "Más amplia",
+      "bestFor": "Usuarios altos o que prefieren cruzar las piernas dentro del aro",
+      "capacitySpec": "150 kg",
+      "dimensionsSpec": "85 × 65 × 125 cm",
+      "priceRange": "65–85 € / USD",
+      "keySpecs": [
+        "Aro de asiento ampliado a 65 cm de diámetro y respaldo de 85 cm",
+        "Incluye cojín acolchado, bolsillo lateral integrado y kit básico de cuelgue",
+        "Capacidad de carga de 150 kg con cuerdas de algodón grueso",
+        "Altura total aproximada de 125 cm con flecos de 20 cm",
+        "Apta para colgar de viga de madera o soporte metálico alto"
+      ],
+      "pros": [
+        "Esos 5 cm adicionales de diámetro en el asiento marcan la diferencia si mides más de 1,75 m",
+        "Viene con cadena/cuerda extensora y mosquetón para ajustar la altura sin compras extra",
+        "Bolsillo lateral práctico para guardar el móvil, gafas o un libro pequeño"
+      ],
+      "cons": [
+        "Requiere un espacio libre de al menos 110 cm de diámetro para no rozar paredes",
+        "Al ser más ancha, exige techos de al menos 235 cm si se cuelga con cadena"
+      ],
+      "analysis": "La mayoría de sillas de macramé comparten exactamente el mismo molde de 60 cm de asiento, que puede resultar estrecho en las caderas para adultos corpulentos o para quienes gustan de recoger las piernas. Chihee soluciona ese problema llevando el asiento hasta los 65 cm y el aro superior a 85 cm, manteniendo una carga de 150 kg.\n\nAdemás, aporta accesorios que ahorran tiempo: incluye un cojín adaptado al tamaño XL y herrajes básicos de extensión. Si vas a instalarla en un rincón de lectura amplio o en un porche con viga vista, ese plus de anchura aporta un confort claramente superior al formato estándar.",
+      "queryES": "Chihee silla colgante macrame XL",
+      "queryUS": "Chihee large macrame hammock chair"
+    },
+    {
+      "name": "Y-Stop Silla Macramé con Cojín",
+      "badge": "Kit más completo",
+      "bestFor": "Instalaciones rápidas en porches con viga o soportes existentes",
+      "capacitySpec": "150 kg",
+      "dimensionsSpec": "82 × 60 × 120 cm",
+      "priceRange": "60–80 € / USD",
+      "keySpecs": [
+        "Incluye silla de macramé, cojín redondo, cadena metálica ajustable y bolsa de transporte",
+        "Soporta hasta 150 kg con estructura de acero y cuerda de algodón",
+        "Anillas superiores dobles para columpio en 1 o 2 puntos",
+        "Cadena regulable para adaptar la altura en techos de hasta 2,70 m"
+      ],
+      "pros": [
+        "Incluye cadena y mosquetones para regular la altura desde el primer minuto",
+        "Funda de cojín suave que mejora la ergonomía de la malla trenzada",
+        "Fácil de recoger gracias a su peso contenido y bolsa incluida"
+      ],
+      "cons": [
+        "El algodón crudo sin tratamiento hidrófugo se mancha con facilidad si queda a la intemperie",
+        "Los tacos incluidos en algunos lotes son solo para madera o ladrillo macizo, no para hormigón hueco"
+      ],
+      "analysis": "Y-Stop ofrece un paquete todo en uno muy popular en Amazon para quienes no quieren calcular por separado cadenas ni mosquetones. La silla mantiene las cotas clásicas (60 cm de asiento y 82 cm de respaldo) con una trama densa y un cojín incluido que amortigua bien el aro metálico frontal.\n\nSu punto fuerte es la cadena extensora incluida, indispensable cuando el techo supera los 2,50 metros de altura estándar. Eso sí, si vas a colgarla en un techo de bovedilla o pladur, descarta los tacos genéricos y utiliza un anclaje químico o basculante certificado.",
+      "queryES": "Y-Stop silla colgante macrame",
+      "queryUS": "Y-Stop macrame hanging chair"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ergonomia-aro-rigido-y-altura-techo",
+      "heading": "Ergonomía del aro rígido: qué esperar frente a una silla de tela",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de las sillas colgantes brasileñas de tela con barra separadora de madera, una silla de macramé boho no permite tumbarse ni apoyar la cabeza por completo porque su respaldo rígido termina en torno a los 45–55 cm sobre el asiento. Su función real es la de una butaca suspendida para sentarse erguido o ligeramente reclinado con las piernas hacia delante o cruzadas.",
+        "Para que resulte cómoda durante más de veinte minutos, es imprescindible usar un cojín redondo de al menos 8 cm de espesor. Sin cojín, el patrón de nudos del algodón acaba marcándose en la piel y el tubo delantero de acero presiona la parte posterior de los muslos. También conviene dejar un espacio libre mínimo de 90 cm de radio alrededor del centro del asiento para evitar golpes contra muebles o paredes al girar."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "La altura ideal del asiento respecto al suelo es de 45 a 55 cm en reposo. Con una silla de 120 cm de largo, necesitarás al menos un techo de 220 cm (sin cadena extensora) para no tocar el suelo al sentarte."
+      }
+    },
+    {
+      "id": "instalacion-techo-un-punto-o-dos-puntos",
+      "heading": "Instalación segura: un punto giratorio frente a dos puntos de vaivén",
+      "level": 2,
+      "paragraphs": [
+        "Todas las sillas colgantes de macramé incorporan dos anillas metálicas en la parte superior de sus cuerdas de suspensión. Si las reúnes ambas en un único mosquetón y un gancho central de techo, obtendrás un movimiento de giro de 360 grados y oscilación suave en todas direcciones. En ese montaje conviene intercalar un rodamiento giratorio (swivel) entre el gancho y el mosquetón para evitar que las cuerdas se retuerzan y sufran abrasión.",
+        "Si prefieres un movimiento controlado hacia delante y hacia atrás tipo columpio clásico —muy recomendable en porches o junto a una pared cercana—, fija dos ganchos independientes en la viga separados unos 55–65 cm entre sí y cuelga cada anilla en su propio punto. Nunca fijes este tipo de sillas en techos falsos de pladur o escayola: el anclaje debe llegar siempre al forjado estructural o a una viga maciza mediante taco metálico expansivo o tamiz con resina química."
+      ],
+      "bullets": [
+        "Techo de hormigón macizo: taco metálico M10/M12 de expansión.",
+        "Forjado de bovedilla cerámica: tamiz + taco químico + varilla roscada M10.",
+        "Viga de madera maciza: tirafondo de argolla de al menos 10 × 100 mm con taladro previo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu silla colgante de macramé según el espacio y uso",
+    "paragraphs": [
+      "Fíjate primero en tres datos objetivos: diámetro del aro inferior, inclusión de cojín y altura disponible. Si mides menos de 1,75 m, los modelos estándar de 60 cm de asiento como la Songmics GAC002 o la TecTake ofrecen una sujeción recogida y ocupan menos volumen visual en salones pequeños. Si eres alto o te gusta sentarte con las piernas cruzadas, prioriza el aro de 65 cm de la Chihee XL.",
+      "El segundo factor es el entorno. Aunque muchas fotos muestran estas sillas en jardines descubiertos, la cuerda de algodón natural absorbe humedad, se oscurece con la lluvia y desarrolla moho si queda mojada varios días. Para terrazas sin techo, guarda la silla en interior cuando llueva o aplica un spray impermeabilizante textil cada temporada."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto peso soporta realmente una silla colgante de macramé?",
+      "answer": "La mayoría de modelos con aro de acero reforzado soportan entre 120 kg y 150 kg de carga estática. Sin embargo, la resistencia real del conjunto depende siempre del punto más débil: el anclaje al techo o el soporte de pie que utilices, que debe soportar al menos 200 kg."
+    },
+    {
+      "question": "¿Puedo dejar una silla de macramé de algodón en el exterior todo el año?",
+      "answer": "No es aconsejable en exteriores sin cubierta. El algodón natural pierde resistencia con los rayos UV prolongados y retiene agua tras la lluvia, lo que favorece manchas de humedad y moho. Si la usas en jardín descubierto, conviene descolgarla y guardarla bajo techo cuando no se utilice."
+    },
+    {
+      "question": "¿Cómo se limpia el tejido de macramé si se mancha?",
+      "answer": "No debe meterse en la lavadora porque el aro metálico interno dañaría el tambor y las cuerdas podrían enredarse. Se limpia a mano con un cepillo de cerdas suaves, agua tibia y jabón neutro, aclarando con un paño húmedo y dejando secar completamente a la sombra."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sillas-colgantes-terraza-salon",
+    "mejores-sillas-huevo-colgantes-soporte",
+    "la-siesta-domingo-analisis-opiniones",
+    "como-colgar-silla-colgante-viga-madera"
+  ]
+}

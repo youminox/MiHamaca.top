@@ -1,0 +1,175 @@
+{
+  "id": 178,
+  "slug": "insonorizar-vibraciones-techo-vecino-silla-colgante",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sillas-colgantes",
+  "title": "Cómo evitar vibraciones al techo del vecino con una silla colgante",
+  "metaDescription": "Silentblocks de neopreno, muelles amortiguadores y rodamientos sin fricción metálica para no transmitir ruidos de impacto en edificios.",
+  "primaryKeyword": "evitar ruido techo vecino silla colgante",
+  "secondaryKeywords": [
+    "evitar ruido techo vecino silla colgante guia",
+    "evitar ruido techo vecino silla colgante consejos",
+    "evitar ruido techo vecino silla colgante paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica sobre evitar ruido techo vecino silla colgante en español.",
+  "amazonBrandsModels": [],
+  "hammockSpecBadge": {
+    "capacityKg": "150–250 kg (herrajes)",
+    "totalLengthCm": "Cadena + muelle + silentblock",
+    "fabricMaterial": "Acero Inox 304 + neopreno 50–60 Shore A",
+    "mountType": "1 punto techo desacoplado acústicamente"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-04",
+  "publishedAt": "2027-03-04",
+  "updatedAt": "2027-03-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 1064,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para evitar que una silla colgante transmita chirridos o vibraciones graves al piso del vecino de arriba, debes eliminar la fricción directa entre metales y desacoplar el anclaje del forjado. La solución eficaz combina tres elementos: un taco químico o expansivo con arandela de neopreno (silentblock) en la placa de techo, un rodamiento giratorio sellado (swivel) en lugar de rozar argolla con mosquetón, y un muelle amortiguador con funda de nylon.",
+  "products": [
+    {
+      "name": "Amazonas Power Hook (Gancho Techo con Rodamiento de Nylon)",
+      "badge": "Mejor anclaje sin chirridos",
+      "bestFor": "Evitar el rozamiento metal-metal al girar o balancearse en pisos",
+      "capacitySpec": "200 kg",
+      "dimensionsSpec": "Placa 10 cm + cadena 78 cm",
+      "priceRange": "28–36 € / USD",
+      "keySpecs": [
+        "Articulación giratoria con cojinete de plástico técnico libre de mantenimiento",
+        "Capacidad certificada de 200 kg para sillas colgantes",
+        "Incluye cadena regulable, mosquetón y 4 tornillos con tacos",
+        "Giro silencioso de 360° sin necesidad de engrase continuo"
+      ],
+      "pros": [
+        "Elimina de raíz el típico chirrido metálico de los ganchos simples de ferretería",
+        "Distribuye la carga en 4 puntos sobre una pletina robusta"
+      ],
+      "cons": [
+        "No incluye arandela antivibratoria de goma entre la chapa y el techo (conviene añadirla)"
+      ],
+      "analysis": "La causa número uno de molestias acústicas en sillas colgantes no es el peso en sí, sino el roce seco de un mosquetón de acero contra una argolla fija cada vez que el usuario se gira. El Power Hook de Amazonas sustituye ese contacto directo por un cabezal giratorio con casquillo de polímero de baja fricción, logrando un movimiento fluido y silencioso.",
+      "queryES": "Amazonas Power Hook gancho techo silla colgante",
+      "queryUS": "Amazonas Power Hook ceiling mount hanging chair"
+    },
+    {
+      "name": "La Siesta CasaMount / Kit Amortiguador con Muelle y Giratorio",
+      "badge": "Kit más silencioso",
+      "bestFor": "Pisos con vecinos sensibles que necesitan amortiguar tirones al sentarse",
+      "capacitySpec": "160–200 kg",
+      "dimensionsSpec": "Muelle 15 cm + cinta textil",
+      "priceRange": "25–35 € / USD",
+      "keySpecs": [
+        "Sustituye eslabones metálicos de cadena por cinta de poliéster silenciosa",
+        "Muelle helicoidal de acero templado que absorbe picos de carga al sentarse",
+        "Compatible con ganchos de techo estándar y vigas"
+      ],
+      "pros": [
+        "Las cintas textiles eliminan el tintineo metálico de las cadenas sueltas",
+        "El muelle absorbe los golpes secos cuando un niño o adulto se deja caer en la silla"
+      ],
+      "cons": [
+        "El muelle alarga la suspensión unos 15–20 cm (requiere techos de al menos 2,40 m)"
+      ],
+      "analysis": "Cuando alguien se sienta de golpe en una silla colgante atada con cadena rígida, el tirón instantáneo genera una onda de impacto estructural que viaja por las viguetas del forjado hacia el suelo del vecino superior. Intercalar un muelle amortiguador de compresión y sustituir la cadena de eslabones por una cinta plana de poliéster reduce drásticamente tanto el ruido aéreo como la vibración estructural.",
+      "queryES": "kit muelle giratorio silla colgante silencioso",
+      "queryUS": "heavy duty hammock chair spring swivel kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-suena-en-el-piso-de-arriba",
+      "heading": "Por qué el vecino oye tu silla colgante: ruido estructural vs aéreo",
+      "level": 2,
+      "paragraphs": [
+        "En un edificio de viviendas, el techo de tu salón es el suelo del vecino de arriba. Cuando cuelgas una silla directamente de una vigueta o bovedilla mediante un anclaje metálico rígido, cualquier microvibración de baja frecuencia (entre 20 y 100 Hz) se transmite por vía sólida a través del hormigón y las armaduras metálicas. Aunque tú apenas oigas un leve clic en tu salón, el vecino puede percibir un zumbido sordo o golpeteo constante bajo sus pies.",
+        "Existen tres focos claros de ruido: el rozamiento seco entre la argolla y el mosquetón al girar, el tintineo de los eslabones de la cadena al balancearse, y los golpes secos transmitidos cuando alguien se deja caer con fuerza o un niño da saltos en la silla. Cada uno de estos tres focos tiene una solución mecánica sencilla y económica."
+      ]
+    },
+    {
+      "id": "soluciones-acusticas-paso-a-paso",
+      "heading": "Cómo desacoplar el anclaje y silenciar la suspensión paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Para lograr una instalación prácticamente inaudible en pisos comunitarios, aplica las cuatro medidas técnicas resumidas en la tabla siguiente. La combinación de aislamiento elastomérico en la base y sustitución de contactos metal-metal reduce la transmisión vibratoria por encima del 80 % sin perder seguridad estructural."
+      ],
+      "table": {
+        "caption": "Fuentes de ruido en sillas colgantes y su solución técnica",
+        "headers": [
+          "Foco de ruido / vibración",
+          "Qué percibe el vecino",
+          "Solución recomendada",
+          "Material clave"
+        ],
+        "rows": [
+          [
+            "Chapa de anclaje directa al hormigón",
+            "Zumbido grave al balancearse",
+            "Intercalar junta o silentblock bajo la placa",
+            "Neopreno o caucho EPDM (5 mm, 50–60 Shore A)"
+          ],
+          [
+            "Roce mosquetón con argolla fija",
+            "Chirrido agudo repetitivo",
+            "Instalar rodamiento giratorio sellado o casquillo",
+            "Swivel con rodamiento de bolas o nailon"
+          ],
+          [
+            "Tirones al sentarse o levantarse",
+            "Golpes secos de impacto",
+            "Intercalar muelle helicoidal con tope de seguridad",
+            "Acero templado + funda interior de caucho"
+          ],
+          [
+            "Eslabones de cadena metálica",
+            "Tintineo metálico continuo",
+            "Sustituir cadena por cinta plana o cuerda trenzada",
+            "Poliéster de alta tenacidad (daisy chain)"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Si colocas una junta de neopreno de 5 mm entre la placa metálica y el techo, recuerda poner también arandelas de goma bajo las cabezas de los tornillos para evitar que el propio vástago haga de puente acústico rígido."
+      }
+    },
+    {
+      "id": "alternativa-sin-taladrar-soporte-suelo",
+      "heading": "La alternativa definitiva en pisos antiguos: soporte de pie con alfombra",
+      "level": 2,
+      "paragraphs": [
+        "Si vives en un edificio antiguo con forjado de vigas de madera o bovedilla muy fina y los vecinos son especialmente sensibles, ninguna mejora en el anclaje de techo igualará el aislamiento de un soporte metálico de pie (tipo C o arco). Al apoyar en el suelo en lugar de colgar del techo, cortas por completo el acoplamiento directo con la losa superior.",
+        "Para que el soporte de suelo tampoco transmita vibraciones al vecino de abajo, coloca debajo de la base en X o circular una alfombra gruesa de pelo alto o losetas de caucho reciclado de 10–15 mm (como las usadas en gimnasios domésticos). Así proteges el parqué de arañazos y absorbes cualquier oscilación de la estructura."
+      ],
+      "bullets": [
+        "Evita taladrar en techos de bovedilla hueca sin usar tamiz y taco químico: un taco metálico flojo vibra y golpea dentro del hueco multiplicando el ruido.",
+        "Aplica una gota de grasa de silicona o PTFE cada 6 meses si utilizas un rodamiento metálico abierto."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve poner aceite 3 en 1 para quitar el ruido de una silla colgante?",
+      "answer": "Es un parche temporal. Los aceites ligeros en aerosol se secan en pocos días, gotean manchando la tela y atraen polvo negro. Es mucho más limpio y duradero instalar un giratorio con casquillo de nailon o rodamiento sellado y sustituir la cadena por cinta textil."
+    },
+    {
+      "question": "¿Un silentblock de goma reduce la seguridad del anclaje al techo?",
+      "answer": "No, siempre que el taco estructural (expansivo M10 o taco químico con varilla roscada) penetre completamente en el hormigón macizo del forjado. La lámina de neopreno de 3–5 mm solo actúa como junta de amortiguación bajo la pletina."
+    },
+    {
+      "question": "¿Hace ruido el muelle amortiguador de la silla colgante?",
+      "answer": "Un muelle metálico barato puede hacer un ligero ruido de resorte si sus espiras rozan con el gancho. Elige modelos que incluyan casquillos plásticos en los extremos o funda protectora textil."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sillas-colgantes-terraza-salon",
+    "mejores-sillas-huevo-colgantes-soporte",
+    "la-siesta-domingo-analisis-opiniones",
+    "la-siesta-habana-lounger-analisis"
+  ]
+}

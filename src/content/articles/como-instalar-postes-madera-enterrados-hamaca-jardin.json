@@ -1,0 +1,198 @@
+{
+  "id": 106,
+  "slug": "como-instalar-postes-madera-enterrados-hamaca-jardin",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hamacas-con-soporte",
+  "title": "Cómo poner postes de madera enterrados para colgar una hamaca",
+  "metaDescription": "Sección 12×12 cm, profundidad de zapata de hormigón (80–90 cm), ligera inclinación hacia fuera y drenaje con grava anti-pudrición.",
+  "primaryKeyword": "postes de madera para hamaca jardin",
+  "secondaryKeywords": [
+    "postes de madera para hamaca jardin guia",
+    "postes de madera para hamaca jardin consejos",
+    "postes de madera para hamaca jardin paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica sobre postes de madera para hamaca jardin en español.",
+  "amazonBrandsModels": [
+    "La Siesta CasaMount",
+    "La Siesta TreeMount"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "200 kg (carga lateral)",
+    "totalLengthCm": "Poste 240–270 cm (80–90 cm enterrados)",
+    "fabricMaterial": "Pino tratado Clase 4 / Roble + Acero galvanizado",
+    "mountType": "Zapata hormigón + inclinación 3°–5° hacia fuera"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-25",
+  "publishedAt": "2027-01-25",
+  "updatedAt": "2027-01-25",
+  "readTime": "8 min de lectura",
+  "wordCount": 1667,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para instalar postes de madera enterrados para una hamaca en el jardín, utiliza vigas de pino tratado en autoclave Clase 4 (o madera tropical) de al menos 12 × 12 cm de sección, excava zapatas de 80 a 90 cm de profundidad con una cama de grava de 15 cm en el fondo para drenaje, hormigona el perímetro dejando una ligera inclinación de 3° a 5° hacia fuera y espera al menos 72 horas de fraguado antes de colgar la hamaca.",
+  "products": [
+    {
+      "name": "La Siesta CasaMount",
+      "badge": "Fijación atornillada para poste",
+      "bestFor": "Atornillar directamente sobre postes de madera de 12×12 cm con ajuste rápido de altura",
+      "capacitySpec": "200 kg",
+      "dimensionsSpec": "2 × placas MultiSpot + 2 × cuerdas 300 cm",
+      "priceRange": "25–35 € / USD",
+      "keySpecs": [
+        "Capacidad certificada de 200 kg (TÜV Rheinland)",
+        "Placas MultiSpot de 3 tornillos que evitan el rajado de la madera bajo tracción lateral",
+        "Gancho SmartHook regulable sin nudos para ajustar la comba a 30°",
+        "Incluye tirafondos largos aptos para madera estructural maciza"
+      ],
+      "pros": [
+        "Reparte la fuerza en 3 puntos sobre la cara del poste, reduciendo el riesgo de holgura",
+        "Permite descolgar la hamaca en 10 segundos y regular la altura con precisión",
+        "Estética limpia sin correas rodeando el poste"
+      ],
+      "cons": [
+        "Perfora el poste; conviene sellar los taladros con lasur protector si es madera blanda",
+        "La cuerda de poliamida debe revisarse anualmente si queda expuesta al sol todo el año"
+      ],
+      "analysis": "Cuando instalas dos postes de madera en el jardín, la forma en que fijas la hamaca a la viga influye directamente en la durabilidad de la madera. Un cáncamo único de rosca gruesa concentra toda la tracción horizontal en un solo punto de fibra, lo que acaba creando grietas longitudinales con los cambios de humedad. El kit La Siesta CasaMount evita este problema gracias a sus placas circulares MultiSpot con tres puntos de atornillado separados. Esto distribuye el esfuerzo cortante sobre una sección mayor del poste de 12×12 cm. Además, su sistema SmartHook permite ajustar la altura de la hamaca en segundos cuando recibes visitas de distinta estatura o cuando el algodón cede ligeramente tras las primeras semanas.",
+      "queryES": "La Siesta CasaMount kit fijacion hamaca",
+      "queryUS": "La Siesta CasaMount hammock hanging kit"
+    },
+    {
+      "name": "La Siesta TreeMount",
+      "badge": "Fijación sin taladrar el poste",
+      "bestFor": "Colgar la hamaca rodeando el poste de madera sin hacer agujeros que faciliten la entrada de agua",
+      "capacitySpec": "200 kg",
+      "dimensionsSpec": "2 × correas 300 cm × 40 mm",
+      "priceRange": "20–28 € / USD",
+      "keySpecs": [
+        "Cinta plana de poliéster de 40 mm de ancho resistente a la intemperie",
+        "Capacidad máxima de carga de 200 kg certificada por TÜV Rheinland",
+        "Regulación continua mediante gancho SmartHook integrado",
+        "Instalación reversible en menos de dos minutos sin herramientas"
+      ],
+      "pros": [
+        "No perfora el tratamiento autoclave del poste, manteniendo intacta la barrera contra la pudrición",
+        "Permite subir o bajar la altura de anclaje deslizando la correa por el poste",
+        "Totalmente resistente al sol y la lluvia de temporada"
+      ],
+      "cons": [
+        "Con el tiempo la correa puede resbalar hacia abajo si el poste está muy liso y sin tope",
+        "Visualmente es menos discreta que una placa metálica atornillada"
+      ],
+      "analysis": "Si quieres evitar cualquier perforación en tus postes recién tratados o planeas desmontar el sistema al final del verano, La Siesta TreeMount ofrece una alternativa limpia y muy segura. Al rodear la sección de 12×12 cm con una cinta plana de 40 mm de ancho, la carga se reparte por toda la cara trasera del poste mediante compresión, eliminando el riesgo de que un tornillo se arranque por fatiga de la madera. Para evitar que la cinta se deslice hacia abajo cuando la hamaca está sin peso, basta con colocar un pequeño taco o tornillo tope en la cara posterior del poste justo debajo de la vuelta de la correa.",
+      "queryES": "La Siesta TreeMount correas hamaca",
+      "queryUS": "La Siesta TreeMount tree straps"
+    }
+  ],
+  "sections": [
+    {
+      "id": "eleccion-madera-y-dimensiones",
+      "heading": "Qué sección y tipo de madera soporta la tracción lateral sin doblarse",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de una pérgola que trabaja principalmente a compresión vertical, los postes de una hamaca trabajan en voladizo bajo tracción lateral constante. Cuando una persona de 85 kg se tumba en una hamaca colgada a 30°, cada poste soporta una fuerza horizontal de unos 75–85 kg (que puede superar los 120 kg al sentarse de golpe). Si utilizas listones finos de 7 × 7 cm o 9 × 9 cm, el poste flexionará hacia dentro visiblemente cada vez que subas y acabará cediendo por la base.",
+        "La sección mínima recomendada para postes independientes de jardín es de 12 × 12 cm en sección cuadrada (o 14 cm de diámetro si es poste torneado redondo), con una longitud total de 240 a 270 cm para enterrar 80–90 cm y dejar 160–180 cm útiles sobre el césped. En cuanto a la especie, exige madera tratada en autoclave Riesgo Clase 4 (contacto directo con el suelo y humedad permanente) como pino silvestre tratado, o maderas naturalmente imputrescibles como roble, castaño o eucalipto tratado."
+      ],
+      "callout": {
+        "label": "Distancia entre postes",
+        "text": "Para una hamaca clásica de 350 cm de largo total, separa los centros de ambos postes unos 310–320 cm. Si prevés usar distintas hamacas, sepáralos 350 cm y compensa con cuerdas extensoras."
+      }
+    },
+    {
+      "id": "paso-a-paso-excavacion-zapata-drenaje",
+      "heading": "Paso a paso: excavación, drenaje anti-pudrición y hormigonado",
+      "level": 2,
+      "paragraphs": [
+        "El mayor enemigo de un poste enterrado no es el peso de la hamaca, sino el agua estancada en el fondo del agujero que pudre la madera a ras de suelo al cabo de tres o cuatro inviernos. Para evitarlo, excava dos hoyos de 35 × 35 cm de ancho (o diámetro 35 cm con ahoyador) y 90–100 cm de profundidad. Rellena los primeros 15 cm del fondo con grava gruesa machacada (sin arena) para crear una cámara de drenaje por donde escape el agua de lluvia.",
+        "Antes de verter el hormigón, aplica un recubrimiento bituminoso (pintura asfáltica) o funda termorretráctil en los 100 cm inferiores del poste, sobresaliendo unos 5 cm por encima del nivel futuro del césped. Coloca el poste sobre la grava con una ligera inclinación de 3° a 5° hacia fuera (alejándose del centro de la hamaca): cuando la hamaca tire hacia dentro, el poste quedará visualmente aplomado y la estética será impecable. Rellena con hormigón estructural (dosificación 1:2:3 o sacos premezclados de 25–30 MPa) compactando con una barra para eliminar bolsas de aire y remata la superficie superior en forma de cono o chaflán inclinado para que el agua escurra hacia fuera del tronco."
+      ],
+      "table": {
+        "caption": "Especificaciones técnicas recomendadas para postes de hamaca en jardín",
+        "headers": [
+          "Parámetro constructivo",
+          "Medida mínima recomendada",
+          "Medida óptima (alta carga)",
+          "Motivo técnico"
+        ],
+        "rows": [
+          [
+            "Sección de madera cuadrada",
+            "12 × 12 cm",
+            "14 × 14 cm (o Ø 14 cm)",
+            "Evita flexión lateral bajo carga dinámica"
+          ],
+          [
+            "Profundidad total del hoyo",
+            "85 cm",
+            "95–100 cm",
+            "Garantiza empotramiento de 1/3 de la altura total"
+          ],
+          [
+            "Capa de grava drenante inferior",
+            "10 cm",
+            "15 cm",
+            "Impide que la testa del poste repose en agua"
+          ],
+          [
+            "Altura libre sobre el suelo",
+            "155 cm",
+            "170–180 cm",
+            "Permite colgar a 30° manteniendo 45 cm libres al centro"
+          ],
+          [
+            "Inclinación inicial hacia fuera",
+            "3°",
+            "4°–5°",
+            "Compensa la ligera cesión elástica del suelo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "alternativa-bases-metalicas-y-fraguado",
+      "heading": "Tiempo de fraguado y cuándo usar bases metálicas en lugar de enterrar",
+      "level": 2,
+      "paragraphs": [
+        "Una vez vertido el hormigón alrededor de los postes apuntalados con dos listones en escuadra, resiste la tentación de colgar la hamaca al día siguiente. Aunque el hormigón endurece al tacto en 24 horas, necesita al menos 72 horas para alcanzar una resistencia inicial segura frente a esfuerzos laterales (y 7 días en climas muy fríos o húmedos). Regar ligeramente la superficie del hormigón durante los dos primeros días mejora el curado y evita fisuras por retracción.",
+        "Si no quieres enterrar la madera directamente por temor a la humedad del riego automático, existe una alternativa mixta muy duradera: hormigonar únicamente una zapata con un soporte metálico galvanizado en forma de U o tubo cuadrado empotrado (anclaje tipo H), dejando la base del poste de madera elevada 5 cm sobre el suelo. Ten en cuenta que, en este caso, debes usar soportes tipo H pesados de acero de 5 mm de espesor con varillas largas dentro del hormigón; las bases simples atornilladas con cuatro tacos sobre una losa fina de patio suelen arrancar los tornillos por efecto palanca."
+      ],
+      "bullets": [
+        "Clase de madera obligatoria: exige siempre certificación Autoclave Clase 4 (no Clase 3, que es solo para madera sin contacto con tierra).",
+        "Protección superior: coloca un capuchón metálico o de PVC en la cabeza superior del poste para que la lluvia no penetre por las vetas verticales.",
+        "Mantenimiento anual: aplica lasur protector al agua cada 2 años para frenar grietas por sol directo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo calcular la altura exacta de tus postes antes de cortar",
+    "paragraphs": [
+      "Para saber qué altura dejar fuera del suelo, parte de la distancia entre ambos postes. Si están separados 320 cm, la altura de anclaje recomendada para una comba de 30° es la mitad de esa distancia menos la altura libre deseada bajo la hamaca: aproximadamente 150 a 160 cm desde el césped. Conviene dejar los postes a 175–180 cm de altura libre para tener margen si en el futuro compras una hamaca Kingsize de 400 cm.",
+      "El anclaje en el poste (ya sea placa atornillada como CasaMount o correa TreeMount) debe quedar al menos 15 cm por debajo de la coronación superior de la madera. Atornillar justo en los últimos 5 cm del borde superior aumenta mucho el riesgo de que la madera se astille bajo carga."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirven postes de madera de 9×9 cm para colgar una hamaca?",
+      "answer": "No son recomendables para postes independientes enterrados. Aunque una viga de 9×9 cm resiste bien peso vertical, la tracción horizontal de una hamaca de 150–200 kg aplicada a 160 cm de altura genera un momento flector importante que hace cimbrear el poste al sentarse y puede provocar grietas a medio plazo. El mínimo seguro es 12×12 cm."
+    },
+    {
+      "question": "¿Es obligatorio usar hormigón o basta con apisonar tierra y piedras?",
+      "answer": "Es muy recomendable usar hormigón. Si solo apisonas tierra o grava alrededor de un poste de hamaca, los ciclos continuos de tensión al subir y bajar de la hamaca irán ensanchando el agujero en la tierra húmeda tras las primeras lluvias, haciendo que los postes se inclinen hacia dentro en pocos meses."
+    },
+    {
+      "question": "¿Cuánto duran unos postes de pino tratado enterrados con hormigón?",
+      "answer": "Si utilizas pino tratado en autoclave Clase 4, colocas cama de grava drenante en el fondo, proteges la zona de transición tierra-aire con pintura asfáltica y rematas el hormigón en pendiente para evacuar el agua, los postes pueden durar entre 12 y 20 años en perfectas condiciones estructurales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-calidad-precio",
+    "mejores-hamacas-con-soporte-jardin-terraza",
+    "mejores-soportes-universales-hamacas",
+    "vivere-uhsdo9-analisis-opiniones"
+  ]
+}

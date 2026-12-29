@@ -1,0 +1,196 @@
+{
+  "id": 217,
+  "slug": "protegerse-mosquitos-garrapatas-picaduras-hamaca",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hamacas-camping-mosquitera",
+  "title": "Cómo evitar picaduras de mosquitos y garrapatas en tu hamaca",
+  "metaDescription": "Por qué los mosquitos pican a través del nailon fino de una capa y cómo blindarte con doble fondo, underquilt o malla de 1000 hoyos/pulgada².",
+  "primaryKeyword": "evitar picaduras mosquitos en hamaca",
+  "secondaryKeywords": [
+    "evitar picaduras mosquitos en hamaca guia",
+    "evitar picaduras mosquitos en hamaca consejos",
+    "evitar picaduras mosquitos en hamaca paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica sobre evitar picaduras mosquitos en hamaca en español.",
+  "amazonBrandsModels": [
+    "DD Frontline Hammock",
+    "ENO Guardian Bug Net"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "125–180 kg",
+    "totalLengthCm": "270–330 cm",
+    "fabricMaterial": "Nailon 210T doble capa / Malla No-See-Um",
+    "mountType": "Mosquitera 360° o integrada con cremallera"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-25",
+  "publishedAt": "2027-03-25",
+  "updatedAt": "2027-03-25",
+  "readTime": "6 min de lectura",
+  "wordCount": 1155,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mosquitos atraviesan con su probóscide el nailon paracaídas de una sola capa cuando la tela queda tensa contra la espalda o los hombros. Para impedir picaduras necesitas una barrera física debajo del cuerpo —hamaca de doble fondo o un underquilt— combinada con una mosquitera fina de malla No-See-Um (mínimo 800–1000 hoyos por pulgada cuadrada) y tratamiento con permetrina en las cintas frente a garrapatas.",
+  "products": [
+    {
+      "name": "DD Frontline Hammock",
+      "badge": "Blindaje integral",
+      "bestFor": "Acampada en bosque húmedo con alta densidad de mosquitos y jejenes",
+      "capacitySpec": "125 kg",
+      "dimensionsSpec": "270 × 140 cm",
+      "priceRange": "75–95 € / USD",
+      "keySpecs": [
+        "Doble fondo de poliéster 180T transpirable",
+        "Mosquitera ultrafina integrada con dos cremalleras",
+        "Varillas separadoras superiores para alejar la malla de la cara",
+        "Peso: 850 g (solo hamaca)"
+      ],
+      "pros": [
+        "Imposible que los mosquitos piquen a través de la espalda",
+        "Permite introducir una esterilla aislante entre ambas capas",
+        "Malla muy densa efectiva incluso frente a simúlidos y jejenes"
+      ],
+      "cons": [
+        "Más pesada y voluminosa que una hamaca ultraligera de capa simple",
+        "Largo de 270 cm algo justo para personas de más de 1,90 m"
+      ],
+      "analysis": "La DD Frontline es un estándar en acampada de bosque precisamente por su construcción de doble capa en la base. Al separar el cuerpo del exterior mediante dos láminas de poliéster, la probóscide del mosquito no alcanza la piel aunque duermas en camiseta fina. Su mosquitera abombada con varillas mantiene la red alejada de las rodillas y el rostro.",
+      "queryES": "DD Frontline Hammock hamaca",
+      "queryUS": "DD Frontline Hammock"
+    },
+    {
+      "name": "ENO Guardian Bug Net",
+      "badge": "Mosquitera 360°",
+      "bestFor": "Blindar cualquier hamaca de camping estándar sin mosquitera integrada",
+      "capacitySpec": "Universal (hamacas hasta 320 cm)",
+      "dimensionsSpec": "285 × 130 cm",
+      "priceRange": "55–70 € / USD",
+      "keySpecs": [
+        "Malla SkyWeave Lite de alta densidad",
+        "Cobertura envolvente de 360 grados con entrada vertical en J",
+        "Cuerda ridge line integrada para mantener la altura",
+        "Peso: 454 g"
+      ],
+      "pros": [
+        "Cierra por completo debajo de la hamaca sin huecos en los extremos",
+        "Compatible con la mayoría de hamacas de viaje de 270–310 cm",
+        "Fácil de montar y desmontar según la época del año"
+      ],
+      "cons": [
+        "No bloquea por sí sola la picadura si la tela toca la malla por debajo",
+        "Suma casi medio kilo al equipo de vivac"
+      ],
+      "analysis": "Si ya tienes una hamaca clásica de nailon como una ENO DoubleNest o una Ticket to the Moon, la Guardian Bug Net crea una cápsula cerrada de 360 grados suspendida de una cuerda estructural. Para evitar que la red toque la base de la hamaca al tumbarte, conviene tensar ligeramente el saco de compresión inferior o combinarla con un underquilt.",
+      "queryES": "ENO Guardian Bug Net mosquitera hamaca",
+      "queryUS": "ENO Guardian Bug Net hammock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-pican-a-traves-de-la-hamaca",
+      "heading": "El error común: por qué una mosquitera superior no basta",
+      "level": 2,
+      "paragraphs": [
+        "Quienes duermen por primera vez en una hamaca con mosquitera integrada suelen despertarse con picaduras concentradas en la espalda, los hombros y las pantorrillas. Esto ocurre porque el nailon ripstop de 210T o 70D tiene un espesor inferior a un milímetro: cuando el peso del cuerpo tensa la tela y comprime el saco de dormir por debajo, la probóscide de un mosquito (de 1,5 a 2 mm) atraviesa el tejido sin dificultad.",
+        "Las mosquiteras que solo cubren la mitad superior de la hamaca protegen la cara y el pecho, pero dejan toda la cara inferior expuesta al aire libre. Si duermes en verano sin saco o solo con una sábana fina, necesitas interponer una segunda barrera física entre tu espalda y el exterior."
+      ],
+      "bullets": [
+        "Doble capa (Double Layer): añade una segunda lámina textil bajo el usuario; suficiente para frenar picaduras incluso sin aislante.",
+        "Underquilt (edredón inferior): aporta entre 2 y 5 cm de cámara aislante colgante, imposible de atravesar por ningún insecto.",
+        "Mosquitera de 360° (tipo calcetín): envuelve la hamaca por completo, aunque exige mantener cierta holgura inferior."
+      ]
+    },
+    {
+      "id": "densidad-malla-y-proteccion-garrapatas",
+      "heading": "Densidad de malla y cómo frenar a las garrapatas",
+      "level": 2,
+      "paragraphs": [
+        "No todas las mosquiteras detienen a los mismos insectos. Una malla convencional de jardín suele tener entre 150 y 300 hoyos por pulgada cuadrada, suficiente para mosquitos comunes pero inútil frente a jejenes, flebótomos o mosca negra. Para acampar cerca de ríos o zonas boscosas exige malla técnica tipo No-See-Um con al menos 800 a 1.000 hoyos por pulgada cuadrada, que mantiene buena ventilación nocturna sin dejar pasar microinsectos.",
+        "En cuanto a las garrapatas, aunque no vuelan, pueden trepar por los troncos de los árboles y caminar por las cinchas de suspensión hasta alcanzar la hamaca, o caer desde ramas bajas. Despejar la hojarasca bajo los árboles donde te cuelgas, usar anillos antigoteo (drip lines) impregnados y aplicar permetrina al 0,5 % en las correas de poliéster y en el borde exterior de la hamaca corta su acceso por completo."
+      ],
+      "table": {
+        "caption": "Eficacia real de las barreras anti-insectos en hamaca",
+        "headers": [
+          "Sistema de protección",
+          "Mosquitos comunes",
+          "Jejenes / Simúlidos",
+          "Garrapatas / Hormigas",
+          "Aporte térmico"
+        ],
+        "rows": [
+          [
+            "Capa simple + mosquitera superior",
+            "Parcial (pican por debajo)",
+            "Parcial",
+            "Bajo",
+            "Nulo"
+          ],
+          [
+            "Doble fondo + malla No-See-Um (1000/pulg²)",
+            "Total",
+            "Total",
+            "Alto (con cremallera cerrada)",
+            "Leve"
+          ],
+          [
+            "Capa simple + Underquilt + malla 360°",
+            "Total",
+            "Total",
+            "Alto",
+            "Alto (evita espalda fría)"
+          ],
+          [
+            "Permetrina en cintas + anillos de goteo",
+            "Disuasorio en accesos",
+            "Disuasorio",
+            "Muy alto (barrera química)",
+            "Nulo"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Aplica permetrina únicamente sobre las cinchas, la mosquitera y el exterior de la hamaca 24 horas antes de salir y déjala secar al aire; es tóxica para gatos en estado líquido y no debe aplicarse directamente sobre la piel."
+      }
+    },
+    {
+      "id": "rutina-campamento-cero-picaduras",
+      "heading": "Hábitos al caer la tarde para no encerrar mosquitos dentro",
+      "level": 2,
+      "paragraphs": [
+        "El mejor sistema de malla falla si entras en la hamaca con la luz frontal encendida al máximo durante el crepúsculo. La luz blanca atrae decenas de insectos hacia la abertura de la cremallera en cuestión de segundos. Utiliza el modo de luz roja en tu linterna frontal al acostarte y cierra la cremallera de doble carro justo al introducir las piernas.",
+        "Revisa también que los extremos donde salen los cordones o la cuerda estructural (ridge line) estén bien ceñidos mediante los cordlock de ajuste. Un pequeño hueco de medio centímetro en el fruncido de los extremos es la vía de entrada favorita de mosquitos y hormigas durante la noche."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo combinar tu equipo según el clima",
+    "paragraphs": [
+      "En verano cálido sin saco grueso, una hamaca de doble fondo con malla No-See-Um integrada (como la DD Frontline) es la solución más limpia y sin puntos débiles. Si ya utilizas un underquilt todo el año porque duermes en zonas de montaña, una hamaca de capa simple con mosquitera desmontable de 360 grados ahorra peso y ofrece protección completa."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los mosquitos pueden picar a través de un underquilt?",
+      "answer": "No. Incluso un underquilt fino de verano crea una capa de fibra sintética o plumón de varios centímetros entre el tejido exterior y tu espalda, una distancia imposible de alcanzar para la probóscide de cualquier mosquito."
+    },
+    {
+      "question": "¿Qué densidad de malla necesito para evitar jejenes y mosca negra?",
+      "answer": "Necesitas una malla microperforada tipo No-See-Um con al menos 800 a 1.000 agujeros por pulgada cuadrada (aproximadamente 155 agujeros por cm²). Las mallas estándar de tienda de campaña económica suelen dejar pasar insectos diminutos."
+    },
+    {
+      "question": "¿Cómo evito que suban hormigas o garrapatas por las correas?",
+      "answer": "Anuda un trozo corto de cordino como anillo de goteo entre la cinta del árbol y el mosquetón, y rocía las correas de poliéster con permetrina al 0,5 % antes del viaje. Además, evita colgar la hamaca bajo ramas bajas cargadas de hojas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-camping-ultraligeras",
+    "mejores-hamacas-camping-mosquitera",
+    "eno-doublenest-analisis-opiniones",
+    "dd-frontline-hammock-analisis-opiniones"
+  ]
+}

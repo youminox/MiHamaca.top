@@ -1,0 +1,225 @@
+{
+  "id": 203,
+  "slug": "la-siesta-habana-vs-la-siesta-domingo",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "sillas-colgantes",
+  "title": "La Siesta Habana vs La Siesta Domingo: qué silla colgante",
+  "metaDescription": "¿Algodón orgánico XL para salón (Habana) o polipropileno impermeable para terraza descubierta (Domingo)? Comparamos tallas y durabilidad.",
+  "primaryKeyword": "La Siesta Habana vs Domingo",
+  "secondaryKeywords": [
+    "La Siesta Habana vs Domingo amazon",
+    "La Siesta Habana vs Domingo opiniones",
+    "La Siesta Habana vs Domingo medidas",
+    "La Siesta Habana vs Domingo precio"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) centrada en La Siesta Habana vs Domingo con modelos reales de Amazon.",
+  "amazonBrandsModels": [
+    "La Siesta Habana",
+    "La Siesta Domingo"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "130–160 kg según talla",
+    "totalLengthCm": "Altura mínima 200–220 cm",
+    "fabricMaterial": "Algodón orgánico GOTS vs HamacTex PP",
+    "mountType": "1 punto techo/viga o soporte"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-18",
+  "publishedAt": "2027-03-18",
+  "updatedAt": "2027-03-18",
+  "readTime": "8 min de lectura",
+  "wordCount": 1549,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia clave entre la La Siesta Habana y la La Siesta Domingo está en el tejido y el entorno de uso: la Habana utiliza algodón orgánico certificado GOTS muy suave y transpirable para salón o porche cubierto (disponible hasta talla Kingsize de 160 kg), mientras que la Domingo emplea fibra sintética HamacTex resistente al sol y la lluvia para terrazas descubiertas y jardines.",
+  "comparisonTable": {
+    "caption": "Comparativa directa entre La Siesta Habana y La Siesta Domingo",
+    "headers": [
+      "Característica",
+      "La Siesta Habana (Comfort / Kingsize)",
+      "La Siesta Domingo (Comfort / Kingsize)"
+    ],
+    "rows": [
+      [
+        "Tejido principal",
+        "100 % algodón orgánico certificado GOTS",
+        "100 % polipropileno HamacTex impermeable"
+      ],
+      [
+        "Uso recomendado",
+        "Interior (salón, dormitorio) y porche techado",
+        "Exterior descubierto todo el verano (lluvia y sol)"
+      ],
+      [
+        "Ancho × Largo de tela",
+        "115 × 180 cm (Comfort) / 130 × 210 cm (Kingsize)",
+        "115 × 180 cm (Comfort) / 130 × 210 cm (Kingsize)"
+      ],
+      [
+        "Carga máxima",
+        "130 kg (Comfort) / 160 kg (Kingsize)",
+        "130 kg (Comfort) / 160 kg (Kingsize)"
+      ],
+      [
+        "Barra separadora",
+        "Bambú certificado FSC (110 o 140 cm)",
+        "Bambú certificado FSC (110 o 140 cm)"
+      ],
+      [
+        "Giratorio integrado",
+        "Sí, acero inoxidable 360°",
+        "Sí, acero inoxidable 360°"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "La Siesta Habana",
+      "badge": "Mejor valorada",
+      "bestFor": "Salones, rincones de lectura interiores y terrazas cubiertas donde prima el tacto natural",
+      "capacitySpec": "130 kg (Comfort) / 160 kg (Kingsize)",
+      "dimensionsSpec": "115 × 180 cm (Comfort) / 130 × 210 cm (Kingsize)",
+      "priceRange": "120–165 € / USD",
+      "keySpecs": [
+        "Tejido de algodón orgánico 100 % certificado GOTS sin químicos agresivos",
+        "Barra separadora de bambú laminado FSC de alta densidad",
+        "Quitavueltas giratorio integrado que evita el enredo de las cuerdas",
+        "Bordes reforzados dobles resistentes al desgarro",
+        "Lavable a máquina en programa delicado a 30 °C"
+      ],
+      "pros": [
+        "Tacto cálido, suave y sin electricidad estática ideal para piel desnuda en interior",
+        "Gran transpirabilidad y adaptación envolvente al cuerpo en talla Kingsize",
+        "Estética orgánica muy integrable en decoración nórdica, boho o rústica"
+      ],
+      "cons": [
+        "Absorbe la humedad si queda expuesta a la lluvia y tarda horas en secar",
+        "Los colores intensos pueden perder saturación si recibe sol directo diario"
+      ],
+      "analysis": "La La Siesta Habana es el referente de la marca alemana para sillas colgantes de interior y galerías cubiertas. Al estar confeccionada en algodón orgánico colombiano de fibra larga con certificación GOTS, ofrece un tacto notablemente más suave y acogedor que cualquier tejido sintético. Su densidad de trama (en torno a 278 g/m²) cede lo justo para abrazar la zona lumbar sin crear puntos de presión. En talla Comfort (180 cm de tela) funciona muy bien como sillón de lectura erguido; sin embargo, si mides más de 1,75 m o quieres apoyar la cabeza y estirar parcialmente las piernas, la versión Kingsize de 210 cm de largo y 140 cm de barra de bambú marca la diferencia. Incluye de serie el quitavueltas metálico superior para girar 360° sin retorcer los cabos de suspensión y es lavable en lavadora doméstica tras desmontar la barra.",
+      "queryES": "La Siesta Habana silla colgante",
+      "queryUS": "La Siesta Habana hanging chair"
+    },
+    {
+      "name": "La Siesta Domingo",
+      "badge": "Alternativa premium",
+      "bestFor": "Terrazas descubiertas, balcones soleados y jardines donde llueve con frecuencia",
+      "capacitySpec": "130 kg (Comfort) / 160 kg (Kingsize)",
+      "dimensionsSpec": "115 × 180 cm (Comfort) / 130 × 210 cm (Kingsize)",
+      "priceRange": "125–175 € / USD",
+      "keySpecs": [
+        "Fibra HamacTex de polipropileno 100 % diseñada específicamente para exterior",
+        "Secado ultrarrápido tras chaparrones o uso con ropa húmeda",
+        "Alta solidez del color frente a radiación UV prolongada",
+        "Barra separadora de bambú FSC y quitavueltas integrado de serie",
+        "Resistente al moho, bacterias y suciedad ambiental"
+      ],
+      "pros": [
+        "Se puede dejar colgada toda la primavera y verano sin miedo a tormentas",
+        "Tacto sorprendentemente textil y agradable, muy lejos del plástico rígido",
+        "Misma ergonomía y tallas Comfort/Kingsize que la Habana"
+      ],
+      "cons": [
+        "En habitaciones cerradas y cálidas resulta algo menos fresca que el algodón fino",
+        "La barra de bambú sigue agradeciendo resguardo en invierno si hay heladas"
+      ],
+      "analysis": "La La Siesta Domingo comparte exactamente el mismo patrón geométrico, número de cuerdas de suspensión, barra de bambú FSC y sistema giratorio 360° que la Habana, pero sustituye el algodón orgánico por fibra HamacTex (polipropileno hilado). Este cambio técnico la convierte en una silla todoterreno para exteriores descubiertos. A diferencia de las lonas acrílicas rígidas o el poliéster plástico barato, el HamacTex imita la suavidad del tejido natural mientras repele el agua por completo: tras una tormenta de verano, basta sacudirla y esperar 20 minutos de brisa para volver a sentarse sin mojarse la espalda. Además, mantiene intacta la viveza de sus rayas frente al sol directo de julio y no desarrolla manchas negras de humedad en los pliegues.",
+      "queryES": "La Siesta Domingo silla colgante exterior",
+      "queryUS": "La Siesta Domingo outdoor hanging chair"
+    }
+  ],
+  "sections": [
+    {
+      "id": "algodon-organico-vs-hamactex",
+      "heading": "Algodón orgánico GOTS frente a HamacTex: tacto, transpiración y clima",
+      "level": 2,
+      "paragraphs": [
+        "Aunque sobre el papel la La Siesta Habana y la La Siesta Domingo comparten medidas y capacidades idénticas, la experiencia diaria cambia según el material elegido. El algodón orgánico GOTS de la Habana tiene una textura mate, cálida y ligeramente elástica que se amolda al cuerpo desde el primer minuto. En un salón con calefacción o en un porche sombreado, no genera electricidad estática ni esa sensación ligeramente cerosa que algunos usuarios perciben en las fibras sintéticas.",
+        "Por su parte, el HamacTex de la Domingo está desarrollado para sobrevivir a la intemperie real. No absorbe humedad ambiental en noches costeras ni se pudre si olvidas recoger la silla antes de un aguacero. Aunque es más suave que el poliéster convencional, retiene un poco más de calor en días de bochorno sin viento si se compara con un algodón fino, pero gana por goleada en durabilidad cromática y facilidad de limpieza con manguera."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Si tu terraza tiene techo pero recibe lluvia lateral con viento o mucha humedad nocturna cerca del mar, elige la Domingo; el algodón de la Habana absorbería esa humedad ambiental y terminaría cogiendo olor."
+      }
+    },
+    {
+      "id": "elegir-talla-comfort-vs-kingsize",
+      "heading": "Cómo acertar entre talla Comfort (L) y talla Kingsize (XL)",
+      "level": 2,
+      "paragraphs": [
+        "Tanto la Habana como la Domingo se comercializan principalmente en dos tamaños útiles: Comfort (antes llamada L, con tela de 115 × 180 cm y barra de 110 cm) y Kingsize (XL, con tela de 130 × 210 cm y barra de 140 cm). Esta diferencia de 30 cm de largo y 15 cm de ancho cambia por completo la postura posible dentro de la silla.",
+        "En la talla Comfort vas sentado con las rodillas flexionadas hacia fuera, perfecto para leer un libro, tomar un café o colgarla en un dormitorio compacto. En la talla Kingsize puedes recostarte casi como en una hamaca corta, apoyar por completo la cabeza en el respaldo de tela y cruzar las piernas o estirarlas en diagonal."
+      ],
+      "table": {
+        "caption": "Requisitos de espacio y altura de techo según talla (Habana y Domingo)",
+        "headers": [
+          "Parámetro",
+          "Talla Comfort (130 kg)",
+          "Talla Kingsize (160 kg)"
+        ],
+        "rows": [
+          [
+            "Ancho de barra separadora",
+            "110 cm",
+            "140 cm"
+          ],
+          [
+            "Altura mínima de techo/viga",
+            "200 cm",
+            "220 cm"
+          ],
+          [
+            "Diámetro libre recomendado",
+            "130 cm",
+            "155 cm"
+          ],
+          [
+            "Postura principal",
+            "Sentada erguida / lectura",
+            "Reclinada / descanso largo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "instalacion-techo-viga-y-soporte",
+      "heading": "Instalación en techo de hormigón, viga de madera o soporte de pie",
+      "level": 2,
+      "paragraphs": [
+        "Ambas sillas requieren un único punto de anclaje superior con una altura mínima de 200 cm (Comfort) o 220 cm (Kingsize). Si el techo es más alto —por ejemplo, un salón de 260 cm o una pérgola de 250 cm—, necesitarás añadir una cuerda de extensión o cadena regulable para que la base del asiento quede a unos 45–55 cm del suelo cuando te sientes.",
+        "Nunca fijes un cáncamo de silla colgante a un falso techo de pladur o escayola: debes atravesarlo hasta llegar al forjado de hormigón con un taco de expansión metálico o anclaje químico, o atornillar directamente sobre una viga maciza de madera usando el kit CasaMount de La Siesta o similar. Si no puedes taladrar, existen soportes metálicos curvos específicos para silla colgante como el La Siesta Vela o Romano."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra: cuándo elegir Habana y cuándo Domingo",
+    "paragraphs": [
+      "La decisión entre La Siesta Habana y La Siesta Domingo es una de las más claras del catálogo de sillas colgantes porque no compiten por precio, sino por ubicación. Compra la La Siesta Habana si vas a colgarla en el salón, en una habitación infantil, en un despacho o en un porche cerrado donde nunca le caiga lluvia directa. El algodón orgánico GOTS te dará un tacto más noble y acogedor durante todo el año.",
+      "Elige sin dudar la La Siesta Domingo si la silla va a estar en un balcón descubierto, bajo una pérgola abierta o colgada de la rama de un árbol en el jardín. Su fibra HamacTex aguantará sol, rocío y chaparrones sin pudrirse ni desteñir. Y en cuanto al tamaño, si el espacio te permite 155 cm de diámetro libre y 220 cm de altura, la talla Kingsize de 160 kg ofrece un plus de comodidad enorme por poca diferencia de precio."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede lavar la silla La Siesta Habana o Domingo en lavadora?",
+      "answer": "Sí, ambas permiten lavado a máquina en programa delicado a 30 °C. Antes de meterla en el tambor debes retirar la barra separadora de bambú deslizando las cuerdas por las ranuras laterales y atar los extremos de las cuerdas entre sí para evitar que se enreden durante el centrifugado suave."
+    },
+    {
+      "question": "¿Incluyen el gancho de techo o la cuerda para colgarlas?",
+      "answer": "No, las sillas colgantes Habana y Domingo incluyen la tela, la barra de bambú y el quitavueltas giratorio metálico integrado en la parte superior, pero no traen el anclaje de techo ni la cuerda de alargamiento. Deberás añadir un kit tipo CasaMount o TreeMount según dónde la cuelgues."
+    },
+    {
+      "question": "¿Qué diferencia de altura hay entre colgar la Comfort y la Kingsize?",
+      "answer": "La talla Comfort requiere una altura mínima de suspensión de 200 cm, mientras que la Kingsize necesita al menos 220 cm desde el suelo hasta el punto de anclaje debido a su mayor longitud de tela (210 cm frente a 180 cm)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sillas-colgantes-terraza-salon",
+    "mejores-sillas-huevo-colgantes-soporte",
+    "la-siesta-domingo-analisis-opiniones",
+    "como-colgar-silla-colgante-viga-madera"
+  ]
+}

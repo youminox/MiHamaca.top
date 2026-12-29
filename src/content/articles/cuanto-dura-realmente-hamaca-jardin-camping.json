@@ -1,0 +1,184 @@
+{
+  "id": 251,
+  "slug": "cuanto-dura-realmente-hamaca-jardin-camping",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hamacas-colgantes-clasicas",
+  "title": "Cuánto dura realmente una hamaca según su material y exposición",
+  "metaDescription": "Vida útil estimada en años (de 2 a más de 12 años) según guardes la tela de la lluvia, el sol directo y la humedad invernal.",
+  "primaryKeyword": "cuanto dura una hamaca",
+  "secondaryKeywords": [
+    "cuanto dura una hamaca guia",
+    "cuanto dura una hamaca consejos",
+    "cuanto dura una hamaca paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica sobre cuanto dura una hamaca en español.",
+  "amazonBrandsModels": [],
+  "hammockSpecBadge": {
+    "capacityKg": "120–200 kg",
+    "totalLengthCm": "300–400 cm",
+    "fabricMaterial": "Algodón / HamacTex / Nailon 210T / Acrílico",
+    "mountType": "Jardín fijo o camping portátil"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-12",
+  "publishedAt": "2027-04-12",
+  "updatedAt": "2027-04-12",
+  "readTime": "5 min de lectura",
+  "wordCount": 1044,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una hamaca dura entre 2 y más de 12 años dependiendo de su fibra y de si queda expuesta a la intemperie. El algodón clásico guardado tras usarla supera los 10 años, pero se pudre en 1 o 2 temporadas si se moja a diario; el polipropileno técnico (HamacTex) aguanta 5–7 años al exterior; el nailon 210T dura más de 8 años en camping, pero pierde resistencia en meses bajo sol continuo.",
+  "products": [
+    {
+      "name": "La Siesta Brisa",
+      "badge": "Máxima durabilidad exterior",
+      "bestFor": "Quienes buscan dejar la hamaca colgada en jardín todo el verano",
+      "capacitySpec": "160 kg",
+      "dimensionsSpec": "230 × 160 cm (largo total 350 cm)",
+      "priceRange": "85–110 € / USD",
+      "keySpecs": [
+        "Tejido técnico HamacTex (100 % polipropileno) resistente a lluvia y rayos UV",
+        "Secado rápido sin absorción de agua en la fibra",
+        "Bordes reforzados resistentes al desgarro",
+        "Lavable a máquina a 30 °C en ciclo delicado"
+      ],
+      "pros": [
+        "Resiste tormentas ocasionales sin desarrollar manchas de moho",
+        "Mantiene el color y la tensión durante varias temporadas estivales"
+      ],
+      "cons": [
+        "Tacto algo menos cálido que el algodón orgánico puro"
+      ],
+      "analysis": "La La Siesta Brisa es el mejor ejemplo de cómo la elección del material multiplica la vida útil en exterior. Al estar tejida en polipropileno HamacTex, no retiene humedad interna y resiste la radiación ultravioleta mucho mejor que el algodón o el nailon de acampada. Con un guardado básico en invierno, supera con facilidad los 6 o 7 años de uso intenso en terraza.",
+      "queryES": "La Siesta Brisa hamaca exterior",
+      "queryUS": "La Siesta Brisa weatherproof hammock"
+    },
+    {
+      "name": "Funda protectora impermeable para hamaca (Universal)",
+      "badge": "Accesorio alargavida",
+      "bestFor": "Proteger hamacas de algodón o acolchadas montadas en soporte fijo",
+      "capacitySpec": "N/A",
+      "dimensionsSpec": "350–420 cm",
+      "priceRange": "25–40 € / USD",
+      "keySpecs": [
+        "Poliéster Oxford 420D con revestimiento PU impermeable",
+        "Cremallera longitudinal o cordón inferior anti-viento",
+        "Bloqueo de rayos UV para frenar la decoloración textil",
+        "Válida para hamacas con o sin soporte metálico"
+      ],
+      "pros": [
+        "Evita tener que descolgar la hamaca cada tarde por riesgo de rocío",
+        "Duplica la vida útil de hamacas de algodón y barras de madera"
+      ],
+      "cons": [
+        "Si se cubre la tela estando húmeda, favorece la condensación interior"
+      ],
+      "analysis": "Cuando tienes un soporte fijo de acero o madera en el jardín, descolgar la hamaca cada noche resulta poco práctico. Una funda transpirable con revestimiento PU permite cubrirla en 20 segundos, bloqueando tanto la radiación solar directa como el rocío nocturno, que son los dos factores que más envejecen las fibras naturales.",
+      "queryES": "funda impermeable hamaca jardin",
+      "queryUS": "waterproof hammock cover outdoor"
+    }
+  ],
+  "sections": [
+    {
+      "id": "vida-util-por-material",
+      "heading": "Tabla de vida útil real según el material y el tipo de exposición",
+      "level": 2,
+      "paragraphs": [
+        "La duración de una hamaca rara vez depende solo del grosor de la tela o del precio de compra: el factor determinante es la combinación entre la química de la fibra y el entorno donde pasa las horas en que no la usas. Una hamaca de algodón económico guardada en interior tras cada uso durará tres veces más que un modelo caro olvidado bajo la lluvia.",
+        "En el siguiente desglose técnico se recogen los rangos reales de vida útil observados en distintos tejidos, diferenciando entre uso protegido (retirada tras usar o bajo porche) y exposición continua a la intemperie."
+      ],
+      "table": {
+        "caption": "Duración estimada en años según tejido y exposición climática",
+        "headers": [
+          "Material de la hamaca",
+          "Uso protegido / guardado",
+          "Exterior verano (sol/lluvia)",
+          "Intemperie todo el año",
+          "Principal punto de fallo"
+        ],
+        "rows": [
+          [
+            "Algodón orgánico / brasileño (350–450 g/m²)",
+            "10–15 años",
+            "2–4 años",
+            "1–2 años",
+            "Moho y pudrición de cuerdas por humedad"
+          ],
+          [
+            "HamacTex (polipropileno exterior)",
+            "10–12 años",
+            "5–7 años",
+            "3–4 años",
+            "Desgaste mecánico en bordes tras años de UV"
+          ],
+          [
+            "Acrílico teñido en masa (ej. Sunbrella)",
+            "12–15+ años",
+            "7–10 años",
+            "4–6 años",
+            "Costuras con hilo no tratado"
+          ],
+          [
+            "Nailon paracaídas 210T / 70D (camping)",
+            "8–12 años",
+            "6–12 meses",
+            "3–6 meses",
+            "Fotodegradación UV rápida (se vuelve quebradizo)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "enemigos-ocultos-sol-humedad",
+      "heading": "Los cuatro enemigos que destruyen una hamaca antes de tiempo",
+      "level": 2,
+      "paragraphs": [
+        "El sol directo es especialmente traicionero con las hamacas de camping de nailon 210T. Aunque el nailon resiste mucha tracción, los rayos ultravioleta rompen las cadenas poliméricas en cuestión de semanas si dejas la hamaca colgada en un jardín sin sombra. El síntoma inequívoco es que la tela pierde brillo, se siente seca al tacto y se rasga de repente como papel bajo un peso normal.",
+        "En las hamacas de algodón clásico, el enemigo principal es la humedad atrapada en las cuerdas de los extremos (las bridas). Al estar más densamente trenzadas que el cuerpo de la tela, tardan el doble en secarse después de una tormenta o del rocío matinal, generando moho interno que debilita las fibras antes de que se note por fuera."
+      ],
+      "bullets": [
+        "Radiación UV: degrada el nailon fino en pocos meses y apaga los tintes naturales.",
+        "Rocío y lluvias repetidas: pudren los hilos de algodón si no se airean al sol suave.",
+        "Rozamiento en anclajes: colgar la tela directamente sobre ganchos oxidados o aristas vivas corta las bridas.",
+        "Almacenamiento húmedo en invierno: guardar la hamaca en el trastero sin secarla por completo garantiza manchas negras irreversibles."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Haz la prueba de pellizco cada primavera en hamacas viejas de nailon: si al estirar ligeramente un pliegue con los dedos escuchas un crujido seco o cede la fibra, jubila esa hamaca antes de subirte."
+      }
+    },
+    {
+      "id": "como-alargar-vida-util",
+      "heading": "Hábitos sencillos para duplicar los años de servicio",
+      "level": 2,
+      "paragraphs": [
+        "No hace falta desmontar los soportes de pared ni los ganchos de los árboles cada tarde. Si usas mosquetones rápidos en los extremos, desenganchar una hamaca clásica lleva diez segundos y te permite guardarla en una cesta ventilada dentro de casa o bajo el porche.",
+        "Asimismo, revisa una vez por temporada el estado de las barras de madera (si las tiene) aplicando aceite protector, limpia las manchas de polen con agua tibia y jabón neutro —nunca lejía— y evita colgarla por encima de la carga máxima recomendada, especialmente cuando varios niños juegan saltando sobre ella."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué no se debe dejar una hamaca de camping siempre colgada en el jardín?",
+      "answer": "Porque el nailon 210T de las hamacas de acampada es muy fino y carece de estabilizadores UV pesados para ahorrar peso. Exponerlo al sol diario lo vuelve quebradizo en un solo verano, provocando roturas inesperadas al sentarse."
+    },
+    {
+      "question": "¿Cuándo es peligroso seguir usando una hamaca vieja?",
+      "answer": "Cuando detectes hilos rotos en las cuerdas de los extremos (bridas), zonas con moho oscuro que han perdido elasticidad, deshilachado en el canal de paso o crujidos secos al tensar el tejido con las manos."
+    },
+    {
+      "question": "¿Dura más una hamaca de algodón o una de polipropileno en terraza?",
+      "answer": "Si la dejas montada todo el verano sin recogerla a diario, el polipropileno técnico (como HamacTex) dura mucho más porque no absorbe agua ni se pudre. Si la guardas en interior tras cada uso, el algodón grueso puede superar los 12 años."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-colgantes-clasicas-jardin",
+    "mejores-hamacas-dobles-matrimoniales",
+    "la-siesta-brisa-analisis-opiniones",
+    "amazonas-barbados-analisis-opiniones"
+  ]
+}

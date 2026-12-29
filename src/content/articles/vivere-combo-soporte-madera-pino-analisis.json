@@ -1,0 +1,256 @@
+{
+  "id": 57,
+  "slug": "vivere-combo-soporte-madera-pino-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "hamacas-con-soporte",
+  "title": "Vivere Combo con Soporte de Madera de Pino: análisis",
+  "metaDescription": "Evaluamos la hamaca doble Vivere con arco de madera de pino tratado: estabilidad, mantenimiento con aceite y comparación frente al soporte de acero.",
+  "primaryKeyword": "Vivere soporte madera pino",
+  "secondaryKeywords": [
+    "Vivere soporte madera pino amazon",
+    "Vivere soporte madera pino opiniones",
+    "Vivere soporte madera pino medidas",
+    "Vivere soporte madera pino precio"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en Vivere soporte madera pino con modelos reales de Amazon.",
+  "amazonBrandsModels": [
+    "Vivere Combo Madera Pino",
+    "La Siesta Canoa",
+    "Amazonas Apollo"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "204 kg",
+    "totalLengthCm": "315–350 cm (arco de pino)",
+    "fabricMaterial": "Pino macizo laminado + hamaca algodón 100 %",
+    "mountType": "Soporte de pie curvado en madera"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "9 min de lectura",
+  "wordCount": 1845,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Vivere Combo con soporte de madera de pino ofrece una estética arquitectónica muy superior a los tubos de acero manteniendo una carga sólida de 204 kg y un precio más accesible que las alternativas europeas como La Siesta Canoa. Su arco de pino laminado resulta estable sobre césped o tarima, aunque requiere aplicar aceite protector o lasur una vez al año si queda expuesto a la lluvia y el sol directo.",
+  "comparisonTable": {
+    "caption": "Comparativa de soportes de madera para hamaca: Vivere Pino vs La Siesta Canoa vs Amazonas Apollo",
+    "headers": [
+      "Modelo",
+      "Material del arco",
+      "Longitud aprox.",
+      "Carga máx.",
+      "Hamaca incluida"
+    ],
+    "rows": [
+      [
+        "Vivere Combo Madera Pino",
+        "Pino laminado tratado",
+        "~315–330 cm",
+        "204 kg",
+        "Sí (hamaca doble algodón Vivere)"
+      ],
+      [
+        "La Siesta Canoa",
+        "Pícea nórdica FSC laminada",
+        "320–400 cm (según talla)",
+        "160–200 kg",
+        "No (solo soporte; packs aparte)"
+      ],
+      [
+        "Amazonas Apollo",
+        "Pícea tratada FSC (impregnación inmersión)",
+        "357 cm",
+        "160 kg",
+        "No (solo soporte)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Vivere Combo Madera Pino",
+      "badge": "Mejor relación estética-precio",
+      "bestFor": "Jardines, porches y terrazas amplias que buscan un arco de madera cálido con hamaca doble incluida sin superar los 350 €",
+      "capacitySpec": "204 kg",
+      "dimensionsSpec": "315 × 120 × 120 cm aprox. (arco)",
+      "priceRange": "260–340 € / USD",
+      "keySpecs": [
+        "Arco curvado en madera de pino macizo laminado con tratamiento exterior",
+        "Capacidad de carga certificada de 204 kg (450 lbs)",
+        "Incluye hamaca doble Vivere de algodón 100 % con cadenas y ganchos de ajuste",
+        "Patas transversales anchas (~120 cm) para evitar vuelcos laterales",
+        "Herrajes galvanizados de unión y montaje en ~30–40 minutos"
+      ],
+      "pros": [
+        "Incluye la hamaca doble en el mismo paquete a un precio inferior al de soportes europeos sueltos",
+        "Capacidad de 204 kg superior a la media de arcos de madera (160 kg)",
+        "Estética orgánica que integra la hamaca en jardines de césped o tarima de madera"
+      ],
+      "cons": [
+        "Requiere mantenimiento anual con aceite para madera si duerme a la intemperie",
+        "Más pesado y voluminoso de mover que el soporte de acero Vivere UHSDO9"
+      ],
+      "analysis": "Quien elige el Vivere Combo con soporte de madera de pino frente al clásico soporte metálico UHSDO9 lo hace por presencia visual y rigidez estructural. Mientras que un chasis de tubos de acero recuerda a un mueble de camping temporal, el arco laminado de pino convierte la hamaca en una pieza central de paisajismo para el jardín o el porche. Vivere mantiene en esta versión su punto fuerte: una capacidad de carga de 204 kg reales y la inclusión de su hamaca doble de algodón 100 % lista para colgar mediante cadenas cortas y ganchos en S. Al sentarte, la madera laminada absorbe las microvibraciones con un tacto más sólido y silencioso que el metal encajado por pasadores. Eso sí, el pino tratado de serie trae un barniz o tinte básico que sufre si pasa todo el verano bajo sol intenso y riego automático: conviene darle una mano de aceite de teca o lasur a poro abierto antes de la primera temporada de lluvias.",
+      "queryES": "Vivere hamaca soporte madera pino",
+      "queryUS": "Vivere pine arc hammock stand combo"
+    },
+    {
+      "name": "La Siesta Canoa",
+      "badge": "Alternativa premium",
+      "bestFor": "Quienes buscan madera certificada FSC resistente a intemperie con regulación de tensión patentada",
+      "capacitySpec": "160–200 kg",
+      "dimensionsSpec": "320 a 400 cm (tallas Single/Double/Kingsize)",
+      "priceRange": "360–490 € / USD (solo soporte)",
+      "keySpecs": [
+        "Madera de pícea nórdica laminada de alta presión certificada FSC",
+        "Tratamiento impermeabilizante en baño de inmersión resistente a la intemperie",
+        "Sistema patentado QuickExtend para regular la tensión sin cadenas",
+        "Disponible en 3 longitudes exactas según talla de hamaca",
+        "Peso: ~22–28 kg según tamaño"
+      ],
+      "pros": [
+        "Acabado de carpintería y sellado contra humedad superior al pino estándar",
+        "Sistema QuickExtend muy limpio y silencioso para ajustar la altura",
+        "Disponible en talla Kingsize de 400 cm para hamacas familiares gigantes"
+      ],
+      "cons": [
+        "No incluye la hamaca en el precio base (el conjunto completo supera los 500 €)",
+        "Talla Double/Kingsize requiere mucho espacio libre en el jardín"
+      ],
+      "analysis": "La Siesta Canoa representa el escalón profesional dentro de los soportes de madera laminada. Fabricado con pícea escandinava certificada FSC sometida a tratamiento por inmersión antes del encolado, resiste mejor las grietas superficiales por cambios térmicos que el pino comercial. Otra ventaja notable es su sistema QuickExtend integrado en los postes laterales: en lugar de colgar cadenas metálicas que pueden tintinear o rozar, utilizas una cuerda náutica que tensas en segundos. Su gran barrera frente al Vivere Combo es el presupuesto: solo el soporte cuesta más que todo el pack Vivere con hamaca incluida.",
+      "queryES": "La Siesta Canoa soporte madera",
+      "queryUS": "La Siesta Canoa wooden hammock stand"
+    },
+    {
+      "name": "Amazonas Apollo",
+      "badge": "Alternativa europea",
+      "bestFor": "Usuarios que ya tienen una hamaca brasileña de 340–360 cm y buscan un arco de madera europeo intermedio",
+      "capacitySpec": "160 kg",
+      "dimensionsSpec": "357 × 131 × 104 cm",
+      "priceRange": "280–340 € / USD (solo soporte)",
+      "keySpecs": [
+        "Madera de pícea certificada FSC tratada en baño de inmersión",
+        "Herrajes metálicos galvanizados con cadenas de regulación incluidas",
+        "Longitud generosa de 357 cm compatible con hamacas de 250 a 340 cm",
+        "Capacidad máxima: 160 kg",
+        "Peso aproximado: 23 kg"
+      ],
+      "pros": [
+        "Sus 357 cm de largo admiten hamacas clásicas largas sin quedar apretadas",
+        "Madera de pícea bien calibrada con menor tendencia a torcerse que maderas blandas",
+        "Patas anchas de 131 cm que aportan gran estabilidad lateral"
+      ],
+      "cons": [
+        "Carga máxima de 160 kg inferior a los 204 kg del Vivere",
+        "No incluye la hamaca en la caja estándar"
+      ],
+      "analysis": "El Amazonas Apollo se sitúa justo en medio por precio entre el Vivere Combo y el La Siesta Canoa, aunque se vende habitualmente sin hamaca. Su ventaja principal frente al arco compacto de Vivere es la envergadura: con 357 cm de largo total y cadenas de extensión, permite colgar hamacas largas de hasta 340–350 cm respetando una curva suave sin que la tela toque el arco central. A cambio, su límite de carga baja a 160 kg (suficiente para una persona o pareja ligera, pero más justo que los 204 kg de Vivere) y requiere sumar el coste de la hamaca.",
+      "queryES": "Amazonas Apollo soporte hamaca madera",
+      "queryUS": "Amazonas Apollo wooden hammock stand"
+    }
+  ],
+  "sections": [
+    {
+      "id": "madera-pino-vs-acero-vivere",
+      "heading": "Soporte de madera de pino vs soporte de acero: qué cambia en el uso diario",
+      "level": 2,
+      "paragraphs": [
+        "Dentro del propio catálogo de Vivere conviven el superventas de tubos de acero (UHSDO9) y este combo en arco de madera de pino. Aunque la experiencia tumbado en la hamaca doble de algodón es prácticamente idéntica, la interacción diaria con el soporte cambia bastante. El modelo de acero pesa unos 14 kg, se monta en cinco minutos sin herramientas y puedes arrastrarlo por la terraza con una sola mano para seguir la sombra; el arco de pino laminado pesa cerca de 22–25 kg, va atornillado con pernos metálicos y funciona como un mueble semifijo de jardín.",
+        "En estabilidad y acústica, la madera laminada gana claramente. Un soporte metálico de tubos encajados siempre tiene una mínima holgura mecánica que produce un ligero clic al subirte; el arco de pino macizo es una viga continua rígida que no cruje ni vibra. Además, al tacto en pleno agosto bajo el sol, la madera nunca quema la piel si apoyas un brazo o un pie al entrar en la hamaca."
+      ],
+      "bullets": [
+        "Peso y movilidad: acero (~14 kg, desmontable sin llave) vs pino (~24 kg, pernos fijos).",
+        "Estética: el pino laminado se integra con pérgolas, tarimas y césped natural.",
+        "Mantenimiento: el acero solo pide retocar arañazos; el pino requiere aceite o lasur anual."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Reaprieta las tuercas de los pernos metálicos del arco de pino tras las dos primeras semanas de uso y al inicio de cada verano: la madera natural contrae y dilata con los cambios de humedad ambiental."
+      }
+    },
+    {
+      "id": "mantenimiento-pino-exterior",
+      "heading": "Cómo proteger el soporte de pino tratado para que dure más de 8 años",
+      "level": 2,
+      "paragraphs": [
+        "El pino es una conífera de densidad media que, laminada en capas finas y encolada con resinas de exterior, ofrece una resistencia excelente a la flexión sin astillarse. Sin embargo, su durabilidad frente al agua estancada depende de los cuidados preventivos que le des en los puntos de contacto con el suelo. Si apoyas las patas directamente sobre césped húmedo con riego automático diario, la humedad ascenderá por capilaridad y ennegrecerá la base en dos temporadas.",
+        "Para evitarlo, coloca el soporte sobre baldosas, grava drenante o añade cuatro tacos de goma o plástico debajo de las patas transversales para elevar la madera 1 cm del suelo. Antes de que llegue el otoño, limpia la superficie con un cepillo suave y aplica una capa fina de lasur protector al agua (que deja respirar la madera sin formar película que se pele) o aceite protector para exteriores con filtro UV."
+      ],
+      "table": {
+        "caption": "Calendario de mantenimiento recomendado para el Vivere Combo Madera Pino",
+        "headers": [
+          "Frecuencia",
+          "Tarea de mantenimiento",
+          "Producto recomendado",
+          "Objetivo"
+        ],
+        "rows": [
+          [
+            "Al montar (día 1)",
+            "Colocar calzos aislantes en patas si va en césped",
+            "Tacos de goma EPDM 5–10 mm",
+            "Evitar humedad directa del riego"
+          ],
+          [
+            "A los 15 días",
+            "Reapriete de tornillería pasante",
+            "Llave fija o de vaso",
+            "Compensar asentamiento inicial de madera"
+          ],
+          [
+            "1 vez al año (primavera)",
+            "Limpieza suave + capa protectora UV",
+            "Lasur al agua o aceite teca exterior",
+            "Prevenir grietas y agrisamiento solar"
+          ],
+          [
+            "Invierno (si nieva/llueve)",
+            "Guardar hamaca en interior y tapar arco",
+            "Funda transpirable (no plástico cerrado)",
+            "Evitar condensación y moho en tela"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "dimensiones-compatibilidad-hamacas",
+      "heading": "Compatibilidad del arco con otras hamacas de recambio",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el Vivere Combo incluye una hamaca doble de algodón 100 % muy cómoda, la vida útil de la tela bajo uso exterior suele ser de 3 a 5 temporadas, mientras que el arco de madera bien cuidado supera los 10 años. Por suerte, los ganchos superiores del soporte permiten colgar cualquier hamaca estándar brasileña o colombiana cuya longitud total oscile entre 290 y 335 cm, jugando con los eslabones de cadena incluidos.",
+        "Si en el futuro quieres renovar la tela por una opción impermeable que pueda quedarse bajo la lluvia de verano sin desmontarla, puedes montar una hamaca de polipropileno (como las versiones HamacTex de La Siesta o poliéster de exterior) conservando el mismo arco de pino."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre Vivere Madera Pino, La Siesta Canoa y Amazonas Apollo",
+    "paragraphs": [
+      "Si quieres el paquete completo listo para estrenar este fin de semana con estética de madera curva, capacidad para dos personas (204 kg) y un presupuesto controlado por debajo de 350 €, el Vivere Combo Madera Pino es la compra más lógica. Te ahorras buscar una hamaca compatible aparte y obtienes mayor límite de carga que sus rivales europeos.",
+      "Da el salto al La Siesta Canoa únicamente si el soporte va a pasar todo el año a la intemperie en un clima muy lluvioso (donde la pícea tratada en inmersión ofrece un plus de sellado) o si necesitas la talla Kingsize de 400 cm para una hamaca familiar gigante."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El soporte de madera de pino de Vivere se puede dejar todo el año fuera?",
+      "answer": "Sí puede permanecer en el jardín durante el buen tiempo gracias a su tratamiento de fábrica, pero conviene aplicar una mano anual de aceite o lasur protector con filtro UV y evitar el contacto directo de las patas con charcos o césped encharcado. En inviernos con heladas o lluvia continua es recomendable cubrirlo con una funda transpirable y guardar la tela de algodón dentro de casa."
+    },
+    {
+      "question": "¿Cuánto tarda en montarse el Vivere Combo de madera?",
+      "answer": "A diferencia del modelo metálico que se ensambla en 5 minutos sin herramientas, el arco de madera laminada requiere atornillar las secciones curvas y las patas transversales con sus pernos y arandelas. Entre dos personas se monta cómodamente en unos 30 a 40 minutos."
+    },
+    {
+      "question": "¿Sirve para hamacas con barra separadora de madera?",
+      "answer": "Las hamacas americanas con barra separadora suelen medir entre 340 y 400 cm de largo total y requieren soportes más largos para quedar bien tensas. En este arco de 315–330 cm funcionan mucho mejor las hamacas clásicas sin barra (como la incluida en el combo), que aprovechan la curvatura natural."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-calidad-precio",
+    "mejores-hamacas-con-soporte-jardin-terraza",
+    "mejores-soportes-universales-hamacas",
+    "vivere-uhsdo9-analisis-opiniones"
+  ]
+}

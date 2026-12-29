@@ -1,0 +1,184 @@
+{
+  "id": 83,
+  "slug": "se-puede-impermeabilizar-hamaca-algodon-spray",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tarps-aislantes-lluvia",
+  "title": "¿Se puede impermeabilizar una hamaca de algodón con spray?",
+  "metaDescription": "Pros y contras reales de los sprays hidrófugos DWR en algodón: pérdida de transpirabilidad, tacto ceroso y cuándo conviene un tarp.",
+  "primaryKeyword": "impermeabilizar hamaca de algodon",
+  "secondaryKeywords": [
+    "impermeabilizar hamaca de algodon guia",
+    "impermeabilizar hamaca de algodon consejos",
+    "impermeabilizar hamaca de algodon paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica sobre impermeabilizar hamaca de algodon en español.",
+  "amazonBrandsModels": [
+    "DD Tarp 3x3",
+    "Nikwax Cotton Proof"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "120–200 kg",
+    "totalLengthCm": "300–400 cm",
+    "fabricMaterial": "Algodón orgánico / Polipropileno HamacTex",
+    "mountType": "Protección aérea (Tarp) vs Tratamiento DWR"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-12",
+  "publishedAt": "2027-01-12",
+  "updatedAt": "2027-01-12",
+  "readTime": "6 min de lectura",
+  "wordCount": 1203,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí se puede aplicar un spray hidrófugo (DWR) sobre una hamaca de algodón para repeler rocío matutino o salpicaduras puntuales, pero no la vuelve impermeable frente a la lluvia real. Al quedar la tela curvada, el agua se acumula en el centro y acaba calando por presión, además de perder suavidad y transpirabilidad. La solución eficaz para dejarla fuera es cubrirla con un toldo tarp o usar una funda protectora.",
+  "products": [
+    {
+      "name": "DD Tarp 3x3",
+      "badge": "Protección real contra lluvia",
+      "bestFor": "Cubrir hamacas de algodón en jardín o terraza sin alterar el tacto natural de la tela",
+      "capacitySpec": "Cubre hamacas hasta 320–400 cm (en diagonal)",
+      "dimensionsSpec": "300 × 300 cm (PU 3000 mm)",
+      "priceRange": "55–70 € / USD",
+      "keySpecs": [
+        "Poliéster 190T con columna de agua de 3000 mm totalmente estanca",
+        "19 puntos de anclaje reforzados para montar sobre pérgolas, árboles o postes",
+        "Bloquea tanto la lluvia como la radiación UV que degrada el algodón",
+        "Peso ligero de 790 g fácil de recoger cuando sale el sol",
+        "Costura central termosellada de fábrica"
+      ],
+      "pros": [
+        "Mantiene intacta la suavidad y transpirabilidad del algodón natural",
+        "Protege también contra excrementos de pájaros, resina y sol directo",
+        "Sirve tanto para el jardín de casa como para acampada en montaña"
+      ],
+      "cons": [
+        "Requiere dos puntos altos donde atar la cumbrera por encima de la hamaca",
+        "Estéticamente es más técnico (verde oliva o marrón) que una tela de jardín"
+      ],
+      "analysis": "En lugar de impregnar con químicos una hamaca de algodón que toca directamente tu piel, colocar un toldo impermeable como el DD Tarp 3x3 por encima resuelve el problema de forma limpia y duradera. Con sus 4,24 metros de longitud en diagonal, cubre por completo incluso hamacas clásicas largas, evitando que la lluvia moje los brazos de algodón y frenando la decoloración por rayos UV. Cuando hace buen tiempo, lo desmontas en un minuto y disfrutas del tacto puro del algodón.",
+      "queryES": "DD Hammocks Tarp 3x3 impermeable",
+      "queryUS": "DD Tarp 3x3 waterproof hammock"
+    },
+    {
+      "name": "Nikwax Cotton Proof",
+      "badge": "Tratamiento DWR base agua",
+      "bestFor": "Repeler rocío nocturno, humedad ambiental o llovizna muy ligera en lonas de algodón",
+      "capacitySpec": "Envase 300 ml (rinde 1–2 hamacas)",
+      "dimensionsSpec": "Aplicación por inmersión en lavado o esponja",
+      "priceRange": "14–20 € / USD",
+      "keySpecs": [
+        "Fórmula base agua sin fluorocarbonos (PFC-free) ni disolventes agresivos",
+        "Diseñado específicamente para tejidos de algodón y lona gruesa",
+        "Añade repelencia al agua (DWR) conservando parte de la transpirabilidad",
+        "No inflamable y biodegradable",
+        "Reduce la absorción de humedad y acelera el secado tras el rocío"
+      ],
+      "pros": [
+        "Mucho más respetuoso con el tejido y la piel que los sprays de silicona con disolventes",
+        "Ayuda a que la hamaca de algodón no coja olor a humedad tan rápido",
+        "Fácil de aplicar en bañera o lavadora"
+      ],
+      "cons": [
+        "No convierte la hamaca en impermeable: bajo lluvia sostenida cala igual",
+        "Hay que reaplicarlo tras varios lavados"
+      ],
+      "analysis": "Si aun sabiendo sus límites quieres darle una barrera hidrorepelente a una hamaca de algodón para que el rocío de la mañana o una llovizna pasajera resbalen, Nikwax Cotton Proof es preferible a los aerosoles genéricos de calzado. Al trabajar en base agua sin fluorocarbonos ni ceras pesadas, no deja ese tacto pegajoso ni manchas blanquecinas típicas de los sprays de silicona baratos, aunque su efecto sigue siendo solo repelente (DWR), no estanco.",
+      "queryES": "Nikwax Cotton Proof impermeabilizante algodon",
+      "queryUS": "Nikwax Cotton Proof waterproofing"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-hidrofugo-vs-impermeable",
+      "heading": "Repelente al agua (DWR) frente a impermeable real: la física de la hamaca",
+      "level": 2,
+      "paragraphs": [
+        "El primer malentendido al buscar cómo impermeabilizar una hamaca de algodón nace de confundir un tejido hidrófugo con uno impermeable. Un spray DWR (Durable Water Repellent) recubre cada fibra de algodón con una película microscópica que aumenta la tensión superficial: las gotas pequeñas forman bolitas y ruedan si la tela está inclinada y tensa, como ocurre en una chaqueta o una tienda de campaña.",
+        "Sin embargo, una hamaca colgada adopta forma de U o de cuenco. En cuanto llueve más de cinco minutos, el agua se acumula en la parte baja de la curva formando un pequeño charco. Ese peso de agua supera inmediatamente la resistencia del tratamiento DWR y atraviesa los poros naturales del algodón. Peor aún: una vez mojado por dentro, el tratamiento dificulta que el agua salga y tarda más en secar si no hay sol."
+      ],
+      "bullets": [
+        "Pérdida de tacto natural: muchos sprays en aerosol dejan un residuo rígido o ceroso que resulta áspero sobre la piel en verano.",
+        "Menor transpirabilidad: al sellar parcialmente la fibra, el algodón evacua peor el sudor en tardes calurosas.",
+        "Riesgo de alergias o irritación: los sprays con disolventes y PFC no están pensados para contacto prolongado con piel desnuda."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Si dejas una hamaca de algodón al aire libre en verano, el mayor enemigo no es una lluvia puntual (si se seca rápido al sol), sino dejarla doblada o hecha un ovillo mientras sigue húmeda: en 48 horas aparecerán manchas negras de moho imposibles de quitar."
+      }
+    },
+    {
+      "id": "alternativas-reales-al-spray",
+      "heading": "Cuatro alternativas eficaces si tu hamaca se moja en el jardín",
+      "level": 2,
+      "paragraphs": [
+        "Antes de gastar dinero en botes de spray cada mes, conviene valorar qué solución encaja mejor con tu terraza o jardín. Si amas el tacto del algodón orgánico, la opción más inteligente es mantenerlo sin químicos y protegerlo desde arriba con un tarp o guardar la hamaca en una funda impermeable con cremallera (conocida como hammock sleeve o funda serpiente) cuando no la estés usando.",
+        "Si en cambio sabes que la hamaca va a pasar semanas seguidas a la intemperie bajo lluvia y sol sin que nadie la descuelgue, ninguna lona de algodón aguantará años sin pudrirse: en ese escenario, el material correcto es el polipropileno de exterior (como el tejido HamacTex de La Siesta o el EllTex de Amazonas)."
+      ],
+      "table": {
+        "caption": "Comparativa de métodos para proteger una hamaca frente a la lluvia",
+        "headers": [
+          "Método",
+          "Protección lluvia real",
+          "Conserva tacto algodón",
+          "Durabilidad de la solución"
+        ],
+        "rows": [
+          [
+            "Spray DWR / silicona",
+            "Baja (solo rocío o llovizna)",
+            "No (tacto más rígido/ceroso)",
+            "Corta (1–2 meses o 2 lavados)"
+          ],
+          [
+            "Toldo Tarp 3×3 encima",
+            "Total (PU 3000 mm)",
+            "Sí, 100 % intacto",
+            "Muy alta (años de uso)"
+          ],
+          [
+            "Funda protectora (sleeve)",
+            "Alta mientras no se use",
+            "Sí, 100 % intacto",
+            "Alta (recoge la hamaca en 10 seg)"
+          ],
+          [
+            "Cambiar a tejido HamacTex",
+            "Alta (fibra no absorbe agua)",
+            "Tacto similar al algodón",
+            "Muy alta (diseñada para intemperie)"
+          ]
+        ]
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué hacer según tu caso concreto",
+    "paragraphs": [
+      "Si ya tienes una hamaca de algodón y solo te preocupa el rocío nocturno en un porche semicubierto, puedes aplicar un tratamiento suave sin disolventes como Nikwax Cotton Proof y recordar secarla bien extendida si cae algún chaparrón. Si la hamaca está en un jardín descubierto y quieres olvidarte del tiempo, instala un tarp como el DD Tarp 3x3 por encima o adquiere una funda tubular impermeable para envolverla cuando termines de usarla."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El spray impermeabilizante mancha o cambia el color de una hamaca de algodón?",
+      "answer": "Sí puede ocurrir, especialmente con aerosoles basados en silicona o ceras sobre telas claras o crudas. Suelen oscurecer ligeramente el tono o dejar cercos si se aplican de forma desigual. Haz siempre una prueba previa en una esquina poco visible del borde antes de rociar toda la superficie."
+    },
+    {
+      "question": "¿Cuánto tarda en secar una hamaca de algodón si se moja bajo la lluvia?",
+      "answer": "El algodón grueso (300–400 g/m²) absorbe mucha agua y puede tardar entre 4 y 8 horas al sol con buena brisa en secar por completo. Si el día sigue nublado y húmedo, es mejor descolgarla y tenderla bajo techo ventilado para evitar que aparezca moho."
+    },
+    {
+      "question": "¿Qué tela de hamaca es realmente resistente a la lluvia sin perder comodidad?",
+      "answer": "El polipropileno tratado para exterior (como HamacTex) y las mezclas específicas de algodón-poliéster para intemperie (como EllTex) imitan muy bien la suavidad del algodón, pero no absorben humedad en el interior de la fibra y secan en menos de una hora."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-toldos-tarp-impermeables-hamacas",
+    "mejores-underquilts-aislantes-termicos-hamaca",
+    "dd-tarp-3x3-impermeable-analisis",
+    "onetigris-night-protector-underquilt-analisis"
+  ]
+}

@@ -1,0 +1,284 @@
+{
+  "id": 32,
+  "slug": "sillas-colgantes-con-soporte-sin-taladrar",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "sillas-colgantes",
+  "title": "Mejores sillas colgantes con soporte metálico sin taladrar",
+  "metaDescription": "Combos y estructuras de pie en forma de C para colgar tu silla hamaca en pisos de alquiler o terrazas descubiertas sin perforar techos.",
+  "primaryKeyword": "sillas colgantes con soporte",
+  "secondaryKeywords": [
+    "sillas colgantes con soporte amazon",
+    "sillas colgantes con soporte opiniones",
+    "sillas colgantes con soporte medidas",
+    "sillas colgantes con soporte precio"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en sillas colgantes con soporte con modelos reales de Amazon.",
+  "amazonBrandsModels": [
+    "Outsunny Silla Huevo Plegable",
+    "Songmics Soporte Silla Colgante",
+    "La Siesta Mediterráneo",
+    "Blumfeldt Biarritz"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "120–160 kg",
+    "totalLengthCm": "Altura 195–218 cm / Base 100–135 cm",
+    "fabricMaterial": "Acero pintado polvo + Ratán PE / HamacTex",
+    "mountType": "Soporte de pie autónomo (base C o X)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "10 min de lectura",
+  "wordCount": 1895,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las sillas colgantes con soporte metálico permiten disfrutar de un rincón suspendido en pisos de alquiler, terrazas descubiertas o habitaciones con techo de pladur sin hacer un solo agujero. Los conjuntos con base en C o en X como Outsunny Silla Huevo Plegable o Blumfeldt Biarritz incluyen asiento y estructura listos para usar, mientras que soportes universales como Songmics o La Siesta Mediterráneo te dejan elegir tu propia silla de tela.",
+  "comparisonTable": {
+    "caption": "Comparativa de las mejores sillas colgantes con soporte y estructuras en C sin taladrar",
+    "headers": [
+      "Modelo",
+      "Tipo de producto",
+      "Dimensiones base",
+      "Altura total",
+      "Carga máxima",
+      "Incluye silla"
+    ],
+    "rows": [
+      [
+        "Outsunny Silla Huevo Plegable",
+        "Combo silla huevo + soporte C",
+        "102 × 102 cm",
+        "197 cm",
+        "120 kg",
+        "Sí (cesta plegable ratán PE)"
+      ],
+      [
+        "Songmics Soporte Silla Colgante",
+        "Solo soporte universal en C/X",
+        "105 × 105 cm",
+        "210 cm",
+        "150 kg",
+        "No (admite casi cualquier silla)"
+      ],
+      [
+        "La Siesta Mediterráneo",
+        "Soporte acero ajustable",
+        "115 × 135 cm",
+        "200–240 cm",
+        "130 kg",
+        "No (ideal para sillas La Siesta)"
+      ],
+      [
+        "Blumfeldt Biarritz",
+        "Combo silla huevo doble/amplia",
+        "108 × 108 cm",
+        "198 cm",
+        "130 kg",
+        "Sí (cesta poliratán + cojín)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Outsunny Silla Huevo Colgante Plegable con Soporte",
+      "badge": "Mejor calidad-precio",
+      "bestFor": "Quienes buscan un conjunto completo compacto para terraza o salón con cesta plegable.",
+      "capacitySpec": "120 kg",
+      "dimensionsSpec": "102 × 102 × 197 cm",
+      "priceRange": "175–230 € / USD",
+      "keySpecs": [
+        "Estructura tubular de acero con pintura electrostática antioxidante",
+        "Base circular de 102 cm con patas de goma antideslizantes",
+        "Cesta de ratán sintético PE resistente a lluvia ligera y sol",
+        "Sistema de plegado de la cesta para ahorrar espacio al guardarla",
+        "Incluye muelle de amortiguación, cadena y cojín acolchado con reposacabezas",
+        "Peso máximo soportado: 120 kg"
+      ],
+      "pros": [
+        "Pack cerrado listo para montar en 20 minutos sin buscar compatibilidades",
+        "Su cesta plegable cabe por puertas estrechas y se guarda plana en invierno",
+        "Base contenida de poco más de 1 metro cuadrado apta para balcones medianos"
+      ],
+      "cons": [
+        "El cojín no es impermeable; conviene retirarlo si amenaza lluvia",
+        "La altura fija de 197 cm ofrece un balanceo suave pero limitado hacia los lados"
+      ],
+      "analysis": "El combo plegable de Outsunny se ha convertido en un superventas por una razón práctica muy clara: soluciona de una sola compra tanto el asiento como la estructura sin taladrar. A diferencia de los sillones huevo rígidos que ocupan un volumen enorme cuando quieres guardarlos o mudarte de piso, aquí la cesta se pliega por la mitad. El muelle superior absorbe las vibraciones al sentarte y el brazo en forma de C mantiene el centro de gravedad dentro de la base circular de 102 cm. Para personas de hasta 1,85 m resulta muy cómoda para leer o tomar café al aire libre.",
+      "queryES": "Outsunny silla huevo colgante plegable soporte",
+      "queryUS": "Outsunny Foldable Egg Hanging Chair with Stand"
+    },
+    {
+      "name": "Songmics Soporte de Acero para Silla Colgante (Base en X)",
+      "badge": "Más versátil",
+      "bestFor": "Quienes ya tienen una silla colgante de tela o macramé y necesitan un soporte robusto de 150 kg sin perforar el techo.",
+      "capacitySpec": "150 kg",
+      "dimensionsSpec": "105 × 105 × 210 cm",
+      "priceRange": "85–115 € / USD",
+      "keySpecs": [
+        "Solo estructura metálica universal (compatible con sillas de 1 punto)",
+        "Capacidad de carga superior: hasta 150 kg",
+        "Tubos de acero de gran calibre (Ø 42 mm) con recubrimiento en polvo negro",
+        "Base en forma de X que aporta gran estabilidad frente al balanceo lateral",
+        "Altura total de 210 cm con mosquetón incluido en el brazo superior",
+        "Peso aproximado de la estructura: 18,5 kg"
+      ],
+      "pros": [
+        "Soporta hasta 150 kg reales gracias al grosor de sus tubos y su base en cruz",
+        "Te permite combinarlo con sillas colgantes de algodón, macramé o HamacTex mucho más ligeras que un huevo de ratán",
+        "Precio muy competitivo frente a soportes de marcas europeas especializadas"
+      ],
+      "cons": [
+        "No incluye la silla colgante ni el quitavueltas giratorio",
+        "Las patas en X sobresalen algo más en las esquinas que una base circular continua"
+      ],
+      "analysis": "Si prefieres la ligereza y transpirabilidad de una silla hamaca de tela frente a una cesta rígida de ratán, el soporte universal de Songmics es la opción más inteligente en relación resistencia-precio. Con 210 cm de altura libre y 150 kg de aguante, admite prácticamente cualquier silla colgante estándar (como La Siesta Domingo, Habana o modelos boho de macramé). La base en X distribuye el esfuerzo mejor de lo esperado cuando giras o cambias de postura, y si algún día te cansas del color de la tela, solo cambias la silla manteniendo la estructura intacta.",
+      "queryES": "Songmics soporte silla colgante acero",
+      "queryUS": "Songmics Hammock Chair Stand C Stand"
+    },
+    {
+      "name": "La Siesta Mediterráneo Soporte de Acero",
+      "badge": "Alternativa premium",
+      "bestFor": "Usuarios de sillas colgantes grandes (talla L o XL) que buscan altura regulable y pintura exterior de alta gama.",
+      "capacitySpec": "130 kg",
+      "dimensionsSpec": "115 × 135 × 200–240 cm",
+      "priceRange": "179–215 € / USD",
+      "keySpecs": [
+        "Altura regulable telescópica de 200 a 240 cm para adaptarse a sillas cortas o XL",
+        "Acero con recubrimiento en polvo de alta resistencia a la intemperie",
+        "Base amplia de 115 × 135 cm diseñada para máxima estabilidad sin vuelcos",
+        "Capacidad máxima de 130 kg",
+        "Fabricación y control de calidad europeo con recambios disponibles"
+      ],
+      "pros": [
+        "El único soporte de la comparativa que sube hasta 240 cm para sillas colgantes XL sin que rocen el suelo",
+        "Acabado de pintura y soldaduras muy superior, resistente al óxido en jardines húmedos",
+        "Mayor amplitud de base que reduce el riesgo de golpear los tubos traseros al balancearse"
+      ],
+      "cons": [
+        "Cuesta casi el doble que el soporte Songmics y no incluye silla",
+        "Su huella de 115 × 135 cm resulta demasiado grande para balcones estrechos"
+      ],
+      "analysis": "El La Siesta Mediterráneo es el soporte de referencia cuando buscas una estructura para dejar fija en el jardín o en un salón amplio. Muchos soportes económicos de 195–200 cm dejan las sillas colgantes grandes demasiado pegadas al suelo cuando te sientas y estiran la tela. Al regularse telescópicamente hasta 240 cm, el Mediterráneo permite colgar sillas XL como la La Siesta Habana Kingsize manteniendo una altura ergonómica perfecta para entrar y salir sin esfuerzo.",
+      "queryES": "La Siesta Mediterraneo soporte silla colgante",
+      "queryUS": "La Siesta Mediterraneo Hammock Chair Stand"
+    },
+    {
+      "name": "Blumfeldt Biarritz Silla Colgante con Soporte",
+      "badge": "Más confortable",
+      "bestFor": "Salones, porches y jardines donde buscas una cesta amplia de diseño con cojín extra grueso.",
+      "capacitySpec": "130 kg",
+      "dimensionsSpec": "108 × 108 × 198 cm",
+      "priceRange": "240–295 € / USD",
+      "keySpecs": [
+        "Cesta ergonómica amplia de poliratán trenzado resistente a UV",
+        "Base circular estable de 108 cm de diámetro de acero galvanizado/pintado",
+        "Cojín envolvente extragrueso de poliéster lavable",
+        "Suspensión por cadena y muelle helicoidal de acero",
+        "Capacidad de carga de 130 kg",
+        "Disponible en acabados gris, marrón o negro mate"
+      ],
+      "pros": [
+        "Cesta más profunda y acogedora que los modelos plegables económicos",
+        "Cojín mullido de gran grosor que envuelve espalda y laterales sin notar los barrotes",
+        "Acabado estético muy cuidado para integrarse junto a sofás de interior o exterior"
+      ],
+      "cons": [
+        "La cesta no es plegable, lo que dificulta almacenarla en pisos pequeños durante el invierno",
+        "Precio superior al de Outsunny para una capacidad de carga similar (130 kg)"
+      ],
+      "analysis": "Blumfeldt Biarritz apunta a quien prioriza el confort de sillón de salón por encima de la compacidad. Su cesta rígida tiene una curvatura más envolvente y un cojín más grueso que las versiones plegables económicas, lo que se nota al pasar una tarde entera leyendo o viendo una película. Si tienes espacio permanente en el salón o bajo un porche amplio y no necesitas desmontarla cada temporada, ofrece una presencia visual y una ergonomía excelentes.",
+      "queryES": "Blumfeldt Biarritz silla colgante",
+      "queryUS": "Blumfeldt Biarritz Hanging Egg Chair"
+    }
+  ],
+  "sections": [
+    {
+      "id": "base-circular-vs-base-en-x",
+      "heading": "Base circular frente a patas en X: qué estructura es más estable",
+      "level": 2,
+      "paragraphs": [
+        "Al elegir un soporte metálico sin taladrar, la forma de la base determina tanto la estabilidad como la seguridad al levantarse. Los soportes con anillo circular completo (como Outsunny o Blumfeldt) apoyan de forma continua sobre el suelo, reparten el peso en 360 grados y eliminan aristas sobresalientes con las que tropezar al caminar descalzo.",
+        "Por su parte, los soportes universales con base en X (como el Songmics) suelen ofrecer un brazo más alto a menor coste y permiten plegar o desmontar las patas en menos minutos. Para evitar cualquier cabeceo al balancearte, comprueba siempre que los tornillos pasantes de la base estén apretados con llave fija y coloca protectores de fieltro o goma si los instalas sobre tarima flotante o parquet."
+      ],
+      "bullets": [
+        "Base circular: mejor estética en salón, sin esquinas salientes y muy estable en suelos ligeramente irregulares.",
+        "Base en X: mayor altura libre de colgado (210 cm) y desmontaje más compacto para mudanzas.",
+        "Base amplia (115 × 135 cm como La Siesta Mediterráneo): máxima amplitud de balanceo sin chocar con el mástil trasero."
+      ],
+      "table": {
+        "caption": "Guía de compatibilidad entre altura de soporte y tipo de silla colgante",
+        "headers": [
+          "Altura del soporte",
+          "Tipo de silla compatible",
+          "Distancia libre al suelo estimada",
+          "Recomendación"
+        ],
+        "rows": [
+          [
+            "195–200 cm",
+            "Silla huevo o silla tela compacta",
+            "35–45 cm",
+            "Acortar cadena al máximo si mides >1,80 m"
+          ],
+          [
+            "210 cm",
+            "Silla colgante estándar (barra 90–105 cm)",
+            "40–50 cm",
+            "Medida más equilibrada para interior y terraza"
+          ],
+          [
+            "225–240 cm",
+            "Silla colgante XL o nido infantil alto",
+            "45–55 cm",
+            "Imprescindible para tallas Kingsize de tela"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "mantenimiento-antioxido-y-ruido-del-muelle",
+      "heading": "Cómo evitar chirridos en el muelle y óxido en terrazas húmedas",
+      "level": 2,
+      "paragraphs": [
+        "Un problema frecuente tras unos meses de uso es el chirrido metálico en la zona superior donde engancha la cadena o el muelle de amortiguación. Ese ruido se produce por la fricción directa entre el acero del mosquetón y el gancho del brazo en C. Aplicando una gota de lubricante de silicona o grasa blanca de litio en el punto de roce —o intercalando una arandela de nailon— el movimiento vuelve a ser completamente silencioso.",
+        "Si vas a dejar el soporte todo el año en exterior cerca de la costa o en zonas lluviosas, revisa cada seis meses las uniones de los tubos donde entra la tornillería: ahí es donde suele acumularse condensación. Un repaso preventivo con spray transparente antioxidante o una funda impermeable de invierno prolongará la vida de la pintura en polvo durante muchos años."
+      ],
+      "callout": {
+        "label": "Precaución en suelo de madera",
+        "text": "Aunque estos soportes traen tapones de plástico en la base, el peso concentrado de 120 kg en movimiento puede marcar suelos blandos de pino o tarima. Coloca debajo una alfombra fina de exterior o discos de caucho antideslizante."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre combo cerrado o soporte universal",
+    "paragraphs": [
+      "La decisión principal se reduce a dos caminos: si te atrae la estética acogedora de una cesta de ratán con cojín mullido y quieres resolverlo todo en una sola caja, un combo como la Outsunny Silla Huevo Plegable (si buscas practicidad en espacio justo) o la Blumfeldt Biarritz (si prefieres confort de sillón amplio) te dará satisfacción inmediata.",
+      "En cambio, si valoras poder lavarlo todo en lavadora, cambiar de estilo cada verano o tener una postura más adaptable para estirar la espalda, compra por separado un soporte universal alto como el Songmics (hasta 150 kg) o el La Siesta Mediterráneo y combínalo con una silla colgante de tela técnica o algodón orgánico. Además, esa segunda opción te permite guardar la tela en un cajón en segundos si viene tormenta."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto balanceo real permite un soporte en forma de C sin volcar?",
+      "answer": "Permite un balanceo suave y relajante hacia delante, atrás y los lados de unos 20 a 30 centímetros, pero no está pensado para columpiarse con fuerza como en un parque infantil. Mantener el centro de gravedad sobre la base circular o en X evita cualquier riesgo de vuelco."
+    },
+    {
+      "question": "¿Puedo colgar una silla hamaca de tela en el soporte de una silla huevo?",
+      "answer": "Depende de la altura del soporte. Muchas sillas huevo tienen una altura de brazo de 195–197 cm, algo justa para sillas de tela largas que requieren 200–220 cm. Si vas a usar silla de tela, es mucho más seguro elegir un soporte universal de 210 cm o más como el Songmics o el La Siesta Mediterráneo."
+    },
+    {
+      "question": "¿Cuánto pesa un soporte metálico y se puede mover entre salón y terraza?",
+      "answer": "Los soportes individuales en C pesan entre 15 y 22 kg sin la silla. Una sola persona puede desplazarlos arrastrándolos suavemente sobre alfombra o levantándolos unos metros entre el salón y la terraza, aunque pasan mejor por puertas estándar si primero desenganchas la cesta o la silla."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sillas-colgantes-terraza-salon",
+    "mejores-sillas-huevo-colgantes-soporte",
+    "la-siesta-domingo-analisis-opiniones",
+    "como-colgar-silla-colgante-viga-madera"
+  ]
+}

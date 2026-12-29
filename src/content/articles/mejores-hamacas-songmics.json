@@ -1,0 +1,272 @@
+{
+  "id": 207,
+  "slug": "mejores-hamacas-songmics",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "hamacas-con-soporte",
+  "title": "Mejores hamacas y sillas colgantes Songmics calidad precio",
+  "metaDescription": "Comparativa de la gama Songmics en Amazon: GDC15 (300 kg), GDC102 con soporte, GDC82 con barra de bambú, GDC18W macramé y silla GAC002.",
+  "primaryKeyword": "hamacas Songmics",
+  "secondaryKeywords": [
+    "hamacas Songmics amazon",
+    "hamacas Songmics opiniones",
+    "hamacas Songmics medidas",
+    "hamacas Songmics precio"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) centrada en hamacas Songmics con modelos reales de Amazon.",
+  "amazonBrandsModels": [
+    "Songmics GDC15",
+    "Songmics GDC102",
+    "Songmics GDC82",
+    "Songmics GDC18W",
+    "Songmics GAC002"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "150–300 kg según modelo",
+    "totalLengthCm": "210–320 cm (soporte 300 cm)",
+    "fabricMaterial": "Algodón-poliéster 320–380 g/m² / Acero",
+    "mountType": "Soporte acero / Árboles / Techo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-20",
+  "publishedAt": "2027-03-20",
+  "updatedAt": "2027-03-20",
+  "readTime": "9 min de lectura",
+  "wordCount": 1872,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La gama de hamacas Songmics destaca por ofrecer tejidos de mezcla algodón-poliéster de alto gramaje (entre 320 y 380 g/m²) a precios muy contenidos. Para parejas o uso clásico entre árboles sobresale la Songmics GDC15 (hasta 300 kg), si no tienes puntos de anclaje la GDC102 incluye soporte de acero de 300 cm, y para terrazas pequeñas la silla colgante GAC002 con barra de madera es la opción más práctica.",
+  "comparisonTable": {
+    "caption": "Comparativa de los 5 modelos principales de hamacas y sillas Songmics",
+    "headers": [
+      "Modelo Songmics",
+      "Tipo",
+      "Dimensiones tela",
+      "Carga máxima",
+      "Incluye soporte"
+    ],
+    "rows": [
+      [
+        "Songmics GDC15",
+        "Clásica doble sin barra",
+        "210 × 150 cm",
+        "300 kg",
+        "No (incluye correas)"
+      ],
+      [
+        "Songmics GDC102",
+        "Hamaca con soporte acero",
+        "210 × 150 cm",
+        "200 kg",
+        "Sí (300 × 100 cm)"
+      ],
+      [
+        "Songmics GDC82",
+        "Con barra de bambú",
+        "210 × 150 cm",
+        "300 kg",
+        "No"
+      ],
+      [
+        "Songmics GDC18W",
+        "Decorativa flecos macramé",
+        "210 × 150 cm",
+        "300 kg",
+        "No"
+      ],
+      [
+        "Songmics GAC002",
+        "Silla colgante con cojines",
+        "100 × 150 cm",
+        "150 kg",
+        "No (1 punto techo)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Songmics GDC15",
+      "badge": "Mejor calidad-precio doble",
+      "bestFor": "Quienes buscan una hamaca resistente para dos personas entre árboles, pérgolas o soporte universal.",
+      "capacitySpec": "300 kg",
+      "dimensionsSpec": "210 × 150 cm (largo total 300 cm)",
+      "priceRange": "35–48 € / USD",
+      "keySpecs": [
+        "Tejido transpirable de 70% algodón y 30% poliéster de 320 g/m²",
+        "Capacidad de carga estática certificada hasta 300 kg",
+        "Incluye 2 correas de nailon de 2 m y 2 mosquetones metálicos",
+        "Bolsa de transporte compacta con cordón de cierre"
+      ],
+      "pros": [
+        "Excelente relación resistencia-precio con un gramaje grueso que no cede en exceso",
+        "Sin barra separadora, lo que permite tumbarse en diagonal con postura ergonómica",
+        "Viene lista para colgar gracias a las correas y mosquetones incluidos"
+      ],
+      "cons": [
+        "El algodón retiene humedad si se deja a la intemperie bajo lluvia",
+        "Los mosquetones de serie son pesados frente a variantes de aluminio de montaña"
+      ],
+      "analysis": "La Songmics GDC15 es el modelo superventas de la marca por una razón práctica: combina 150 cm de ancho real con un tejido de 320 g/m² capaz de soportar 300 kg sin crujidos ni costuras débiles. Al carecer de barra de madera, envuelve el cuerpo de forma segura y evita el vuelco lateral típico de las hamacas planas, permitiendo descansar en diagonal con la espalda casi horizontal. La mezcla de 70% algodón ofrece tacto suave en contacto con la piel mientras que el 30% de poliéster aporta estabilidad dimensional para que las fibras no cedan en exceso tras varias semanas de uso.",
+      "queryES": "Songmics GDC15 hamaca",
+      "queryUS": "Songmics GDC15 hammock"
+    },
+    {
+      "name": "Songmics GDC102",
+      "badge": "Mejor kit con soporte",
+      "bestFor": "Jardines, terrazas o balcones amplios donde no existen árboles ni paredes para taladrar.",
+      "capacitySpec": "200 kg",
+      "dimensionsSpec": "Soporte 300 × 100 × 100 cm / Tela 210 × 150 cm",
+      "priceRange": "95–125 € / USD",
+      "keySpecs": [
+        "Estructura tubular de acero con recubrimiento en polvo anticorrosión",
+        "5 niveles de ajuste de altura en ambos extremos mediante ganchos",
+        "Montaje rápido sin herramientas gracias a cierres de pasador por clic",
+        "Patas con topes de goma antideslizantes para proteger baldosas o tarima"
+      ],
+      "pros": [
+        "Solución completa lista en menos de 15 minutos sin perforar paredes",
+        "Los 5 orificios de ajuste permiten regular la comba de la hamaca según peso",
+        "Acero estable que no oscila en exceso al entrar o salir"
+      ],
+      "cons": [
+        "Con 13,5 kg de peso total resulta poco práctica para moverla a diario",
+        "Capacidad limitada a 200 kg por la flexión del soporte frente a los 300 kg de la tela"
+      ],
+      "analysis": "Cuando no hay dos puntos de anclaje separados a 3 metros, el conjunto Songmics GDC102 resuelve la instalación de forma inmediata. Su soporte de acero de 3 metros de longitud aprovecha bien la geometría de la hamaca incluida (210 × 150 cm), logrando la curvatura adecuada cuando se engancha en el segundo o tercer nivel de altura. El sistema de tubos encajables con botón de resorte evita tener que usar llaves inglesas y permite desmontar la estructura al final del verano para guardarla ocupando poco espacio.",
+      "queryES": "Songmics GDC102 hamaca con soporte",
+      "queryUS": "Songmics GDC102 hammock with stand"
+    },
+    {
+      "name": "Songmics GDC82",
+      "badge": "Mejor con barra separadora",
+      "bestFor": "Amantes de tomar el sol sin que los bordes de la tela cubran los laterales del cuerpo.",
+      "capacitySpec": "300 kg",
+      "dimensionsSpec": "210 × 150 cm (barra bambú 100 cm)",
+      "priceRange": "42–55 € / USD",
+      "keySpecs": [
+        "Barras separadoras de bambú curvado que mantienen la tela extendida",
+        "Tejido extra denso de 380 g/m² (70% algodón, 30% poliéster)",
+        "Incluye almohada desmontable y bolsillo lateral para libro o móvil",
+        "Anillas metálicas integradas en los bucles de suspensión"
+      ],
+      "pros": [
+        "La tela de 380 g/m² es la más gruesa y mullida del catálogo Songmics",
+        "Las barras de bambú soportan mejor la humedad y astillan menos que el pino",
+        "Entrar y salir resulta más sencillo que en una hamaca tipo capullo"
+      ],
+      "cons": [
+        "Centro de gravedad más alto: requiere equilibrio al sentarse",
+        "El largo con barras exige mayor distancia entre apoyos (mínimo 340 cm)"
+      ],
+      "analysis": "La Songmics GDC82 está pensada para quienes prefieren una hamaca abierta donde leer o broncearse sin quedar envueltos por la tela. Sus barras de bambú mantienen los 150 cm de ancho desplegados en todo momento, y el gramaje de 380 g/m² ofrece una sensación más firme bajo la espalda. Como detalle práctico muy valorado en terraza, incorpora un bolsillo lateral cosido y una almohada cilíndrica sujeta con lazos. Eso sí, conviene montarla algo más tensa que una hamaca clásica y a una altura moderada.",
+      "queryES": "Songmics GDC82 hamaca barra",
+      "queryUS": "Songmics GDC82 spreader bar hammock"
+    },
+    {
+      "name": "Songmics GDC18W",
+      "badge": "Diseño bohemio macramé",
+      "bestFor": "Porches cubiertos, dormitorios luminosos o jardines que priorizan estética bohemia.",
+      "capacitySpec": "300 kg",
+      "dimensionsSpec": "210 × 150 cm (largo total 310 cm)",
+      "priceRange": "40–52 € / USD",
+      "keySpecs": [
+        "Flecos decorativos trenzados a mano en ambos laterales de la tela",
+        "Tejido de mezcla algodón-poliéster de 320 g/m² en color blanco crudo",
+        "Capacidad estructural de 300 kg apta para dos adultos",
+        "Incluye bolsa de tela a juego para almacenamiento"
+      ],
+      "pros": [
+        "Acabado visual muy cuidado para terrazas chill-out o interiores",
+        "Misma solidez estructural que la GDC15 gracias a sus cuerdas de algodón trenzado",
+        "Tacto suave y fresco en noches de verano"
+      ],
+      "cons": [
+        "El color claro requiere lavados frecuentes si se coloca bajo árboles con savia",
+        "Los flecos pueden enredarse si se lava en lavadora sin bolsa protectora"
+      ],
+      "analysis": "A nivel técnico, la Songmics GDC18W comparte la base robusta de 300 kg y 210 × 150 cm de la GDC15, pero añade cenefas de macramé en los bordes longitudinales. Es la elección natural cuando la hamaca va a quedar instalada de forma permanente en un porche, terraza cubierta o salón amplio donde la estética pesa tanto como la comodidad. Conviene tener presente que el tono blanco roto se ensucia antes en exteriores sin techo, por lo que recomendamos recogerla tras su uso o utilizar fundas protectoras.",
+      "queryES": "Songmics GDC18W hamaca macrame",
+      "queryUS": "Songmics GDC18W boho hammock"
+    },
+    {
+      "name": "Songmics GAC002",
+      "badge": "Mejor silla colgante",
+      "bestFor": "Balcones estrechos, rincones de lectura interiores o porches con una sola viga de techo.",
+      "capacitySpec": "150 kg",
+      "dimensionsSpec": "Tela 100 × 150 cm (barra 95 cm)",
+      "priceRange": "38–50 € / USD",
+      "keySpecs": [
+        "Barra separadora de madera maciza con muescas antideslizantes para las cuerdas",
+        "Incluye 2 cojines mullidos de 40 × 40 cm a juego con la tela",
+        "Tejido de algodón-poliéster de 320 g/m² con bolsillo interior",
+        "Requiere un único punto de anclaje superior a mínimo 210 cm de altura"
+      ],
+      "pros": [
+        "Ocupa menos de 1 m² de superficie en el suelo",
+        "Los dos cojines incluidos mejoran mucho el apoyo lumbar",
+        "Fácil de colgar y descolgar mediante un único mosquetón giratorio"
+      ],
+      "cons": [
+        "No incluye el gancho de techo ni la cadena de extensión",
+        "La barra de 95 cm resulta justa para personas de hombros muy anchos"
+      ],
+      "analysis": "La Songmics GAC002 es la puerta de entrada más equilibrada al mundo de las sillas colgantes. Frente a las hamacas tradicionales que exigen más de 3 metros libres, esta silla se suspende de un único punto en el techo o de un soporte tipo C, permitiendo balancearse suavemente en balcones urbanos. Los dos cojines de serie aportan un confort inmediato sin necesidad de comprar accesorios aparte, aunque si mides más de 1,80 m notarás que las piernas quedan ligeramente flexionadas fuera del borde de la tela.",
+      "queryES": "Songmics GAC002 silla colgante",
+      "queryUS": "Songmics GAC002 hanging chair"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-tejidos-songmics",
+      "heading": "Gramaje de 320 vs 380 g/m² y mezcla de algodón-poliéster en Songmics",
+      "level": 2,
+      "paragraphs": [
+        "Casi todas las hamacas de jardín Songmics recurren a una proporción del 70% algodón y 30% poliéster, una fórmula muy acertada en este rango de precio. El algodón puro al 100% resulta muy agradable, pero tiende a estirarse progresivamente con la humedad nocturna y pierde forma antes. Al incorporar un 30% de poliéster en la urdimbre, la tela mantiene su ancho útil de 150 cm sin deformarse y seca bastante más rápido tras una llovizna imprevista.",
+        "La diferencia real dentro de su catálogo radica en el gramaje: los modelos GDC15, GDC18W y GAC002 montan lona de 320 g/m², flexible y fácil de plegar, mientras que la GDC82 con barra sube a 380 g/m² para ofrecer un soporte más rígido y acolchado al tacto. En todos los casos, las cuerdas de sujeción de los extremos (clews) están trenzadas con múltiples cabos para repartir la tensión sin estrangular las costuras del borde."
+      ]
+    },
+    {
+      "id": "distancia-y-soporte-adecuado",
+      "heading": "Cómo calcular el espacio según el modelo Songmics elegido",
+      "level": 2,
+      "paragraphs": [
+        "Aunque las fichas de producto indican un ancho de tela de 210 × 150 cm, la longitud total de extremo a extremo ronda los 300 cm en los modelos clásicos sin barra y supera los 320 cm en la GDC82 con barra de bambú. Para colgar una hamaca clásica de 300 cm con el ángulo ergonómico de 30°, necesitas una separación entre árboles o paredes de entre 280 y 330 cm y una altura de anclaje cercana a los 140 cm.",
+        "Si vas a comprar el kit Songmics GDC102, asegúrate de contar con un suelo nivelado de al menos 310 × 110 cm. En terrazas o balcones más pequeños donde esa longitud sea inviable, la silla colgante GAC002 solo precisa un círculo libre de 100 cm de diámetro y una altura mínima de techo de 210 cm para evitar que el asiento toque el suelo al sentarte."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Nunca dejes una hamaca Songmics de algodón-poliéster montada bajo lluvia continua durante días: aunque resiste salpicaduras, el algodón húmedo acumulado favorece la aparición de moho en los dobleces."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué modelo Songmics elegir según tu espacio y presupuesto",
+    "paragraphs": [
+      "Si ya tienes dos árboles robustos, pilares de hormigón o una pérgola de madera resistente separados unos 3 metros, la Songmics GDC15 es la compra más inteligente: cuesta menos de la mitad que el kit con estructura, soporta 300 kg reales e incluye correas para no dañar la corteza. Elige la GDC18W solo si buscas el detalle estético de los flecos de macramé para un porche cubierto.",
+      "Para pisos con terraza amplia sin puntos de anclaje, el conjunto GDC102 evita obras y taladros con una estructura de acero estable hasta 200 kg. Por último, quienes prefieren no quedar envueltos por la tela deben optar por la GDC82 con barra de bambú, mientras que en balcones reducidos o rincones de lectura interiores la silla colgante GAC002 ofrece la máxima comodidad en el mínimo espacio."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las hamacas Songmics se pueden lavar en lavadora?",
+      "answer": "Sí, los modelos de tela sin barra como la GDC15 o la GDC18W pueden lavarse en agua fría (30 °C) con programa delicado. Conviene atar ligeramente las cuerdas de los extremos o introducir la hamaca en una funda de almohada para evitar que los cabos se enreden en el tambor, y dejarla secar siempre al aire sin secadora."
+    },
+    {
+      "question": "¿El soporte de la Songmics GDC102 sirve para otras hamacas?",
+      "answer": "El soporte mide 300 cm de largo y permite regular la altura en 5 posiciones, por lo que es compatible con la mayoría de hamacas individuales y dobles cuya longitud total de anilla a anilla oscile entre 270 y 320 cm. Hamacas brasileñas muy largas (360–400 cm) tocarían el suelo en esta estructura."
+    },
+    {
+      "question": "¿La silla colgante Songmics GAC002 incluye tornillos para el techo?",
+      "answer": "No. La Songmics GAC002 incluye la tela de asiento, la barra de madera de 95 cm y dos cojines, pero no trae el anclaje de techo ni el mosquetón. Deberás adquirir por separado un kit de fijación homologado para hormigón o viga de madera (mínimo 150 kg de carga) y una cadena o cuerda de ajuste."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-calidad-precio",
+    "mejores-hamacas-con-soporte-jardin-terraza",
+    "mejores-soportes-universales-hamacas",
+    "vivere-uhsdo9-analisis-opiniones"
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "id": 69,
+  "slug": "se-puede-colgar-hamaca-pared-pladur",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "anclajes-correas-accesorios",
+  "title": "¿Se puede colgar una hamaca en pared de pladur o tabique ligero?",
+  "metaDescription": "Por qué jamás debes anclar una hamaca al yeso laminado, cómo localizar perfiles estructurales y alternativas reales sin obra.",
+  "primaryKeyword": "colgar hamaca en pared de pladur",
+  "secondaryKeywords": [
+    "colgar hamaca en pared de pladur guia",
+    "colgar hamaca en pared de pladur consejos",
+    "colgar hamaca en pared de pladur paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica sobre colgar hamaca en pared de pladur en español.",
+  "amazonBrandsModels": [
+    "Vivere 9SB",
+    "La Siesta CasaMount"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "0 kg en yeso / 160–200 kg en estructura",
+    "totalLengthCm": "Soporte 275–320 cm",
+    "fabricMaterial": "Acero / Madera / Taco químico",
+    "mountType": "Prohibido en placa PYL; usar soporte o viga"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-05",
+  "publishedAt": "2027-01-05",
+  "updatedAt": "2027-01-05",
+  "readTime": "6 min de lectura",
+  "wordCount": 1227,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "No, jamás debes colgar una hamaca directamente sobre una placa de pladur (yeso laminado) ni sobre tabiques de ladrillo hueco simple. Aunque uses tacos metálicos de vuelco o paraguas, la placa de yeso soporta entre 15 y 30 kg a tracción lateral, mientras que una hamaca a 30 grados genera fuerzas de extracción de entre 100 y 180 kg por punto. La única solución segura es atravesar el trasdosado hasta el muro de carga, anclar en montantes de madera maciza o usar un soporte independiente.",
+  "products": [
+    {
+      "name": "Vivere 9SB Soporte Universal de Acero",
+      "badge": "Alternativa sin taladrar",
+      "bestFor": "Pisos con paredes de pladur donde no se puede ni debe perforar el tabique",
+      "capacitySpec": "204 kg",
+      "dimensionsSpec": "275 × 120 × 110 cm",
+      "priceRange": "75–95 € / USD",
+      "keySpecs": [
+        "Estructura independiente de acero recubierto en polvo",
+        "Montaje en 5 minutos sin herramientas ni perforaciones",
+        "Compatible con hamacas de 300 a 340 cm de largo total",
+        "Tapones protectores de goma para suelos de tarima o parqué"
+      ],
+      "pros": [
+        "Elimina por completo el riesgo de arrancar la pared de yeso",
+        "Se desmonta rápido si vives de alquiler o quieres cambiarlo de habitación"
+      ],
+      "cons": [
+        "Ocupa casi 2,8 metros de largo en el salón o terraza",
+        "No incluye la hamaca textil (solo el bastidor metálico)"
+      ],
+      "analysis": "Cuando todas las paredes de una estancia son tabiques de pladur o ladrillo hueco de 7 cm, intentar colgar una hamaca de la pared es una receta segura para acabar con un agujero en el tabique. El soporte independiente Vivere 9SB transfiere los 204 kg de carga directamente al suelo mediante cuatro puntos de apoyo anchos con protectores de plástico, evitando cualquier tracción lateral sobre la estructura de la vivienda.",
+      "queryES": "Vivere 9SB soporte acero hamaca",
+      "queryUS": "Vivere 9SB universal steel hammock stand"
+    },
+    {
+      "name": "La Siesta CasaMount Kit de Fijación Pared y Techo",
+      "badge": "Para muros portantes tras pladur",
+      "bestFor": "Anclajes certificados en hormigón armado o vigas macizas",
+      "capacitySpec": "200 kg",
+      "dimensionsSpec": "Placa 4 tornillos + cuerda 300 cm",
+      "priceRange": "28–38 € / USD",
+      "keySpecs": [
+        "Placa MultiSpot patentada que reparte la tracción en cuatro puntos",
+        "Soporta hasta 200 kg sobre hormigón, ladrillo macizo o madera estructural",
+        "Incluye SmartHook de poliamida reforzada con fibra de vidrio",
+        "Tornillería Fischer de alta resistencia incluida"
+      ],
+      "pros": [
+        "Reparte la fuerza de arranque entre cuatro tacos separados",
+        "Permite colgar y descolgar la hamaca en segundos mediante el gancho SmartHook"
+      ],
+      "cons": [
+        "Los tacos incluidos no sirven para placas de yeso ni ladrillo hueco",
+        "Exige localizar hormigón o madera maciza detrás del revestimiento"
+      ],
+      "analysis": "Si detrás de tu placa de pladur existe un muro trasdosado de hormigón armado o un pilar estructural, un anclaje de cuatro tornillos como el La Siesta CasaMount es mucho más seguro que un cáncamo simple de un solo punto, siempre que sustituyas los tacos estándar por varilla roscada larga con taco químico que alcance el núcleo portante sin aplastar el yeso.",
+      "queryES": "La Siesta CasaMount anclaje hamaca",
+      "queryUS": "La Siesta CasaMount hammock hanging kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-traccion-pladur",
+      "heading": "Por qué falla el pladur: física de la tracción diagonal",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente confunde la carga vertical de un estante o un televisor con la fuerza lateral que ejerce una hamaca. Cuando cuelgas un cuadro pegado a la pared, el peso tira hacia abajo paralelo a la placa de yeso (esfuerzo cortante). En cambio, una hamaca colgada a 30 grados tira hacia el centro de la habitación (esfuerzo de tracción o arranque directo).",
+        "Para una persona de 80 kg tumbada en una hamaca a 30 grados, cada punto de anclaje soporta aproximadamente 80 kg de tensión combinada, y si te dejas caer de golpe o la hamaca está más tensa de lo normal (15 grados), el tirón instantáneo supera fácilmente los 150 kg. Una placa estándar de pladur de 12,5 mm o 15 mm se desgarra alrededor de los 25–35 kg a tracción directa, arrancando el taco de paraguas junto con un trozo de cartón-yeso."
+      ],
+      "table": {
+        "caption": "Capacidad real a tracción lateral según tipo de pared y anclaje",
+        "headers": [
+          "Tipo de pared / soporte",
+          "Anclaje habitual",
+          "Resistencia tracción aprox.",
+          "¿Apto para hamaca?"
+        ],
+        "rows": [
+          [
+            "Pladur simple (12,5–15 mm)",
+            "Taco paraguas / metálico vuelco",
+            "20–35 kg",
+            "No (riesgo grave de rotura)"
+          ],
+          [
+            "Perfil metálico chapa 0,6 mm",
+            "Tornillo autoperforante",
+            "30–45 kg",
+            "No (la chapa se deforma)"
+          ],
+          [
+            "Ladrillo hueco simple (tabique)",
+            "Taco nylon estándar",
+            "40–60 kg",
+            "No sin tamiz + taco químico"
+          ],
+          [
+            "Viga madera maciza (>10 cm)",
+            "Placa 4 tirafondos 8×80 mm",
+            "200–350 kg",
+            "Sí (seguro)"
+          ],
+          [
+            "Hormigón armado / Pilar",
+            "Anclaje metálico M10 / químico",
+            "300–500 kg",
+            "Sí (máxima seguridad)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "perfiles-metalicos-vs-madera",
+      "heading": "El mito de atornillar en los montantes metálicos del pladur",
+      "level": 2,
+      "paragraphs": [
+        "En foros de bricolaje circula a menudo el consejo de buscar los montantes internos del pladur con un imán y atornillar allí la hamaca. Ese truco funciona en casas norteamericanas con estructura de vigas de madera maciza (wood studs de 38 × 89 mm), pero en España y gran parte de Europa los tabiques de yeso laminado se construyen con canales de acero galvanizado de apenas 0,5 o 0,6 milímetros de espesor.",
+        "Un perfil metálico de 0,6 mm no tiene masa suficiente para retener un tirafondo bajo tracción dinámica de 120 kg: el metal se rasga como una lata de refresco en cuanto te balanceas. Solo puedes atornillar a un montante interno si has verificado con total certeza que es una viga estructural de madera maciza o un pilar de acero grueso de la estructura del edificio."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Si tu piso tiene trasdosado de pladur pegado o montado delante de una pared exterior de hormigón o ladrillo macizo, puedes perforar atravesando la cámara de aire e instalar varilla roscada M10 con resina epoxi (taco químico) y un casquillo separador para que la placa de la hamaca no aplaste el yeso."
+      }
+    },
+    {
+      "id": "alternativas-seguras-sin-obra",
+      "heading": "Tres alternativas seguras si tus paredes son de pladur",
+      "level": 2,
+      "paragraphs": [
+        "Si vives de alquiler o tus tabiques interiores son de pladur ligero, no hace falta renunciar a la hamaca ni arriesgarte a pagar una reparación de albañilería. La solución más limpia es utilizar un soporte independiente de acero como el Vivere 9SB o el Amazonas Sumo, que apoyan todo el peso en el suelo.",
+        "Como segunda opción, inspecciona el techo: en muchos pisos con tabiques de pladur el techo sí es un forjado de hormigón sólido (o tiene vigas de hormigón ocultas tras un falso techo), lo que permite suspender una silla colgante de un único punto con varilla roscada larga. Por último, en balcones o terrazas anexas, busca siempre los pilares de fachada o los frentes de forjado exteriores."
+      ],
+      "bullets": [
+        "Soporte independiente de acero: cero agujeros, soporta hasta 204 kg y se desmonta en minutos.",
+        "Anclaje a pilar o muro maestro: localiza los pilares de hormigón en los planos o esquinas.",
+        "Silla colgante al techo de hormigón: requiere un solo punto de tracción vertical pura, mucho más fácil de reforzar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve reforzar la pared de pladur con doble placa o tablero de madera por fuera?",
+      "answer": "Poner un tablero de madera atornillado por fuera solo reparte el peso entre más puntos de yeso, pero si el tabique interior es de chapa fina de 0,6 mm seguirá cediendo ante tirones repetidos de 120–150 kg. Para una hamaca clásica de dos puntos, solo es seguro si el tablero se fija a pilares estructurales."
+    },
+    {
+      "question": "¿Puedo colgar una silla colgante infantil ligera en pladur?",
+      "answer": "No. Incluso un niño de 25 kg genera fuerzas dinámicas superiores a 60–75 kg cuando se balancea o salta sobre la silla. Tanto en hamacas de adultos como en nidos colgantes infantiles debe evitarse el yeso laminado por completo."
+    },
+    {
+      "question": "¿Cómo sé si detrás del pladur hay hormigón o solo cámara hueca?",
+      "answer": "Golpea suavemente con los nudillos para detectar el sonido hueco frente a las zonas macizas de pilares, o realiza una perforación exploratoria fina (broca de 4 mm) en un punto discreto: si tras atravesar 15 mm de yeso blanco la broca cae en vacío y luego encuentra polvo gris duro, hay muro de hormigón detrás."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-anclajes-ganchos-techo-pared-hamaca",
+    "mejores-correas-arboles-tree-straps-hamacas",
+    "la-siesta-casamount-anclaje-pared-techo-analisis",
+    "eno-atlas-hammock-straps-analisis"
+  ]
+}

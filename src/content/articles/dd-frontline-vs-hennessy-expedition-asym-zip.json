@@ -1,0 +1,196 @@
+{
+  "id": 270,
+  "slug": "dd-frontline-vs-hennessy-expedition-asym-zip",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "hamacas-camping-mosquitera",
+  "title": "DD Frontline vs Hennessy Expedition Asym Zip: mejor vivac",
+  "metaDescription": "Duelo entre dos leyendas del vivac con mosquitera: doble capa modular de DD Hammocks frente al corte diagonal con tarp de Hennessy.",
+  "primaryKeyword": "DD Frontline vs Hennessy Expedition",
+  "secondaryKeywords": [
+    "DD Frontline vs Hennessy Expedition amazon",
+    "DD Frontline vs Hennessy Expedition opiniones",
+    "DD Frontline vs Hennessy Expedition medidas",
+    "DD Frontline vs Hennessy Expedition precio"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) centrada en DD Frontline vs Hennessy Expedition con modelos reales de Amazon.",
+  "amazonBrandsModels": [
+    "DD Frontline Hammock",
+    "Hennessy Expedition Asym Zip"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "113–125 kg",
+    "totalLengthCm": "270–300 cm",
+    "fabricMaterial": "Poliéster 180T doble capa / Nailon 70D",
+    "mountType": "Vivac con mosquitera integrada"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-23",
+  "publishedAt": "2027-04-23",
+  "updatedAt": "2027-04-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1356,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Hennessy Expedition Asym Zip es mejor si buscas un sistema todo en uno listo para dormir bajo la lluvia desde el primer día, gracias a su tarp incluido y a su corte asimétrico ultraplano. La DD Frontline gana si practicas bushcraft en climas fríos o variables, porque su doble capa transpirable permite insertar una esterilla sin que se mueva y su modularidad es superior.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: DD Frontline Hammock frente a Hennessy Expedition Asym Zip",
+    "headers": [
+      "Especificación",
+      "DD Frontline Hammock",
+      "Hennessy Expedition Asym Zip"
+    ],
+    "rows": [
+      [
+        "Arquitectura del cuerpo",
+        "Doble capa de poliéster 180T transpirable",
+        "Capa única de nailon 70D con corte asimétrico"
+      ],
+      [
+        "Dimensiones útiles",
+        "270 × 140 cm (hasta ~1,90 m)",
+        "Corte asimétrico (recomendada hasta 1,83 m / 6 ft)"
+      ],
+      [
+        "Mosquitera integrada",
+        "Sí, ultrafina con 2 varillas separadoras y doble cremallera",
+        "Sí, integrada con cremallera lateral YKK #10"
+      ],
+      [
+        "Tarp (toldo de lluvia) incluido",
+        "No (se compra por separado, ej. DD Tarp 3×3)",
+        "Sí (tarp asimétrico de poliéster 70D incluido)"
+      ],
+      [
+        "Peso aproximado",
+        "850 g solo cuerpo (1.180 g con cinchas y varillas)",
+        "1.220 g sistema completo (hamaca + tarp + suspensión)"
+      ],
+      [
+        "Carga máxima",
+        "125 kg",
+        "113 kg (250 lb)"
+      ],
+      [
+        "Precio orientativo",
+        "75–90 € / USD (sin tarp)",
+        "165–195 € / USD (sistema completo)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DD Frontline Hammock",
+      "badge": "Mejor modularidad y bushcraft",
+      "bestFor": "Bushcraft, acampada en 4 estaciones con esterilla y usuarios que ya tienen tarp",
+      "capacitySpec": "125 kg",
+      "dimensionsSpec": "270 × 140 cm",
+      "priceRange": "75–90 € / USD",
+      "keySpecs": [
+        "Doble capa de poliéster 180T transpirable con cierre de velcro",
+        "Bolsillo interno entre capas para alojar esterilla aislante sin desplazamientos",
+        "Mosquitera negra ultrafina abatible con 2 varillas de fibra y doble cremallera",
+        "4 bolsillos interiores de malla y 4 puntos de anclaje para underquilt",
+        "Incluye 10 m de cincha webbing de suspensión y cuerdas elásticas"
+      ],
+      "pros": [
+        "La esterilla queda fijada entre ambas capas sin resbalar durante la noche",
+        "Muy transpirable en verano y con mosquitera desmontable hacia arriba",
+        "Permite elegir un tarp amplio 3×3 m para cocinar debajo cuando llueve"
+      ],
+      "cons": [
+        "No incluye tarp de lluvia ni protectores anchos de corteza de serie",
+        "Los 270 cm de largo requieren ajustar bien la diagonal en usuarios altos"
+      ],
+      "analysis": "La DD Frontline es un icono del bushcraft europeo por una razón muy práctica: su diseño de doble capa transpirable resuelve de golpe el mayor quebradero de cabeza de dormir en hamaca con una esterilla convencional. En lugar de pelear toda la noche porque la colchoneta se escapa por un lado, simplemente la introduces entre las dos capas de poliéster 180T y cierras las tiras de velcro. Además, esa doble tela añade una barrera extra contra picaduras de mosquitos por la espalda. Su mosquitera ultrafina incorpora dos arcos flexibles que crean un espacio aéreo muy habitable sobre la cara, y puede recogerse hacia arriba si acampas sin insectos o quieres usarla boca abajo como silla de día. Al no incluir tarp, el coste inicial es más bajo, lo que te da libertad para emparejarla con un DD Tarp 3×3 m si buscas un refugio amplio de campamento.",
+      "queryES": "DD Frontline Hammock",
+      "queryUS": "DD Frontline Hammock"
+    },
+    {
+      "name": "Hennessy Expedition Asym Zip",
+      "badge": "Mejor sistema todo en uno",
+      "bestFor": "Travesías de trekking bajo lluvia y quienes buscan postura diagonal automática",
+      "capacitySpec": "113 kg",
+      "dimensionsSpec": "Hasta 183 cm altura",
+      "priceRange": "165–195 € / USD",
+      "keySpecs": [
+        "Corte asimétrico patentado con cumbrera estructural integrada (ridgeline)",
+        "Tarp asimétrico impermeable de poliéster 70D con costuras selladas incluido",
+        "Cremallera lateral YKK #10 resistente para entrada rápida",
+        "Incluye cinchas Tree Huggers de 107 cm y cuerdas de suspensión",
+        "Peso total del conjunto completo de ~1.220 g"
+      ],
+      "pros": [
+        "El corte asimétrico y la cumbrera fija garantizan postura plana sin calibrar ángulos",
+        "Incluye tarp, mosquitera, protectores de árbol y bolsa Snakeskins opcional",
+        "Excelente resistencia al viento y lluvia lateral en un paquete muy compacto"
+      ],
+      "cons": [
+        "Tarp ajustado solo para dormir; poco espacio seco para cocinar debajo",
+        "Límite de estatura en 183 cm (personas más altas necesitan la versión Explorer XL)"
+      ],
+      "analysis": "La Hennessy Expedition Asym Zip juega en la liga de los sistemas integrales de expedición. Su mayor virtud frente a cualquier hamaca simétrica convencional es el corte asimétrico combinado con una cumbrera estructural fija (ridgeline) que une ambos extremos: independientemente de la distancia o altura de los árboles, la hamaca siempre adopta exactamente la misma tensión y te guía de forma natural hacia la diagonal plana perfecta. No tienes que hacer cálculos ni corregir la combadura. Al abrir la caja recibes el conjunto completo listo para afrontar una tormenta: hamaca de nailon 70D, mosquitera cosida con cremallera lateral YKK, tarp de lluvia perfectamente dimensionado y protectores de corteza Tree Huggers. Su única limitación es el peso máximo de 113 kg y la estatura recomendada de hasta 1,83 m; si superas cualquiera de esas cifras, conviene dar el salto a la Hennessy Explorer Deluxe.",
+      "queryES": "Hennessy Expedition Asym Zip hamaca",
+      "queryUS": "Hennessy Expedition Asym Zip hammock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "doble-capa-frente-a-corte-asimetrico",
+      "heading": "Doble capa transpirable frente a corte asimétrico con cumbrera",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia de filosofía entre ambas es total. DD Hammocks apuesta por una hamaca rectangular clásica de 270 × 140 cm con doble suelo de poliéster 180T. Este enfoque brilla cuando ya tienes una esterilla hinchable o de espuma de tu tienda de campaña y quieres aprovecharla en la hamaca sin comprar un underquilt específico: al quedar encapsulada entre las dos capas, la esterilla permanece inmóvil toda la noche.",
+        "Hennessy opta por una sola capa de nailon 70D cortada de forma asimétrica y tensada mediante una cuerda central fija (structural ridgeline). Esta geometría elimina el efecto capullo y ofrece una superficie sorprendentemente plana sin apenas esfuerzo de ajuste, aunque obliga a usar un underquilt exterior o su propia almohadilla aislante Hennessy si bajan las temperaturas."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Si eliges la DD Frontline, sustituye o complementa sus cinchas simples de 10 m con unos Tree Huggers anchos de 2,5–4 cm si vas a colgarla de árboles de corteza blanda como abedules o hayas."
+      }
+    },
+    {
+      "id": "presupuesto-real-con-tarp-y-proteccion-lluvia",
+      "heading": "Presupuesto real: qué necesitas añadir para dormir bajo la lluvia",
+      "level": 2,
+      "paragraphs": [
+        "A primera vista, la DD Frontline parece costar la mitad que la Hennessy Expedition, pero esa comparación es engañosa si no sumas el toldo de lluvia. Para dormir seco en la DD Frontline necesitas un tarp adicional (el DD Tarp 3×3 m ronda los 50–60 € y pesa 790 g sin piquetas), lo que sitúa el conjunto completo en torno a 135–150 € y cerca de 1.950 g de peso en mochila.",
+        "La Hennessy Expedition Asym Zip ya trae su tarp asimétrico de fábrica por unos 175 € y 1.220 g totales. Es casi 700 gramos más ligera que un combo DD Frontline + Tarp 3×3, aunque a cambio ofrece un porche seco más reducido para guardar la mochila o hervir agua."
+      ],
+      "bullets": [
+        "DD Frontline + DD Tarp 3×3: ~140 €, ~1.970 g, enorme espacio cubierto para campamento base.",
+        "Hennessy Expedition Asym Zip: ~175 €, ~1.220 g, sistema minimalista rápido para rutas itinerantes.",
+        "Ambas protegen eficazmente contra mosquitos y garrapatas gracias a su malla integrada."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre DD Frontline y Hennessy Expedition",
+    "paragraphs": [
+      "Decídete por la DD Frontline si practicas bushcraft, haces salidas cortas sin obsesionarte por 500 g en la báscula, mides más de 1,83 m o quieres usar tu esterilla actual entre dos capas seguras. También es la opción más inteligente si ya posees un tarp de 3×3 m o si prefieres una hamaca capaz de soportar hasta 125 kg con gran espacio interior gracias a sus varillas.",
+      "Elige la Hennessy Expedition Asym Zip si vas a encadenar etapas largas de senderismo, valoras montar el vivac entero en menos de tres minutos bajo lluvia y quieres la ergonomía infalible de la cumbrera fija y el corte asimétrico. Solo asegúrate de respetar su límite de 1,83 m de altura y 113 kg de carga."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La DD Frontline es impermeable por abajo?",
+      "answer": "No, la DD Frontline es completamente transpirable para evitar condensación interna por sudor (el modelo impermeable de la marca es la DD Travel/Bivi). Para protegerte de la lluvia siempre debes colgar un tarp por encima."
+    },
+    {
+      "question": "¿Se puede usar la Hennessy Expedition sin el tarp en noches despejadas?",
+      "answer": "Sí. El tarp asimétrico se fija mediante ganchos y tensores independientes sobre la cumbrera o los árboles, por lo que puedes dejarlo enrollado en la mochila en noches estrelladas y disfrutar de la ventilación completa a través de la mosquitera."
+    },
+    {
+      "question": "¿Cuál de las dos es más fácil de montar para un principiante?",
+      "answer": "La Hennessy Expedition incluye todos los elementos precalculados (cumbrera fija, cuerdas y tarp ajustado), mientras que la DD Frontline requiere aprender un nudo básico o añadir mosquetones y ajustar manualmente el tarp por separado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-camping-ultraligeras",
+    "mejores-hamacas-camping-mosquitera",
+    "eno-doublenest-analisis-opiniones",
+    "dd-frontline-hammock-analisis-opiniones"
+  ]
+}

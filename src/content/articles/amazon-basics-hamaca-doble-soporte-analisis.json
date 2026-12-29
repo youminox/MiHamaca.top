@@ -1,0 +1,225 @@
+{
+  "id": 99,
+  "slug": "amazon-basics-hamaca-doble-soporte-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "hamacas-con-soporte",
+  "title": "Amazon Basics Hamaca Doble con Soporte: análisis honesto",
+  "metaDescription": "Comprobamos si la hamaca doble con soporte metálico de Amazon Basics aguanta el trote diario en jardín frente a Vivere y Songmics.",
+  "primaryKeyword": "Amazon Basics hamaca con soporte",
+  "secondaryKeywords": [
+    "Amazon Basics hamaca con soporte amazon",
+    "Amazon Basics hamaca con soporte opiniones",
+    "Amazon Basics hamaca con soporte medidas",
+    "Amazon Basics hamaca con soporte precio"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en Amazon Basics hamaca con soporte con modelos reales de Amazon.",
+  "amazonBrandsModels": [
+    "Amazon Basics Hamaca Doble Soporte",
+    "Vivere UHSDO9",
+    "Songmics GDC102"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "181 kg (400 lb)",
+    "totalLengthCm": "274 cm (soporte) / 239 × 150 cm (tela)",
+    "fabricMaterial": "Algodón-poliéster + acero epoxi",
+    "mountType": "Soporte autoportante 5 piezas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-21",
+  "publishedAt": "2027-01-21",
+  "updatedAt": "2027-01-21",
+  "readTime": "9 min de lectura",
+  "wordCount": 1708,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Amazon Basics Hamaca Doble con Soporte es una opción funcional de entrada para uso ocasional en terraza o jardín gracias a su montaje en 5 minutos sin herramientas y su capacidad de 181 kg. Sin embargo, frente a rivales directos como la Vivere UHSDO9 (204 kg) o la Songmics GDC102 (210 kg), presenta un tejido algo más fino, menos opciones de ajuste de altura en los ganchos y un acabado anticorrosión más básico si duerme a la intemperie.",
+  "comparisonTable": {
+    "caption": "Amazon Basics Hamaca Doble vs. Vivere UHSDO9 y Songmics GDC102",
+    "headers": [
+      "Modelo",
+      "Capacidad máx.",
+      "Medidas soporte",
+      "Tela (largo × ancho)",
+      "Ajuste de altura",
+      "Peso conjunto"
+    ],
+    "rows": [
+      [
+        "Amazon Basics Hamaca Doble",
+        "181 kg (400 lb)",
+        "274 × 122 × 110 cm",
+        "239 × 150 cm (algodón/poliéster)",
+        "5 orificios en extremo",
+        "13,8 kg"
+      ],
+      [
+        "Vivere UHSDO9",
+        "204 kg (450 lb)",
+        "274 × 122 × 110 cm",
+        "240 × 160 cm (algodón 100 % o poliéster)",
+        "6 orificios en extremo",
+        "14,5 kg"
+      ],
+      [
+        "Songmics GDC102",
+        "210 kg",
+        "300 × 90 × 95 cm",
+        "210 × 150 cm (algodón/poliéster)",
+        "Ganchos + cadena regulable",
+        "14,2 kg"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Amazon Basics Hamaca Doble con Soporte de Acero",
+      "badge": "Protagonista analizada",
+      "bestFor": "Compradores con presupuesto ajustado que buscan una hamaca doble lista para usar en fines de semana",
+      "capacitySpec": "181 kg (400 lb)",
+      "dimensionsSpec": "274 × 122 × 110 cm (soporte) / 239 × 150 cm (tela)",
+      "priceRange": "75–105 € / USD",
+      "keySpecs": [
+        "Estructura tubular de acero de 5 piezas con recubrimiento en polvo negro",
+        "Montaje sin herramientas mediante pasadores de bloqueo por resorte",
+        "Tela mixta de algodón y poliéster de 239 × 150 cm con tacto suave",
+        "Capacidad máxima probada de 181 kg (400 lb) para uso individual o pareja ligera",
+        "Incluye bolsa de transporte de nailon con asas y tapones protectores en patas"
+      ],
+      "pros": [
+        "Precio habitualmente 20–35 € más bajo que los conjuntos equivalentes de Vivere",
+        "Se arma y desarma en menos de 10 minutos sin llaves inglesas",
+        "Los 150 cm de ancho de tela permiten tumbarse en diagonal con comodidad"
+      ],
+      "cons": [
+        "La pintura negra en las uniones tubulares puede oxidarse si queda bajo lluvia constante",
+        "Capacidad de 181 kg algo justa si dos adultos altos superan los 165–170 kg combinados"
+      ],
+      "analysis": "La propuesta de Amazon Basics replica la geometría compacta de 274 cm popularizada por Vivere, logrando un conjunto sorprendentemente cómodo para uso individual o siestas puntuales en pareja. El tejido mezcla algodón y poliéster para equilibrar suavidad y menor estiramiento inicial, aunque tras las primeras semanas conviene subir el gancho un punto para compensar la holgura natural de los cordones. Su punto más vulnerable no es la estabilidad del bastidor, sino las juntas entre tubos: si entra agua de lluvia dentro de las uniones y no se seca, aparece óxido superficial en una o dos temporadas. Guardarla bajo techo en invierno o usarla en porche cubierto alarga su vida útil sin problemas.",
+      "queryES": "Amazon Basics hamaca doble con soporte acero",
+      "queryUS": "Amazon Basics Double Hammock with Space Saving Steel Stand"
+    },
+    {
+      "name": "Vivere UHSDO9",
+      "badge": "Rival más robusto",
+      "bestFor": "Uso diario intensivo en jardín o terraza donde se busca mayor margen de carga y acabado superior",
+      "capacitySpec": "204 kg (450 lb)",
+      "dimensionsSpec": "274 × 122 × 110 cm (soporte) / 240 × 160 cm (tela)",
+      "priceRange": "115–145 € / USD",
+      "keySpecs": [
+        "Soporte de acero calibre grueso con recubrimiento en polvo de mayor espesor",
+        "Tela extra ancha de 240 × 160 cm disponible en algodón 100 % o poliéster exterior",
+        "Capacidad certificada de 204 kg (450 lb) apta para dos adultos sin holguras",
+        "6 posiciones de altura en los postes para afinar la comba a medida",
+        "Bolsa de transporte reforzada y topes de goma de alta densidad"
+      ],
+      "pros": [
+        "23 kg extra de capacidad de carga frente a Amazon Basics (204 kg vs 181 kg)",
+        "10 cm adicionales de anchura de tela (160 cm) que mejoran la postura diagonal",
+        "Mejor control de calidad en soldaduras, pasadores y pintura exterior"
+      ],
+      "cons": [
+        "Precio notablemente superior (entre un 25 % y un 40 % más cara)",
+        "La versión de algodón 100 % absorbe humedad si se deja fuera bajo la lluvia"
+      ],
+      "analysis": "A simple vista la Vivere UHSDO9 y la Amazon Basics parecen idénticas porque comparten la misma arquitectura de 274 cm en cinco tubos, pero en mano se nota la diferencia de grosor en la pintura y en la densidad de la tela. Esos 160 cm de ancho de la Vivere marcan una diferencia real si mides más de 1,80 m o compartes la hamaca a menudo, y sus 204 kg ofrecen mayor tranquilidad estructural.",
+      "queryES": "Vivere UHSDO9 hamaca doble soporte acero",
+      "queryUS": "Vivere UHSDO9 double hammock with stand"
+    },
+    {
+      "name": "Songmics GDC102",
+      "badge": "Alternativa más larga y económica",
+      "bestFor": "Quienes tienen 3 metros libres y prefieren mayor longitud de soporte con cadenas de ajuste",
+      "capacitySpec": "210 kg",
+      "dimensionsSpec": "300 × 90 × 95 cm (soporte) / 210 × 150 cm (tela)",
+      "priceRange": "80–110 € / USD",
+      "keySpecs": [
+        "Estructura larga de 300 cm que ofrece mayor ángulo de caída sin rozar el tubo",
+        "Capacidad máxima de 210 kg con acero recubierto y uniones atornilladas con palomillas",
+        "Tejido transpirable de 320 g/m² (70 % algodón, 30 % poliéster)",
+        "Cadenas metálicas y mosquetones en los extremos para regular la altura",
+        "Huella en suelo más estrecha (90 cm de ancho) ideal para terrazas alargadas"
+      ],
+      "pros": [
+        "Soporte de 300 cm que reduce el riesgo de tocar la barra inferior en personas pesadas",
+        "Base de 90 cm de ancho fácil de encajar en terrazas estrechas",
+        "Precio muy competitivo, similar al de Amazon Basics"
+      ],
+      "cons": [
+        "La tela es algo más corta (210 cm frente a 239 cm de Amazon Basics)",
+        "Los pasadores con tuerca de mariposa tardan algo más en montarse que los muelles clic"
+      ],
+      "analysis": "La Songmics GDC102 compite directamente en precio con la Amazon Basics, pero apuesta por un bastidor más largo (300 cm) y estrecho (90 cm) acompañado de un tejido denso de 320 g/m². Al tener más longitud entre postes y cadenas regulables, resulta más difícil que la cadera toque la barra inferior, aunque ocupa 26 cm más de largo en la terraza.",
+      "queryES": "Songmics GDC102 hamaca con soporte",
+      "queryUS": "Songmics GDC102 hammock with stand"
+    }
+  ],
+  "sections": [
+    {
+      "id": "resistencia-real-soporte-y-tejido-amazon-basics",
+      "heading": "Resistencia real del soporte y del tejido tras el uso continuado",
+      "level": 2,
+      "paragraphs": [
+        "El bastidor de la Amazon Basics Hamaca Doble utiliza tubos de acero de cinco secciones que encajan mediante botones de resorte (spring pins) sin necesidad de destornilladores ni llaves. En estática, los 181 kg declarados cumplen sin flexiones alarmantes de los postes inclinados, siempre que el montaje esté asentado sobre suelo firme y nivelado.",
+        "Donde se aprecia el recorte de coste frente a marcas especializadas es en dos detalles: la holgura progresiva de las uniones machihembradas tras decenas de balanceos (que puede generar un ligero crujido metálico solucionable con un poco de cinta aislante o grasa en el encaje) y la resistencia a la intemperie. Si dejas el soporte montado todo el año al raso bajo lluvia y sol, las zonas de unión y los orificios de los ganchos acumulan humedad interna."
+      ],
+      "callout": {
+        "label": "Consejo de mantenimiento",
+        "text": "Si vas a dejar el soporte de Amazon Basics en el jardín, aplica cera o spray protector en las juntas de los tubos y retira siempre la tela de algodón-poliéster cuando amenace lluvia."
+      }
+    },
+    {
+      "id": "ergonomia-y-espacio-para-dos-personas",
+      "heading": "Comodidad y espacio real para una o dos personas",
+      "level": 2,
+      "paragraphs": [
+        "Aunque se comercializa como hamaca doble, conviene ser realista con sus dimensiones: sus 239 cm de paño por 150 cm de ancho son ideales para una persona que quiera tumbarse en diagonal con espalda plana y margen de sobra, pero resultan ajustados para dos adultos si ambos buscan dormir o leer cómodamente durante horas.",
+        "Para uso puntual en pareja (por ejemplo, sentados transversalmente o tumbados abrazados un rato), funciona sin problemas siempre que la suma de pesos no supere los 165–170 kg para dejar margen ante el impulso al subir. En los primeros usos notarás que la tela cede unos centímetros; basta con bajar un nivel el gancho o subirlo al máximo para mantener la cadera a unos 35–40 cm del tubo central."
+      ],
+      "bullets": [
+        "Montaje completo en 5–10 minutos por una sola persona.",
+        "Los tapones de goma de las patas protegen bien tarimas y baldosas, aunque en suelo de madera delicado conviene añadir fieltros.",
+        "Incluye bolsa de transporte, pero sus casi 14 kg la hacen apta para llevar en maletero de coche, no a pie."
+      ]
+    },
+    {
+      "id": "cuando-elegir-amazon-basics-y-cuando-pagar-mas",
+      "heading": "Veredicto frente a Vivere UHSDO9 y Songmics GDC102",
+      "level": 2,
+      "paragraphs": [
+        "La Amazon Basics Hamaca Doble con Soporte merece la pena si buscas el menor desembolso posible para un porche cubierto, una terraza de verano o un uso esporádico de fin de semana. Cumple con la geometría correcta de 274 cm, es cómoda en postura diagonal individual y se guarda fácil en un armario al terminar la temporada.",
+        "En cambio, si planeas usar la hamaca a diario, compartes el peso con frecuencia cerca de los 170–190 kg o buscas un tejido más ancho y duradero frente al sol, la diferencia de precio hacia la Vivere UHSDO9 (204 kg y 160 cm de ancho) se amortiza en estabilidad y longevidad. Y si dispones de 3 metros de largo pero poco ancho de paso, la Songmics GDC102 ofrece 210 kg de carga por un importe casi idéntico."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de comprar la Amazon Basics Hamaca Doble con Soporte",
+    "paragraphs": [
+      "Mide primero el hueco real de tu terraza o salón: aunque el soporte mide 274 cm de punta a punta, necesitarás un área libre de al menos 290 × 140 cm para no chocar con macetas o barandillas al entrar y salir. Comprueba también que el suelo esté razonablemente nivelado; en pendientes pronunciadas la estructura de cinco piezas puede cojear y transmitir torsión a los pasadores de resorte.",
+      "Ten en cuenta el mantenimiento textil: la tela incluida combina algodón y poliéster, lo que aporta tacto suave pero no es impermeable. Si buscas olvidarte de recoger la hamaca cada vez que llueve, te resultará más práctico optar por un modelo con tejido 100 % poliéster o HamacTex, o bien guardar la tela dentro de casa por las noches usando los ganchos rápidos del soporte."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La tela de la hamaca Amazon Basics se puede lavar en la lavadora?",
+      "answer": "Sí, puedes lavarla a mano o en lavadora con programa delicado en agua fría (30 °C) y detergente suave, atando antes los lazos de los extremos para que no se enreden. Déjala secar completamente extendida al aire antes de volver a guardarla en su funda; no uses secadora ni lejía."
+    },
+    {
+      "question": "¿Sirve el soporte de Amazon Basics para otras hamacas que ya tenga?",
+      "answer": "Sí, siempre que tu hamaca actual no supere los 320–330 cm de largo total de argolla a argolla. Si tu hamaca es brasileña extralarga (360–400 cm), el soporte de 274 cm quedará demasiado corto y tocarás la barra inferior al acostarte."
+    },
+    {
+      "question": "¿Se oxida el soporte de acero si lo dejo en el jardín todo el verano?",
+      "answer": "El recubrimiento en polvo aguanta bien la humedad ambiental y rocío ligero durante el verano, pero si llueve con frecuencia puede entrar agua por las uniones de los tubos y generar óxido superficial en las juntas. Para uso permanente en exterior sin techo, conviene protegerlo con una funda impermeable o secar las uniones tras tormentas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-calidad-precio",
+    "mejores-hamacas-con-soporte-jardin-terraza",
+    "mejores-soportes-universales-hamacas",
+    "vivere-uhsdo9-analisis-opiniones"
+  ]
+}

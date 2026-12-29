@@ -1,0 +1,195 @@
+{
+  "id": 51,
+  "slug": "underquilt-vs-esterilla-aislante-hamaca-temperatura",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tarps-aislantes-lluvia",
+  "title": "Underquilt vs esterilla aislante en hamaca: cuál según la temperatura",
+  "metaDescription": "Comparativa en comodidad, peso y valor R desde noches de verano (15 °C) hasta vivac invernal bajo cero.",
+  "primaryKeyword": "underquilt vs esterilla en hamaca",
+  "secondaryKeywords": [
+    "underquilt vs esterilla en hamaca guia",
+    "underquilt vs esterilla en hamaca consejos",
+    "underquilt vs esterilla en hamaca paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica sobre underquilt vs esterilla en hamaca en español.",
+  "amazonBrandsModels": [],
+  "hammockSpecBadge": {
+    "capacityKg": "Aislamiento 15 °C a -10 °C",
+    "totalLengthCm": "180–215 cm",
+    "fabricMaterial": "Plumón 700FP / Fibra / Espuma IXPE",
+    "mountType": "Externo suspendido vs Interno"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1399,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Por encima de 12–15 °C, una esterilla aislante (espuma R 2.0 o hinchable desinflada al 75 %) basta para proteger la espalda y permite ahorrar dinero y peso si ya acampas en suelo. Por debajo de 10 °C, el underquilt supera ampliamente a la esterilla en comodidad, cobertura lateral de hombros y retención térmica, ya que cuelga por fuera sin aplastarse ni moverse al cambiar de postura.",
+  "products": [
+    {
+      "name": "OneTigris Hideout Underquilt",
+      "badge": "Mejor relación calor-peso",
+      "bestFor": "Rutas de 3 estaciones (4 °C a 20 °C) con presupuesto ajustado",
+      "capacitySpec": "Rango 4 °C a 20 °C",
+      "dimensionsSpec": "208 × 127 cm (860 g)",
+      "priceRange": "55–75 € / USD",
+      "keySpecs": [
+        "Relleno de fibra sintética térmica de 700 g de aislamiento total",
+        "Exterior e interior en nailon ripstop 210T suave y transpirable",
+        "Sistema de suspensión rápida con mosquetones y cordones elásticos",
+        "Corte ancho de 127 cm pensado para postura diagonal",
+        "Incluye bolsa de compresión de 32 × 18 cm"
+      ],
+      "pros": [
+        "Cubre sin huecos laterales tanto en hamacas simples como en modelos dobles",
+        "Fácil de colgar y regular en menos de dos minutos desde fuera",
+        "Mantiene el rendimiento térmico en zonas costeras o bosques muy húmedos"
+      ],
+      "cons": [
+        "Ocupa más espacio en la mochila que un underquilt de plumón de 800 FP",
+        "En invierno bajo cero necesita combinarse con una esterilla fina interna"
+      ],
+      "analysis": "El OneTigris Hideout representa el punto de entrada más equilibrado al mundo del underquilt. Frente a la versión Night Protector, su corte ligeramente más amplio y el tejido 210T ofrecen un tacto agradable y una cobertura muy estable cuando te cruzas en diagonal. Con un peso total de 860 gramos, sustituye sin problemas a una esterilla gruesa en salidas desde primavera hasta finales de otoño, eliminando de golpe los desplazamientos nocturnos y la sensación de plástico bajo la espalda.",
+      "queryES": "OneTigris Hideout underquilt hamaca",
+      "queryUS": "OneTigris Hideout hammock underquilt"
+    },
+    {
+      "name": "Sea to Summit Ether Light XT Insulated",
+      "badge": "Esterilla híbrida top",
+      "bestFor": "Campistas que alternan vivac en suelo, refugio y hamaca de doble capa",
+      "capacitySpec": "Valor R 3.2",
+      "dimensionsSpec": "183 × 55 × 10 cm (490 g)",
+      "priceRange": "155–185 € / USD",
+      "keySpecs": [
+        "Grosor de 10 cm con celdas Air Sprung muy cómodas para dormir de lado",
+        "Valor R 3.2 certificado bajo estándar ASTM F3340 (3 estaciones)",
+        "Tejido exterior en nailon 30D/40D silencioso al moverse",
+        "Válvula multifunción con inflado rápido mediante bolsa Airstream incluida",
+        "Peso contenido de 490 gramos en talla Regular"
+      ],
+      "pros": [
+        "Aislamiento real hasta cerca de 0 °C tanto en tienda como en hamaca",
+        "Al desinflarla un 25 % se adapta sorprendentemente bien a la curva de la tela"
+      ],
+      "cons": [
+        "Precio elevado si únicamente vas a utilizarla dentro de una hamaca",
+        "Requiere hamaca de doble fondo o fundas antideslizantes para no moverse"
+      ],
+      "analysis": "Para quienes no quieren duplicar equipo entre tienda de campaña y hamaca, la Sea to Summit Ether Light XT Insulated ofrece uno de los mejores compromisos del mercado. Sus 10 cm de altura con celdas independientes permiten reducir la presión de aire hasta un 70–75 % dentro de la hamaca sin llegar a tocar la tela fría con la cadera. Su valor R de 3.2 cubre noches frescas de montaña y la válvula plana facilita ajustar la firmeza con un toque de dedo desde dentro del saco.",
+      "queryES": "Sea to Summit Ether Light XT Insulated esterilla",
+      "queryUS": "Sea to Summit Ether Light XT Insulated pad"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-estructurales-comodidad",
+      "heading": "Diferencias en comodidad, espacio interior y ergonomía",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia más evidente al tumbarse no es térmica, sino postural. Una esterilla introduce una superficie semirrígida dentro de una tela flexible pensada para abrazar tu cuerpo. En hamacas simples de una sola capa, la esterilla tiende a deslizarse hacia los pies o girar hacia un lado cada vez que cambias de postura, obligándote a reacomodarla a medianoche.",
+        "El underquilt, en cambio, trabaja desde el exterior de la hamaca. Como cuelga suspendido con cordones elásticos independientes, la tela de la hamaca sigue adaptándose libremente a tu espalda, rodillas y hombros. No pierdes espacio interior, no sientes el crujido del nailon hinchable al darte la vuelta y mantienes la postura diagonal sin bordes rígidos clavándose en los codos."
+      ],
+      "bullets": [
+        "Esterilla: ideal en hamacas de doble capa con bolsillo dedicado (ej. DD Frontline)",
+        "Underquilt: indispensable si buscas dormir de lado con máxima libertad de giro",
+        "Esterilla hinchable: siempre inflada al 70–75 %, nunca al 100 % de firmeza"
+      ]
+    },
+    {
+      "id": "rendimiento-por-rango-temperatura",
+      "heading": "Qué elegir según la temperatura mínima prevista",
+      "level": 2,
+      "paragraphs": [
+        "En verano suave, con mínimas nocturnas entre 15 °C y 20 °C, una esterilla fina de espuma de celda cerrada (valor R 1.5 a 2.0) suele ser la opción más práctica y ligera. Ocupa poco, cuesta menos de la mitad que un edredón técnico y te sirve para sentarte junto al campamento o dormir en un refugio.",
+        "Cuando el termómetro cae entre 10 °C y 0 °C, las limitaciones de la esterilla salen a la luz: al tumbarte en diagonal en una hamaca estándar de 50 cm de ancho de esterilla, tus hombros y brazos quedan apoyados directamente contra el nailon frío de los laterales. Un underquilt ancho (120–135 cm) envuelve tanto la espalda como los hombros y caderas, manteniendo una burbuja tibia uniforme. Por debajo de -5 °C, muchos montañeros combinan ambos sistemas: un underquilt de plumón por fuera más una esterilla fina de espuma por dentro para bloquear cualquier fuga térmica extrema."
+      ],
+      "table": {
+        "caption": "Elección recomendada entre underquilt y esterilla por rango térmico",
+        "headers": [
+          "Temperatura mínima",
+          "Opción recomendada",
+          "Valor R / Relleno equivalente",
+          "Peso aproximado",
+          "Notas prácticas"
+        ],
+        "rows": [
+          [
+            "16 °C a 22 °C (Verano)",
+            "Esterilla espuma fina o underquilt ligero",
+            "R 1.5 – 2.0 / 100 g/m²",
+            "250 – 450 g",
+            "Basta cubrir torso y cadera si no hay viento"
+          ],
+          [
+            "8 °C a 15 °C (Entretiempo)",
+            "Underquilt 3/4 o esterilla R 2.5–3.2",
+            "R 2.5 – 3.5 / 200 g/m²",
+            "450 – 700 g",
+            "Evita hombros fríos eligiendo esterilla ancha (63 cm)"
+          ],
+          [
+            "0 °C a 7 °C (Otoño/Sierra)",
+            "Underquilt cuerpo entero sintético o pluma",
+            "Confort 0 °C (650–800 FP)",
+            "650 – 900 g",
+            "Cierra bien los tensores de cabecero y pies"
+          ],
+          [
+            "-10 °C a -1 °C (Invierno)",
+            "Underquilt invierno + esterilla espuma R 2.0",
+            "Pluma 800 FP + R 2.0",
+            "950 – 1300 g",
+            "Doble barrera: elimina puentes térmicos y condensación"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "peso-volumen-y-polivalencia",
+      "heading": "Peso en la mochila, volumen y versatilidad en rutas mixtas",
+      "level": 2,
+      "paragraphs": [
+        "Si comparamos un underquilt de plumón de 800 cuins (unos 500–600 gramos) frente a una esterilla hinchable aislada de tres estaciones (450–550 gramos), el peso en báscula es prácticamente idéntico. Sin embargo, el volumen comprimido de un underquilt sintético económico ronda los 3 a 4 litros, bastante más que una esterilla hinchable del tamaño de una botella de un litro.",
+        "El factor decisivo suele ser la polivalencia de tus rutas. Si vas a cruzar zonas sin arbolado —como alta montaña por encima del límite del bosque o desiertos— donde en cualquier momento tengas que desmontar la hamaca y dormir en el suelo usando los bastones de trekking y el tarp como refugio, la esterilla es obligatoria. El underquilt no aísla en el suelo porque tu cuerpo aplastaría su relleno igual que ocurre con un saco de dormir."
+      ],
+      "callout": {
+        "label": "Truco para rutas mixtas",
+        "text": "Si viajas con hamaca y esterilla de espuma, coloca un trozo pequeño de malla antideslizante (la que se usa bajo alfombras) entre la esterilla y la tela de la hamaca; evitarás que resbale sin añadir apenas 40 gramos."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto rápido según tu perfil de salida",
+    "paragraphs": [
+      "Elige esterilla aislante si acampas principalmente en verano, ya tienes una colchoneta de calidad para tienda de campaña o haces travesías donde podrías dormir en refugios y suelo.",
+      "Elige underquilt si la hamaca es tu sistema principal todo el año, duermes de lado o buscas el máximo confort térmico por debajo de los 12 °C sin notar corrientes en los hombros."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar una esterilla hinchable normal dentro de la hamaca sin que explote?",
+      "answer": "Sí, siempre que no la infles al 100 %. Al hincharla al máximo, la esterilla queda rígida como una tabla, resbala con facilidad y somete sus costuras a tensiones irregulares al doblarse. Ínflala solo al 70–75 % para que ceda suavemente bajo tu cadera y se adapte a la curvatura natural de la tela."
+    },
+    {
+      "question": "¿Qué valor R necesito en una esterilla para dormir en hamaca a 5 °C?",
+      "answer": "En hamaca el aire circulante enfría más que el suelo estático, por lo que conviene sumar un margen de seguridad respecto a la tienda de campaña. Para 5 °C nocturnos en hamaca es recomendable un valor R mínimo de 3.5 a 4.0 (medido bajo la norma ASTM F3340), preferiblemente en versión ancha de 63 cm."
+    },
+    {
+      "question": "¿Cómo evito que la esterilla se mueva durante la noche?",
+      "answer": "La solución más eficaz es usar una hamaca de doble capa con compartimento específico para esterilla. Si tu hamaca es de una sola capa, desinfla la esterilla un 25 %, introduce una almohada pequeña bajo las rodillas para frenar el deslizamiento hacia los pies y coloca debajo una fina esterilla de yoga o malla antideslizante."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-toldos-tarp-impermeables-hamacas",
+    "mejores-underquilts-aislantes-termicos-hamaca",
+    "dd-tarp-3x3-impermeable-analisis",
+    "onetigris-night-protector-underquilt-analisis"
+  ]
+}

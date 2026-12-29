@@ -1,0 +1,212 @@
+{
+  "id": 263,
+  "slug": "hamacas-planas-lay-flat-dormir-de-lado",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "hamacas-camping-mosquitera",
+  "title": "Mejores hamacas planas (lay-flat) para dormir de lado",
+  "metaDescription": "Soluciones puente y asimétricas que eliminan la curvatura tipo plátano para durmientes laterales y boca abajo (Haven Tent, Hennessy).",
+  "primaryKeyword": "hamacas planas dormir de lado",
+  "secondaryKeywords": [
+    "hamacas planas dormir de lado amazon",
+    "hamacas planas dormir de lado opiniones",
+    "hamacas planas dormir de lado medidas",
+    "hamacas planas dormir de lado precio"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en hamacas planas dormir de lado con modelos reales de Amazon.",
+  "amazonBrandsModels": [
+    "Haven Tent Lay-Flat",
+    "Hennessy Expedition Asym Zip",
+    "Ticket to the Moon KingSize"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "113–200 kg",
+    "totalLengthCm": "200–320 cm",
+    "fabricMaterial": "Nailon ripstop 40D–70D / Paracaídas 68 g/m²",
+    "mountType": "Puente plano (bridge) o corte asimétrico diagonal"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-19",
+  "publishedAt": "2027-04-19",
+  "updatedAt": "2027-04-19",
+  "readTime": "8 min de lectura",
+  "wordCount": 1487,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las hamacas planas (lay-flat) eliminan el efecto plátano mediante varillas separadoras tipo puente o cortes asimétricos amplios que permiten dormir de lado sin hiperextender la columna. La Haven Tent Lay-Flat es la única con cama horizontal real de 180° incluso boca abajo, mientras que la Hennessy Expedition Asym Zip y la Ticket to the Moon KingSize ofrecen alternativas ligeras para dormir de lado en postura diagonal.",
+  "comparisonTable": {
+    "caption": "Comparativa de hamacas para dormir plano o de lado sin curvatura",
+    "headers": [
+      "Modelo",
+      "Geometría",
+      "Superficie útil",
+      "Peso cuerpo/kit",
+      "Postura lateral"
+    ],
+    "rows": [
+      [
+        "Haven Tent Lay-Flat",
+        "Puente plano (bridge)",
+        "198 × 76 cm",
+        "1.950 g (kit completo)",
+        "100 % horizontal (180°)"
+      ],
+      [
+        "Hennessy Expedition Asym Zip",
+        "Asimétrica con ridgeline",
+        "275 × 140 cm",
+        "1.250 g (kit completo)",
+        "Diagonal plana (~25°)"
+      ],
+      [
+        "Ticket to the Moon KingSize",
+        "Reunida extra ancha",
+        "320 × 230 cm",
+        "700 g (solo hamaca)",
+        "Diagonal abierta sin presión"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Haven Tent Lay-Flat Hammock Tent",
+      "badge": "Verdadera cama plana 180°",
+      "bestFor": "Durmientes laterales estrictos o boca abajo que no se adaptan a hamacas curvas",
+      "capacitySpec": "129 kg",
+      "dimensionsSpec": "198 × 76 cm (superficie cama)",
+      "priceRange": "280–340 € / USD",
+      "keySpecs": [
+        "Sistema puente patentado con dos barras separadoras plegables de aluminio",
+        "Base plana horizontal donde puedes flexionar las rodillas en posición fetal",
+        "Incluye mosquitera completa, tarp PU 3000 mm y correas de suspensión",
+        "6 bolsillos internos de almacenamiento y gancho para linterna",
+        "Opción de montaje en suelo como tienda vivac si faltan árboles"
+      ],
+      "pros": [
+        "Cero curvatura lumbar: la espalda y las caderas quedan exactamente como en un colchón",
+        "Permite dormir de lado, boca arriba o boca abajo sin oprimir los hombros",
+        "Estabilidad lateral muy superior gracias a la tensión de la esterilla dedicada"
+      ],
+      "cons": [
+        "Peso y volumen más cercanos a una tienda de campaña que a una hamaca simple",
+        "Exige usar su colchoneta inflable específica (o similar rígida) para mantener la forma"
+      ],
+      "analysis": "La Haven Tent es la respuesta directa para quienes aman acampar entre árboles pero odian despertar con dolor de rodillas o de espalda baja por dormir arqueados. Al suspender la cama desde cuatro puntos laterales hacia dos varillas separadoras situadas sobre cabeza y pies, la tela permanece tensa en un plano horizontal casi perfecto. Cuando introduces su colchoneta inflable en el interior, las paredes laterales no te envuelven ni te empujan los hombros hacia dentro, permitiéndote recoger las piernas de lado con total naturalidad. Es un equipo completo (hamaca, mosquitera y tarp impermeable) pensado para priorizar el descanso reparador por encima del minimalismo extremo.",
+      "queryES": "Haven Tent Lay-Flat",
+      "queryUS": "Haven Tent Lay-Flat Hammock"
+    },
+    {
+      "name": "Hennessy Expedition Asym Zip",
+      "badge": "Mejor peso para dormir en diagonal",
+      "bestFor": "Senderistas que quieren postura plana ligera sin cargar varillas de puente",
+      "capacitySpec": "113 kg",
+      "dimensionsSpec": "275 × 140 cm",
+      "priceRange": "155–185 € / USD",
+      "keySpecs": [
+        "Patrón asimétrico patentado que libera tensión en las zonas de cabeza y talones",
+        "Línea de cresta (ridgeline) integrada que fija automáticamente la caída óptima",
+        "Mosquitera No-See-Um sellada y tarp asimétrico 70D incluido",
+        "Cremallera lateral YKK de alta resistencia",
+        "Peso total del refugio completo: 1.250 g"
+      ],
+      "pros": [
+        "Logra una diagonal sorprendentemente plana con 700 g menos que una bridge hammock",
+        "La ridgeline fija evita errores de tensado que curvan la hamaca",
+        "Excelente protección contra lluvia y mosquitos en un paquete compacto"
+      ],
+      "cons": [
+        "Al ser asimétrica, solo resulta plana si te tumbas en la diagonal diseñada (cabeza izquierda, pies derecha)",
+        "No permite dormir cómodamente boca abajo"
+      ],
+      "analysis": "Si quieres evitar la postura de plátano sin renunciar a la ligereza de una hamaca de trekking, el corte asimétrico de la Hennessy Expedition Asym Zip funciona de maravilla. En lugar de ser un rectángulo simétrico, el patrón añade tela extra en las esquinas opuestas donde apoyan los hombros y los pies al cruzarte en diagonal. Combinado con su ridgeline estructural, el cuerpo queda estirado en un plano muy cercano a la horizontal, suficiente para que la mayoría de durmientes laterales descansen de lado con una almohada pequeña bajo el cuello y otra entre las rodillas.",
+      "queryES": "Hennessy Expedition Asym Zip",
+      "queryUS": "Hennessy Expedition Asym Zip"
+    },
+    {
+      "name": "Ticket to the Moon KingSize",
+      "badge": "Máxima amplitud para diagonal libre",
+      "bestFor": "Quienes duermen de lado en climas cálidos o en casa y buscan libertad de giro",
+      "capacitySpec": "200 kg",
+      "dimensionsSpec": "320 × 230 cm",
+      "priceRange": "65–85 € / USD",
+      "keySpecs": [
+        "Dimensiones extragrandes de 320 cm de largo por 230 cm de ancho",
+        "Tejido elástico de nailon paracaídas 68 g/m² que se adapta sin crear pliegues duros",
+        "Peso ligero de solo 700 g en bolsa integrada",
+        "Capacidad de carga certificada de 200 kg",
+        "Compatible con mosquitera 360° y tarp independiente de la marca"
+      ],
+      "pros": [
+        "Su enorme anchura de 230 cm permite cruzar el cuerpo casi a 35–40° quedando muy plano",
+        "Permite cambiar de lado derecho a izquierdo con soltura sin quedar encajonado",
+        "Cuesta menos de un tercio que una hamaca puente completa"
+      ],
+      "cons": [
+        "Requiere añadir una ridgeline casera si quieres bloquear siempre la misma caída",
+        "No incluye mosquitera ni tarp en el modelo base"
+      ],
+      "analysis": "Muchos usuarios piensan que todas las hamacas reunidas obligan a dormir curvados porque solo han probado modelos cortos de 260 × 140 cm. Cuando pasas a una KingSize de 320 × 230 cm como esta Ticket to the Moon, la geometría cambia radicalmente: tienes tanta tela disponible en ancho y largo que puedes tumbarte en diagonal pronunciada, logrando una superficie casi plana en cualquier dirección. Además, el ligero estiramiento del nailon de paracaídas de 68 g/m² acoge el hombro y la cadera al dormir de lado sin generar puntos de presión duros.",
+      "queryES": "Ticket to the Moon KingSize",
+      "queryUS": "Ticket to the Moon KingSize"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-lay-flat",
+      "heading": "Por qué las hamacas normales curvan la espalda y cómo evitarlo",
+      "level": 2,
+      "paragraphs": [
+        "El clásico efecto plátano aparece cuando cuelgas una hamaca corta demasiado tensa y te tumbas alineado con el eje longitudinal de la tela. En esa posición, la columna adopta la forma de una C, las rodillas quedan más altas que la pelvis y las paredes laterales te oprimen los hombros, haciendo casi imposible girarte de lado sin retorcer la cintura.",
+        "Existen dos soluciones de ingeniería para conseguir una cama plana en el aire. La primera es la hamaca tipo puente (bridge hammock) como la Haven Tent, que usa dos barras separadoras transversales para crear un rectángulo plano de 180°. La segunda es la postura diagonal en hamacas largas (≥ 300 cm) o de corte asimétrico colgadas con holgura (ridgeline al 83 %): al girar el cuerpo unos 30° respecto al eje, la tela bajo tu espalda queda sorprendentemente tensa y horizontal."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Para dormir de lado en cualquier hamaca, nunca la tenses como una cuerda de guitarra entre los árboles. Cuanta más flecha o caída central tenga (ángulo de 30° en las correas), más plana quedará la zona diagonal donde apoyas el cuerpo."
+      }
+    },
+    {
+      "id": "consejos-durmiente-lateral",
+      "heading": "Ajustes clave si duermes de lado o en posición fetal",
+      "level": 2,
+      "paragraphs": [
+        "Incluso en una hamaca plana o bien diagonalizada, dormir de lado requiere dos pequeños ajustes ergonómicos para amanecer sin molestias cervicales ni lumbares. El primero es usar una almohada inflable o compresible con grosor regulable (desinflada a la mitad) que rellene el hueco entre el hombro y la oreja sin empujar el cuello hacia arriba.",
+        "El segundo ajuste consiste en elevar ligeramente el extremo de los pies respecto al de la cabeza (entre 10 y 15 cm más alto en la correa de los pies). Ese mínimo desnivel evita que el cuerpo resbale poco a poco hacia los pies durante la noche y mantiene las rodillas descansadas cuando recoges las piernas en posición fetal."
+      ],
+      "bullets": [
+        "Coloca una prenda doblada o una almohada fina entre las rodillas si duermes de lado en una hamaca diagonal.",
+        "Añade una línea de cresta estructural (ridgeline) si usas hamaca reunida para repetir siempre la misma holgura cómoda.",
+        "En hamacas puente como la Haven Tent, ajusta las correas laterales hasta nivelar la cama con un nivel de burbuja móvil."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué hamaca plana elegir según tu forma de dormir",
+    "paragraphs": [
+      "Si duermes exclusivamente boca abajo o en posición fetal cerrada y sabes que cualquier mínima curvatura te provoca dolor lumbar, ve directo a una bridge hammock como la Haven Tent Lay-Flat. Es la única que reproduce fielmente la superficie plana de un colchón convencional, con el añadido de incluir mosquitera y tarp en el mismo paquete.",
+      "Si en cambio buscas reducir peso en la mochila para rutas de senderismo, prueba primero el descanso en diagonal con una hamaca amplia o asimétrica. La Hennessy Expedition Asym Zip te da un kit impermeable de 1,25 kg optimizado para dormir casi plano en una dirección fija, mientras que la Ticket to the Moon KingSize (230 cm de ancho) te ofrece el mayor espacio de giro al mejor precio para camping de verano o terraza."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede dormir boca abajo en una hamaca plana?",
+      "answer": "Sí en una hamaca tipo puente con base rígida o colchoneta tensada como la Haven Tent Lay-Flat, ya que mantiene la superficie completamente horizontal. En hamacas reunidas o asimétricas, incluso en diagonal, dormir boca abajo suele forzar la zona lumbar."
+    },
+    {
+      "question": "¿Son inestables las hamacas puente (bridge hammock) al girarse?",
+      "answer": "Al principio tienen un punto de balanceo distinto al de una hamaca clásica, pero al contar con dos barras separadoras y una esterilla firme en la base ofrecen una superficie muy estable siempre que los cuatro puntos de carga estén bien nivelados."
+    },
+    {
+      "question": "¿Qué longitud mínima necesita una hamaca normal para dormir de lado en diagonal?",
+      "answer": "Para personas de entre 1,70 y 1,85 m, la longitud mínima recomendable es de 300 a 320 cm y una anchura de al menos 160–200 cm. Por debajo de 275 cm resulta muy difícil lograr una diagonal realmente plana."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-camping-ultraligeras",
+    "mejores-hamacas-camping-mosquitera",
+    "eno-doublenest-analisis-opiniones",
+    "dd-frontline-hammock-analisis-opiniones"
+  ]
+}

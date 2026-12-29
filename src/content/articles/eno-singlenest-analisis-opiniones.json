@@ -1,0 +1,252 @@
+{
+  "id": 60,
+  "slug": "eno-singlenest-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "hamacas-camping-mosquitera",
+  "title": "ENO SingleNest: análisis de la hamaca compacta 1 persona",
+  "metaDescription": "Revisamos la ENO SingleNest (454 g, 181 kg): cuándo elegir el modelo individual y cuándo merece la pena saltar a la DoubleNest.",
+  "primaryKeyword": "ENO SingleNest",
+  "secondaryKeywords": [
+    "ENO SingleNest amazon",
+    "ENO SingleNest opiniones",
+    "ENO SingleNest medidas",
+    "ENO SingleNest precio"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en ENO SingleNest con modelos reales de Amazon.",
+  "amazonBrandsModels": [
+    "ENO SingleNest",
+    "ENO DoubleNest",
+    "Wise Owl SingleOwl"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "181 kg (400 lb)",
+    "totalLengthCm": "290 × 147 cm",
+    "fabricMaterial": "Nailon FreeWave 70D",
+    "mountType": "2 puntos 30° (correas aparte)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-31",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "readTime": "9 min de lectura",
+  "wordCount": 1778,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La ENO SingleNest es una hamaca individual de nailon FreeWave 70D que pesa 454 g y soporta 181 kg en 290 × 147 cm. Funciona muy bien para siestas en ruta, salidas en bicicleta o campistas menudos que buscan mínimo bulto sin bajar a tejidos frágiles de 20D, pero frente a la ENO DoubleNest (solo 84 g más) resulta mucho más estrecha para dormir en diagonal.",
+  "comparisonTable": {
+    "caption": "Comparativa directa entre la ENO SingleNest, la DoubleNest y su rival económica",
+    "headers": [
+      "Modelo",
+      "Dimensiones",
+      "Tejido",
+      "Peso declarado",
+      "Correas incluidas",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "ENO SingleNest",
+        "290 × 147 cm",
+        "Nailon FreeWave 70D",
+        "454 g",
+        "No (se venden aparte)",
+        "55–68 € / USD"
+      ],
+      [
+        "ENO DoubleNest",
+        "290 × 192 cm",
+        "Nailon FreeWave 70D",
+        "538 g",
+        "No (se venden aparte)",
+        "70–85 € / USD"
+      ],
+      [
+        "Wise Owl SingleOwl",
+        "275 × 137 cm",
+        "Nailon paracaídas 210T",
+        "~510 g (con correas)",
+        "Sí (2 correas de árbol)",
+        "28–38 € / USD"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ENO SingleNest",
+      "badge": "Mejor valorada",
+      "bestFor": "Senderistas de día, bikepackers y personas de complexión pequeña o media que priorizan bulto mínimo en mochila.",
+      "capacitySpec": "181 kg (400 lb)",
+      "dimensionsSpec": "290 × 147 cm",
+      "priceRange": "55–68 € / USD",
+      "keySpecs": [
+        "Tejido FreeWave de nailon 70D suave, transpirable y de secado rápido",
+        "Peso de 454 g (16 oz) con bolsa de compresión integrada",
+        "Costuras triples y mosquetones ligeros Wiregate de aluminio incluidos",
+        "Misma capacidad de carga de 181 kg que la versión doble",
+        "Dimensiones plegadas ultracompactas (aprox. 12 × 9 cm)"
+      ],
+      "pros": [
+        "Cabe literalmente en un bolsillo de la mochila o en una alforja pequeña de bicicleta",
+        "Tejido 70D mucho más resistente a rozaduras que las hamacas ultraligeras de 20D/30D",
+        "Se despliega y recoge en menos de dos minutos gracias a la bolsa cosida"
+      ],
+      "cons": [
+        "Sus 147 cm de ancho envuelven más los hombros y limitan la postura diagonal nocturna",
+        "No incluye correas para árboles en el paquete estándar"
+      ],
+      "analysis": "La ENO SingleNest comparte exactamente la misma ingeniería textil, longitud (290 cm), costuras triples y resistencia estructural (181 kg) que su hermana mayor, recortando únicamente 45 cm de anchura para quedar en 147 cm y ahorrar 84 gramos en la báscula. En el uso real, esa diferencia define dos perfiles muy distintos. Para llevarla siempre encima en excursiones de un día, rutas de gravel o descansos a mitad de ascensión, la SingleNest es imbatible: se siente menos aparatosa, tiene menos tela sobrante ondeando al viento y ofrece el mismo tacto sedoso y silencioso del nailon FreeWave. Sin embargo, cuando cae la noche y toca dormir ocho horas seguidas, los 147 cm de ancho cierran ligeramente los bordes laterales sobre los hombros si mides más de 1,75 m o duermes con los brazos abiertos.",
+      "queryES": "ENO SingleNest hamaca",
+      "queryUS": "ENO SingleNest hammock"
+    },
+    {
+      "name": "ENO DoubleNest",
+      "badge": "Alternativa premium",
+      "bestFor": "Quienes planean dormir noches completas en hamaca o buscan amplitud extra de hombros por solo 84 gramos más.",
+      "capacitySpec": "181 kg (400 lb)",
+      "dimensionsSpec": "290 × 192 cm",
+      "priceRange": "70–85 € / USD",
+      "keySpecs": [
+        "Anchura ampliada a 192 cm manteniendo los 290 cm de largo",
+        "Tejido FreeWave 70D con idéntica calidad de costura y mosquetones",
+        "Peso de 538 g (apenas 84 g de diferencia frente a la SingleNest)",
+        "Permite cruzar el cuerpo en diagonal con mucha mayor libertad lateral"
+      ],
+      "pros": [
+        "Solo añade 84 g y 15 € respecto a la SingleNest ganando 45 cm reales de ancho",
+        "Mucho más cómoda para dormir de lado o leer con los codos abiertos",
+        "Admite puntualmente a dos personas sentadas en campamento"
+      ],
+      "cons": [
+        "Un poco más de tela sobrante si solo la usas para descansos cortos de una hora",
+        "Tampoco incluye correas de árbol en la caja"
+      ],
+      "analysis": "La comparación entre la ENO SingleNest y la ENO DoubleNest es obligatoria porque ambas cuestan casi lo mismo y pesan prácticamente igual cuando sumas las correas. Por apenas 84 gramos adicionales (el peso de una barrita energética y media), la DoubleNest suma 45 cm de anchura transversal, pasando de 147 a 192 cm. Esa tela extra es la que permite girar el torso unos 30 grados en diagonal sin que el borde de nailon presione los hombros ni las pantorrillas. Si tu objetivo es acampar y dormir varias noches, la DoubleNest compensa casi siempre; la SingleNest solo tiene sentido si sabes que nunca compartirás asiento y quieres el paquete más minimalista posible.",
+      "queryES": "ENO DoubleNest hamaca",
+      "queryUS": "ENO DoubleNest hammock"
+    },
+    {
+      "name": "Wise Owl SingleOwl",
+      "badge": "Mejor calidad-precio",
+      "bestFor": "Presupuestos ajustados o kit juvenil que necesita correas de árbol incluidas desde el primer día.",
+      "capacitySpec": "181 kg (400 lb)",
+      "dimensionsSpec": "275 × 137 cm",
+      "priceRange": "28–38 € / USD",
+      "keySpecs": [
+        "Nailon paracaídas 210T con triple costura",
+        "Incluye 2 correas de árbol de 275 cm con bucles y mosquetones",
+        "Dimensiones compactas de 275 × 137 cm",
+        "Peso total aproximado de 510 g incluyendo las correas"
+      ],
+      "pros": [
+        "Incluye las correas de suspensión en el precio por la mitad de lo que cuesta la ENO sola",
+        "Muy ligera para llevar en mochila infantil o salidas cortas",
+        "Montaje inmediato sin necesidad de comprar accesorios adicionales"
+      ],
+      "cons": [
+        "Más corta (275 cm) y estrecha (137 cm) que la ENO SingleNest",
+        "El nailon 210T resulta menos suave y más ruidoso que el FreeWave de ENO"
+      ],
+      "analysis": "La Wise Owl SingleOwl es la respuesta económica directa a la ENO SingleNest. Por unos 30–35 € obtienes un kit completo con correas tipo daisy chain y mosquetones, ahorrando los 30 € extra que cuestan las correas Atlas Straps de ENO. Eso sí, sus medidas son aún más contenidas (275 × 137 cm), por lo que queda reservada para descansos diurnos, adolescentes o personas de estatura baja-media (hasta 1,72 m aproximadamente). Si mides más o valoras la suavidad textil y el acabado de costuras, la ENO SingleNest ofrece un tacto claramente superior.",
+      "queryES": "Wise Owl SingleOwl hamaca",
+      "queryUS": "Wise Owl SingleOwl hammock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "single-vs-doublenest-cual-conviene",
+      "heading": "ENO SingleNest vs DoubleNest: cuándo elegir la individual",
+      "level": 2,
+      "paragraphs": [
+        "La duda entre SingleNest y DoubleNest aparece en prácticamente todas las compras de ENO. Aunque la marca etiqueta la DoubleNest para dos personas, en la comunidad de campismo con hamaca se sabe que 192 cm de ancho es en realidad la medida ideal para que una sola persona adulta duerma plana en diagonal. Por tanto, la SingleNest (147 cm de ancho) no es una versión inferior en resistencia —soporta los mismos 181 kg—, sino una hamaca de perfil estrecho pensada para ahorrar tela.",
+        "¿Cuándo tiene sentido elegir la SingleNest? En tres escenarios concretos: primero, si eres una persona menuda (menos de 1,70 m y hombros estrechos) a quien la DoubleNest le sobra demasiada tela alrededor de la cara; segundo, si practicas bikepacking o trail running y cada centímetro cúbico en la bolsa del manillar cuenta; y tercero, si la quieres exclusivamente para sentarte o echar siestas de 30 minutos a mitad de ruta."
+      ],
+      "bullets": [
+        "Diferencia de peso: solo 84 gramos entre ambas (454 g vs 538 g).",
+        "Diferencia de longitud: ninguna, ambas miden exactamente 290 cm de punta a punta.",
+        "Diferencia nocturna: la DoubleNest permite mayor ángulo diagonal sin presión en hombros."
+      ],
+      "callout": {
+        "label": "Nota sobre peso real con correas",
+        "text": "Recuerda sumar unos 250–265 g al peso oficial de 454 g si utilizas las ENO Atlas Straps, o unos 120 g si optas por las correas ultraligeras Helios Suspension System."
+      }
+    },
+    {
+      "id": "tejido-freewave-70d-y-accesorios",
+      "heading": "Rendimiento del nailon FreeWave 70D y accesorios necesarios",
+      "level": 2,
+      "paragraphs": [
+        "El nailon FreeWave 70D que emplea ENO en las versiones actuales de la SingleNest destaca por su equilibrio entre robustez y suavidad. Frente a las hamacas ultraligeras de 20D o 30D (que rondan los 200–280 g pero se rasgan con facilidad ante una rama seca o un velcro), los 70 deniers aguantan el trato duro de mochila, playa y roca sin perder ligereza ni resultar rígidos.",
+        "Como ocurre en toda la serie Nest, la caja incluye dos mosquetones Wiregate de aluminio pero ninguna cinta para rodear los árboles. Para colgarla de forma respetuosa con la corteza necesitas un par de correas planas de poliéster de 2 a 2,5 cm de ancho. Si además vas a usarla para pernoctar en verano, es compatible con la mosquitera ENO Guardian BugNet y con toldos estándar como el ENO ProFly."
+      ],
+      "table": {
+        "caption": "Comparativa de uso práctico según estatura y actividad en la ENO SingleNest",
+        "headers": [
+          "Perfil de usuario",
+          "Uso diurno / siesta corta",
+          "Pernocta nocturna completa",
+          "Recomendación"
+        ],
+        "rows": [
+          [
+            "Hasta 1,70 m / complexión delgada",
+            "Excelente",
+            "Cómoda en diagonal ligera",
+            "ENO SingleNest encaja muy bien"
+          ],
+          [
+            "1,72 m – 1,82 m / complexión media",
+            "Muy buena",
+            "Algo justa de ancho en hombros",
+            "Mejor ENO DoubleNest"
+          ],
+          [
+            "Más de 1,83 m",
+            "Correcta sentándose cruzado",
+            "Corta y estrecha para dormir",
+            "Elegir hamaca de 320 cm (ej. Ticket to the Moon)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "instalacion-rapida-y-mantenimiento",
+      "heading": "Distancia entre árboles, ángulo de 30° y cuidados",
+      "level": 2,
+      "paragraphs": [
+        "Para colgar la ENO SingleNest con buena ergonomía busca dos árboles sanos separados entre 3,2 y 4,5 metros. Ajusta las correas de suspensión de manera que las cintas formen un ángulo aproximado de 30 grados respecto a la horizontal y la hamaca mantenga una ligera curva en reposo, quedando a unos 45 cm del suelo cuando te sientes en ella. Evita tensarla como una cuerda de guitarra: cuanto más horizontal esté la hamaca, mayor será la fuerza lateral sobre los árboles y más incómodo el apoyo lumbar.",
+        "Al terminar la salida, sacude restos de pinocha o arena, deja airear cinco minutos si hay humedad y guárdala en su bolsa integrada sin forzar las costuras. Si se mancha de barro o crema solar, lávala a mano o a máquina en frío (30 °C) sin los mosquetones y sécala siempre a la sombra para proteger el nailon frente a la radiación UV."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra: ¿SingleNest o DoubleNest?",
+    "paragraphs": [
+      "Elige la ENO SingleNest si buscas una hamaca individual de marca contrastada para llevar siempre en la mochila durante excursiones de día, salidas en bici o viajes ligeros, especialmente si mides menos de 1,75 m y prefieres una tela recogida que no sobre por los lados.",
+      "Sin embargo, si tu intención es dormir noches completas en el bosque o mides más de 1,75 m, la diferencia de peso con la ENO DoubleNest es tan pequeña (84 gramos) que casi siempre compensa ir directamente a la doble por su mayor comodidad diagonal. Y si tu presupuesto es ajustado y quieres correas incluidas, la Wise Owl SingleOwl resuelve el montaje básico por la mitad de precio."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo dormir toda la noche en una ENO SingleNest?",
+      "answer": "Sí, especialmente si mides menos de 1,75 m y añades una línea estructural (ridgeline) y un aislante inferior para el frío. No obstante, sus 147 cm de ancho ofrecen menos margen para girar en diagonal que una hamaca doble de 190–200 cm, por lo que para acampar habitualmente resulta más confortable una anchura mayor."
+    },
+    {
+      "question": "¿Qué correas son compatibles con la ENO SingleNest?",
+      "answer": "Es compatible con cualquier correa de árbol estándar con bucles que acepte mosquetones. Las oficiales de la marca son las ENO Atlas Straps (muy resistentes y fáciles de ajustar) o las ENO Helios (más ligeras, con cordino regulable), aunque también funciona perfectamente con correas universales de poliéster de 2,5 cm de ancho."
+    },
+    {
+      "question": "¿Por qué la ENO SingleNest aguanta 181 kg siendo individual?",
+      "answer": "Porque utiliza exactamente el mismo nailon FreeWave de 70 deniers, las mismas costuras triples y los mismos mosquetones de aluminio que la ENO DoubleNest. La única diferencia estructural entre ambos modelos es la anchura de la pieza central de tela (147 cm frente a 192 cm)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-camping-ultraligeras",
+    "mejores-hamacas-camping-mosquitera",
+    "eno-doublenest-analisis-opiniones",
+    "dd-frontline-hammock-analisis-opiniones"
+  ]
+}

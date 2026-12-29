@@ -1,0 +1,183 @@
+{
+  "id": 167,
+  "slug": "peso-ahorras-topquilt-underquilt-vs-saco-clasico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tarps-aislantes-lluvia",
+  "title": "Topquilt + underquilt vs saco clásico: peso real en travesías",
+  "metaDescription": "Desglose en gramos y volumen en mochila para optimizar tu equipo de pernocta de tres estaciones en senderismo.",
+  "primaryKeyword": "topquilt y underquilt vs saco de dormir",
+  "secondaryKeywords": [
+    "topquilt y underquilt vs saco de dormir guia",
+    "topquilt y underquilt vs saco de dormir consejos",
+    "topquilt y underquilt vs saco de dormir paso a paso"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica sobre topquilt y underquilt vs saco de dormir en español.",
+  "amazonBrandsModels": [
+    "OneTigris Night Protector Underquilt",
+    "OneTigris Hideout Topquilt"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "5 °C a 15 °C (3 est.)",
+    "totalLengthCm": "800–1350 g conjunto",
+    "fabricMaterial": "Nailon 20D/40D + Plumón/Fibra",
+    "mountType": "Suspensión bajo hamaca"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-26",
+  "publishedAt": "2027-02-26",
+  "updatedAt": "2027-02-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1147,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En travesías de tres estaciones (5 °C), un conjunto de topquilt y underquilt de plumón pesa entre 950 y 1.150 g, frente a los 1.350–1.550 g de un saco clásico más esterilla aislante equivalente, ahorrando entre 300 y 450 gramos y hasta 3 litros de volumen. Con relleno sintético el peso es similar, pero el confort térmico en hamaca es muy superior.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "OneTigris Night Protector Underquilt",
+      "badge": "Mejor relación peso-precio",
+      "bestFor": "Senderistas que se inician en el sistema de aislamiento inferior sin gastar en plumón",
+      "capacitySpec": "5 °C – 20 °C (3 estaciones)",
+      "dimensionsSpec": "210 × 130 cm (800 g)",
+      "priceRange": "55–70 € / USD",
+      "keySpecs": [
+        "Relleno sintético SEE de 200 g/m² resistente a la humedad",
+        "Exterior en nailon ripstop 210T con tratamiento DWR",
+        "Cordones elásticos y mosquetones para ajuste sin puntos fríos",
+        "Peso contenido de 800 gramos con funda de compresión",
+        "Compatible con la mayoría de hamacas estándar de 270–300 cm"
+      ],
+      "pros": [
+        "Elimina el síndrome de espalda fría sin usar esterilla",
+        "Tolera bien la condensación nocturna en bosques húmedos",
+        "Muy fácil de ajustar en menos de 2 minutos"
+      ],
+      "cons": [
+        "Ocupa más volumen en mochila que un underquilt de plumón 800 FP",
+        "Por debajo de 4 °C necesita refuerzo o modelo de invierno"
+      ],
+      "analysis": "El OneTigris Night Protector es el punto de entrada más lógico para comprobar la ventaja térmica del underquilt frente a dormir con saco y esterilla dentro de la hamaca. Sus 800 gramos de peso no baten récords frente al plumón ultraligero de gama alta, pero su relleno sintético mantiene el aislamiento incluso con niebla nocturna y su precio permite probar el sistema sin una gran inversión.",
+      "queryES": "OneTigris Night Protector Underquilt",
+      "queryUS": "OneTigris Night Protector Underquilt"
+    },
+    {
+      "name": "OneTigris Hideout Topquilt",
+      "badge": "Complemento modular",
+      "bestFor": "Quienes buscan sustituir el saco momia cerrado por una manta técnica ligera",
+      "capacitySpec": "5 °C – 15 °C",
+      "dimensionsSpec": "205 × 125 cm (760 g)",
+      "priceRange": "65–85 € / USD",
+      "keySpecs": [
+        "Diseño abierto en espalda con cajón para los pies (footbox)",
+        "Exterior en nailon 20D/40D suave al tacto",
+        "Botones a presión para usarlo también como poncho de campamento",
+        "Peso de 760 g incluyendo bolsa de compresión",
+        "Sin cremalleras pesadas que se enganchen en la tela de la hamaca"
+      ],
+      "pros": [
+        "Entrar y salir de la hamaca es mucho más cómodo que con saco",
+        "Ahorra tela inútil bajo la espalda donde se aplasta el relleno",
+        "Versátil para estar sentado alrededor del campamento"
+      ],
+      "cons": [
+        "No incluye relleno de plumón sino fibra hueca sintética",
+        "Exige usar gorro térmico si hace viento fuerte y frío"
+      ],
+      "analysis": "Al combinarse con un underquilt, el OneTigris Hideout demuestra por qué el topquilt supera al saco clásico dentro de una hamaca: al eliminar la cremallera larga, la capucha voluminosa y el aislamiento dorsal (que de todos modos queda aplastado por el cuerpo), ofrece libertad total de movimiento en posición diagonal y un bulto más manejable en la mochila.",
+      "queryES": "OneTigris Topquilt hamaca",
+      "queryUS": "OneTigris hammock topquilt"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-saco-clasico-falla-hamaca",
+      "heading": "Por qué un saco clásico pierde eficiencia en la hamaca",
+      "level": 2,
+      "paragraphs": [
+        "Un saco de dormir momia está diseñado para trabajar sobre una colchoneta en el suelo. Cuando te metes dentro de él en una hamaca colgante, el peso de tu espalda, caderas y hombros comprime por completo las cámaras de plumón o fibra contra la tela tensa del nailon 210T. Al perder el grosor de aire atrapado (loft), ese relleno aplastado deja de aislar y el aire frío que circula por debajo de la hamaca te roba calor por convección.",
+        "Para evitar esa espalda fría usando un saco tradicional estás obligado a introducir además una esterilla aislante hinchable o de espuma dentro de la hamaca. Esa combinación no solo suma peso extra en la mochila, sino que hace que la colchoneta resbale hacia un lado durante la noche y te obliga a hacer contorsionismo para cerrar la cremallera del saco en un espacio suspendido."
+      ]
+    },
+    {
+      "id": "desglose-gramos-volumen-mochila",
+      "heading": "Desglose real en gramos y volumen: sistema modular vs tradicional",
+      "level": 2,
+      "paragraphs": [
+        "Si comparamos equipos equivalentes para tres estaciones (confort en torno a 5 °C), la diferencia de peso depende directamente de si eliges relleno de plumón de alto poder calorífico (800–850 FP) o fibra sintética económica. En gama de plumón ultraligero, un topquilt de 500 g más un underquilt de 520 g suman 1.020 gramos totales, sin necesidad de esterilla.",
+        "En contraste, un saco momia de plumón de 5 °C (unos 850 g) junto con una esterilla aislante R-3.5 (450–550 g) alcanza entre 1.300 y 1.400 gramos, ocupando además un 25–30 % más de volumen dentro de la mochila. Con modelos sintéticos económicos el peso total se iguala alrededor de 1.500–1.600 g, pero el sistema de quilts sigue ganando en comodidad ergonómica."
+      ],
+      "table": {
+        "caption": "Comparativa de peso y volumen en mochila para pernocta a 5 °C (3 estaciones)",
+        "headers": [
+          "Configuración de pernocta",
+          "Peso total aprox.",
+          "Volumen comprimido",
+          "Comodidad en hamaca"
+        ],
+        "rows": [
+          [
+            "Topquilt + Underquilt (Plumón 800 FP)",
+            "980 – 1.120 g",
+            "5,5 – 6,5 litros",
+            "Máxima: sin compresión ni esterilla móvil"
+          ],
+          [
+            "Saco momia plumón + Esterilla R-3.5",
+            "1.300 – 1.450 g",
+            "8,0 – 9,5 litros",
+            "Media: la esterilla tiende a desplazarse"
+          ],
+          [
+            "Topquilt + Underquilt (Sintético)",
+            "1.450 – 1.600 g",
+            "9,0 – 11 litros",
+            "Alta: muy cálido y resistente a humedad"
+          ],
+          [
+            "Saco sintético + Esterilla espuma EVA",
+            "1.550 – 1.750 g",
+            "12 – 14 litros (ext.)",
+            "Baja: bulto voluminoso y cremallera incómoda"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-compensa-mantener-saco",
+      "heading": "Cuándo sigue compensando llevar un saco clásico y esterilla",
+      "level": 2,
+      "paragraphs": [
+        "El sistema de topquilt y underquilt es imbatible si duermes siempre en hamaca, pero tiene una limitación clara: si en mitad de una travesía de alta montaña te encuentras un tramo sin árboles por encima de la línea forestal y debes dormir en el suelo bajo el tarp, el underquilt colgante no te servirá de aislante contra la tierra fría.",
+        "En rutas mixtas donde alternas refugios, suelo rocoso y bosque, un saco clásico abierto tipo manta combinado con una esterilla hinchable ligera sigue siendo más polivalente. Para senderismo puro en zonas boscosas, en cambio, pasar al dúo topquilt más underquilt ahorra peso muerto, acelera el montaje del campamento y multiplica la calidad del descanso."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Si ya tienes un buen saco de dormir momia, no necesitas comprar todo de golpe: empieza adquiriendo solo el underquilt y usa tu saco actual abierto por encima a modo de topquilt con los pies dentro del extremo cerrado."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se pasa frío en los hombros con un topquilt al no tener capucha?",
+      "answer": "Al estar tumbado en diagonal dentro de la hamaca, las paredes laterales de la tela abrazan ligeramente los hombros y bloquean las corrientes laterales. Para noches por debajo de 8 °C basta con llevar un gorro fino de lana merina o usar la capucha del plumífero ligero que ya llevas en la mochila."
+    },
+    {
+      "question": "¿Puedo usar un underquilt de 3/4 de longitud para ahorrar aún más peso?",
+      "answer": "Sí. Un underquilt 3/4 cubre desde los hombros hasta debajo de las rodillas y pesa unos 150–200 gramos menos que uno de cuerpo entero. Solo tendrás que colocar un pequeño trozo de esterilla de espuma o tu chaqueta doblada bajo los talones si la temperatura baja de 5 °C."
+    },
+    {
+      "question": "¿Cuánto espacio ocupa un underquilt sintético frente a uno de plumón?",
+      "answer": "Un underquilt sintético comprimido ocupa aproximadamente el volumen de una botella de 3 a 4 litros, mientras que un modelo equivalente de plumón 800 FP se comprime hasta el tamaño de un bote de 1,5 litros, liberando mucho espacio en mochilas de 35–40 litros."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-toldos-tarp-impermeables-hamacas",
+    "mejores-underquilts-aislantes-termicos-hamaca",
+    "dd-tarp-3x3-impermeable-analisis",
+    "onetigris-night-protector-underquilt-analisis"
+  ]
+}

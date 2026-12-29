@@ -1,0 +1,263 @@
+{
+  "id": 132,
+  "slug": "amazonas-sono-muelle-amortiguador-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "anclajes-correas-accesorios",
+  "title": "Amazonas Sono Muelle Amortiguador: análisis y confort",
+  "metaDescription": "Comprobamos cómo suaviza el balanceo vertical el muelle de acero Amazonas Sono (120 kg) en sillas colgantes y por qué protege el anclaje.",
+  "primaryKeyword": "Amazonas Sono muelle",
+  "secondaryKeywords": [
+    "Amazonas Sono muelle amazon",
+    "Amazonas Sono muelle opiniones",
+    "Amazonas Sono muelle medidas",
+    "Amazonas Sono muelle precio"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en Amazonas Sono muelle con modelos reales de Amazon.",
+  "amazonBrandsModels": [
+    "Amazonas Sono Muelle",
+    "Amazonas Power Hook",
+    "BeneLabel Gancho Inox 304"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "120 kg",
+    "totalLengthCm": "40 cm (añade ~35-40 cm de caída)",
+    "fabricMaterial": "Acero galvanizado + funda protectora textil",
+    "mountType": "Suspensión vertical de 1 punto"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-08",
+  "publishedAt": "2027-02-08",
+  "updatedAt": "2027-02-08",
+  "readTime": "9 min de lectura",
+  "wordCount": 1791,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El muelle amortiguador Amazonas Sono (carga máxima de 120 kg, ~40 cm de longitud) transforma una silla colgante rígida en un asiento con rebote vertical suave y silencioso. Además de aportar una sensación muy agradable al sentarse, absorbe los picos de tracción bruscos antes de que lleguen al taco del techo o a la viga de madera. Requiere al menos 235–245 cm de altura libre de techo para no rozar el suelo.",
+  "comparisonTable": {
+    "caption": "Comparativa de Amazonas Sono frente a complementos y herrajes de suspensión directa",
+    "headers": [
+      "Modelo",
+      "Función principal",
+      "Carga máxima",
+      "Material",
+      "Funda o giratorio",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Amazonas Sono Muelle",
+        "Muelle amortiguador vertical",
+        "120 kg",
+        "Acero galvanizado",
+        "Sí, funda textil antiatrapamiento",
+        "20–28 € / USD"
+      ],
+      [
+        "Amazonas Power Hook",
+        "Anclaje de techo con rodamiento 360°",
+        "200 kg",
+        "Acero galvanizado",
+        "Sí, quitavueltas giratorio + cadena",
+        "25–35 € / USD"
+      ],
+      [
+        "BeneLabel Gancho Inox 304",
+        "Placa de anclaje pared/techo 180°",
+        "450 kg (estático)",
+        "Acero inoxidable SUS 304",
+        "Mosquetón incluido (sin muelle)",
+        "18–26 € / USD"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Amazonas Sono Muelle",
+      "badge": "Protagonista / Confort vertical",
+      "bestFor": "Usuarios de sillas colgantes de tela, sillones huevo o nidos infantiles con techo alto que buscan suavizar el impacto al sentarse.",
+      "capacitySpec": "120 kg",
+      "dimensionsSpec": "40 cm de largo (2,2 kg aprox.)",
+      "priceRange": "20–28 € / USD",
+      "keySpecs": [
+        "Resorte helicoidal de acero galvanizado calibrado hasta 120 kg",
+        "Funda textil gris/negra integrada que evita pellizcos y atrapamientos",
+        "Añade aproximadamente 35 a 40 cm a la altura total de suspensión",
+        "Compatible con sillas colgantes, sacos de boxeo ligeros y sillas huevo",
+        "Reduce los tirones dinámicos sobre tacos de hormigón o vigas"
+      ],
+      "pros": [
+        "Convierte una caída seca en el asiento en un movimiento elástico progresivo",
+        "La funda textil protege los dedos de los niños y evita chirridos metálicos",
+        "Protege el anclaje del techo al disipar picos de carga dinámica"
+      ],
+      "cons": [
+        "Limitado a 120 kg: no es apto para sillas dobles con dos adultos",
+        "Consume 40 cm de altura vertical, inviable en techos bajos con sillas largas"
+      ],
+      "analysis": "Colgar una silla colgante directamente con una cadena o cuerda rígida al techo transmite cada movimiento de forma seca: cuando te dejas caer para sentarte, el pico de fuerza sobre el anclaje puede duplicar tu peso real durante una fracción de segundo. El muelle Amazonas Sono intercala un resorte helicoidal robusto que cede progresivamente unos centímetros y añade un balanceo vertical muy placentero, ideal para leer o calmar a un bebé. Un detalle clave de seguridad es su funda textil envolvente, que impide que dedos curiosos o ropa queden atrapados entre las espiras cuando el muelle se comprime y descomprime. Antes de comprarlo, recuerda dos límites físicos importantes: su capacidad tope de 120 kg (pensada para uso individual) y los 40 cm extra de longitud que suma al conjunto, que obligan a comprobar la altura libre desde el techo hasta el suelo.",
+      "queryES": "Amazonas Sono muelle silla colgante",
+      "queryUS": "Amazonas Sono spring hanging chair"
+    },
+    {
+      "name": "Amazonas Power Hook",
+      "badge": "Complemento ideal de techo",
+      "bestFor": "Instalaciones en techo de hormigón o viga de madera donde se busca giro libre de 360° sin retorcer la cuerda.",
+      "capacitySpec": "200 kg",
+      "dimensionsSpec": "Placa 10 cm + cadena 78 cm",
+      "priceRange": "25–35 € / USD",
+      "keySpecs": [
+        "Rodamiento giratorio de 360 grados con placa de 4 puntos de fijación",
+        "Capacidad de carga certificada hasta 200 kg",
+        "Incluye cadena regulable y mosquetón para ajustar la altura exacta",
+        "Compatible directo con el muelle Amazonas Sono en la parte inferior",
+        "Acero galvanizado resistente para uso interior y porche cubierto"
+      ],
+      "pros": [
+        "Evita que las cuerdas de la silla colgante se retuerzan y desgasten al girar",
+        "Reparte la carga en cuatro tornillos en lugar de concentrarla en un solo taco"
+      ],
+      "cons": [
+        "Los tornillos de serie no sirven para pladur ni ladrillo hueco sin taco químico",
+        "No incluye amortiguación vertical por sí solo"
+      ],
+      "analysis": "El Amazonas Power Hook es la pareja natural del muelle Sono cuando empiezas la instalación desde cero. Su gran aportación es el rodamiento de bolas superior: en una silla colgante de un solo punto de suspensión, el usuario gira constantemente para orientarse hacia la luz o la televisión; sin quitavueltas, los cabos de algodón se enrollan sobre sí mismos y acaban rozando metal contra metal. Al combinar la placa Power Hook en el techo con el muelle Sono debajo (sustituyendo o acortando la cadena incluida), obtienes movimiento en tres ejes: giro horizontal fluido y rebote vertical amortiguado, manteniendo un margen estructural de 200 kg en el anclaje principal.",
+      "queryES": "Amazonas Power Hook anclaje techo",
+      "queryUS": "Amazonas Power Hook ceiling mount"
+    },
+    {
+      "name": "BeneLabel Gancho Inox 304",
+      "badge": "Alternativa acero inox",
+      "bestFor": "Pérgolas exteriores, terrazas costeras y soportes sometidos a humedad o lluvia donde el galvanizado puede oxidarse.",
+      "capacitySpec": "450 kg (carga estática)",
+      "dimensionsSpec": "Placa 90 × 45 mm + mosquetón",
+      "priceRange": "18–26 € / USD",
+      "keySpecs": [
+        "Fabricado íntegramente en acero inoxidable grado SUS 304 anticorrosión",
+        "Cabezal oscilante de 180 grados silencioso con arandela de resina",
+        "Incluye tornillería para madera y anclajes metálicos para hormigón",
+        "Apto para sillas colgantes, columpios, hamacas y sacos pesados",
+        "Acabado cepillado limpio para interiores y exteriores"
+      ],
+      "pros": [
+        "Resistencia superior a la intemperie y brisa marina frente al acero galvanizado",
+        "Muy silencioso gracias al casquillo plástico entre la base y el péndulo"
+      ],
+      "cons": [
+        "Oscila en un plano de 180°, no gira 360° de forma continua como el Power Hook",
+        "Requiere añadir un muelle externo si deseas amortiguación vertical"
+      ],
+      "analysis": "Si tu silla colgante va en una pérgola de jardín o en una terraza abierta cerca del mar, el acero galvanizado estándar termina mostrando puntos de óxido con el paso de los inviernos. El gancho BeneLabel en acero inoxidable 304 resuelve ese problema de raíz y ofrece una capacidad estática muy sobredimensionada (450 kg) con un diseño compacto de dos pernos. Su articulación de 180 grados incorpora un inserto de resina sintética que elimina el molesto chirrido metálico al balancearse. Puedes colgar directamente de su mosquetón el muelle Amazonas Sono para ganar confort vertical, teniendo en cuenta que al aire libre conviene revisar periódicamente la funda textil del muelle frente a la radiación UV.",
+      "queryES": "BeneLabel gancho techo acero inoxidable 304",
+      "queryUS": "BeneLabel stainless steel swing hanger"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-del-muelle-amortiguador",
+      "heading": "Cómo protege el muelle Amazonas Sono tu techo y tu espalda",
+      "level": 2,
+      "paragraphs": [
+        "En física estructural, dejarse caer en una silla suspendida por un cable rígido genera una carga de choque (shock load). Aunque peses 75 kg en reposo, el frenazo brusco al llegar al fondo del asiento multiplica momentáneamente la tensión sobre el taco del techo y la cuerda, provocando microfisuras en hormigón pobre o aflojando tirafondos en vigas de madera.",
+        "El muelle Amazonas Sono actúa como un acumulador elástico lineal: al recibir tu peso, las espiras de acero templado se estiran entre 3 y 6 cm según la carga, alargando el tiempo de deceleración. Ese pequeño desplazamiento vertical suaviza el impacto en la zona lumbar y reduce de forma drástica la vibración transmitida al forjado, algo especialmente agradecido en pisos con vecinos arriba."
+      ],
+      "bullets": [
+        "Disminuye el ruido estructural transmitido a través de vigas y bovedillas.",
+        "Evita tirones secos en las costuras y cabos de suspensión de la silla colgante.",
+        "Aporta un ligero rebote vertical muy relajante en sillas huevo y nidos infantiles."
+      ]
+    },
+    {
+      "id": "calculo-altura-techo-y-peso",
+      "heading": "Altura mínima del techo y margen real de carga de 120 kg",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al comprar el Amazonas Sono es olvidar que el muelle mide 40 cm de largo de mosquetón a mosquetón. Una silla colgante estándar de tamaño L o XL suele medir entre 155 y 175 cm de longitud vertical total, y debe quedar a unos 40–50 cm del suelo cuando estás sentado para que las rodillas apoyen cómodas sin arrastrar la base.",
+        "Si sumas 40 cm de altura libre al suelo + 160 cm de silla colgante + 40 cm del muelle Sono, necesitas un techo de al menos 240 cm (2,40 m) de altura libre para no tener que acortar en exceso la silla ni rozar el pavimento. En cuanto al peso, respeta el límite de 120 kg incluyendo el peso propio de la silla o cesta de ratán PE: una silla huevo metálica puede pesar 15 kg en vacío, dejando 105 kg útiles para el usuario."
+      ],
+      "table": {
+        "caption": "Cálculo rápido de altura mínima de techo al añadir el muelle Amazonas Sono",
+        "headers": [
+          "Tipo de asiento",
+          "Longitud asiento aprox.",
+          "Altura libre al suelo",
+          "Longitud muelle Sono",
+          "Altura mínima de techo"
+        ],
+        "rows": [
+          [
+            "Nido infantil (La Siesta Joki)",
+            "150 cm",
+            "30 cm",
+            "40 cm",
+            "220 cm"
+          ],
+          [
+            "Silla colgante estándar",
+            "155 cm",
+            "40 cm",
+            "40 cm",
+            "235 cm"
+          ],
+          [
+            "Silla colgante XL / Lounger",
+            "175 cm",
+            "40 cm",
+            "40 cm",
+            "255 cm"
+          ],
+          [
+            "Cesta huevo colgante sin pie",
+            "120 cm",
+            "45 cm",
+            "40 cm",
+            "205 cm (+ cadena)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "mantenimiento-y-ruidos",
+      "heading": "Orden correcto de montaje y prevención de chirridos",
+      "level": 2,
+      "paragraphs": [
+        "Para que el conjunto funcione en silencio y sin desgaste prematuro, instala siempre el quitavueltas giratorio (si dispones de uno como el Power Hook) por encima del muelle Sono, nunca por debajo. De este modo, el muelle gira solidario con la silla cuando te orientas hacia un lado y no sometes sus ganchos extremos a torsión lateral ni fricción cruzada.",
+        "Si tras meses de uso notas un ligero chirrido metálico en el contacto entre el ojal del muelle y el mosquetón, aplica una gota mínima de lubricante seco de PTFE o grasa blanca de litio exclusivamente en el punto de apoyo entre metales, evitando manchar la funda textil protectora o los cabos de algodón."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Nunca instales un muelle amortiguador en el extremo de una hamaca clásica de dos puntos si vas a colgarla en horizontal: los muelles están diseñados para carga vertical directa, no para trabajar bajo ángulos de 30° con rozamiento lateral."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo merece la pena comprar el Amazonas Sono y cuándo prescindir de él",
+    "paragraphs": [
+      "El muelle Amazonas Sono es una compra excelente si tienes una silla colgante de tela o una cesta huevo individual en un techo de 2,40 metros o más, o si instalas un columpio sensorial para niños que tienden a dar pequeños saltos al subir. La mejora en suavidad se nota desde el primer segundo y la funda textil aporta tranquilidad frente a pellizcos.",
+      "Por el contrario, debes descartarlo en tres escenarios concretos: si tu techo mide menos de 2,25 metros con una silla de adulto, si planeas sentarte con otra persona superando los 120 kg combinados (en ese caso existen muelles industriales reforzados de 200–250 kg), o si buscas un soporte para una hamaca tradicional de dos anclajes donde las correas de poliéster sin elasticidad ofrecen mucha mayor estabilidad."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto peso aguanta realmente el muelle Amazonas Sono?",
+      "answer": "La carga máxima certificada por Amazonas es de 120 kg. En ese cálculo debes incluir el peso propio de la silla o cesta colgante; si usas una cesta de ratán PE de 12 kg, el peso máximo del usuario queda en 108 kg. Para dos personas simultáneas se necesita un resorte de mayor calibre."
+    },
+    {
+      "question": "¿Se puede usar el Amazonas Sono en una hamaca de dos puntos?",
+      "answer": "No es recomendable para hamacas clásicas de dormir. En una hamaca colgada a 30 grados la fuerza lateral tira en ángulo y un muelle de 40 cm por lado alargaría demasiado la suspensión y reduciría la estabilidad lateral al acostarse. Su uso ideal es la suspensión vertical de un solo punto."
+    },
+    {
+      "question": "¿Cuánto estira el muelle al sentarse encima?",
+      "answer": "En reposo mide unos 40 cm de extremo a extremo. Al sentarse una persona de entre 65 y 85 kg, el resorte se elonga entre 3 y 5 cm adicionales y amortigua suavemente los movimientos de impulso vertical sin llegar nunca a hacer tope."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-anclajes-ganchos-techo-pared-hamaca",
+    "mejores-correas-arboles-tree-straps-hamacas",
+    "altura-distancia-colgar-hamaca-formula-30-grados",
+    "como-colgar-hamaca-pared-ladrillo-hueco"
+  ]
+}

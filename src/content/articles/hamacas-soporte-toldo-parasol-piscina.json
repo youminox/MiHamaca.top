@@ -1,0 +1,237 @@
+{
+  "id": 225,
+  "slug": "hamacas-soporte-toldo-parasol-piscina",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "hamacas-con-soporte",
+  "title": "Mejores hamacas con soporte y techo parasol integrado",
+  "metaDescription": "Soluciones con sombra propia para jardines sin árboles y zonas de piscina: análisis de estabilidad, tejido UV y modelos destacados en Amazon.",
+  "primaryKeyword": "hamaca con soporte y toldo parasol",
+  "secondaryKeywords": [
+    "hamaca con soporte y toldo parasol amazon",
+    "hamaca con soporte y toldo parasol opiniones",
+    "hamaca con soporte y toldo parasol medidas",
+    "hamaca con soporte y toldo parasol precio"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en hamaca con soporte y toldo parasol con modelos reales de Amazon.",
+  "amazonBrandsModels": [
+    "Outsunny Soporte Madera Toldo",
+    "Outsunny Hamaca Tumbona",
+    "Blumfeldt Silla Colgante Toldo"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "120–200 kg",
+    "totalLengthCm": "290–400 cm",
+    "fabricMaterial": "Poliéster UV 180 g/m² / Textileno / Algodón",
+    "mountType": "Soporte autoportante acero o madera con arco parasol"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-30",
+  "publishedAt": "2027-03-30",
+  "updatedAt": "2027-03-30",
+  "readTime": "8 min de lectura",
+  "wordCount": 1615,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si tu terraza o zona de piscina carece de sombra natural, la mejor opción es una hamaca con soporte y toldo parasol integrado de poliéster UV (180 g/m² o superior). Para uso en pareja destaca el conjunto Outsunny de madera curvada con techo extensible, mientras que para uso individual junto al agua resulta más práctico un modelo en textileno transpirable de secado rápido o una tumbona colgante Blumfeldt con parasol inclinable.",
+  "comparisonTable": {
+    "caption": "Comparativa de hamacas con soporte y toldo parasol disponibles en Amazon",
+    "headers": [
+      "Modelo",
+      "Estructura",
+      "Carga máx.",
+      "Tejido hamaca / toldo",
+      "Mejor uso"
+    ],
+    "rows": [
+      [
+        "Outsunny Hamaca Madera con Toldo",
+        "Madera de alerce tratada",
+        "180 kg",
+        "Algodón-poliéster / Poliéster 180 g/m²",
+        "Jardín amplio, estética cálida"
+      ],
+      [
+        "Outsunny Hamaca Tumbona Parasol",
+        "Acero con recubrimiento polvo",
+        "120 kg",
+        "Textileno transpirable / Poliéster UV",
+        "Borde de piscina, uso húmedo"
+      ],
+      [
+        "Blumfeldt Belavista / Silla Colgante",
+        "Acero tubular 42 mm",
+        "130 kg",
+        "Poliéster acolchado / Toldo inclinable",
+        "Terrazas medianas y porches"
+      ],
+      [
+        "Outsunny Hamaca Doble Acero Techo",
+        "Acero pintado con patas en U",
+        "200 kg",
+        "Poliéster 280 g/m² / Toldo desmontable",
+        "Descanso en pareja sin árboles"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Outsunny Hamaca con Soporte de Madera y Toldo Parasol",
+      "badge": "Mejor estética jardín",
+      "bestFor": "Jardines amplios y zonas de césped donde se busca estética natural y sombra amplia",
+      "capacitySpec": "180 kg",
+      "dimensionsSpec": "395 × 145 × 205 cm",
+      "priceRange": "240–310 € / USD",
+      "keySpecs": [
+        "Arco de madera laminada de alerce con barniz protector exterior",
+        "Techo parasol regulable de poliéster resistente a rayos UV",
+        "Hamaca con barras separadoras de madera y tejido algodón-poliéster",
+        "Cadenas galvanizadas regulables para ajustar la altura del lecho"
+      ],
+      "pros": [
+        "Sombra amplia que cubre todo el cuerpo sin necesidad de sombrilla auxiliar",
+        "Madera curvada más estable frente a torsiones que los tubos finos",
+        "Acabado visual muy superior al acero pintado convencional"
+      ],
+      "cons": [
+        "Peso elevado superior a 35 kg que dificulta moverla a diario",
+        "Requiere aplicar aceite o lasur protector una vez al año"
+      ],
+      "analysis": "Este conjunto de Outsunny resuelve el problema de las parcelas nuevas sin arbolado combinando un soporte de madera de alerce laminada de casi 4 metros con un bastidor superior para el toldo. La ventaja frente a un parasol independiente radica en que los pilares traseros anclan el techo directamente a la estructura, evitando que una brisa moderada vuelque la sombrilla. Sus barras separadoras mantienen el tejido abierto para tomar el sol o leer, aunque exigen entrar con cuidado centrando el peso en el eje longitudinal.",
+      "queryES": "Outsunny hamaca soporte madera toldo",
+      "queryUS": "Outsunny wooden hammock stand canopy"
+    },
+    {
+      "name": "Outsunny Hamaca Tumbona Flotante con Parasol",
+      "badge": "Ideal junto a piscina",
+      "bestFor": "Zonas de piscina y solárium con uso frecuente con bañador mojado",
+      "capacitySpec": "120 kg",
+      "dimensionsSpec": "198 × 116 × 202 cm",
+      "priceRange": "135–175 € / USD",
+      "keySpecs": [
+        "Estructura curva en acero con recubrimiento epoxi anticorrosión",
+        "Lecho de textileno microperforado de secado rápido y fácil limpieza",
+        "Parasol integrado en la parte superior con tejido poliéster 160–180 g/m²",
+        "Cojín reposacabezas acolchado y desmontable con cintas"
+      ],
+      "pros": [
+        "El textileno no absorbe cloro ni agua y seca en menos de 20 minutos",
+        "Ocupa menos de 2 metros de largo, apta para terrazas estrechas",
+        "Balanceo suave con tope de seguridad en el arco principal"
+      ],
+      "cons": [
+        "Capacidad limitada a 120 kg para una sola persona",
+        "El toldo fijo no permite orientar la sombra lateralmente al caer la tarde"
+      ],
+      "analysis": "A diferencia de las hamacas clásicas de algodón que se empapan y tardan horas en secar junto a la piscina, esta tumbona colgante de Outsunny emplea textileno sintético tensado sobre un bastidor ergonómico. Su forma en S descarga la zona lumbar y las pantorrillas, mientras que el techo parasol protege rostro y torso en las horas centrales del día. Al medir menos de 2 metros de largo, encaja en bordes de piscina pavimentados donde un soporte tradicional de 3,6 metros bloquearía el paso.",
+      "queryES": "Outsunny tumbona colgante parasol piscina",
+      "queryUS": "Outsunny hanging lounge chair canopy"
+    },
+    {
+      "name": "Blumfeldt Silla Colgante con Toldo Parasol",
+      "badge": "Mejor terraza compacta",
+      "bestFor": "Balcones grandes, patios urbanos y porches sin vigas de techo",
+      "capacitySpec": "130 kg",
+      "dimensionsSpec": "195 × 125 × 205 cm",
+      "priceRange": "160–220 € / USD",
+      "keySpecs": [
+        "Bastidor tubular de acero de 42 mm con base circular amplia",
+        "Parasol superior con tejido de poliéster repelente al agua",
+        "Colchoneta acolchada de espuma de 5 cm con funda lavable",
+        "Suspensión por muelle de acero de alta resistencia"
+      ],
+      "pros": [
+        "Muelle superior que amortigua el movimiento vertical con gran suavidad",
+        "Base estable con protectores de goma para no rayar tarimas o gres",
+        "Montaje sencillo en unos 30 minutos con tornillería incluida"
+      ],
+      "cons": [
+        "No permite tumbarse completamente estirado como en una hamaca de 3 metros",
+        "Conviene retirar la colchoneta y el toldo ante lluvias intensas"
+      ],
+      "analysis": "Blumfeldt ofrece una alternativa intermedia entre el sillón huevo y la hamaca tradicional, pensada para espacios donde no caben 3,5 metros de soporte lineal. Su brazo en C de acero de 42 mm sostiene una tumbona semicircular suspendida por cadena y muelle helicoidal, coronada por un parasol que bloquea el sol cenital. Es una solución muy cómoda para leer o echar una siesta corta a la sombra, siempre que se vigile el apriete de los tornillos de la base cada temporada.",
+      "queryES": "Blumfeldt tumbona colgante parasol",
+      "queryUS": "Blumfeldt hanging lounger canopy"
+    },
+    {
+      "name": "Outsunny Hamaca Doble con Soporte de Acero y Techo Desmontable",
+      "badge": "Mejor capacidad en pareja",
+      "bestFor": "Parejas o familias que priorizan carga de 200 kg y toldo desmontable",
+      "capacitySpec": "200 kg",
+      "dimensionsSpec": "320 × 125 × 210 cm",
+      "priceRange": "155–195 € / USD",
+      "keySpecs": [
+        "Estructura de acero con recubrimiento en polvo resistente a la intemperie",
+        "Capacidad certificada hasta 200 kg para uso compartido",
+        "Techo de poliéster de 180 g/m² con varillas de fibra de vidrio",
+        "Bolsillo lateral integrado para libro, gafas o botella"
+      ],
+      "pros": [
+        "Permite retirar el toldo en segundos cuando se busca tomar el sol",
+        "Soporta 200 kg reales gracias a sus patas en U con refuerzos transversales",
+        "Relación precio-capacidad muy competitiva frente a modelos de madera"
+      ],
+      "cons": [
+        "El tejido de poliéster resulta menos fresco en verano que el algodón puro",
+        "Efecto vela notable si se deja el toldo puesto con rachas de viento fuerte"
+      ],
+      "analysis": "Para quienes buscan una hamaca doble auténtica con techo propio sin alcanzar el presupuesto de la madera curvada, este modelo de Outsunny en acero pintado cumple con solvencia. Sus 200 kg de carga máxima permiten compartirla con tranquilidad, y el sistema de toldo mediante varillas flexibles se desmonta rápido antes de una tormenta. Su punto débil es el efecto vela: nunca debe dejarse la lona superior montada si se prevén rachas superiores a 35 km/h.",
+      "queryES": "Outsunny hamaca doble soporte acero techo",
+      "queryUS": "Outsunny double hammock stand canopy"
+    }
+  ],
+  "sections": [
+    {
+      "id": "estabilidad-viento-y-efecto-vela",
+      "heading": "Estabilidad ante el viento y el efecto vela del toldo superior",
+      "level": 2,
+      "paragraphs": [
+        "Añadir un techo parasol a dos metros de altura multiplica la superficie expuesta al viento respecto a una hamaca convencional. Cuando sopla una brisa lateral de 30 km/h, la lona superior actúa como una vela y transmite un par de vuelco directo hacia las patas del soporte. Por ello, es fundamental elegir estructuras cuya base tenga al menos 115–125 cm de anchura transversal o patas en forma de U amplia con tacos antideslizantes.",
+        "En jardines de césped o tierra compacta situados en zonas costeras ventosas, conviene fijar las patas mediante piquetas en J o sacos de lastre de arena de 15 kg sobre los travesaños inferiores. Si el conjunto incluye toldo con varillas desmontables o velcro rápido, retíralo siempre al terminar la jornada o cuando anuncies rachas fuertes; evitarás que se doblen los tubos del bastidor superior o que la hamaca termine volcada."
+      ],
+      "callout": {
+        "label": "Dato técnico de tejido UV",
+        "text": "Busca toldos de poliéster con gramaje mínimo de 180 g/m² y tratamiento UV30+ o UV50+. Los techos por debajo de 140 g/m² se decoloran en un verano y dejan pasar excesiva radiación infrarroja."
+      }
+    },
+    {
+      "id": "materiales-junto-a-piscina",
+      "heading": "Qué materiales aguantan mejor el cloro, la humedad y el sol directo",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a colocar la hamaca a menos de tres metros del vaso de la piscina, el material del lecho marca la diferencia entre disfrutarla todo el verano o sufrir manchas de moho. El algodón puro ofrece el tacto más suave y fresco, pero absorbe agua como una esponja al tumbarse con el bañador húmedo y tarda horas en secar. En ese escenario triunfan el textileno (malla de PVC recubierta de poliéster) y el polipropileno técnico tipo HamacTex.",
+        "Respecto al chasis, el acero con recubrimiento en polvo ofrece buena durabilidad en climas secos, pero requiere revisar posibles arañazos en las uniones donde salta la pintura y empieza la oxidación por salpicaduras de cloro. La madera de alerce o eucalipto tratada en autoclave resiste mejor la corrosión química del cloro, aunque exige un repasado anual con aceite protector para evitar grietas superficiales por contraste entre sol y humedad."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir correctamente según tu espacio y carga",
+    "paragraphs": [
+      "Antes de comprar una hamaca con soporte y toldo parasol, mide el rectángulo libre disponible dejando al menos 50 cm de margen perimetral para poder entrar, salir y abrir el paso alrededor de la piscina. Un modelo doble clásico con soporte de madera ronda los 390 × 145 cm, mientras que las tumbonas colgantes individuales se conforman con 200 × 120 cm.",
+      "Verifica también si el toldo es fijo, inclinable o desmontable. En terrazas orientadas al oeste, un toldo fijo plano solo protege entre las 12:00 y las 16:00; a partir de media tarde el sol entra lateralmente por debajo del techo. Si buscas uso compartido, no bajes de 180 kg de capacidad certificada y comprueba que las cadenas de suspensión permitan regular la altura en al menos tres puntos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede desmontar el toldo para tomar el sol directamente?",
+      "answer": "En la mayoría de hamacas dobles con soporte de acero o madera, el toldo se fija mediante velcros, fundas pasantes o varillas de fibra de vidrio que se retiran en menos de dos minutos. En cambio, en algunas tumbonas colgantes individuales el parasol forma parte estructural del arco superior y solo puede abatirse ligeramente."
+    },
+    {
+      "question": "¿Cuánto espacio libre necesito alrededor de una hamaca con soporte y techo?",
+      "answer": "Necesitas sumar unos 50 cm extra a cada lado respecto a las medidas oficiales del soporte para caminar sin tropezar con las patas transversales. Para un conjunto doble estándar de 360 × 130 cm, reserva una superficie mínima de 4,5 × 2,3 metros."
+    },
+    {
+      "question": "¿Qué mantenimiento requiere el toldo parasol durante el invierno?",
+      "answer": "Al finalizar la temporada de verano conviene lavar la lona con agua tibia y jabón neutro (nunca lejía ni lavado a máquina a más de 30 °C), dejarla secar por completo a la sombra para evitar hongos y guardarla doblada en interior seco junto con los cojines."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-calidad-precio",
+    "mejores-hamacas-con-soporte-jardin-terraza",
+    "mejores-soportes-universales-hamacas",
+    "vivere-uhsdo9-analisis-opiniones"
+  ]
+}

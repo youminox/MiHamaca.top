@@ -1,0 +1,209 @@
+{
+  "id": 144,
+  "slug": "dd-superlight-hammock-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "hamacas-camping-mosquitera",
+  "title": "DD SuperLight Hammock (270 g): análisis y resistencia",
+  "metaDescription": "Análisis de la hamaca ultraligera DD SuperLight de ripstop fino con whoopie slings compatibles para rutas largas de varios días.",
+  "primaryKeyword": "DD SuperLight Hammock",
+  "secondaryKeywords": [
+    "DD SuperLight Hammock amazon",
+    "DD SuperLight Hammock opiniones",
+    "DD SuperLight Hammock medidas",
+    "DD SuperLight Hammock precio"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en DD SuperLight Hammock con modelos reales de Amazon.",
+  "amazonBrandsModels": [
+    "DD SuperLight Hammock",
+    "Ticket to the Moon Lightest",
+    "ENO Sub6"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "100 kg (hamaca) / 125 kg con kit completo",
+    "totalLengthCm": "270 × 140 cm",
+    "fabricMaterial": "Nailon ripstop ultraligero de una sola capa",
+    "mountType": "2 puntos a 30° con sistema Whoopie Slings"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-14",
+  "publishedAt": "2027-02-14",
+  "updatedAt": "2027-02-14",
+  "readTime": "6 min de lectura",
+  "wordCount": 1245,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La DD SuperLight Hammock pesa solo 270 gramos (solo el cuerpo textil) gracias a su nailon ripstop de una capa y ofrece unas dimensiones de 270 × 140 cm con una capacidad máxima de 100 kg. Incluye de serie el sistema de suspensión ultraligero con Whoopie Slings y mosquetones SuperLight, siendo una de las opciones más equilibradas para trekking de varios días sin sacrificar longitud útil.",
+  "comparisonTable": {
+    "caption": "Comparativa de la DD SuperLight Hammock frente a otras hamacas ultraligeras de trekking",
+    "headers": [
+      "Modelo",
+      "Peso solo cuerpo",
+      "Dimensiones",
+      "Carga máxima",
+      "Suspensión incluida"
+    ],
+    "rows": [
+      [
+        "DD SuperLight Hammock",
+        "270 g (450 g con suspensión)",
+        "270 × 140 cm",
+        "100 kg",
+        "Sí (Whoopie Slings + tree huggers + mosquetones)"
+      ],
+      [
+        "Ticket to the Moon Lightest",
+        "228 g",
+        "320 × 140 cm",
+        "100 kg",
+        "No (requiere Lightest Straps aparte)"
+      ],
+      [
+        "ENO Sub6",
+        "164 g",
+        "267 × 119 cm",
+        "136 kg",
+        "No (requiere Helios Straps aparte)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DD SuperLight Hammock",
+      "badge": "Protagonista analizada",
+      "bestFor": "Senderistas de varios días que quieren un kit listo para colgar por debajo de 460 g totales",
+      "capacitySpec": "100 kg",
+      "dimensionsSpec": "270 × 140 cm",
+      "priceRange": "70–90 € / USD",
+      "keySpecs": [
+        "Peso de la tela: 270 g; peso completo con suspensión: ~450 g",
+        "Tejido ripstop transpirable de una sola capa (100 % nailon)",
+        "Incluye sistema Whoopie Slings de Dyneema y mosquetones SuperLight",
+        "4 lazos laterales para fijar underquilt o toldo de forma precisa"
+      ],
+      "pros": [
+        "Viene lista para colgar desde la caja con Whoopie Slings sin nudos complejos",
+        "Sus 140 cm de ancho permiten una postura diagonal mucho más cómoda que hamacas de 120 cm",
+        "Incluye lazos laterales para acoplar underquilts sin que se desplacen"
+      ],
+      "cons": [
+        "Límite de peso de 100 kg más estricto que en la gama Frontline (125 kg)",
+        "No incluye mosquitera integrada (se vende aparte como SuperLight Mosquito Net)"
+      ],
+      "analysis": "La DD SuperLight Hammock nació para resolver la gran queja de los usuarios de la clásica DD Frontline: el peso cercano al kilo. Al pasar de doble capa a un ripstop fino de una sola capa, DD Hammocks recorta el peso del cuerpo textil hasta los 270 gramos y mantiene un ancho muy generoso de 140 cm. Ese detalle es clave en montaña: muchas hamacas ultraligeras recortan anchura hasta los 115–120 cm para ahorrar gramos en ficha técnica, volviéndose estrechas e incómodas al dormir de lado. Además, frente a rivales que venden las correas por separado, la DD SuperLight incluye Whoopie Slings regulables milimétricamente, tree huggers de 2 metros y dos mosquetones ultraligeros en un volumen del tamaño de un puño.",
+      "queryES": "DD SuperLight Hammock",
+      "queryUS": "DD SuperLight Hammock"
+    },
+    {
+      "name": "Ticket to the Moon Lightest",
+      "badge": "Mejor longitud para personas altas",
+      "bestFor": "Campistas de más de 1,85 m que buscan 320 cm de largo con peso mínimo",
+      "capacitySpec": "100 kg",
+      "dimensionsSpec": "320 × 140 cm",
+      "priceRange": "65–85 € / USD",
+      "keySpecs": [
+        "Nailon reciclado ultraligero de 34 g/m²",
+        "Peso de la hamaca sin correas: 228 g",
+        "Longitud total de 320 cm (cama útil más larga que DD)",
+        "Bolsillo lateral integrado que sirve de funda de compresión"
+      ],
+      "pros": [
+        "50 cm más larga que la DD SuperLight, ideal para usuarios altos",
+        "Ligereza extrema de 228 g en la tela",
+        "Costuras triples y tejido OEKO-TEX muy suave"
+      ],
+      "cons": [
+        "No incluye correas para árboles en el paquete estándar",
+        "Sin lazos laterales para sujetar underquilt"
+      ],
+      "analysis": "La Ticket to the Moon Lightest es la competidora más seria de la DD SuperLight si mides más de 1,85 metros. Sus 320 cm de longitud proporcionan una diagonal más plana para personas altas con un peso todavía menor (228 g), aunque obliga a comprar aparte las Lightest Straps para poder colgarla de árboles.",
+      "queryES": "Ticket to the Moon Lightest hamaca",
+      "queryUS": "Ticket to the Moon Lightest hammock"
+    },
+    {
+      "name": "ENO Sub6",
+      "badge": "Récord de peso mínimo",
+      "bestFor": "Minimalistas extremos y trail runners que priorizan cada gramo",
+      "capacitySpec": "136 kg",
+      "dimensionsSpec": "267 × 119 cm",
+      "priceRange": "75–95 € / USD",
+      "keySpecs": [
+        "Nailon ripstop 30D de 164 g de peso",
+        "Terminales de cuerda Dyneema con toggles de aluminio",
+        "Capacidad declarada de 136 kg (300 lb)",
+        "Dimensiones compactas de 267 × 119 cm"
+      ],
+      "pros": [
+        "Solo 164 gramos en la báscula",
+        "Mayor capacidad de carga (136 kg) que sus dos rivales",
+        "Cuerda Dyneema integrada en los extremos"
+      ],
+      "cons": [
+        "Anchura de solo 119 cm: estrecha para dormir en diagonal toda la noche",
+        "Suspensión Helios no incluida (se compra por separado)"
+      ],
+      "analysis": "La ENO Sub6 bate récords en báscula con 164 gramos y soporta hasta 136 kg, pero sus 119 cm de ancho la orientan más a siestas rápidas de mediodía o campistas de complexión pequeña que a dormir ocho horas seguidas con confort.",
+      "queryES": "ENO Sub6 Ultralight Hammock",
+      "queryUS": "ENO Sub6 Ultralight Hammock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "resistencia-ripstop-y-whoopie-slings",
+      "heading": "Cómo aguanta 100 kg una tela de solo 270 gramos",
+      "level": 2,
+      "paragraphs": [
+        "La clave estructural de la DD SuperLight reside en el patrón ripstop del nailon: hilos de mayor tenacidad entrelazados cada pocos milímetros formando una cuadrícula que frena cualquier microdesgarro antes de que se propague. Aunque el tacto resulta sorprendentemente fino al trasluz, la resistencia a la tracción longitudinal supera con holgura los 100 kg declarados siempre que no se apoyen objetos cortantes.",
+        "El otro pilar del conjunto son los Whoopie Slings de fibra UHMWPE (tipo Dyneema). Este tipo de cuerda sin nudos funciona mediante un empalme chino que se autobloquea bajo tensión: tiras de la cola libre para acortar la hamaca en segundos y descargas el peso para alargarla, logrando un ajuste fino imposible con cintas de nudos tradicionales."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Antes de sentarte en la DD SuperLight, vacía los bolsillos de llaves, navajas o hebillas metálicas y revisa que la cremallera del pantalón no roce la tela de una sola capa."
+      }
+    },
+    {
+      "id": "limites-de-uso-y-aislamiento",
+      "heading": "Qué debes saber sobre el límite de 100 kg y el aislamiento nocturno",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de las hamacas de doble capa de DD Hammocks que admiten 125 kg y permiten introducir una esterilla entre ambas telas, la DD SuperLight es monocapa y fija su límite en 100 kg de carga total (usuario + saco + ropa). Si pesas más de 90–95 kg con equipo invernal, es más prudente optar por una hamaca de ripstop 70D.",
+        "Al no tener doble fondo, la esterilla inflable tiende a moverse si duermes sobre ella. Por eso, la propia hamaca incorpora cuatro trabillas laterales diseñadas para enganchar un underquilt ultraligero o añadir una línea de cumbrera (ridgeline) que mantenga constante el ángulo de 30 grados."
+      ],
+      "bullets": [
+        "Distancia recomendada entre árboles: 3,2 a 4,5 metros.",
+        "Combínala con un tarp 3×3 SuperLight (460 g) para un refugio completo por debajo de 1 kg.",
+        "Nunca dejes los tree huggers en contacto con resina fresca de pino sin limpiarlos después."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo elegir la DD SuperLight frente a la DD Frontline",
+    "paragraphs": [
+      "La duda más habitual entre compradores de DD Hammocks es elegir entre la DD SuperLight Hammock (270 g sin mosquitera, 450 g con suspensión) y la DD Frontline (850 g con mosquitera integrada y doble capa). Si haces rutas de trekking de varios días donde cada 400 gramos en la mochila cuentan, la SuperLight es la ganadora indiscutible.",
+      "En cambio, si haces acampada estática cerca del coche, bushcraft en zonas con muchos mosquitos o prefieres usar esterilla en lugar de underquilt, la doble capa y la mosquitera integrada de la Frontline justifican ese peso extra. Para primavera-otoño con mochila ligera, la SuperLight ofrece la mejor relación entre peso, anchura de 140 cm y kit completo incluido."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Incluye la DD SuperLight Hammock todo lo necesario para colgarla?",
+      "answer": "Sí. A diferencia de otras hamacas ultraligeras, el paquete incluye las correas protectoras de árbol (tree huggers), los dos Whoopie Slings regulables y dos mosquetones SuperLight listos para usar."
+    },
+    {
+      "question": "¿Se puede añadir mosquitera a la DD SuperLight más adelante?",
+      "answer": "Sí, DD Hammocks vende por separado la DD SuperLight Mosquito Net (190 g), una malla 360 grados con cremallera que envuelve la hamaca sin necesidad de modificar la suspensión."
+    },
+    {
+      "question": "¿Es cómoda para personas de 1,85 m o más?",
+      "answer": "Con 270 cm de largo es cómoda para usuarios hasta 1,80–1,83 m usando la postura diagonal. Si mides más de 1,88 m, modelos de 300–320 cm como la Ticket to the Moon Lightest te darán más margen para estirar los pies."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-camping-ultraligeras",
+    "mejores-hamacas-camping-mosquitera",
+    "eno-doublenest-analisis-opiniones",
+    "dd-frontline-hammock-analisis-opiniones"
+  ]
+}

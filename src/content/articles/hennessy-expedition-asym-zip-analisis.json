@@ -1,0 +1,216 @@
+{
+  "id": 158,
+  "slug": "hennessy-expedition-asym-zip-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "hamacas-camping-mosquitera",
+  "title": "Hennessy Expedition Asym Zip: análisis sistema completo",
+  "metaDescription": "Evaluamos el legendario sistema todo en uno Hennessy Expedition Asym Zip (hamaca asimétrica + mosquitera + tarp): peso, postura plana y montaje.",
+  "primaryKeyword": "Hennessy Expedition Asym Zip",
+  "secondaryKeywords": [
+    "Hennessy Expedition Asym Zip amazon",
+    "Hennessy Expedition Asym Zip opiniones",
+    "Hennessy Expedition Asym Zip medidas",
+    "Hennessy Expedition Asym Zip precio"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en Hennessy Expedition Asym Zip con modelos reales de Amazon.",
+  "amazonBrandsModels": [
+    "Hennessy Expedition Asym Zip",
+    "DD Frontline Hammock",
+    "Kammok Mantis"
+  ],
+  "hammockSpecBadge": {
+    "capacityKg": "113 kg (250 lb)",
+    "totalLengthCm": "275 cm útil (tarp asimétrico incluido)",
+    "fabricMaterial": "Nailon tafetán 70D + malla No-See-Um + tarp 70D PU",
+    "mountType": "Cinchas 107 cm + cuerda principal ridgeline"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-22",
+  "publishedAt": "2027-02-22",
+  "updatedAt": "2027-02-22",
+  "readTime": "8 min de lectura",
+  "wordCount": 1556,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Hennessy Expedition Asym Zip es un refugio completo de acampada (hamaca asimétrica, mosquitera cosida con cremallera lateral, ridgeline estructural y tarp impermeable de 70D) de unos 1.160 g en conjunto. Soporta hasta 113 kg y permite dormir casi plano en diagonal gracias a su corte patentado, aunque en lluvia lateral conviene ampliar el tarp.",
+  "comparisonTable": {
+    "caption": "Comparativa de sistemas completos de hamaca de acampada",
+    "headers": [
+      "Modelo",
+      "Peso total sistema",
+      "Carga máx.",
+      "Estatura máx. recom.",
+      "Tarp incluido",
+      "Tipo de acceso"
+    ],
+    "rows": [
+      [
+        "Hennessy Expedition Asym Zip",
+        "1.160 g (sin cinchas: 980 g)",
+        "113 kg",
+        "183 cm (6'0\")",
+        "Sí (70D asimétrico)",
+        "Cremallera lateral YKK #10"
+      ],
+      [
+        "DD Frontline Hammock",
+        "850 g (solo hamaca + red)",
+        "125 kg",
+        "195 cm",
+        "No (se compra aparte)",
+        "Doble cremallera lateral"
+      ],
+      [
+        "Kammok Mantis (All-in-One)",
+        "1.300 g (sistema completo)",
+        "227 kg",
+        "198 cm",
+        "Sí (hexagonal 15D ripstop)",
+        "Doble cremallera desmontable"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Hennessy Hammock Expedition Asym Zip",
+      "badge": "Mejor valorada",
+      "bestFor": "Senderistas de hasta 1,83 m que quieren un kit todo-en-uno probado y duradero",
+      "capacitySpec": "113 kg (250 lb)",
+      "dimensionsSpec": "Apta hasta 183 cm de estatura (tarp 178 × 254 cm aprox.)",
+      "priceRange": "175–220 € / USD",
+      "keySpecs": [
+        "Corte asimétrico patentado con ridgeline fija para postura plana diagonal",
+        "Mosquitera No-See-Um de alta densidad cosida con cremallera lateral YKK #10",
+        "Toldo asimétrico de poliéster ripstop 70D con recubrimiento PU",
+        "Incluye cinchas protectoras de árboles (Webbing Straps) de 107 cm",
+        "Peso total empaquetado: ~1.160 g"
+      ],
+      "pros": [
+        "Sistema completo listo para usar desde el primer día sin compras extra",
+        "La ridgeline integrada mantiene siempre la misma caída perfecta en cualquier árbol",
+        "Tejido 70D muy resistente a rozaduras y años de uso intensivo"
+      ],
+      "cons": [
+        "Limitada a 183 cm de altura y 113 kg; usuarios altos necesitan la versión Explorer Deluxe",
+        "El tarp asimétrico de serie queda justo ante vientos fuertes con lluvia diagonal"
+      ],
+      "analysis": "La Hennessy Expedition Asym Zip es el estándar de referencia en hamacas de expedición desde hace más de una década. Su mayor acierto técnico no es solo reunir hamaca, mosquitera y toldo en una sola bolsa de 1,16 kg, sino su geometría asimétrica guiada por una cuerda estructural fija (ridgeline). Al mantener una distancia constante entre los dos extremos de la hamaca, la tela nunca queda demasiado tensa, permitiendo que te tumbes en diagonal sobre un eje casi horizontal sin dolor de rodillas ni compresión de hombros. La versión Zip sustituye la clásica entrada inferior por velcro de Hennessy por una cremallera lateral robusta YKK #10, mucho más cómoda para sentarse dentro como en una silla antes de acostarse o para sacar objetos de la mochila. Eso sí, si mides más de 1,83 m o pesas cerca de 110 kg, te resultará justa y deberás mirar la Explorer Deluxe.",
+      "queryES": "Hennessy Hammock Expedition Asym Zip",
+      "queryUS": "Hennessy Hammock Expedition Asym Zip"
+    },
+    {
+      "name": "DD Frontline Hammock",
+      "badge": "Mejor calidad-precio",
+      "bestFor": "Bushcraft y acampada con esterilla aislante interior (hasta 1,95 m)",
+      "capacitySpec": "125 kg",
+      "dimensionsSpec": "270 × 140 cm",
+      "priceRange": "85–115 € / USD (sin tarp)",
+      "keySpecs": [
+        "Doble capa inferior transpirable para introducir una esterilla aislante",
+        "Mosquitera plegable hacia arriba con dos varillas separadoras incluidas",
+        "Poliéster 190T robusto con doble cremallera lateral",
+        "Peso de la hamaca con mosquitera: 850 g (sin tarp)",
+        "4 puntos de anclaje internos y bolsillos de malla"
+      ],
+      "pros": [
+        "La doble capa evita que la esterilla se mueva durante la noche",
+        "Varillas incluidas que crean un espacio interior muy amplio sin tela en la cara",
+        "Precio muy competitivo si ya tienes un tarp 3×3 m"
+      ],
+      "cons": [
+        "No incluye toldo impermeable; hay que sumar el coste y peso de un tarp aparte",
+        "El poliéster 190T es menos transpirable que el nailon 70D en climas tropicales"
+      ],
+      "analysis": "La DD Frontline es la gran rival europea de la Hennessy Expedition, especialmente popular en bushcraft y rutas de clima templado. Su mayor ventaja práctica es el fondo de doble capa: puedes deslizar entre ambas telas una esterilla de espuma o inflable sin que resbale a medianoche, resolviendo el frío en la espalda sin gastar dinero en un underquilt. Además, sus dos varillas flexibles mantienen la mosquitera bien separada del rostro. Frente a la Hennessy, no trae toldo en la caja y su tejido de 270 cm requiere ajustar manualmente la tensión porque no lleva ridgeline de serie, pero ofrece mayor longitud útil para personas altas (hasta 1,95 m) y 125 kg de carga.",
+      "queryES": "DD Frontline Hammock",
+      "queryUS": "DD Frontline Hammock"
+    },
+    {
+      "name": "Kammok Mantis",
+      "badge": "Alternativa ultraligera",
+      "bestFor": "Senderismo de larga distancia que busca ligereza, montaje rápido y modularidad",
+      "capacitySpec": "227 kg (500 lb)",
+      "dimensionsSpec": "305 × 142 cm",
+      "priceRange": "240–290 € / USD",
+      "keySpecs": [
+        "Tejido Levitas 20D/40D ripstop ultraligero con capacidad de 227 kg",
+        "Mosquitera Dragonet desmontable mediante cremallera perimetral",
+        "Tarp hexagonal Kuhli Ultralight de nailon 15D siliconado incluido",
+        "Correas Python 10 con bucle múltiple y mosquetones ultraligeros",
+        "Peso completo del kit: ~1.300 g (versión estándar) / ~950 g (UL)"
+      ],
+      "pros": [
+        "Montaje en menos de 2 minutos gracias a las correas daisy-chain sin nudos",
+        "Mosquitera completamente extraíble para usar la hamaca abierta de día",
+        "Capacidad líder de 227 kg y 305 cm de largo muy cómodos para dormir"
+      ],
+      "cons": [
+        "Precio notablemente superior al de Hennessy Expedition",
+        "Tejidos finos (15D/20D) que exigen mayor cuidado frente a ramas o brasas"
+      ],
+      "analysis": "La Kammok Mantis representa la evolución moderna del concepto todo-en-uno que popularizó Hennessy. Mantiene la ridgeline estructural y añade un tarp hexagonal de cobertura mucho más generosa ante tormentas laterales. Su punto diferencial está en la modularidad y la facilidad de montaje: las correas Python con bucles pre-cosidos eliminan la necesidad de aprender el nudo tradicional de Hennessy, y la mosquitera se puede retirar por completo para usarla como hamaca de día. Con 305 cm de longitud, acomoda a personas de casi dos metros y soporta hasta 227 kg. La contrapartida es un precio bastante más alto y tejidos más delgados orientados al senderismo técnico.",
+      "queryES": "Kammok Mantis hamaca camping",
+      "queryUS": "Kammok Mantis all in one hammock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sistema-asimetrico-y-ridgeline",
+      "heading": "Cómo funciona el corte asimétrico y la ridgeline de Hennessy",
+      "level": 2,
+      "paragraphs": [
+        "El secreto de la comodidad en la Hennessy Expedition Asym Zip reside en dos elementos integrados de fábrica: el patrón asimétrico y la ridgeline. A diferencia de una hamaca rectangular simétrica donde tienes que buscar la diagonal por intuición, Hennessy añade más tela en la zona de los hombros (a un lado) y de los pies (en el lado opuesto), guiando el cuerpo de forma natural hacia una diagonal de unos 15–20 grados.",
+        "La ridgeline —un cordino de alta tenacidad tendido de extremo a extremo por dentro de la mosquitera— fija la distancia exacta entre los lazos de la hamaca. Aunque tenses mucho las cuerdas principales en los árboles, el cuerpo de la hamaca conserva siempre el mismo ángulo de 30° y la misma comba óptima. Como beneficio extra, esa cuerda sirve para colgar una linterna frontal, unas gafas o el bolsillo organizador incluido."
+      ],
+      "bullets": [
+        "La versión estándar Asym está optimizada para dormir con cabeza a la izquierda y pies a la derecha (o viceversa según modelo).",
+        "El exceso de tensión en las cuerdas exteriores nunca aplasta el espacio interior gracias a la ridgeline.",
+        "Altura recomendada de las cuerdas en el árbol: entre 160 y 180 cm del suelo."
+      ]
+    },
+    {
+      "id": "tarp-asim-y-proteccion-lluvia",
+      "heading": "El tarp de serie, nudos y protección frente al frío nocturno",
+      "level": 2,
+      "paragraphs": [
+        "El toldo asimétrico de poliéster 70D incluido en la caja cubre perfectamente la hamaca frente a lluvia vertical y rocío, con la ventaja de pesar poco y montarse sobre las mismas cuerdas principales mediante tensores de pinza. Sin embargo, si acampas en crestas expuestas o zonas de tormenta con viento racheado, sus alas cortas dejan margen para salpicaduras laterales; muchos usuarios experimentados acaban sustituyéndolo por el Hex Fly de Hennessy o un tarp 3×3 m.",
+        "Un aspecto clave que todo comprador debe saber es que las cuerdas de poliéster de serie utilizan un nudo en ocho (figure-8 lashing) alrededor de las cinchas del árbol. Aunque es muy seguro una vez aprendido, conviene practicarlo en casa o añadir un par de anillas rapiddas/mosquetones para agilizar el montaje con manos frías. Además, como cualquier hamaca monocapa, por debajo de 15 °C necesitarás una esterilla aislante o un underquilt para evitar el síndrome de espalda fría."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Añade dos pequeños anillos de goteo (drip lines) atando un trozo de cordino en las cuerdas principales justo antes de los extremos del tarp; así el agua de lluvia que resbala por el árbol caerá al suelo y no empapará tu hamaca."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir correctamente según tu espacio y carga",
+    "paragraphs": [
+      "La Hennessy Expedition Asym Zip es la opción idónea si mides hasta 1,83 m, pesas menos de 105–110 kg con ropa de dormir y buscas un refugio indestructible, todo en una bolsa, para rutas de montaña de primavera a otoño. Su lona de 70D aguanta un trato duro que otros tejidos ultraligeros de 20D no toleran.",
+      "Si mides más de 1,85 m o prefieres dormir con esterilla dentro de una doble capa sin complicaciones, opta por la Hennessy Explorer Deluxe o la DD Frontline Hammock. Y si tu prioridad es ahorrar gramos en travesías largas con montaje sin nudos y presupuesto holgado, la Kammok Mantis ofrece un salto claro en ligereza y cobertura de tarp."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre la Hennessy Expedition Asym Classic y la Zip?",
+      "answer": "La versión Classic entra por una abertura inferior con velcro que se cierra por gravedad al acostarse, mientras que la versión Zip incorpora una cremallera lateral YKK #10 completa. La Zip es más cómoda para sentarse, ventilar o usar esterillas."
+    },
+    {
+      "question": "¿Incluye todo lo necesario para colgarla entre dos árboles?",
+      "answer": "Sí, incluye la hamaca con mosquitera integrada, el toldo impermeable con vientos, las cuerdas de suspensión principales, dos cinchas protectoras de corteza de 107 cm y la bolsa de transporte con instrucciones impresas."
+    },
+    {
+      "question": "¿Se puede usar la Hennessy Expedition Asym Zip en invierno?",
+      "answer": "Sí, pero no por sí sola. Al ser de una sola capa de nailon 70D, el viento bajo la espalda enfría rápido por debajo de 15 °C; debes combinarla con un underquilt específico o una esterilla aislante de buen valor R y saco adecuado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hamacas-camping-ultraligeras",
+    "mejores-hamacas-camping-mosquitera",
+    "eno-doublenest-analisis-opiniones",
+    "dd-frontline-hammock-analisis-opiniones"
+  ]
+}
