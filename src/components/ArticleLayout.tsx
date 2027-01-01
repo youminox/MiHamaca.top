@@ -3,7 +3,7 @@ import type { ArticleCardDTO, ArticleData } from "@/lib/types";
 import { SUBTYPE_LABELS } from "@/lib/types";
 import { getClusterById, LEGAL_OWNER, SITE_DOMAIN } from "@/lib/site";
 import ReadingProgress from "@/components/ReadingProgress";
-import AmazonProductCard from "@/components/AmazonProductCard";
+import AmazonLiveComparisonBlock from "@/components/AmazonLiveComparisonBlock";
 import AmazonButton from "@/components/AmazonButton";
 
 interface ArticleLayoutProps {
@@ -236,60 +236,66 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
             </nav>
           )}
 
-          {/* Top Quick Comparison Table (Above-the-fold conversion block for Transactional pages) */}
-          {article.comparisonTable && (
-            <section id="tabla-comparativa" className="mt-10 scroll-mt-24">
-              <h2 className="ravel-h text-2xl sm:text-4xl">Tabla comparativa rápida.</h2>
-              <div className="mt-4 overflow-x-auto rounded-[1.5rem] border border-[#100d0c]/12 bg-white shadow-sm">
-                <table className="w-full min-w-[620px] border-collapse text-left text-sm">
-                  {article.comparisonTable.caption && (
-                    <caption className="border-b border-[#100d0c]/10 bg-[#f5ede7] px-5 py-3 text-left font-mono text-xs font-bold text-[#100d0c]/75">
-                      {article.comparisonTable.caption}
-                    </caption>
-                  )}
-                  <thead className="bg-[#100d0c] text-[#ece0d8]">
-                    <tr>
-                      {article.comparisonTable.headers.map((h, i) => (
-                        <th key={i} className="px-4 py-3.5 font-mono text-xs font-bold uppercase">
-                          {h}
-                        </th>
-                      ))}
-                    </tr>
-                  </thead>
-                  <tbody className="divide-y divide-[#100d0c]/10">
-                    {article.comparisonTable.rows.map((row, rIdx) => (
-                      <tr key={rIdx} className="hover:bg-[#f9f4f0]">
-                        {row.map((cell, cIdx) => (
-                          <td
-                            key={cIdx}
-                            className={`px-4 py-3.5 ${
-                              cIdx === 0 ? "font-black text-[#100d0c]" : "text-[#100d0c]/80"
-                            }`}
-                          >
-                            {cell}
-                          </td>
+          {/* Top Quick Comparison Table (Above-the-fold conversion block for Transactional pages; static price columns stripped per Amazon Associates compliance) */}
+          {article.comparisonTable && (() => {
+            const visibleColIndices = article.comparisonTable.headers
+              .map((h, i) => ({ h, i }))
+              .filter(({ h }) => !/^precio\b/i.test(h.trim()))
+              .map(({ i }) => i);
+            if (visibleColIndices.length === 0) return null;
+            return (
+              <section id="tabla-comparativa" className="mt-10 scroll-mt-24">
+                <h2 className="ravel-h text-2xl sm:text-4xl">Tabla comparativa rápida.</h2>
+                <div className="mt-4 overflow-x-auto rounded-[1.5rem] border border-[#100d0c]/12 bg-white shadow-sm">
+                  <table className="w-full min-w-[620px] border-collapse text-left text-sm">
+                    {article.comparisonTable.caption && (
+                      <caption className="border-b border-[#100d0c]/10 bg-[#f5ede7] px-5 py-3 text-left font-mono text-xs font-bold text-[#100d0c]/75">
+                        {article.comparisonTable.caption}
+                      </caption>
+                    )}
+                    <thead className="bg-[#100d0c] text-[#ece0d8]">
+                      <tr>
+                        {visibleColIndices.map((colIdx) => (
+                          <th key={colIdx} className="px-4 py-3.5 font-mono text-xs font-bold uppercase">
+                            {article.comparisonTable!.headers[colIdx]}
+                          </th>
                         ))}
                       </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
-            </section>
-          )}
+                    </thead>
+                    <tbody className="divide-y divide-[#100d0c]/10">
+                      {article.comparisonTable.rows.map((row, rIdx) => (
+                        <tr key={rIdx} className="hover:bg-[#f9f4f0]">
+                          {visibleColIndices.map((colIdx, renderIdx) => (
+                            <td
+                              key={colIdx}
+                              className={`px-4 py-3.5 ${
+                                renderIdx === 0 ? "font-black text-[#100d0c]" : "text-[#100d0c]/80"
+                              }`}
+                            >
+                              {row[colIdx] ?? ""}
+                            </td>
+                          ))}
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              </section>
+            );
+          })()}
 
-          {/* Transactional Products Block */}
+          {/* Transactional Products Block (Live Amazon Creators API ES + Tarjetas/Tabla toggle) */}
           {isTransactional && article.products && article.products.length > 0 && (
-            <section id="modelos-analizados" className="mt-12 scroll-mt-24 space-y-6">
-              <h2 className="ravel-h text-2xl sm:text-4xl">
-                {article.transactionalSubtype === "single-product"
-                  ? "Modelo protagonista y alternativas directas."
-                  : "Análisis detallado de los modelos seleccionados."}
-              </h2>
-              <div className="space-y-6">
-                {article.products.map((prod, idx) => (
-                  <AmazonProductCard key={prod.name + idx} product={prod} rank={idx + 1} />
-                ))}
-              </div>
+            <section id="modelos-analizados" className="mt-12 scroll-mt-24">
+              <AmazonLiveComparisonBlock
+                products={article.products}
+                showRanks
+                heading={
+                  article.transactionalSubtype === "single-product"
+                    ? "Modelo protagonista y alternativas directas."
+                    : "Análisis detallado de los modelos seleccionados."
+                }
+              />
             </section>
           )}
 
@@ -378,15 +384,14 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
             })}
           </div>
 
-          {/* Contextual Amazon Product Card for Informational Articles */}
+          {/* Contextual Amazon Product Cards for Informational Articles */}
           {!isTransactional && article.products && article.products.length > 0 && (
-            <section className="mt-12 space-y-5">
-              <h2 className="ravel-h text-2xl sm:text-3xl">
-                Equipamiento recomendado en Amazon para esta guía.
-              </h2>
-              {article.products.map((prod, idx) => (
-                <AmazonProductCard key={prod.name + idx} product={prod} />
-              ))}
+            <section className="mt-12">
+              <AmazonLiveComparisonBlock
+                products={article.products}
+                showRanks={false}
+                heading="Equipamiento recomendado en Amazon para esta guía."
+              />
             </section>
           )}
 

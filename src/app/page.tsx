@@ -9,6 +9,7 @@ import { CLUSTERS, LEGAL_OWNER, SITE_DOMAIN, SITE_NAME, SITE_URL } from "@/lib/s
 import { SUBTYPE_LABELS } from "@/lib/types";
 import RavelHammockScrollFilm from "@/components/home/RavelHammockScrollFilm";
 import RavelHammockShowcaseSection from "@/components/home/RavelHammockShowcaseSection";
+import AmazonHomeShowcase from "@/components/home/AmazonHomeShowcase";
 import HammockInteractiveSelector from "@/components/HammockInteractiveSelector";
 
 export const revalidate = 86400;
@@ -99,6 +100,9 @@ export default function HomePage() {
 
       {/* 3. Interactive Hammock & Space/Load Capacity Selector */}
       <HammockInteractiveSelector publishedSlugs={publishedSlugs} />
+
+      {/* 3b. Live Amazon Creators API ES Flagship Hammock Showcase */}
+      <AmazonHomeShowcase publishedSlugs={publishedSlugs} />
 
       {/* 4. Mandatory Visual Gallery: EXCLUSIVELY the 20 Day-1 Transactional Articles with Real WebP Photos (< 100 KB) */}
       {featuredWithPhotos.length > 0 && (

@@ -388,7 +388,7 @@ export default function HammockInteractiveSelector({
                             #{idx + 1} · {model.categoryLabel}
                           </span>
                           <span className="font-mono text-xs font-bold text-[#7a4a00]">
-                            {model.priceTier}
+                            {model.persons}
                           </span>
                         </div>
                         <h4 className="mt-2 text-lg font-black text-[#100d0c]">{model.name}</h4>
